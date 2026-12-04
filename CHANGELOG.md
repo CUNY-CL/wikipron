@@ -15,6 +15,11 @@ Unreleased
 -  Updates Hungarian (`hun`), re-scraped with the split-page, cut-off date,
    and retry fixes below. Restores `a` and words previously dropped by the
    cut-off date (e.g., `is`, `megállóhely`).
+-  Updates Polish (`pol`), re-scraped with the split-page, cut-off date,
+   Middle Polish, and retry fixes below. Restores `a` and `i`, drops
+   Middle Polish pronunciations (e.g., `ja` no longer has `j ɒ`), and adds
+   the inflected forms Wiktionary has since added (broad: 157,042 ->
+   1,354,710 entries).
 
 ### Under `src/` and elsewhere
 

@@ -5,7 +5,7 @@
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 41
-* Pronunciations: 5,225,867
+* Pronunciations: 6,427,595
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -398,8 +398,8 @@
 | [TSV](tsv/phl_latn_broad.tsv) | phl | Phalura | Palula | Latin |  | False | Broad | 2,240 |
 | [TSV](tsv/pjt_latn_narrow.tsv) | pjt | Pitjantjatjara | Pitjantjatjara | Latin |  | False | Narrow | 125 |
 | [TSV](tsv/pms_latn_broad.tsv) | pms | Piemontese | Piedmontese | Latin |  | False | Broad | 921 |
-| [TSV](tsv/pol_latn_broad.tsv) | pol | Polish | Polish | Latin |  | False | Broad | 157,042 |
-| [TSV](tsv/pol_latn_narrow.tsv) | pol | Polish | Polish | Latin |  | False | Narrow | 13,825 |
+| [TSV](tsv/pol_latn_broad.tsv) | pol | Polish | Polish | Latin |  | False | Broad | 1,354,710 |
+| [TSV](tsv/pol_latn_narrow.tsv) | pol | Polish | Polish | Latin |  | False | Narrow | 17,885 |
 | [TSV](tsv/por_latn_bz_broad.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Broad | 188,055 |
 | [TSV](tsv/por_latn_bz_broad_filtered.tsv) | por | Portuguese | Portuguese | Latin | Brazil | True | Broad | 187,755 |
 | [TSV](tsv/por_latn_bz_narrow.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Narrow | 107,965 |

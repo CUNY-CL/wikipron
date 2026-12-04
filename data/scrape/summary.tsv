@@ -386,8 +386,8 @@ pga_latn_narrow.tsv	pga	Sudanese Creole Arabic	Juba Arabic	Latin		False	Narrow	1
 phl_latn_broad.tsv	phl	Phalura	Palula	Latin		False	Broad	2240
 pjt_latn_narrow.tsv	pjt	Pitjantjatjara	Pitjantjatjara	Latin		False	Narrow	125
 pms_latn_broad.tsv	pms	Piemontese	Piedmontese	Latin		False	Broad	921
-pol_latn_broad.tsv	pol	Polish	Polish	Latin		False	Broad	157042
-pol_latn_narrow.tsv	pol	Polish	Polish	Latin		False	Narrow	13825
+pol_latn_broad.tsv	pol	Polish	Polish	Latin		False	Broad	1354710
+pol_latn_narrow.tsv	pol	Polish	Polish	Latin		False	Narrow	17885
 por_latn_bz_broad.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Broad	188055
 por_latn_bz_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Brazil	True	Broad	187755
 por_latn_bz_narrow.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Narrow	107965
