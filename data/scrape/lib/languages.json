@@ -342,6 +342,9 @@
     },
     "bej": {
         "iso639_name": "Beja",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "bej",
         "wiktionary_name": "Beja"
     },
@@ -456,6 +459,9 @@
     },
     "byn": {
         "iso639_name": "Bilin",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "byn",
         "wiktionary_name": "Blin"
     },
@@ -721,6 +727,9 @@
     },
     "dak": {
         "iso639_name": "Dakota",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "dak",
         "wiktionary_name": "Dakota"
     },
@@ -1023,6 +1032,9 @@
     },
     "gld": {
         "iso639_name": "Nanai",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "gld",
         "wiktionary_name": "Nanai"
     },
@@ -1321,6 +1333,9 @@
     },
     "ibo": {
         "iso639_name": "Igbo",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "ig",
         "wiktionary_name": "Igbo"
     },
@@ -1334,6 +1349,9 @@
     },
     "igl": {
         "iso639_name": "Igala",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "igl",
         "wiktionary_name": "Igala"
     },
@@ -3023,6 +3041,11 @@
     },
     "srh": {
         "iso639_name": "Sarikoli",
+        "script": {
+            "arab": "Arabic",
+            "grek": "Greek",
+            "latn": "Latin"
+        },
         "wiktionary_code": "srh",
         "wiktionary_name": "Sarikoli"
     },
@@ -3522,6 +3545,10 @@
     },
     "xpm": {
         "iso639_name": "Pumpokol",
+        "script": {
+            "cyrl": "Cyrillic",
+            "latn": "Latin"
+        },
         "wiktionary_code": "xpm",
         "wiktionary_name": "Pumpokol"
     },
@@ -3535,6 +3562,9 @@
     },
     "yah": {
         "iso639_name": "Yazgulyam",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "yah",
         "wiktionary_name": "Yazghulami"
     },

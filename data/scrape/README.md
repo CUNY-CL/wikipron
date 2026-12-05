@@ -1,11 +1,11 @@
-* Languages: 348
-  * Broad transcription files: 336
+* Languages: 354
+  * Broad transcription files: 342
   * Narrow transcription files: 207
 * Dialects: 31
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 41
-* Pronunciations: 6,427,595
+* Pronunciations: 6,428,249
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -59,6 +59,7 @@
 | [TSV](tsv/bcl_latn_broad.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Broad | 5,432 |
 | [TSV](tsv/bcl_latn_narrow.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Narrow | 5,450 |
 | [TSV](tsv/bdq_latn_broad.tsv) | bdq | Bahnar | Bahnar | Latin |  | False | Broad | 198 |
+| [TSV](tsv/bej_latn_broad.tsv) | bej | Beja | Beja | Latin |  | False | Broad | 104 |
 | [TSV](tsv/bel_cyrl_narrow.tsv) | bel | Belarusian | Belarusian | Cyrillic |  | False | Narrow | 7,259 |
 | [TSV](tsv/ben_beng_dhaka_broad.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | False | Broad | 7,277 |
 | [TSV](tsv/ben_beng_dhaka_broad_filtered.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | True | Broad | 5,562 |
@@ -157,6 +158,7 @@
 | [TSV](tsv/gan_hani_nanchang_broad.tsv) | gan | Gan Chinese | Gan | Han | Nanchang | False | Broad | 3,623 |
 | [TSV](tsv/gla_latn_broad.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Broad | 6,000 |
 | [TSV](tsv/gla_latn_narrow.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Narrow | 865 |
+| [TSV](tsv/gld_cyrl_broad.tsv) | gld | Nanai | Nanai | Cyrillic |  | False | Broad | 111 |
 | [TSV](tsv/gle_latn_broad.tsv) | gle | Irish | Irish | Latin |  | False | Broad | 21,164 |
 | [TSV](tsv/gle_latn_narrow.tsv) | gle | Irish | Irish | Latin |  | False | Narrow | 1,722 |
 | [TSV](tsv/glg_latn_broad.tsv) | glg | Galician | Galician | Latin |  | False | Broad | 10,237 |
@@ -210,7 +212,9 @@
 | [TSV](tsv/hye_armn_w_narrow_filtered.tsv) | hye | Armenian | Armenian | Armenian | Western Armenian | True | Narrow | 17,520 |
 | [TSV](tsv/iba_latn_broad.tsv) | iba | Iban | Iban | Latin |  | False | Broad | 584 |
 | [TSV](tsv/iba_latn_narrow.tsv) | iba | Iban | Iban | Latin |  | False | Narrow | 179 |
+| [TSV](tsv/ibo_latn_broad.tsv) | ibo | Igbo | Igbo | Latin |  | False | Broad | 118 |
 | [TSV](tsv/ido_latn_broad.tsv) | ido | Ido | Ido | Latin |  | False | Broad | 7,874 |
+| [TSV](tsv/igl_latn_broad.tsv) | igl | Igala | Igala | Latin |  | False | Broad | 118 |
 | [TSV](tsv/ilo_latn_broad.tsv) | ilo | Iloko | Ilocano | Latin |  | False | Broad | 1,049 |
 | [TSV](tsv/ilo_latn_narrow.tsv) | ilo | Iloko | Ilocano | Latin |  | False | Narrow | 1,010 |
 | [TSV](tsv/ina_latn_broad.tsv) | ina | Interlingua (International Auxiliary Language Association) | Interlingua | Latin |  | False | Broad | 484 |
@@ -269,7 +273,7 @@
 | [TSV](tsv/kru_deva_narrow.tsv) | kru | Kurukh | Kurux | Devanagari |  | False | Narrow | 187 |
 | [TSV](tsv/ksw_mymr_broad.tsv) | ksw | S'gaw Karen | S'gaw Karen | Myanmar |  | False | Broad | 233 |
 | [TSV](tsv/ktz_latn_broad.tsv) | ktz | Juǀʼhoan | Juǀ'hoan | Latin |  | False | Broad | 135 |
-| [TSV](tsv/kwk_latn_broad.tsv) | kwk | Kwakiutl | Kwak'wala | Latin |  | False | Broad | 116 |
+| [TSV](tsv/kwk_latn_broad.tsv) | kwk | Kwak'wala | Kwak'wala | Latin |  | False | Broad | 116 |
 | [TSV](tsv/kxd_latn_broad.tsv) | kxd | Brunei | Brunei Malay | Latin |  | False | Broad | 365 |
 | [TSV](tsv/kyu_kali_broad.tsv) | kyu | Western Kayah | Western Kayah | Kayah Li |  | False | Broad | 128 |
 | [TSV](tsv/lad_latn_broad.tsv) | lad | Ladino | Ladino | Latin |  | False | Broad | 145 |
@@ -347,7 +351,7 @@
 | [TSV](tsv/nds_latn_broad.tsv) | nds | Low German | Low German | Latin |  | False | Broad | 492 |
 | [TSV](tsv/nds_latn_narrow.tsv) | nds | Low German | Low German | Latin |  | False | Narrow | 105 |
 | [TSV](tsv/nep_deva_narrow.tsv) | nep | Nepali (macrolanguage) | Nepali | Devanagari |  | False | Narrow | 2,329 |
-| [TSV](tsv/new_deva_narrow.tsv) | new | Newari | Newar | Devanagari |  | False | Narrow | 416 |
+| [TSV](tsv/new_deva_narrow.tsv) | new | Nepal Bhasa | Newar | Devanagari |  | False | Narrow | 416 |
 | [TSV](tsv/ngh_latn_broad.tsv) | ngh | Nǁng | Nǀuu | Latin |  | False | Broad | 325 |
 | [TSV](tsv/nhg_latn_narrow.tsv) | nhg | Tetelcingo Nahuatl | Tetelcingo Nahuatl | Latin |  | False | Narrow | 305 |
 | [TSV](tsv/nhn_latn_broad.tsv) | nhn | Central Nahuatl | Central Nahuatl | Latin |  | False | Broad | 189 |
@@ -367,7 +371,7 @@
 | [TSV](tsv/nor_latn_narrow.tsv) | nor | Norwegian | Norwegian | Latin |  | False | Narrow | 108 |
 | [TSV](tsv/nrf_latn_broad.tsv) | nrf | Jèrriais | Norman | Latin |  | False | Broad | 234 |
 | [TSV](tsv/nup_latn_broad.tsv) | nup | Nupe-Nupe-Tako | Nupe | Latin |  | False | Broad | 453 |
-| [TSV](tsv/nya_latn_broad.tsv) | nya | Nyanja | Chichewa | Latin |  | False | Broad | 1,624 |
+| [TSV](tsv/nya_latn_broad.tsv) | nya | Chichewa | Chichewa | Latin |  | False | Broad | 1,624 |
 | [TSV](tsv/och_hani_zhengzhang_broad.tsv) | och | Old Chinese | Old Chinese | Han | Zhengzhang | False | Broad | 19,608 |
 | [TSV](tsv/oci_latn_broad.tsv) | oci | Occitan (post 1500) | Occitan | Latin |  | False | Broad | 748 |
 | [TSV](tsv/oci_latn_narrow.tsv) | oci | Occitan (post 1500) | Occitan | Latin |  | False | Narrow | 521 |
@@ -536,7 +540,9 @@
 | [TSV](tsv/xal_cyrl_broad.tsv) | xal | Kalmyk | Kalmyk | Cyrillic |  | False | Broad | 339 |
 | [TSV](tsv/xho_latn_narrow.tsv) | xho | Xhosa | Xhosa | Latin |  | False | Narrow | 880 |
 | [TSV](tsv/xkz_tibt_narrow.tsv) | xkz | Kurtokha | Kurtöp | Tibetan |  | False | Narrow | 474 |
+| [TSV](tsv/xpm_latn_broad.tsv) | xpm | Pumpokol | Pumpokol | Latin |  | False | Broad | 103 |
 | [TSV](tsv/xsl_latn_narrow.tsv) | xsl | South Slavey | South Slavey | Latin |  | False | Narrow | 304 |
+| [TSV](tsv/yah_cyrl_broad.tsv) | yah | Yazgulyam | Yazghulami | Cyrillic |  | False | Broad | 100 |
 | [TSV](tsv/ybi_deva_broad.tsv) | ybi | Yamphu | Yamphu | Devanagari |  | False | Broad | 136 |
 | [TSV](tsv/ycl_latn_narrow.tsv) | ycl | Lolopo | Lolopo | Latin |  | False | Narrow | 111 |
 | [TSV](tsv/yid_hebr_broad.tsv) | yid | Yiddish | Yiddish | Hebrew |  | False | Broad | 5,421 |
