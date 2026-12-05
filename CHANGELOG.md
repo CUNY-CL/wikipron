@@ -14,34 +14,34 @@ Unreleased
 
 -  Updates Hungarian (`hun`), re-scraped with the split-page, cut-off date,
    and retry fixes below. Restores `a` and words previously dropped by the
-   cut-off date (e.g., `is`, `megállóhely`).
+   cut-off date (e.g., `is`, `megállóhely`). (\#596)
 -  Updates Polish (`pol`), re-scraped with the split-page, cut-off date,
    Middle Polish, and retry fixes below. Restores `a` and `i`, drops
    Middle Polish pronunciations (e.g., `ja` no longer has `j ɒ`), and adds
    the inflected forms Wiktionary has since added (broad: 157,042 ->
-   1,354,710 entries).
+   1,354,710 entries). (\#596)
 
 ### Under `src/` and elsewhere
 
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.
-   Now only the date part is compared.
+   Now only the date part is compared. (\#596)
 -  Scrapes split pages: Wiktionary has moved most language sections of very
    large pages (e.g., "a" and "i") to subpages such as
    "a/languages A to L" and "a/languages M to Z", which the language
    categories list instead of the main page. These subpages are now fetched
    and their pronunciations attributed to the word ("a"); previously they
-   were skipped as multiword titles.
+   were skipped as multiword titles. (\#596)
 -  Adds a Polish extractor that skips pronunciation lines labelled
    "Middle Polish" (16th-18th c.), which were previously scraped as ordinary
    Polish pronunciations (e.g., `który` got `k t o r ɨ` next to modern
-   `k t u r ɘ`).
+   `k t u r ɘ`). (\#596)
 -  Retries HTTP requests that get rate limited (HTTP 429) or a transient
    server error (HTTP 5xx), via urllib3's `Retry` on the requests session,
    with exponential backoff that honors `Retry-After`. Requires
    `urllib3 >= 2.6.3`. Previously an error page was parsed as a page with no
-   pronunciations, so the word was silently dropped.
+   pronunciations, so the word was silently dropped. (\#596)
 
 [2.2.0] - 2026-07-22
 --------------------
