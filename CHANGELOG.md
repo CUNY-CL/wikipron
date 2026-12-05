@@ -24,6 +24,13 @@ Unreleased
    that now have at least 100 entries with IPA pronunciations.
 -  Drops Guaraní (`grn`) from `languages.json`: Wiktionary no longer has a
    "Guaraní" category, and Paraguayan Guarani (`gug`) is scraped separately.
+-  Makes `codes.py` keep hand-maintained entries in `languages.json` when it
+   regenerates it: the Chinese varieties no longer get replaced by a single
+   `zho` entry, and languages whose Wiktionary code has no ISO 639 match
+   (e.g., `yrk-tun` for Tundra Nenets) are kept under their ISO 639 code
+   instead of going to `unmatched_languages.json`. It also skips a list of
+   excluded languages (currently the constructed languages Klingon, Lingua
+   Franca Nova, Lojban, Quenya, and Toki Pona) and logs every entry it drops.
 
 ### Under `src/` and elsewhere
 

@@ -18,6 +18,7 @@ require further processing before being imported by scrape_and_write.py:
 * Dialect or script information may also be specified
 """
 
+import collections
 import logging
 import json
 import os
@@ -32,7 +33,7 @@ import requests
 
 import wikipron
 from wikipron.html_utils import HTMLResponse
-from wikipron.scrape import HTTP_HEADERS
+from wikipron.scrape import HTTP_HEADERS, _language_name_for_scraping
 
 LIB_DIRECTORY = os.path.dirname(os.path.realpath(__file__))
 LANGUAGES_PATH = os.path.join(LIB_DIRECTORY, "languages.json")
@@ -50,6 +51,18 @@ PHONES_DIRECTORY = os.path.join(
     os.path.dirname(SCRAPE_DIRECTORY), "phones/phones"
 )
 URL = "https://en.wiktionary.org/w/api.php"
+
+# Wiktionary languages deliberately left out of languages.json.
+_EXCLUDED_LANGUAGES = frozenset(
+    {
+        "Translingual",
+        "Klingon",
+        "Lingua Franca Nova",
+        "Lojban",
+        "Quenya",
+        "Toki Pona",
+    }
+)
 
 # Bounded exponential backoff for transient Wiktionary API errors.
 # Delay formula: min(BASE * 2^retries + random(0, 1), MAX).
@@ -188,35 +201,58 @@ def _check_language_code_against_wiki(
             )
 
 
-def main() -> None:
-    new_languages = {}
-    unmatched_languages = {}
-    with open(LANGUAGES_PATH, "r", encoding="utf-8") as lang_source:
-        prev_languages = json.load(lang_source)
-    categories = _get_language_categories()
-    sizes = _get_language_sizes(categories)
+def _merge_languages(
+    prev_languages: dict[str, dict[str, Any]],
+    sizes: dict[str, int],
+) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, str]]]:
+    """Builds the new languages.json and unmatched_languages.json contents."""
+    new_languages: dict[str, dict[str, Any]] = {}
+    unmatched_languages: dict[str, dict[str, str]] = {}
+    prev_code_by_name = {
+        settings["wiktionary_name"]: code
+        for code, settings in prev_languages.items()
+    }
+    # Entries scraped from another language's category, e.g., the Chinese
+    # varieties, which Wiktionary files under "Chinese".
+    varieties_by_category = collections.defaultdict(list)
+    for code, settings in prev_languages.items():
+        category = _language_name_for_scraping(settings["wiktionary_name"])
+        if category != settings["wiktionary_name"]:
+            varieties_by_category[category].append(code)
     for wiktionary_name, size in sizes.items():
-        if wiktionary_name == "Translingual":
+        if wiktionary_name in _EXCLUDED_LANGUAGES:
             continue
         if size >= 100:
+            if wiktionary_name in varieties_by_category:
+                # Keeps the varieties, instead of adding the category itself
+                # as a language (e.g., "zho" for "Chinese").
+                for code in varieties_by_category[wiktionary_name]:
+                    new_languages.setdefault(code, prev_languages[code])
+                continue
             wiktionary_code = _scrape_wiktionary_language_code(
                 wiktionary_name.replace(" ", "_")
             )
             try:
                 iso639_lang = iso639.Language.match(wiktionary_code)
             except iso639.language.LanguageNotFoundError:
+                iso639_lang = None
+            if iso639_lang is None:
+                prev_code = prev_code_by_name.get(wiktionary_name)
+                if prev_code is not None:
+                    # Wiktionary has moved this language to a code with no
+                    # ISO 639 match (e.g., "yrk-tun" for Tundra Nenets), but
+                    # we still handle it under its ISO 639 code.
+                    new_languages[prev_code] = {
+                        **prev_languages[prev_code],
+                        "wiktionary_code": wiktionary_code,
+                    }
+                    continue
                 unmatched_languages[wiktionary_code] = {
                     "wiktionary_name": wiktionary_name
                 }
                 logging.warning(
                     "Could not find language with code %s", wiktionary_code
                 )
-                continue
-            if iso639_lang is None:
-                # No match found for the Wiktionary code.
-                unmatched_languages[wiktionary_code] = {
-                    "wiktionary_name": wiktionary_name
-                }
                 continue
             iso639_code = iso639_lang.part3
             iso639_name = iso639_lang.name
@@ -238,11 +274,28 @@ def main() -> None:
                     **core_settings,
                 }
             _check_language_code_against_wiki(iso639_code, wiktionary_name)
+    for code in sorted(set(prev_languages) - set(new_languages)):
+        logging.warning(
+            "Dropping %r (%s)", code, prev_languages[code]["wiktionary_name"]
+        )
+    return new_languages, unmatched_languages
+
+
+def main() -> None:
+    with open(LANGUAGES_PATH, "r", encoding="utf-8") as lang_source:
+        prev_languages = json.load(lang_source)
+    categories = _get_language_categories()
+    sizes = _get_language_sizes(categories)
+    new_languages, unmatched_languages = _merge_languages(
+        prev_languages, sizes
+    )
     dump_kwargs = {"indent": 4, "ensure_ascii": False, "sort_keys": True}
     with open(LANGUAGES_PATH, "w", encoding="utf-8") as sink:
         json.dump(new_languages, sink, **dump_kwargs)  # type: ignore[arg-type]
+        sink.write("\n")
     with open(UNMATCHED_LANGUAGES_PATH, "w", encoding="utf-8") as sink:
         json.dump(unmatched_languages, sink, **dump_kwargs)  # type: ignore[arg-type]  # noqa: E501
+        sink.write("\n")
 
 
 if __name__ == "__main__":
