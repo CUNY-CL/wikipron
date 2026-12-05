@@ -243,6 +243,7 @@ LANGUAGE_CODES = {
     "chukot": "Chukchi",
     # Tundra Nenets. Would be "Nenets" in ISO 639-3.
     "yrk": "Tundra Nenets",
+    "yrk-tun": "Tundra Nenets",
     "tundra nenets": "Tundra Nenets",
     "nenets": "Tundra Nenets",
     # Estonian. Would be "Standard Estonian" in ISO 639-3.
@@ -330,6 +331,10 @@ LANGUAGE_CODES = {
     "bla": "Blackfoot",
     "blackfoot": "Blackfoot",
     "siksika": "Blackfoot",
+    # Blin. Would be "Bilin" in ISO 639-3.
+    "byn": "Blin",
+    "blin": "Blin",
+    "bilin": "Blin",
     # Carpathian Rusyn. Would be "Rusyn" in ISO 639-3.
     "rue": "Carpathian Rusyn",
     "rusyn": "Carpathian Rusyn",
@@ -338,6 +343,10 @@ LANGUAGE_CODES = {
     "nya": "Chichewa",
     "chichewa": "Chichewa",
     "nyanja": "Chichewa",
+    # Dena'ina. Would be "Tanaina" in ISO 639-3.
+    "tfn": "Dena'ina",
+    "dena'ina": "Dena'ina",
+    "tanaina": "Dena'ina",
     # East Circassian. Wiktionary renamed this from "Kabardian".
     "kbd": "East Circassian",
     "kabardian": "East Circassian",
@@ -346,10 +355,11 @@ LANGUAGE_CODES = {
     "frp": "Franco-Provençal",
     "franco-provençal": "Franco-Provençal",
     "arpitan": "Franco-Provençal",
-    # Guaraní.
-    "grn": "Guaraní",
-    "guarani": "Guaraní",
-    "guaraní": "Guaraní",
+    # Guaraní. Wiktionary no longer has a separate "Guaraní" category, so the
+    # macrolanguage code resolves to Paraguayan Guarani.
+    "grn": "Paraguayan Guarani",
+    "guarani": "Paraguayan Guarani",
+    "guaraní": "Paraguayan Guarani",
     # Gullah. Would be "Sea Island Creole English" in ISO 639-3.
     "gul": "Gullah",
     "gullah": "Gullah",
@@ -358,6 +368,10 @@ LANGUAGE_CODES = {
     "hat": "Haitian Creole",
     "haitian creole": "Haitian Creole",
     "haitian": "Haitian Creole",
+    # Hamar. Would be "Hamer-Banna" in ISO 639-3.
+    "amf": "Hamar",
+    "hamar": "Hamar",
+    "hamer-banna": "Hamar",
     # Iraqi Arabic. Would be "Mesopotamian Arabic" in ISO 639-3.
     "acm": "Iraqi Arabic",
     "iraqi arabic": "Iraqi Arabic",
@@ -396,6 +410,10 @@ LANGUAGE_CODES = {
     "kwk": "Kwak'wala",
     "kwak'wala": "Kwak'wala",
     "kwakiutl": "Kwak'wala",
+    # Lapuyan Subanun. Would be "Southern Subanen" in ISO 639-3.
+    "laa": "Lapuyan Subanun",
+    "lapuyan subanun": "Lapuyan Subanun",
+    "southern subanen": "Lapuyan Subanun",
     # Maguindanao. Would be "Maguindanaon" in ISO 639-3.
     "mdh": "Maguindanao",
     "maguindanao": "Maguindanao",
@@ -434,6 +452,16 @@ LANGUAGE_CODES = {
     "ngh": "Nǀuu",
     "nǀuu": "Nǀuu",
     "nǁng": "Nǀuu",
+    # Nuxalk. Would be "Bella Coola" in ISO 639-3.
+    "blc": "Nuxalk",
+    "nuxalk": "Nuxalk",
+    "bella coola": "Nuxalk",
+    # Odia. Wiktionary renamed this from "Oriya". Would be
+    # "Oriya (macrolanguage)" in ISO 639-3.
+    "ori": "Odia",
+    "or": "Odia",
+    "odia": "Odia",
+    "oriya": "Odia",
     # Ojibwe. Would be "Ojibwa" in ISO 639-3.
     "oji": "Ojibwe",
     "oj": "Ojibwe",
@@ -447,9 +475,6 @@ LANGUAGE_CODES = {
     "kaw": "Old Javanese",
     "old javanese": "Old Javanese",
     "kawi": "Old Javanese",
-    # Oriya. Would be "Oriya (macrolanguage)" in ISO 639-3.
-    "ori": "Oriya",
-    "oriya": "Oriya",
     # Ossetian. Would be "Iron Ossetic" in ISO 639-3.
     "oss": "Ossetian",
     "os": "Ossetian",
@@ -532,6 +557,10 @@ LANGUAGE_CODES = {
     "pwo": "Western Pwo",
     "western pwo": "Western Pwo",
     "pwo western karen": "Western Pwo",
+    # Yazghulami. Would be "Yazgulyam" in ISO 639-3.
+    "yah": "Yazghulami",
+    "yazghulami": "Yazghulami",
+    "yazgulyam": "Yazghulami",
     # Ye'kwana. Wiktionary renamed this from "Maquiritari".
     "mch": "Ye'kwana",
     "ye'kwana": "Ye'kwana",
@@ -568,7 +597,11 @@ LANGUAGE_CODES = {
     # Northern Khanty.
     "kca-nor": "Northern Khanty",
     "northern khanty": "Northern Khanty",
-    # Northern Mansi.
+    # Northern Mansi. Wiktionary split "Mansi" into Northern, Central and
+    # Southern Mansi; only Northern Mansi (the literary standard) has enough
+    # entries, so the ISO 639-3 code for Mansi resolves to it.
+    "mns": "Northern Mansi",
+    "mansi": "Northern Mansi",
     "mns-nor": "Northern Mansi",
     "northern mansi": "Northern Mansi",
     # Old Czech.

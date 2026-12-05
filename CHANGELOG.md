@@ -20,9 +20,23 @@ Unreleased
    Middle Polish pronunciations (e.g., `ja` no longer has `j ɒ`), and adds
    the inflected forms Wiktionary has since added (broad: 157,042 ->
    1,354,710 entries). (\#596)
+-  Adds to `data/scrape/lib/languages.json` the 83 Wiktionary languages
+   that now have at least 100 entries with IPA pronunciations.
+-  Drops Guaraní (`grn`) from `languages.json`: Wiktionary no longer has a
+   "Guaraní" category, and Paraguayan Guarani (`gug`) is scraped separately.
 
 ### Under `src/` and elsewhere
 
+-  Adds `languagecodes.py` entries for new languages whose Wiktionary names
+   differ from ISO 639-3: Blin (`byn`), Dena'ina (`tfn`), Hamar (`amf`),
+   Lapuyan Subanun (`laa`), Nuxalk (`blc`), and Yazghulami (`yah`).
+-  Resolves `ori` to "Odia", which Wiktionary renamed from "Oriya". The
+   Oriya scrape had been returning nothing since the rename.
+-  Resolves `mns` to "Northern Mansi": Wiktionary split "Mansi" into
+   Northern, Central, and Southern Mansi, and only Northern Mansi has
+   enough entries.
+-  Resolves `grn` to "Paraguayan Guarani", since Wiktionary no longer has a
+   separate "Guaraní" category.
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.
