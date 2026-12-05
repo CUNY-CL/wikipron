@@ -1,3 +1,4 @@
+import logging
 import random
 import re
 import time
@@ -7,6 +8,10 @@ from importlib.metadata import version
 from typing import Any
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.exceptions import InvalidHeader
+from urllib3.response import BaseHTTPResponse
+from urllib3.util.retry import Retry
 
 from wikipron.config import Config
 from wikipron.html_utils import HTMLResponse
@@ -17,6 +22,9 @@ from wikipron.typing import Iterator, WordPronPair
 _CATEGORY_TEMPLATE = "Category:{language} terms with IPA pronunciation"
 # Selects the content on the page.
 _PAGE_TEMPLATE = "https://en.wiktionary.org/wiki/{word}"
+# Titles of per-language subpages of a split page, e.g.,
+# "a/languages A to L" (see _word_from_title).
+_SPLIT_PAGE_REGEX = re.compile(r"(?P<word>.+)/languages [A-Z] to [A-Z]")
 # Http headers for api call
 HTTP_HEADERS = {
     "User-Agent": (
@@ -26,10 +34,55 @@ HTTP_HEADERS = {
     ),
 }
 
-# Exponential backoff parameters for retrying after connection errors.
-# Formula of delay: min(BASE * 2^retries + random(0, 1), MAX)
+# Exponential backoff parameters. The category loop in iter_page_responses,
+# which restarts after a request fails for good (e.g., retries ran out on
+# connection errors), waits min(BASE * 2^retries + random(0, 1), MAX). For
+# the per-request retries, see _RETRY.
 _BACKOFF_BASE = 5  # seconds
 _BACKOFF_MAX = 300  # seconds
+
+
+class _Retry(Retry):
+    """Falls back to the backoff on an unparsable Retry-After header.
+
+    Plain Retry raises InvalidHeader on such a header (e.g., "soon"), which
+    the scrape loop does not catch, so the scrape would crash.
+    """
+
+    def get_retry_after(self, response: BaseHTTPResponse) -> float | None:
+        try:
+            return super().get_retry_after(response)
+        except InvalidHeader:
+            return None
+
+
+# Retries for each HTTP request (page fetches and category queries) on
+# connection errors, timeouts, rate limiting (429), and transient server
+# errors (5xx). An error response (e.g., 429 when Wiktionary rate-limits the
+# scraper) is an HTML page with no pronunciations, so without retrying, the
+# word would be silently dropped. urllib3 retries the first time at once,
+# then after about 5, 10, 20, ... seconds (plus up to 1 second of jitter),
+# up to MAX. A Retry-After header replaces the backoff and is also capped at
+# MAX. When retries run out on an error status, the error response is
+# returned, not raised (see _iter_page_responses_once).
+_RETRY = _Retry(
+    total=10,
+    status_forcelist=(429, 500, 502, 503, 504),
+    backoff_factor=_BACKOFF_BASE / 2,
+    backoff_jitter=1.0,
+    backoff_max=_BACKOFF_MAX,
+    retry_after_max=_BACKOFF_MAX,
+    raise_on_status=False,
+)
+
+
+def _make_session() -> requests.Session:
+    session = requests.Session()
+    session.headers.update(HTTP_HEADERS)
+    adapter = HTTPAdapter(max_retries=_RETRY)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session
 
 
 def _skip_word(word: str, skip_spaces: bool) -> bool:
@@ -49,7 +102,22 @@ def _skip_word(word: str, skip_spaces: bool) -> bool:
 
 
 def _skip_date(date_from_word: str, cut_off_date: str) -> bool:
-    return date_from_word > cut_off_date
+    # Wiktionary's category-link timestamps carry a time,
+    # but we only care about the date from YYYY-MM-DD (first 10 characters).
+    return date_from_word[:10] > cut_off_date
+
+
+def _word_from_title(title: str) -> str:
+    """Maps a category member's page title to the word it is an entry for.
+
+    Wiktionary splits a few very large pages (e.g., "a", "i") by language
+    into subpages titled "a/languages A to L", "a/languages M to Z", etc.,
+    and the language categories list those subpage titles. For such a
+    subpage, the word is the part before "/languages"; any other title is
+    the word itself.
+    """
+    match = _SPLIT_PAGE_REGEX.fullmatch(title)
+    return match.group("word") if match else title
 
 
 def _iter_page_responses_once(
@@ -57,14 +125,22 @@ def _iter_page_responses_once(
 ) -> "Iterator[tuple[str, HTMLResponse]]":
     for member in data["query"]["categorymembers"]:
         title = member["title"]
+        word = _word_from_title(title)
         timestamp = member["timestamp"]
         config.restart_key = member["sortkey"]
-        if _skip_word(title, config.skip_spaces_word) or _skip_date(
+        if _skip_word(word, config.skip_spaces_word) or _skip_date(
             timestamp, config.cut_off_date
         ):
             continue
-        response = session.get(_PAGE_TEMPLATE.format(word=title), timeout=10)
-        yield title, HTMLResponse(response)
+        # Fetches the page by its title (or the subpage, for a split page).
+        url = _PAGE_TEMPLATE.format(word=title)
+        response = session.get(url, timeout=10)
+        # An error response (after retries, if retryable) has no
+        # pronunciations, so the word is dropped; logs it so that the drop is
+        # visible.
+        if response.status_code >= 400:
+            logging.warning("HTTP %d for %s", response.status_code, url)
+        yield word, HTMLResponse(response)
 
 
 # All living + dead Chinese varieties whose pronunciations are scraped
@@ -108,7 +184,11 @@ def _language_name_for_scraping(language):
 def iter_page_responses(
     config: Config,
 ) -> "Iterator[tuple[str, HTMLResponse]]":
-    """Yield (page_title, HTMLResponse) for each candidate word.
+    """Yield (word, HTMLResponse) for each candidate word.
+
+    The word is normally the page title, but for a per-language subpage of a
+    split page (e.g., "a/languages A to L"), it is the entry word ("a"),
+    while the response is the subpage's.
 
     Handles MediaWiki category pagination, exponential backoff on
     transient errors, per-word skip filters, and ``restart_key``
@@ -131,8 +211,7 @@ def iter_page_responses(
         "cmlimit": "500",
         "cmprop": "ids|title|timestamp|sortkey",
     }
-    session = requests.Session()
-    session.headers.update(HTTP_HEADERS)
+    session = _make_session()
     retries = 0
     while True:
         try:
