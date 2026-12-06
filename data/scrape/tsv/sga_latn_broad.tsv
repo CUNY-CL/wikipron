@@ -1,7 +1,7 @@
 Acrisióndaib	a kʲ ɾʲ ə sʲ i oː n̪ d̪ ə βʲ
 Afraicc	a ɸ ɾ ə kʲ
 Ailill	a lʲ ə l̠ʲ
-Albu	a l β u
+Albu	a l b u
 Apréil	a bʲ ɾʲ eː lʲ
 Badb	b a ð β
 Beccán	bʲ e ɡ aː n
@@ -33,6 +33,7 @@ Dauid	d̪ a u̯ ə ðʲ
 Derdriu	d̠ʲ e rʲ d̠ʲ ɾʲ u
 Domnall	d̪ o β̃ n ə l̪
 Donnchad	d̪ o n̪ x ə ð
+Dubán	d̪ u β aː n
 Dé	d̠ʲ eː
 Día	d̠ʲ iː a̯
 Dúnchad	d̪ uː n x ə ð
@@ -74,9 +75,11 @@ Manainn	m a n ə n̠ʲ
 Mart	m a r t̪
 Mide	mʲ i ðʲ e
 Moysi	m oː i̯ sʲ i
+Muircath	m u ɾ k ə θ
 Muman	m u β̃ ə n
 Mumu	m u β̃ u
 Máirt	m aː rʲ t̠ʲ
+Níall	n̠ʲ iː a̯ l̪
 Oíngus	oː i̯ ŋ ɡ u s
 Petur	pʲ e d̪ u ɾ
 Pól	p oː l
@@ -125,6 +128,7 @@ achair	a x ə ɾʲ
 acht	a x t̪
 achta	a x t̪ a
 acrae	a ɡ ɾ e
+ad	a ð
 adaig	a ð a ɣʲ
 adaig	a ð ə ɣʲ
 adaill	a ð ə l̠ʲ
@@ -361,6 +365,7 @@ aitt	a t̠ʲ
 al	a l
 alaile	a l a lʲ e
 alaili	a l a lʲ i
+alailiu	a l a lʲ u
 all	a l̪
 allaid	a l̪ ə ðʲ
 allas	a l̪ ə s
@@ -383,6 +388,7 @@ an	a n
 anacol	a n ə k u l
 anad	a n ə ð
 anaid	a n ə ðʲ
+anall	a n̪ a l̪
 ancretmech	a n kʲ ɾʲ e d̠ʲ β̃ʲ ə x
 ancretmiuch	a n kʲ ɾʲ e d̠ʲ β̃ʲ u x
 ancride	a n kʲ ɾʲ i ðʲ e
@@ -400,7 +406,6 @@ anmann	a n m ə n̪
 anme	a n m e
 anmin	a n m ə nʲ
 annarobsa	a n̪ a r o β s a
-ansae	a n̪ s e
 ansam	a n̪ s ə β̃
 anse	a n̪ s e
 antúaid	a n̪ t̪ uː a̯ ðʲ
@@ -437,6 +442,7 @@ ardu	a r d̪ u
 arfen	a ɾ ɸʲ e n
 arfich	a ɾ ɸʲ i xʲ
 arfoím	a ɾ ɸ oː i̯ β̃
+arg	a ɾ ɡ
 argaib	a ɾ ɡ a βʲ
 argair	a ɾ ɡ a ɾʲ
 argat	a ɾ ɣ ə d̪
@@ -478,6 +484,7 @@ asberainn	a s bʲ e ɾ ə n̠ʲ
 asberar	a s bʲ e ɾ ə ɾ
 asberat	a s bʲ e ɾ ə d̪
 asbered	a s bʲ e ɾʲ ə ð
+asberthe	a s bʲ e ɾʲ θʲ e
 asbertis	a s bʲ e rʲ d̠ʲ ə sʲ
 asbiur	a s bʲ i u ɾ
 ascad	a s k ə ð
@@ -507,6 +514,7 @@ ass	a s
 assa	a s a
 assagúiset	a s a ɡ uː sʲ ə d̪
 assagúsea	a s a ɡ uː sʲ a
+assidbeir	a s i ð βʲ e ɾʲ
 assu	a s u
 astoing	a s t̪ o ŋʲ ɡʲ
 aséirig	a s eː ɾʲ ə ɣʲ
@@ -526,6 +534,7 @@ atatchigestar	a d̪ a d̪ xʲ i ɣʲ ə s t̪ ə ɾ
 atatgéntar	a d̪ a d̪ ɣʲ eː n̪ t̪ ə ɾ
 atbaill	a d̪ β a l̠ʲ
 atbath	a d̪ β a θ
+atbeir	a d̪ βʲ e ɾʲ
 atbeirmis	a d̪ βʲ e ɾʲ mʲ ə sʲ
 atbela	a d̪ βʲ e l a
 atber	a d̪ βʲ e ɾʲ
@@ -697,6 +706,7 @@ bratt	b ɾ a t̪
 brecc	bʲ ɾʲ e k
 breg	bʲ ɾʲ e ɣ
 breib	bʲ ɾʲ e βʲ
+bres	bʲ ɾʲ e s
 breth	bʲ ɾʲ e θ
 bretha	bʲ ɾʲ e θ a
 brig	bʲ ɾʲ i ɣʲ
@@ -713,6 +723,8 @@ brithemnas	bʲ ɾʲ i θʲ ə β̃ n ə s
 broin	b ɾ o nʲ
 broon	b r o o n
 brot	b ɾ o d̪
+brothach	b ɾ o θ ə x
+brothchán	b ɾ o θ x aː n
 bruach	b ɾ u ə x
 bruith	b ɾ u θʲ
 bruth	b ɾ u θ
@@ -751,6 +763,7 @@ buith	b u θʲ
 bullu	b u l̪ u
 bun	b u n
 burb	b u ɾ b
+buthi	b u θʲ i
 bá	b aː
 bá	β aː
 báidid	b aː ð ə ðʲ
@@ -773,6 +786,7 @@ bértais	bʲ eː r t̪ ə sʲ
 bés	bʲ eː s
 bésaib	bʲ eː s ə βʲ
 béssu	bʲ eː s u
+bésu	bʲ eː s u
 bí	bʲ iː
 bíad	bʲ iː a̯ ð
 bíada	bʲ iː a̯ ð a
@@ -787,11 +801,13 @@ bíthir	bʲ iː θʲ ə ɾʲ
 bíuu	bʲ iː u̯
 bó	b oː
 bú	b uː
+búaball	b uː a̯ β ə l̪
 búachaill	b uː a̯ x ə l̠ʲ
 búaid	b uː a̯ ðʲ
 búaidre	b uː a̯ ðʲ ɾʲ e
 búaidrid	b uː a̯ ðʲ ɾʲ ə ðʲ
 búain	b uː a̯ nʲ
+búan	b uː a̯ n
 búirithir	b uː ɾʲ ə θʲ ə ɾʲ
 bǽras	bʲ eː ɾ ə s
 cacc	k a k
@@ -800,6 +816,7 @@ cacht	k a x t̪
 caich	k a xʲ
 cailc	k a lʲ kʲ
 cailech	k a lʲ ə x
+caill	k a l̠ʲ
 caille	k a l̠ʲ e
 caillech	k a l̠ʲ ə x
 cain	k a nʲ
@@ -868,6 +885,7 @@ cell	kʲ e l̪
 cen	kʲ e n
 cenaib	kʲ e n ə βʲ
 cene	kʲ e n e
+ceni	kʲ e nʲ i
 cenn	kʲ e n̪
 cenna	kʲ e n̪ a
 cennais	kʲ e n̪ ə sʲ
@@ -963,6 +981,7 @@ chridiu	xʲ ɾʲ i ðʲ u
 chroich	x ɾ o xʲ
 chrud	x ɾ u ð
 chruth	x ɾ u θ
+chré	xʲ ɾʲ eː
 chuimriug	x u β̃ʲ ɾʲ u ɣ
 chuingid	x u ŋʲ ɡʲ ə ðʲ
 chuintechti	x u n̠ʲ t̠ʲ ə x t̪ i
@@ -974,6 +993,7 @@ chumaing	x u β̃ ə ŋʲ ɡʲ
 chumang	x u β̃ ə ŋ ɡ
 chumcam	x u β̃ ɡ ə β̃
 chéile	xʲ eː lʲ e
+chéill	xʲ eː l̠ʲ
 chéo	xʲ eː u̯
 chéste	xʲ eː s t̪ e
 chíall	xʲ iː a̯ l̪
@@ -1011,6 +1031,7 @@ claind	k l a n̠ʲ d̠ʲ
 cland	k l a n̪ d̪
 clannmar	k l a n̪ β̃ ə ɾ
 classa	k l a s a
+cleth	kʲ lʲ e θ
 cloc	k l o ɡ
 cloch	k l o x
 cloicenn	k l o ɡʲ ə n̪
@@ -1020,6 +1041,7 @@ clos	k l o s
 cloth	k l o θ
 cloud	k l o u ð
 cloíne	k l oː i̯ nʲ e
+cloíni	k l oː i̯ nʲ i
 cluiche	k l u xʲ e
 cluichigedar	k l u xʲ ə ɣʲ ə ð ə ɾ
 cluichigidir	k l u xʲ ə ɣʲ ə ðʲ ə ɾʲ
@@ -1029,8 +1051,10 @@ clé	kʲ lʲ eː
 cléirech	kʲ lʲ eː ɾʲ ə x
 clí	kʲ lʲ iː
 clú	k l uː
+clúain	k l uː a̯ nʲ
 clúas	k l uː a̯ s
 clúasaib	k l uː a̯ s ə βʲ
+clúm	k l uː β̃
 cnes	kʲ nʲ e s
 cnocc	k n o k
 cnoccach	k n o k ə x
@@ -1078,6 +1102,7 @@ comalnit	k o β̃ ə l̪ n̪ ə d̠ʲ
 comarbbae	k o β̃ ə ɾ b e
 comarbus	k o β̃ ə ɾ b u s
 combin	k o m b i n
+combo	k o m b o
 comman	k o m a n
 commant	k o m ə n̪ d̪
 commus	k o m u s
@@ -1190,6 +1215,7 @@ croch	k ɾ o x
 crochaid	k ɾ o x ə ðʲ
 crochthe	k ɾ o xʲ θʲ e
 croich	k ɾ o xʲ
+cromb	k ɾ o m b
 cros	k ɾ o s
 crott	k ɾ o t̪
 crud	k ɾ u ð
@@ -1207,6 +1233,8 @@ crích	kʲ ɾʲ iː x
 crích	kʲ ɾʲ iː xʲ
 crín	kʲ ɾʲ iː n
 crín	kʲ ɾʲ iː nʲ
+críth	kʲ ɾʲ iː θ
+cró	k ɾ oː
 cróes	k ɾ oː i̯ s
 crú	k ɾ uː
 crúach	k ɾ uː a̯ x
@@ -1218,9 +1246,11 @@ cuci	k u ɡ i
 cucuibsi	k u k u βʲ sʲ i
 cuib	k u βʲ
 cuil	k u lʲ
+cuile	k u lʲ e
 cuilenn	k u lʲ ə n̪
 cuilén	k u lʲ eː n
 cuimbre	k u mʲ bʲ ɾʲ e
+cuimne	k u β̃ʲ nʲ e
 cuimrech	k u β̃ʲ ɾʲ ə x
 cuimriug	k u β̃ʲ ɾʲ u ɣ
 cuin	k u nʲ
@@ -1261,9 +1291,11 @@ cáin	k aː nʲ
 cécht	kʲ eː x t̪
 céile	kʲ eː lʲ e
 céili	kʲ eː lʲ i
+céill	kʲ eː l̠ʲ
 céille	kʲ eː l̠ʲ e
 céimm	kʲ eː mʲ
 céin	kʲ eː nʲ
+céine	kʲ eː nʲ e
 céir	kʲ eː ɾʲ
 célide	kʲ eː lʲ ə ðʲ e
 céo	kʲ eː u̯
@@ -1416,6 +1448,7 @@ digén	d̠ʲ i ɣʲ eː n
 digénam	d̠ʲ i ɣʲ eː n ə β̃
 diib	d̠ʲ i ə βʲ
 dil	d̠ʲ i lʲ
+dim	d̠ʲ i β̃ʲ
 dimicthe	d̠ʲ i β̃ʲ ə kʲ θʲ e
 din	d̠ʲ i n
 dind	d̠ʲ i n̠ʲ d̠ʲ
@@ -1457,6 +1490,7 @@ dobéra	d̪ o bʲ eː ɾ a
 dobérthar	d̪ o bʲ eː ɾ θ ə ɾ
 dobérthe	d̪ o bʲ eː ɾ θ e
 doceil	d̪ o kʲ e lʲ
+docer	d̪ o kʲ e ɾ
 dochrud	d̪ o x ɾ u ð
 doclaid	d̪ o k l a ðʲ
 docoí	d̪ o k oː i̯
@@ -1499,6 +1533,7 @@ dogníat	d̪ o ɡʲ nʲ iː a̯ d̪
 dogníthe	d̪ o ɡʲ nʲ iː θʲ e
 dogníu	d̪ o ɡʲ nʲ iː u̯
 dogoa	d̪ o ɡ o a
+dogreinn	d̪ o ɡʲ ɾʲ e n̠ʲ
 doguid	d̪ o ɡ u ðʲ
 dogáetha	d̪ o ɡ aː i̯ θ a
 dogénat	d̪ o ɡʲ eː n ə d̪
@@ -1544,6 +1579,7 @@ dongníat	d̪ o ŋʲ ɡʲ nʲ iː a̯ d̪
 donn	d̪ o n̪
 doraid	d̪ o ɾ ə ðʲ
 doraidchiúir	d̪ o r a ðʲ xʲ uː ɾʲ
+dorala	d̪ o r a l a
 dorat	d̪ o r a d̪
 dorata	d̪ o r a d̪ a
 dorathchratha	d̪ o r a θ x ɾ ə θ a
@@ -1649,6 +1685,7 @@ dumenammar	d̪ o mʲ e n ə m ə ɾ
 dunaib	d̪ o n a β
 dunaibhí	d̪ o n a βʲ iː
 dund	d̪ o n̪ d̪
+dundarigni	d̪ o n̪ d̪ a rʲ i ɣʲ nʲ i
 dundrigni	d̪ o n̪ d̪ ɾʲ i ɣʲ nʲ i
 dundrét	d̪ o n̪ d̪ rʲ eː d̪
 dungnéu	d̪ o ŋʲ ɡʲ nʲ eː u̯
@@ -1661,6 +1698,7 @@ duroimnibetar	d̪ o r o β̃ʲ nʲ ə βʲ ə d̪ ə ɾ
 durolged	d̪ o r o lʲ ɣʲ ə ð
 dusclaid	d̪ o s k l a ð
 dusclaid	d̪ o s ɡ l a ð
+dusrale	d̪ o s r a l e
 duuic	d̪ o h u ɡʲ
 duálaig	d̪ u aː l ə ɣʲ
 duálchi	d̪ u aː l x i
@@ -1691,6 +1729,7 @@ dénid	d̠ʲ eː n ə ðʲ
 dénim	d̠ʲ eː nʲ ə mʲ
 déniu	d̠ʲ eː nʲ u
 dénmis	d̠ʲ eː n m ə sʲ
+déntae	d̠ʲ eː n̪ t̪ e
 dénum	d̠ʲ eː n u β̃
 déorad	d̠ʲ eː u̯ ɾ ə ð
 dét	d̠ʲ eː d̪
@@ -1715,6 +1754,7 @@ dígde	d̠ʲ iː ɣʲ ðʲ e
 díglae	d̠ʲ iː ɣ l e
 dígle	d̠ʲ iː ɣ l e
 dígu	d̠ʲ iː ɣ u
+díle	d̠ʲ iː lʲ e
 dílenn	d̠ʲ iː lʲ ə n̪
 dílgend	d̠ʲ iː lʲ ɣʲ ə n̪ d̪
 dílgibther	d̠ʲ iː lʲ ɣʲ ə βʲ θʲ ə ɾ
@@ -1736,6 +1776,7 @@ dóenacht	d̪ oː i̯ n ə x t̪
 dóer	d̪ oː i̯ ɾ
 dóid	d̪ oː ðʲ
 dóid	d̪ oː ə ðʲ
+dúaid	d̪ uː a̯ ðʲ
 dúib	d̪ uː βʲ
 dúibsi	d̪ uː βʲ sʲ i
 dúil	d̪ uː lʲ
@@ -1806,6 +1847,7 @@ esséirgu	e sʲ eː ɾʲ ɣʲ u
 esta	e s t̪ a
 estais	e s t̪ ə sʲ
 estar	e s t̪ ə ɾ
+estósc	e s t̪ oː s k
 etargne	e d̪ ə ɾ ɡ n e
 etarru	e d̪ ə r u
 etarscara	e d̪ a ɾ s k a ɾ a
@@ -1848,6 +1890,7 @@ fer	ɸʲ e ɾ
 feraid	ɸʲ e ɾ ə ðʲ
 fercaigidir	ɸʲ e ɾ ɡ ə ɣʲ ə ðʲ ə ɾʲ
 fercaigthe	ɸʲ e ɾ ɡ ə ɣʲ θʲ e
+fercæ	ɸʲ e ɾ ɡ e
 ferg	ɸʲ e ɾ ɡ
 ferge	ɸʲ e ɾ ɡ e
 fern	ɸʲ e r n̪
@@ -1876,6 +1919,7 @@ fillid	ɸʲ i l̠ʲ ə ðʲ
 find	ɸʲ i n̠ʲ d̠ʲ
 find	ɸʲ i n̪ d̪
 fine	ɸʲ i nʲ e
+fine	ɸʲ iː nʲ e
 fini	ɸʲ i nʲ i
 finnaid	ɸʲ i n̪ ə ðʲ
 fintar	ɸʲ i n̪ t̪ ə ɾ
@@ -1885,13 +1929,13 @@ firennach	ɸʲ i ɾʲ ə n̪ ə x
 fissi	ɸʲ i sʲ i
 fitir	ɸʲ i d̠ʲ ə ɾʲ
 fiur	ɸʲ i u ɾ
-fiur	ɸʲ i u̯̯ r
-fius	ɸʲ i u̯̯ s
+fiur	ɸʲ i u̯ r
+fius	ɸʲ i u̯ s
 flaith	ɸ l a θʲ
 flaithem	ɸ l a θʲ ə β̃
 flaithius	ɸ l a θʲ u s
 fled	ɸʲ lʲ e ð
-fliuch	ɸʲ lʲ i u̯̯ x
+fliuch	ɸʲ lʲ i u̯ x
 fo	ɸ o
 foammámaigedar	ɸ o h a m aː m ə ɣʲ ə ð ə ɾ
 foceird	ɸ o kʲ e rʲ d̠ʲ
@@ -1953,6 +1997,7 @@ foirmtech	ɸ o ɾʲ mʲ d̠ʲ ə x
 follus	ɸ o l̪ u s
 foloing	ɸ o l̪ o ŋʲ ɡʲ
 folt	ɸ o l̪ t̪
+foluigi	ɸ o l̪ u ɣʲ i
 foló	ɸ o l̪ oː
 fomentar	ɸ o mʲ e n̪ t̪ ə ɾ
 fomnid	ɸ o β̃ n ə ðʲ
@@ -2019,7 +2064,9 @@ forunni	ɸ o ɾ u n̠ʲ i
 forus	ɸ o ɾ u s
 forálaig	ɸ o r aː l ə ɣʲ
 forócrad	ɸ o r oː ɡ ɾ ə ð
+fosaig	ɸ o s a ɣʲ
 foscad	ɸ o s k ə ð
+foscanna	ɸ o s k a n̪ a
 foscud	ɸ o s k u ð
 fosdidmat	ɸ o s d̠ʲ i ð β̃ ə d̪
 fosisedar	ɸ o sʲ i sʲ ə ð ə ɾ
@@ -2070,9 +2117,10 @@ frithorcun	ɸʲ ɾʲ i θ u ɾ ɡ u n
 frithtuidecht	ɸʲ ɾʲ i θ t̪ u ðʲ ə x t̪
 frituidecht	ɸʲ ɾʲ i t̪ u ðʲ ə x t̪
 friu	ɸʲ ɾʲ i u
-friumm	ɸʲ ɾʲ i u̯̯ n
+friumm	ɸʲ ɾʲ i u̯ n
 froích	ɸ ɾ oː i̯ xʲ
 frém	ɸʲ ɾʲ eː β̃
+frén	ɸʲ ɾʲ eː n
 fróech	ɸ ɾ oː i̯ x
 fua	ɸ o a
 fuandrogab	ɸ o a n̪ d̪ ɾ o ɣ ə β
@@ -2098,6 +2146,7 @@ fáid	ɸ aː ðʲ
 fáilid	ɸ aː lʲ ə ðʲ
 fáilte	ɸ aː l̠ʲ t̠ʲ e
 fáith	ɸ aː θʲ
+fás	ɸ aː s
 fásach	ɸ aː s ə x
 fáth	ɸ aː θ
 féchem	ɸʲ eː xʲ ə β̃
@@ -2166,6 +2215,7 @@ gell	ɡʲ e l̪
 gella	ɡʲ e l̪ a
 gellach	ɡʲ e l̪ ə x
 gellaid	ɡʲ e l̪ ə ðʲ
+gelt	ɡʲ e l̪ t̪
 gen	ɡʲ e n
 genti	ɡʲ e n̠ʲ t̠ʲ i
 gentraige	ɡʲ e n̪ t̪ ɾ ə ɣʲ e
@@ -2185,8 +2235,8 @@ gili	ɡʲ i lʲ i
 gilu	ɡʲ i l u
 gin	ɡʲ i n
 gin	ɡʲ i nʲ
-giugrann	ɡʲ i u̯̯ ɣ ɾ ə n̪
-giun	ɡʲ i u̯̯ n
+giugrann	ɡʲ i u̯ ɣ ɾ ə n̪
+giun	ɡʲ i u̯ n
 glain	ɡ l a nʲ
 glaine	ɡ l a nʲ e
 glan	ɡ l a n
@@ -2214,6 +2264,7 @@ glún	ɡ l uː n
 gnin	ɡʲ nʲ i n
 gnáth	ɡ n aː θ
 gnáthach	ɡ n aː θ ə x
+gné	ɡʲ nʲ eː
 gníid	ɡʲ nʲ iː ə ðʲ
 gním	ɡʲ nʲ iː β̃
 gníma	ɡʲ nʲ iː β̃ a
@@ -2228,6 +2279,8 @@ goiste	ɡ o sʲ t̠ʲ e
 goistiu	ɡ o sʲ t̠ʲ u
 goltraige	ɡ o l̪ t̪ ɾ ə ɣʲ e
 gonaid	ɡ o n ə ðʲ
+gorn	ɡ o r n̪
+gort	ɡ o r t̪
 graig	ɡ ɾ a ɣʲ
 greimm	ɡʲ ɾʲ e mʲ
 grian	ɡʲ ɾʲ i ə n
@@ -2263,6 +2316,7 @@ génas	ɡʲ eː n ə s
 gér	ɡʲ eː ɾ
 gíall	ɡʲ iː a̯ l̪
 gíulait	ɡʲ iː u̯ l ə d̠ʲ
+gó	ɡ oː
 gúasacht	ɡ uː a̯ s ə x t̪
 gúforcell	ɡ uː o ɾʲ ɡʲ ə l̪
 hUlltu	u l̪ t̪ u
@@ -2325,6 +2379,7 @@ imneda	i mʲ nʲ ə ð a
 imnedaib	i mʲ nʲ ə ð ə βʲ
 impúd	i m p uː ð
 imroimsid	i m r o β̃ʲ sʲ ə ðʲ
+imrád	i m ɾ aː ð
 imrádud	i m ɾ aː ð u ð
 inbaid	i n β ə ðʲ
 ind	i n̠ʲ d̠ʲ
@@ -2354,6 +2409,7 @@ inducbaidi	i n̪ d̪ u ɡ β ə ðʲ i
 inducbáil	i n̪ d̪ u ɡ β aː lʲ
 inducbál	i n̪ d̪ u ɡ β aː l
 indárban	i n̪ d̪ aː ɾ b ə n
+indé	i n̠ʲ d̠ʲ eː
 indéin	i n̠ʲ d̠ʲ eː nʲ
 indén	i n̠ʲ d̠ʲ eː n
 indí	i n̪ d̪ iː
@@ -2375,7 +2431,7 @@ inis	i nʲ ə sʲ
 init	i nʲ ə d̠ʲ
 inloing	i n l̪ o ŋʲ ɡʲ
 inmedónach	i nʲ β̃ʲ ə ð oː n ə x
-innahí	i n̪ a iː
+innahí	i n̪ a h iː
 innaní	i n̪ a n̠ʲ iː
 innocht	i n̪ o x t̪
 innonn	i n̪ o n̪
@@ -2432,6 +2488,7 @@ lac	l̪ a ɡ
 lacht	l̪ a x t̪
 lachu	l̪ a x u
 laigid	l̪ a ɣʲ ə ðʲ
+lainn	l̪ a n̠ʲ
 laith	l̪ a θʲ
 laithe	l̪ a θʲ e
 lann	l̪ a n̪
@@ -2440,6 +2497,7 @@ lat	l̪ a t̪
 laí	l̪ aː i̯
 laíches	l̪ aː i̯ xʲ ə s
 lebor	l̠ʲ e β u ɾ
+lecco	l̠ʲ e k o
 lee	l̠ʲ e e
 lega	l̠ʲ e ɣ a
 legad	l̠ʲ e ɣ ə ð
@@ -2483,8 +2541,8 @@ limm	l̠ʲ i mʲ
 lingid	l̠ʲ i ŋʲ ɡʲ ə ðʲ
 linn	l̠ʲ i n̠ʲ
 liter	l̠ʲ i t̠ʲ ə ɾ
-lium	l̠ʲ i u̯̯ m
-liunn	l̠ʲ i u̯̯ n̪
+lium	l̠ʲ i u̯ m
+liunn	l̠ʲ i u̯ n̪
 lliles	l̠ʲ i lʲ ə s
 llong	l̪ o ŋ ɡ
 lléicfimme	l̠ʲ eː ɡʲ ɸʲ ə mʲ e
@@ -2512,9 +2570,11 @@ luchorp	l̪ u x u ɾ p
 lucht	l̪ u x t̪
 lucu	l̪ u ɡ u
 lud	l̪ u ð
+lugae	l̪ u ɣ e
 lugu	l̪ u ɣ u
 luid	l̪ u ðʲ
 luide	l̪ u ðʲ e
+luige	l̪ u ɣʲ e
 lus	l̪ u s
 luí	l̪ uː i̯
 lá	l̪ a e
@@ -2536,6 +2596,7 @@ léicfimmi	l̠ʲ eː ɡʲ ɸʲ ə mʲ i
 léicid	l̠ʲ eː ɡʲ ə ðʲ
 léiciud	l̠ʲ eː ɡʲ u ð
 léicthe	l̠ʲ eː ɡʲ θʲ e
+léicthi	l̠ʲ eː ɡʲ θʲ i
 léimm	l̠ʲ eː mʲ
 léine	l̠ʲ eː nʲ e
 léir	l̠ʲ eː ɾʲ
@@ -2543,6 +2604,7 @@ léire	l̠ʲ eː ɾʲ e
 léith	l̠ʲ eː θʲ
 léithe	l̠ʲ eː θʲ e
 léitiu	l̠ʲ eː d̠ʲ u
+léo	l̠ʲ eː u̯
 lés	l̠ʲ eː s
 lí	l̠ʲ iː
 líach	l̠ʲ iː a̯ x
@@ -2602,6 +2664,7 @@ maraid	m a ɾ ə ðʲ
 marb	m a ɾ β
 marbaib	m a ɾ β ə βʲ
 marbaid	m a ɾ β ə ðʲ
+marbán	m a ɾ β aː n
 marc	m a ɾ k
 marcach	m a ɾ k ə x
 margad	m a ɾ ɡ ə ð
@@ -2639,6 +2702,7 @@ mebuir	mʲ e β u ɾʲ
 mebul	mʲ e β u l
 medc	mʲ e ð ɡ
 medón	mʲ e ð oː n
+meirc	mʲ e ɾʲ ɡʲ
 meirle	mʲ e rʲ l̠ʲ e
 mell	mʲ e l̪
 mema	mʲ e β̃ a
@@ -2675,12 +2739,14 @@ miscuis	mʲ i s k u sʲ
 mitter	mʲ i t̠ʲ ə ɾ
 mlas	m l a s
 mlicht	mʲ lʲ i xʲ t̠ʲ
+mláith	m l aː θʲ
 mmuntar	m u n̪ t̪ ə ɾ
 mnaí	m n aː i̯
 mná	m n aː
 mo	m o
 moa	m o a
 moch	m o x
+mod	m o ð
 moirb	m o ɾʲ βʲ
 moirtchenn	m o rʲ t̠ʲ xʲ ə n̪
 molad	m o l ə ð
@@ -2698,6 +2764,8 @@ mou	m o u
 moídid	m oː i̯ ðʲ ə ðʲ
 moídim	m oː i̯ ðʲ ə mʲ
 moídim	m oː i̯ ðʲ ə β̃ʲ
+moín	m oː i̯ nʲ
+mraich	m ɾ a xʲ
 mrath	m ɾ a θ
 mrechtrad	mʲ ɾʲ e x t̪ ɾ ə ð
 mrugaib	m ɾ u ɣ ə βʲ
@@ -2709,8 +2777,10 @@ muccaid	m u k ə ðʲ
 muccaidecht	m u k ə ðʲ ə x t̪
 muccfoil	m u k u lʲ
 mug	m u ɣ
+muid	m u ðʲ
 muilt	m u l̠ʲ t̠ʲ
 muimme	m u mʲ e
+muin	m u nʲ
 muinethar	m u nʲ ə θ ə ɾ
 muinter	m u n̠ʲ t̠ʲ ə ɾ
 muinteras	m u n̠ʲ t̠ʲ ə ɾ ə s
@@ -2743,6 +2813,7 @@ míanach	mʲ iː a̯ n ə x
 míl	mʲ iː l
 míl	mʲ iː lʲ
 míle	mʲ iː lʲ e
+mín	mʲ iː nʲ
 mís	mʲ iː s
 mís	mʲ iː sʲ
 mísa	mʲ iː s a
@@ -2801,11 +2872,13 @@ ndé	n̠ʲ d̠ʲ eː
 ndéde	n̠ʲ d̠ʲ eː ðʲ e
 ndéni	n̠ʲ d̠ʲ eː n i
 ndénmis	n̠ʲ d̠ʲ eː n m ə sʲ
+ndéntae	n̠ʲ d̠ʲ eː n̪ t̪ e
 ndíglae	n̠ʲ d̠ʲ iː ɣ l e
 ndíummusach	n̠ʲ d̠ʲ iː u̯ m u s ə x
 ndó	n̪ d̪ oː
 nebchongabthetu	n̠ʲ e β x u ŋ ɡ ə βʲ θʲ ə d̪ u
 nech	n̠ʲ e x
+necht	n̠ʲ e x t̪
 nechtar	n̠ʲ e x t̪ ə ɾ
 neich	n̠ʲ e xʲ
 neim	n̠ʲ e β̃ʲ
@@ -2883,6 +2956,7 @@ námait	n̪ aː β̃ ə d̠ʲ
 námat	n̪ aː β̃ ə d̪
 námmin	n̪ aː m i n
 nándatibérad	n̪ aː n̪ d̪ a t̠ʲ i βʲ eː ɾ ə ð
+náte	n̪ aː d̠ʲ e
 nél	n̠ʲ eː l
 ní	n̠ʲ iː
 níba	n̠ʲ iː β a
@@ -2934,6 +3008,7 @@ orc	o ɾ k
 orcaid	o ɾ ɡ ə ðʲ
 orcun	o ɾ ɡ u n
 ord	o r d̪
+oss	o s
 othar	o θ ə ɾ
 oí	oː i̯
 oínfer	oː i̯ nʲ ə ɾ
@@ -3017,6 +3092,7 @@ rethit	rʲ e θ ə d̠ʲ
 riam	rʲ i ə β̃
 riat	rʲ i ə d̪
 riccub	rʲ i ɡ u β
+richt	rʲ i xʲ t̠ʲ
 rig	rʲ i ɣʲ
 riga	rʲ i ɣ a
 riga	rʲ iː ɣ a
@@ -3141,6 +3217,7 @@ rétglu	rʲ eː d̪ ɣ l u
 rétu	rʲ eː d̪ u
 réud	rʲ eː u̯ ð
 rí	rʲ iː
+ríad	rʲ iː a̯ ð
 ríagoil	rʲ iː a̯ ɣ u lʲ
 ríagol	rʲ iː a̯ ɣ u l
 rían	rʲ iː a̯ n
@@ -3159,7 +3236,6 @@ rím	rʲ iː β̃ʲ
 rímid	rʲ iː β̃ʲ ə ðʲ
 róe	r oː i̯
 rón	r oː n
-rót	r o u d
 rót	r oː d̪
 rúad	r uː a̯ ð
 rúin	r uː nʲ
@@ -3170,6 +3246,7 @@ rúsc	r uː s k
 sabbait	s a b aː dʲ
 sabbait	s a b i dʲ
 sacart	s a ɡ ə r t̪
+saich	s a xʲ
 saidid	s a ðʲ ə ðʲ
 saiget	s a ɣʲ ə d̪
 saigid	s a ɣʲ ə ðʲ
@@ -3200,9 +3277,9 @@ sceith	sʲ kʲ e θʲ
 scoil	s k o lʲ
 scol	s k o l
 scola	s k o l a
+scor	s k o ɾ
 scoth	s k o θ
 scriptuir	sʲ kʲ ɾʲ i p t̪ uː ɾʲ
-scriptuir	uː
 scríbad	sʲ kʲ ɾʲ iː β ə ð
 scríbaid	sʲ kʲ ɾʲ iː β ə ðʲ
 scríbend	sʲ kʲ ɾʲ iː βʲ ə n̪ d̪
@@ -3238,6 +3315,7 @@ seirc	sʲ e ɾʲ kʲ
 seiss	sʲ e sʲ
 seissed	sʲ e sʲ ə ð
 sel	sʲ e l
+selb	sʲ e l β
 selg	sʲ e l ɡ
 senathair	sʲ e n ə θ ə ɾʲ
 senchaid	sʲ e n x ə ðʲ
@@ -3269,6 +3347,7 @@ siu	sʲ i u̯
 siur	sʲ i u ɾ
 slaidid	s l̪ a ðʲ ə ðʲ
 slat	s l̪ a d̪
+sleg	sʲ l̠ʲ e ɣ
 slice	sʲ l̠ʲ i ɡʲ e
 slicht	sʲ l̠ʲ i x t̪
 slis	sʲ l̠ʲ i s
@@ -3284,8 +3363,10 @@ slógu	s l̪ oː ɣ u
 slóig	s l̪ oː ɣʲ
 smacht	s m a x t̪
 smachtu	s m a x t̪ u
+smiur	sʲ mʲ i u̯ r
 snaid	s n̪ a ə ðʲ
 snechtae	sʲ n̠ʲ e x t̪ e
+sned	sʲ n̠ʲ e ð
 snig	sʲ n̠ʲ i ɣʲ
 snigid	sʲ n̠ʲ i ɣʲ ə ðʲ
 snisni	sʲ n̠ʲ i sʲ n̠ʲ i
@@ -3295,6 +3376,7 @@ snáth	s n̪ aː θ
 sní	sʲ n̠ʲ iː
 so	s o
 socamail	s o k ə β̃ ə lʲ
+socht	s o x t̪
 sochuide	s o x u ðʲ e
 sodain	s o ð ə nʲ
 soilse	s o l̠ʲ sʲ e
@@ -3345,6 +3427,7 @@ sáile	s aː lʲ e
 sáith	s aː θʲ
 sál	s aː l
 sála	s aː l a
+sár	s aː ɾ
 sásad	s aː s ə ð
 sásaid	s aː s ə ðʲ
 sásta	s aː s t̪ a
@@ -3360,6 +3443,7 @@ séol	sʲ eː u̯ l
 sét	sʲ eː d̪
 séta	sʲ eː d̪ a
 sí	sʲ iː
+sía	sʲ iː a̯
 síans	sʲ iː a̯ n̪ s
 síd	sʲ iː ð
 síd	sʲ iː ðʲ
@@ -3371,6 +3455,7 @@ síl	sʲ iː lʲ
 sín	sʲ iː n
 sín	sʲ iː nʲ
 sír	sʲ iː ɾ
+sír	sʲ iː ɾʲ
 sóer	s oː i̯ ɾ
 sóeraid	s oː i̯ ɾ ə ðʲ
 són	s oː n
@@ -3467,6 +3552,7 @@ theine	θʲ e nʲ e
 themel	θʲ e β̃ʲ ə l
 thig	θʲ i ɣʲ
 thinib	θʲ i nʲ ə βʲ
+thobrea	θ o βʲ ɾʲ a
 thog	θ o ɣ
 thogaís	θ o ɣ aː i̯ s
 thoil	θ o lʲ
@@ -3491,6 +3577,7 @@ théged	θʲ eː ɣʲ ə ð
 thés	θʲ eː sʲ
 théta	θʲ eː d̪ a
 thír	θʲ iː ɾ
+thús	θ uː s
 tibid	t̠ʲ i βʲ ə ðʲ
 tibérad	t̠ʲ i βʲ eː ɾ ə ð
 ticed	t̠ʲ i ɡʲ ə ð
@@ -3504,8 +3591,9 @@ tinfed	t̠ʲ i nʲ ɸʲ ə ð
 tinib	t̠ʲ i nʲ ə βʲ
 tintúd	t̠ʲ i n̪ t̪ uː ð
 tinól	t̠ʲ i n oː l
-tiug	t̠ʲ i u̯̯ ɣ
+tiug	t̠ʲ i u̯ ɣ
 tlacht	t̪ l a x t̪
+tobrea	t̪ o βʲ ɾʲ a
 tocad	t̪ o ɡ ə ð
 tochmarc	t̪ o x β̃ ə ɾ k
 todlugud	t̪ o ð l u ɣ u ð
@@ -3562,19 +3650,21 @@ trebaid	t̠ʲ ɾʲ e β ə ðʲ
 tree	t̠ʲ rʲ e e
 tremibeir	t̪ʲ ɾʲ e β̃ i bʲ e ɾʲ
 tremitíagat	t̪ʲ ɾʲ e β̃ i t̠ʲ iː a̯ ɣ ə d̪
+tressa	t̠ʲ ɾʲ e s a
 trete	t̠ʲ ɾʲ e d̠ʲ e
-tri	t̪ʲ ɾʲ i
+tri	t̠ʲ ɾʲ i
 tria	t̪ʲ ɾʲ i a
 trian	t̠ʲ ɾʲ i ə n
 triit	t̠ʲ ɾʲ i ə d̠ʲ
 tris	t̠ʲ ɾʲ i s
 trisgata	t̪ʲ ɾʲ i s ɡ a d̪ a
 trisin	t̪ʲ ɾʲ i s i n
-triunni	t̠ʲ ɾʲ i u̯̯ n̠ʲ i
+triunni	t̠ʲ ɾʲ i u̯ n̠ʲ i
 trom	t̪ ɾ o m
 truit	t̪ ɾ u d̠ʲ
 trá	t̪ ɾ aː
 tráigid	t̪ ɾ aː ɣʲ ə ðʲ
+tráill	t̪ ɾ aː l̠ʲ
 tráth	t̪ ɾ aː θ
 trén	t̠ʲ ɾʲ eː n
 trí	t̠ʲ ɾʲ iː
@@ -3604,6 +3694,7 @@ tá	t̪ aː
 táeb	t̪ aː i̯ β
 táet	t̪ aː i̯ d̪
 táid	t̪ aː ðʲ
+tál	t̪ aː l
 tám	t̪ aː β̃
 tánaise	t̪ aː n ə sʲ e
 tánaisi	t̪ aː n ə sʲ i
@@ -3619,6 +3710,7 @@ téite	t̠ʲ eː d̠ʲ e
 tés	t̠ʲ eː s
 tét	t̠ʲ eː d̪
 téta	t̠ʲ eː d̪ a
+tíag	t̠ʲ iː a̯ ɣ
 tíagat	t̠ʲ iː a̯ ɣ ə d̪
 tíagme	t̠ʲ iː a̯ ɣ m e
 tíagmi	t̠ʲ iː a̯ ɣ m i
@@ -3637,6 +3729,7 @@ tóeb	t̪ oː i̯ β
 tórand	t̪ oː ɾ ə n̪ d̪
 tórmach	t̪ oː ɾ m ə x
 tú	t̪ uː
+túag	t̪ uː a̯ ɣ
 túaid	t̪ uː a̯ ðʲ
 túailnge	t̪ uː a̯ l̠ʲ ŋʲ ɡʲ e
 túaisi	t̪ uː a̯ sʲ i
@@ -3677,6 +3770,7 @@ uraid	u ɾ ə ðʲ
 áed	aː i̯ ð
 áel	a ə l
 áel	aː i̯ l
+áer	aː i̯ ɾ
 áes	aː i̯ s
 áesmar	aː i̯ s β̃ ə ɾ
 ág	aː ɣ
@@ -3693,6 +3787,7 @@ uraid	u ɾ ə ðʲ
 áill	aː l̠ʲ
 áinne	aː n̠ʲ e
 áirge	aː ɾʲ ɣʲ e
+áirne	aː rʲ n̠ʲ e
 áith	aː θʲ
 áitt	aː t̠ʲ
 álaind	aː l ə n̠ʲ d̠ʲ
@@ -3753,7 +3848,8 @@ uraid	u ɾ ə ðʲ
 étrum	eː d̪ ɾ u m
 í	iː
 íadaid	iː a̯ ð ə ðʲ
-íarn	i ə r n̪
+íall	iː a̯ l̪
+íarn	iː a̯ r n̪
 íaru	iː a̯ ɾ u
 íarum	iː a̯ ɾ u β̃
 íasacht	iː a̯ s ə x t̪
@@ -3794,6 +3890,7 @@ uraid	u ɾ ə ðʲ
 úath	uː a̯ θ
 úathad	uː a̯ θ ə ð
 úathmar	uː a̯ θ β̃ ə ɾ
+úr	uː ɾ
 ɔidmarb	k o n i ð β̃ a ɾ β
 ɔidrofoilsigsetar	k o n i ð ɾ o ɸ o l̠ʲ sʲ ə ɣʲ sʲ ə d̪ ə ɾ
 ɔrabad	k o r a β ə ð

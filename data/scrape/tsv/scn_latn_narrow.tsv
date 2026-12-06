@@ -7,12 +7,15 @@
 'ô	ɔː
 Agusta	a u s t a
 Agusta	a β u s t a
+Alicudi	a l ɪ k u t ɪ
+Alicudi	a l ɪ k u ɾ ɪ
 Annrìa	a nː ɪ ɾ i a
 Aristòtili	ɑ̝ ɾ ɪ s t̪ ɔː t̪ ɪ l ɪ̟
 Buscema	b ʊ ʃː ɛ m a
 Buxema	b ʊ ʃː ɛ m a
 Castigghia	k a s t̪ i ɟː a
 Castigghia	k a ʃ t̪ i ɟː a
+Ciaramidaru	ʃ a ɾ a m ɪ d a ɾ ʊ
 Ciccu	ʃ ɪ k k ʊ
 Crascì	k r a ʃ i
 Crascì	k r a ʃː i
@@ -26,6 +29,7 @@ Còrsica	k ɔ ɾ s ɪ k a
 Cùnzulu	k u n t͡s ʊ l ʊ
 Daiduni	d a j d u n ɪ
 Deu	d̪ ɛː ʊ̠
+Dimitra	d ɪ m i ʈ ɽ a
 Dinisi	d ɪ n i s ɪ
 Dinisi	d ɪ n i ʃ ɪ
 Diu	d̪ iː ʊ̠
@@ -33,16 +37,18 @@ Dumìnica	d ʊ m i n ɪ k a
 Dumìnica	ɾ ʊ m i n ɪ k a
 Dumìnicu	d̪ ʊ m iː n ɪ k ʊ
 Fauci	f a w ʃ ɪ
+Fauci	f a ʊ ʃ ɪ
+Filicudi	f ɪ l ɪ k u t ɪ
+Filicudi	f ɪ l ɪ k u ɾ ɪ
 Giuffrè	d͡ʒ ʊ fː ɾ ɛ
 Giufà	d͡ʒ ʊ f a
-Graci	ɡ ɾ a ʃ i
 Grecia	ɡ r̺ ɛː ɕ ɑ̝
 Grecia	ɡ r̺ ɛː ʃʲ ɑ̝
 Janiattini	j a n ɪ a tː i n ɪ
 Janiattini	j a n ɪ j a tː i n ɪ
 Jardina	j a dː i n a
 Jardina	j a ɾ d i n a
-Lintini	l ɪ n t i n ɪ
+Lintini	l ɪ n d i n ɪ
 Liotru	l ɪ ɔ ʈ ɽ ʊ
 Lisa	l i s a
 Lisi	l i s ɪ
@@ -51,6 +57,7 @@ Madonna	m a d ɔ nː a
 Madonna	m a ɾ ɔ nː a
 Majurana	m a j ʊ ɾ a n a
 Muncibbeḍḍu	m u n t͡ʃ ɪ bː ɛ ɖː ʊ
+Musumeci	m ʊ s ʊ m ɛ ʃ ɪ
 Mènfrici	m ɛ ɱ f ɾ ɪ ʃ ɪ
 Mèrica	m ɛ ɾ ɪ k a
 Mòdica	m w ɔ ɾ ɪ k a
@@ -74,15 +81,19 @@ Parisi	p a ɾ i ʃ ɪ
 Plutarcu	p l ʊ̠ t̪ äː ɾ k ʊ̠
 Pràzitu	p ɾ a t͡s ɪ t ʊ
 Ragusa	ʐ a u s a
+Rijina	ɾ ɪ i n a
+Rijina	ʐ ɪ i n a
 Rijitanu	ʐː ɪ ɪ t a n ʊ
 Riju	ɾ i j ʊ
 Riju	ʐ i j ʊ
 Ruma	ɾ u m a
 Ruma	ʐ u m a
 Rumani	ʐ ʊ m a n ɪ
+Russu	ɾː u sː ʊ
+Russu	ʐː u sː ʊ
 Saragusa	s a ɾ a ɡ u s a
 Sarbaturi	s a ɾ β a t u ɾ ɪ
-Sbìzzira	z b i t t͡s ɪ ɾ a
+Sbìzzira	z b i t͡sː ɪ ɾ a
 Sciacca	ʃː a kː a
 Scifu	ʃ i f ʊ
 Sciurtinu	ʃː ʊ tː i n ʊ
@@ -99,8 +110,11 @@ Vicenzu	v ɪ ʃ ɪ ɛ n t͡s ʊ
 Vicenzu	‿ mː ɪ ʃ ɛ n t͡s ʊ
 Vrasi	b ɾ a s ɪ
 Vrasi	β ɾ a s ɪ
+Xacca	ʃː a kː a
 Xurtinu	ʃː ʊ tː i n ʊ
 Xurtinu	ʃː ʊ ɾ t i n ʊ
+Zùccaru	t͡s u kː a ɾ ʊ
+a	a
 abbagnari	a b b a ɲ ɲ aː ɾ ɪ
 abbrazzari	a b b r a t t s aː ɾ ɪ
 acchianari	ä cː ä n äː ɾ ɪ
@@ -117,14 +131,17 @@ addu	a ɖː ʊ
 addurmìsciri	a d d ʊ ɾ m i ʃː ɪ ɾ ɪ
 affruntari	a fː ɾ ʊ n d a ɾ ɪ
 affruntari	a fː ɾ ʊ n t a ɾ ɪ
-agghia	a ɟ ɟ a
-agghia	a ʝ ʝ a
+agghia	a ɟː a
 agghiu	a ɟ ɟ ʊ
 agghiu	a ʝ ʝ ʊ
-agugghia	a u ɟ ɟ a
-agugghia	a v u ɟ ɟ a
-agugghia	u ɟ ɟ a
-agugghia	v u ɟ ɟ a
+agranciu	a ɾ a n t͡ʃ ʊ
+agriḍḍu	a ɾ i ɖː ʊ
+agru	a ʊ ɾ ʊ
+agru	a β ʊ ɾ ʊ
+agugghia	a u ɟː a
+agugghia	a β u ɟː a
+agugghia	u ɟː a
+agugghia	β u ɟː a
 agustu	a u s t ʊ
 agustu	a β u s t ʊ
 alfabbetu	ɑ̝ ɫ̪ f ɑ̝ b b ɛː t̪ ʊ̠
@@ -144,11 +161,13 @@ antiquata	ɑ̝ ɳ ʈ̬ ɪ kʷ äː t̪ ɑ̝
 antiquati	ɑ̝ ɳ ʈ̬ ɪ kʷ äː t̪ ɪ̟
 antiquatu	ɑ̝ ɳ ʈ̬ ɪ kʷ äː t̪ ʊ̠
 antru	a n ʈ ɽ ʊ
+antu	a n d ʊ
 appassissì	a p p a s s ɪ s s i
 arancinu	a ɾ a n t͡ʃ i n ʊ
 aranciu	a ɾ a n̠ʲ t͡ʃ ʊ
 aria	a ɾ j a
 aria	j a ɾ j a
+ariddu	a ɾ i ɖː ʊ
 ariu	a ɾ j ʊ
 arma	a ɾ m a
 arrivari	a ʐ ʐ i v a ɾ ɪ
@@ -156,6 +175,11 @@ arrivari	a ʐ ʐ ʊ a ɾ ɪ
 arrè	a ɾ ɛ
 arrè	a ɾ ɾ ɛ
 arrè	a ʐ ʐ ɛ
+arrìganu	a ɾː i a n ʊ
+arrìganu	a ʐː i a n ʊ
+arrìganu	ɾː i a n ʊ
+arrìganu	ʐː i a n ʊ
+aruci	a ɾ u ʃ ɪ
 arà	a ɾ a
 asciucari	a ʃ ʃ ʊ k a ɾ ɪ
 asciugari	a ʃ ʃ ʊ ɡ aː ɾ ɪ
@@ -188,22 +212,26 @@ baccalà	b a kː a l a
 bagghiu	b a ɟː ʊ
 balata	bː a l a t̪ a
 ballari	b ɑ̝ l l ä ɾ ɪ̟
+banna	b a nː a
+barcocu	b a ɾ k ɔ k ʊ
 baḍḍa	b a ɖː a
 baḍḍòttula	b a ɖː ɔ tː ʊ l a
+beccu	bː ɛ kː ʊ
 bellu	b ɛ lː ʊ
+benna	b ɛ nː a
 beḍḍu	b ɛ ɖː ʊ
 biḍḍicchiu	b ɪ ɖː i cː ʊ
 biḍḍizza	b ɪ ɖː i t͡ː s ä
 boffa	b ɔ f f a
 bucali	bː ʊ k a l ɪ
-buffa	b u f f a
+buffa	bː u fː a
 buffu	b u f f ʊ
 bumma	bː u mː a
 burgu	b u j ɡ ɡ ʊ
 burgu	b u ɡ ɡ ʊ
 burgu	b u ɾ ɡ ʊ
 buscimisi	b ʊ ʃː ɪ m i s ɪ
-buttana	b ʊ t t a n a
+buttana	bː ʊ tː a n a
 buttigghia	b u t t i ɡ ɡ j ɐ
 ca	k a
 cacca	k a kː a
@@ -213,7 +241,8 @@ caluri	k a l u ɾ ɪ
 caminu	k a m i n ʊ
 canciari	k ɑ̝ ŋ t͡ɕ äː ɾ ɪ̟
 canciari	k ɑ̝ ŋ t͡ʃʲ äː ɾ ɪ̟
-canciḍḍeri	k a n t͡ʃ ɪ ɖ ɖ ɛ ɾ ɪ
+canciḍḍeri	k a n t͡ʃ ɪ ɖː j ɛ ɾ ɪ
+canciḍḍeri	k a n t͡ʃ ɪ ɖː ɛ ɾ ɪ
 cangiari	k ɑ̝ ŋ d͡ʑ äː ɾ ɪ̟
 cangiari	k ɑ̝ ŋ d͡ʒʲ äː ɾ ɪ̟
 cani	k a n ɪ
@@ -232,11 +261,15 @@ carcarazza	k a ɾ k a ɾ a t͡sː a
 carusu	k a ɾ u s ʊ
 cascia	k a ʃː a
 casciuni	k a ʃ ʃ uː n i
+cassru	k a sː a ɾ ʊ
+cassru	k a sː ɪ ɾ ʊ
+cassru	k a sː ʊ ɾ ʊ
 casteḍḍu	k a s t j ɛ ɖː ʊ
 casteḍḍu	k a s t ɛ ɖː ʊ
 casu	k a s ʊ
 casucavaḍḍu	k a s ʊ k a v a ɖ ɖ ʊ
 casuḍḍa	k a s u ɖː a
+catusu	k a t u s ʊ
 caudara	k a ʊ d a ɾ a
 caudara	k w a d a ɾ a
 caudu	k a v ʊ d ʊ
@@ -254,14 +287,20 @@ caxa	k a ʃː a
 caḍḍu	k a̠ ɖː ʊ
 caḍḍusu	k a ɖ ɖ u s ʊ
 cca	kː a
+cchiui	cː u j
 cchiui	cː u ɪ
-cchiui	kː j u ɪ
+cchiù	ɛ ɾ a cː u ‿ ɟː a w t ʊ
 cchjù	k k j u
+cci	t͡ʃː ɪ
+cci	t͡ʃː ɪ ‿
+cci	t͡ʃː ‿
+cera	ʃ ɛ ɾ a
 cerza	ʃ ɛ t͡sː a
 cerza	ʃ ɛ ɾ t͡s a
 chianca	c a ŋ k a
 chiancheri	c a ŋ k ɛ ɾ ɪ
 chiaru	c a ɾ ʊ
+chiattu	c a tː ʊ
 chiazza	c a t͡sː a
 chiazza	t͡ʃ a t͡sː a
 chica	k i k a
@@ -272,8 +311,11 @@ chistu	k i s t̪ u
 chistu	k i ʃ t̪ ʊ
 chiummu	c u mː ʊ
 chiummu	t͡ʃ u mː ʊ
+chiurma	c u mː a
+chiurma	c u ɾ m a
 chiànciri	c ã n̠ʲ d͡ʒ ɪ ɾ ɪ
 chiànciri	c ã n̠ʲ t͡ʃ ɪ ɾ ɪ
+chiḍḍa	k i ɖː a
 chiḍḍu	k i ɖː ʊ
 chê	k ɛː
 chê	k ɪː
@@ -281,28 +323,35 @@ chìffili	k i f f ɪ l ɪ
 chìnnici	c i nː ɪ ʃ ɪ
 chî	k iː
 chî	k ɛː
-ci	t ʃ i
-ci	t ʃ ɪ
+ci	t͡ʃː ɪ
+ci	t͡ʃː ɪ ‿
+ci	t͡ʃː ‿
 ciacca	ç a kː a
+ciagru	ç a ʊ ɾ ʊ
 ciagurari	ç a ʊ ɾ a ɾ ɪ
 ciamma	ç a mː a
 cianciuta	t͡ʃ ã n̠ʲ d͡ʒ uː t̪ a
 cianciuta	t͡ʃ ã n̠ʲ t͡ʃ uː t̪ a
+ciaramidaru	ʃ a ɾ a m ɪ d a ɾ ʊ
+ciaraulu	ʃ a ɾ a w l ʊ
 ciatu	ç a t ʊ
 ciaula	ʃ a v ʊ l a
 ciaula	ʃ a w l a
 ciaula	ʃ a ʊ l a
+ciciulena	ʃ ɪ ʃ ʊ l ɛ n a
 cicoria	ʃ ɪ k ɔ ɾ ɪ a
+ciera	ʃ ɛ ɾ a
 cignu	ʃ i ɲ ɲ u
 cippu	t͡ʃː i pː ʊ
 cipuḍḍa	ʃ ɪ p u ɖː a
-cira	t ʃ i ɾ a
 cira	ʃ i ɾ a
+ciranna	t͡ʃ ɪ ɾ a n a
 cirasa	t ʃ ɪ ɾ a s a
 cirasa	ʃ ɪ ɾ a s a
 ciraulu	ʃ ɪ ɾ a w l ʊ
 cità	ʃ ɪː t a
 ciumi	ç u m ɪ
+ciummu	t͡ʃ u mː ʊ
 ciuraru	ç ʊ ɾ a ɾ ʊ
 ciuri	ç u ɾ ɪ
 ciusciari	ç ʊ ç a ɾ ɪ
@@ -324,27 +373,35 @@ coḍḍa	k ɔ ɖ ɖ a
 coḍḍu	k ɔ ɖ ɖ ʊ
 craxì	k r a ʃ i
 craxì	k r a ʃː i
+crignu	k ɾ i ɲː ʊ
 cu	k ʊ
 cu'	k ʊ
 cubba	k u bː a
 cucchia	k u cː a
 cuccu	k u kː ʊ
 cuccìa	k ʊ t͡ː ʃ iː a̠
+cucummru	k ʊ k u mː ə ɾ ʊ
+cucummru	k ʊ k u mː ɪ ɾ ʊ
+cucummru	k ʊ k u mː ɾ ʊ
 cucuzza	k ʊ k u t͡sː a
 cucuzzeḍḍa	k ʊ k ʊ t t͡s ɛ ɖ ɖ a
+cucùmmaru	k ʊ k u mː a ɾ ʊ
+cucùmmiru	k ʊ k u mː ɪ ɾ ʊ
+cucùmmuru	k ʊ k u mː ʊ ɾ ʊ
 cufuruna	k u f u r uː n a
 cugghiuni	k ʊ ɟː u n ɪ
+cugnata	k ʊ ɲː a t a
 cugnu	k u ɲː ʊ
 cui	k u
 cui	k u ɪ
 culuri	k ʊ l u ɾ ɪ
 cummari	k ʊ mː a ɾ ɪ
 cummogghiu	k ʊ mː ɔ ɟː ʊ
-cummà	k u mː a
+cummà	k ʊ mː a
 cumpari	k ʊ ɱ p a ɾ ɪ
 cumprennu	k u m p r e n n u
 cumprennìi	k u m p r e n n i i
-cumpà	k u m p a
+cumpà	k ʊ m p a
 cunocchia	k ʊ n ɔ cː a
 cunzari	k ʊ n t s aː ɾ ɪ
 cuppinu	k ʊ p p i n ʊ
@@ -355,11 +412,15 @@ curcàrisi	k ʊ ɾ k a r ɪ s ɪ
 curriga	k ʊ ɾː i a
 curriga	k ʊ ʐː i a
 currija	k ʊ ʐː i a
+curtigghiari	k ʊ tː ɪ ɟː a ɾ ɪ
+curtigghiari	k ʊ ɾ t ɪ ɟː a ɾ ɪ
+curtigghiu	k ʊ tː i ɟː ʊ
+curtigghiu	k ʊ ɾ t i ɟː ʊ
+curtu	k u ɔ̯ ɪ̯ t t ʊ
+curtu	k u ɾ t ʊ
 cuscinu	k ʊ ʃ ʃ iː n ʊ
-cuttigghiari	k ʊ t̪ː ɪ ɟː äː ɾ ɪ
-cuttigghiari	k ʊ t̪ː ɪ ʝː äː ɾ ɪ
-cuttigghiu	k ʊ t̪ː i ɟː ʊ
-cuttigghiu	k ʊ t̪ː i ʝː ʊ
+cuttigghiari	k ʊ tː ɪ ɟː a ɾ ɪ
+cuttigghiu	k ʊ tː i ɟː ʊ
 cuverchiu	k ʊ β ɛ cː ʊ
 cuverchiu	k ʊ β ɛ ɾ c ʊ
 cuḍḍura	k ʊ ɖ ɖ u ɾ a
@@ -369,11 +430,16 @@ càvulu	k a ʊ l ʊ
 càvulu	k a β ʊ l ʊ
 càvuru	k a v ʊ ɾ ʊ
 càvuru	k a ʊ ɾ ʊ
+câ	k aː
 cìciri	ʃ i ʃ ɪ ɾ ɪ
 cìciru	ʃ i ʃ ɪ ɾ ʊ
+cògghiri	k ɔ ɟ iː ɾ ɪ
 còppula	k ɔ pː ʊ l a
+cô	k ɔː
 cùnzulu	k u n t͡s ʊ l ʊ
 cùrriri	k u ʐ ʐ ɪ ɾ ɪ
+cû	k ɔː
+cû	k ʊː
 dammusu	d a mː u s ʊ
 darreri	d a ʐː ɛ ɾ ɪ
 denti	d̪ i ɛ̯ n̪ t̪ i̞
@@ -417,6 +483,8 @@ dui	d ɔ ɪ
 dui	d ʊ
 dui	dː u j
 dui	dː u ɪ
+dui	n ‿ː u
+dui	n ‿ː u ɪ
 dui	ɾ u j
 dui	ɾ u ɪ
 dui	ɾ ɔ j
@@ -431,6 +499,10 @@ duru	d u ɾ ʊ
 duru	ɾ u ɾ ʊ
 dâ	d aː
 dâ	ɾ aː
+dî	d ɛː
+dî	d ɪː
+dî	ɾ ɛː
+dî	ɾ ɪː
 dòrmiri	d ɔ ɾ m ɪ ɾ i
 dô	d ɔː
 dô	ɾ ɔː
@@ -451,17 +523,28 @@ facemu	f a ʃ ɛ m ʊ
 fagu	f a v ʊ
 fagu	f a ɡ ʊ
 fagu	f a β ʊ
+fajina	f a i n a
 famigghi	f ɑ̝ m i ɟ ɟ ɪ̟
-famigghia	f ɑ̝ m i ɟ ɟ ɑ̝
+famigghia	f a m i ɟː a
 fari	f aː ɾ ɪ
 fascìsimu	f a ʃ ʃ i s ɪ m ʊ
 fauci	f a w ʃ ɪ
+fauci	f a ʊ ʃ ɪ
+fausu	f a w s ʊ
+fausu	f a ʊ s ʊ
+fausu	f a β ʊ s ʊ
 fazzu	f a t̪ t̪ s ʊ
 fera	f ɛ ɾ a
 ferru	f ɛ ʐ ʐ u
 ficu	f i k ʊ
 figghiu	f i ɟː ʊ
 figura	f ɪ u ɾ a
+filìniga	f ɪ l i n j a
+filìniga	f ɪ l i n ɪ a
+filìnija	f ɪ l i n j a
+filìnija	f ɪ l i n ɪ a
+focu	f w ɔː k ʊ
+focu	f ɔː k ʊ
 fori	f ɔ ɾ ɪ
 friddu	f r i d̪ d̪ ʊ
 friscu	f r iː s k ʊ
@@ -469,6 +552,8 @@ friscu	f r iː ʃ k ʊ
 fràgula	f ɾ a ʊ l a
 fràgula	f ɾ a β ʊ l a
 fucuni	f ʊ k u n ɪ
+fugazza	f ʊ a t͡sː a
+fugazza	f ʊ ɣ a t͡sː a
 fujitina	f u ɪ t i n a
 fumeri	f ʊ m ɛ ɾ ɪ
 furca	f u ɾ k a
@@ -477,8 +562,13 @@ furmentu	f ʊ ɪ̯ m m i ɛ̯ n̪ t̪ ʊ
 furmìcula	f ʊ ɾ m i k ʊ l a
 futuru	f ʊ t u ɾ ʊ
 fàcili	f a ʃ ɪ l ɪ
+fùttiri	f u t t i ɾ ɪ
 gaddu	a ɖː ʊ
 gaddu	ɡ a ɖː ʊ
+gamma	a mː a
+gamma	j a mː a
+gamma	ɡ a mː a
+garanciu	a ɾ a n t͡ʃ ʊ
 gaḍḍina	a ɖː i n a
 gaḍḍina	j a ɖː i n a
 gaḍḍina	ɡ a ɖː i n a
@@ -497,6 +587,13 @@ ghioviri	ɡ ɡ j ɔ ɪ ɾ ɪ
 giammra	d͡ʒ a mː a ɾ a
 giammra	d͡ʒ a mː ɪ ɾ a
 ginituri	d͡ʒ ɪ n ɪ t̪ uː ɾ ɪ
+girana	d͡ʒː ɪ ɾ a n a
+girana	d͡ʒː ʊ ɾ a n a
+girana	d͡ʒː ʊ ɾ a nː a
+giuggiulena	d͡ʒː ʊ d͡ʒː ʊ l ɛ n a
+giurana	d͡ʒː ʊ ɾ a n a
+giurana	d͡ʒː ʊ ɾ a nː a
+giuranna	d͡ʒː ʊ ɾ a nː a
 giuvintuti	d͡ʒʲ ʊ v ɪ ɳ ʈ̬ uː t̪ ɪ
 giuvintù	d͡ʒʲ ʊ v ɪ ɳ ʈ̬ u
 giùvina	d͡ʒ uː v ɪ n ɑ̝
@@ -506,9 +603,12 @@ grada	ɾ a ɾ a
 gradigghia	ɣ ɾ a d i ɟː a
 gradigghia	ɾ a d i ɟː a
 gradigghia	ɾ a ɾ i ɟː a
+granciu	a ɾ a n t͡ʃ ʊ
 granni	ɣ ɾ a nː ɪ
 granni	ɾ a nː ɪ
 granni	‿ dː a nː ɪ
+granu	ɡ ɾ a n ʊ
+granu	ɾ a n ʊ
 grappa	ɡ ɾ a pː a
 grappa	ɾ a pː a
 grappu	ɡ ɾ a pː ʊ
@@ -524,6 +624,8 @@ greci	ɡ r̺ ɛː t͡ʃ ɪ̟
 greci	ɡ r̺ ɛː ɕ ɪ̟
 grecu	ɡ r̺ ɛː k ʊ̠
 grecu	ɡ ɾ ɛː k ʊ̠
+griddu	a ɾ i ɖː ʊ
+griḍḍu	a ɾ i ɖː ʊ
 gruppu	ɡ ɾ u pː ʊ
 gruppu	ɾ u pː ʊ
 gràpiri	ɡ ɾ a p ɪ ɾ ɪ
@@ -545,6 +647,7 @@ iḍḍu	i ɖː ʊ
 jacqua	j a kː w a
 jaddina	j a ɖː i n a
 jaggia	j a d d͡ʒ a
+jamma	j a mː a
 jancu	j a ŋ k ʊ
 jardina	j a dː i n a
 jardina	j a ɾ d i n a
@@ -574,6 +677,8 @@ jocu	j ɔː k ʊ
 jovi	j ɔː v ɪ
 jovidìa	j ɔ v ɪ ɾ iː ä
 jucari	j u k aː ɾ ɪ
+judeca	j ʊ d ɛ k a
+judeca	j ʊ ɾ ɛ k a
 judeu	j ʊ d ɛ ʊ
 judeu	j ʊ ɾ ɛ ʊ
 jugu	j u v ʊ
@@ -583,19 +688,25 @@ jurnata	j ʊ ɾ n aː t̪ a
 jènniru	j ɛ n n ɪ ɾ ʊ
 jìnchiri	j i ŋ k ɪ ɾ ɪ
 jùnciri	j u n t ʃ ɪ ɾ ɪ
+larunchia	l a ɾ u n c a
+li	l ɪ
 liafanti	l i a f a n t ɪ
 ligna	l i ɲ ɲ a
 lignu	l i ɲ ɲ ʊ
+lippu	l i pː ʊ
 liscìa	l ɪ ʃː iː a̠
 lissìa	l ɪ sː iː a̠
 liufanti	l ɪ ʊ f a n t ɪ
 liuni	l ɪ u n ɪ
 loccu	lː ɔ kː ʊ
 lollu	lː ɔ lː ʊ
+lu	l ʊ
 luci	l u ʃ ɪ
 luni	l uː n ɪ
 lunidìa	l u n ɪ ɾ iː ä
 lupu	l u p ʊ
+lurdu	l u dː ʊ
+lurdu	l u ɾ d ʊ
 làdiu	l a d ɪ ʊ
 làdiu	l a ɾ ɪ ʊ
 lìtiu	l i t j ʊ
@@ -606,9 +717,11 @@ mafisce	m a f i ʃ ʃ ə
 mafiusu	m a f j u s ʊ
 magara	m a a ɾ a
 magara	m a j a ɾ a
-magara	m a v a ɾ a
+magara	m a β a ɾ a
 magnu	m a nː ʊ
 magnu	m a ɲː ʊ
+magru	m a ʊ ɾ ʊ
+magru	m a β ʊ ɾ ʊ
 majara	m a j a ɾ a
 majiḍḍa	m a i ɖː a
 majurana	m a j ʊ ɾ a n a
@@ -625,26 +738,33 @@ mauceri	m a w d͡ʒ ɛ ɾ ɪ
 mauceri	m a w t͡ʃ ɛ ɾ ɪ
 mauceri	m a w ʃ ɛ ɾ ɪ
 maugeri	m a w d͡ʒ ɛ ɾ ɪ
-mavara	m a v a ɾ a
+mavara	m a β a ɾ a
 mbriacu	m β ɾ ɪ a k ʊ
 mbriacu	mː ɾ ɪ a k ʊ
 medicu	m j ɛ r i k u
 medicu	m ɛː ð i k u
 meli	m ɛ l ɪ
+menchia	m ɛ ŋ c a
 mercuridìa	m ɛ ɾ k ʊ ɾ ɪ ɾ iː ä
 merru	m ɛ ɾː ʊ
 merru	m ɛ ʐː ʊ
+midemma	m ɪ d ɛ mː a
 midudda	m ɪ d u ɖː a
 miduḍḍa	m ɪ d u ɖː a
 miduḍḍa	m ɪ ɾ u ɖː a
-milli	m i l l ɪ
+midè	m ɪ d ɛ
+midè	m ɪ ɾ ɛ
+mijolu	m ɪː ɔ l ʊ
+milli	m i lː ɪ
 miluni	m ɪ l u n ɪ
 miluni	m ʊ l u n ɪ
+minari	m ɪ n a ɾ ɪ
 minchia	m i ŋ c a
 minna	m i nː a
-miolu	m i̞ j ɔː l u̞
 mircatu	m ɪ ɾ k a t ʊ
+miremma	m ɪ ɾ ɛ mː a
 miricanu	m ɪ ɾ ɪ k a n ʊ
+mirè	m ɪ ɾ ɛ
 mischinu	m ɪ ʃ k iː n ʊ
 miḍḍi	m i ɖ ɖ ɪ
 mmernu	mː ɛ ɾ n ʊ
@@ -652,7 +772,7 @@ mmiscari	mː ɪ ʃ k aː ɾ ɪ
 mmriacu	m β ɾ ɪ a k ʊ
 mmriacu	mː ɾ ɪ a k ʊ
 mmunnizza	m ʊ nː i t͡sː a
-mmunnizza	mː ʊ nː i t͡sː a
+mmunnizza	ɱ m ʊ nː i t͡sː a
 mmutu	m u t ʊ
 mmutu	mː u t ʊ
 mo	m ɔ
@@ -666,6 +786,7 @@ morvu	m ɔ v v ʊ
 motta	m ɔ tː a
 moḍḍu	m ɔ ɖː ʊ
 mpiccicari	m p i t t ʃ ɪ k a ɾ ɪ
+muciu	m u ʃ ʊ
 muciḍḍa	m ʊ ʃ i ɖː a
 mugghieri	m ʊ ɟː ɛ ɾ ɪ
 muniḍḍa	m ʊ n i ɖː a
@@ -675,6 +796,7 @@ munnu	m u nː ʊ
 munzeḍḍu	m ʊ n t͡s j ɛ ɖː ʊ
 munzeḍḍu	m ʊ n t͡s ɛ ɖː ʊ
 muriri	m u ɾ iː ɾ ɪ
+musa	m u s a
 mussu	m u s s ʊ
 mustazzu	m ʊ s t a t͡sː ʊ
 mustu	m u s t ʊ
@@ -684,9 +806,6 @@ mutava	m ʊ̠ t̪ äː v ɑ̝
 mutu	m uː t̪ ʊ̠
 muḍḍica	m ʊ ɖː i k a
 muḍḍura	m ʊ ɖ ɖ u ɾ a
-màguru	m a v ʊ ɾ ʊ
-màguru	m a w ɾ ʊ
-màguru	m a ɾ ʊ
 màguru	m a ʊ ɾ ʊ
 mànnara	m a n n a ɾ a
 mànnara	m a n n ɾ a
@@ -714,13 +833,22 @@ nfernu	ɱ f ɛ n n ʊ
 nfernu	ɱ f ɛ ɾ n ʊ
 ni	n i
 ni	n ɪ
+nicchiu	n i cː ʊ
 nicu	n i k ʊ
+nidu	n iː ɾ u
+nigru	n i ʊ ɾ ʊ
+nigru	n i β ɪ ɾ ʊ
+nigru	n i β ʊ ɾ ʊ
+nigru	n iː ɾ ʊ
 nova	n ɔː v ɑ̝
 novi	n ɔː v ɪ̟
 novu	n ɔː v ʊ̠
 ntamatu	n d a m a t ʊ
 ntamatu	n t a m a t ʊ
 nuci	n u ʃ ɪ
+nummru	n u mː a ɾ ʊ
+nummru	n u mː ɪ ɾ ʊ
+nummru	n u mː ʊ ɾ ʊ
 nun	n
 nun	n u n
 nun	u n
@@ -753,15 +881,20 @@ nzajareḍḍi	n t͡s a j a ɾ ɛ ɖː ɪ
 nzareḍḍi	n t͡s a ɾ ɛ ɖː ɪ
 nzareḍḍi	n t͡s aː ɾ ɛ ɖː ɪ
 nzimmulata	n t s i m m ʊ l a t a
+nzoccu	n t͡s ɔ kː ʊ
 nzèmmula	n t s ɛ mː ʊ l a
 nèsciri	n ɛ ʃ ʃ ɪ ɾ ɪ
-nìguru	n i v ɪ ɾ ʊ
-nìguru	n i v ʊ ɾ ʊ
 nìguru	n i ʊ ɾ ʊ
-nìguru	n iː ɾ ʊ
-nìuru	n iː ʊ ɾ ʊ
-nìvuru	n iː v ʊ ɾ ʊ
+nìguru	n i β ʊ ɾ ʊ
+nìuru	n i ʊ ɾ ʊ
+nìuru	n iː ɾ ʊ
+nìvuru	n i ʊ ɾ ʊ
+nìvuru	n i β ʊ ɾ ʊ
+nùmmaru	n u mː a ɾ ʊ
+nùmmiru	n u mː ɪ ɾ ʊ
+nùmmuru	n u mː ʊ ɾ ʊ
 o	ɔː
+occhiu	w ɔ cː ʊ
 occhiu	ɔ cː ʊ
 ogghiu	ɔ ɟː ʊ
 oji	ɔ j
@@ -783,7 +916,6 @@ ovu	w ɔ β ʊ
 ovu	ɔ ʊ
 ovu	ɔ β ʊ
 pacchiu	p a cː ʊ
-pacchiu	p a k k j ʊ
 paci	p a ʃ ɪ
 pacienza	p a ʃ ɛ n t͡s a
 pacienza	p a ʃ ɛ n t͡s j a
@@ -823,6 +955,8 @@ picciuni	p ɪ t͡ʃː u n ɪ
 pignata	p ɪ ɲː a t a
 pilu	p i l ʊ
 pinzeri	p ɪ n t s ɛ ɾ ɪ
+pinzeḍḍu	p ɪ n t͡s ɛ ɖː ʊ
+piricoccu	p ɪ ɾ ɪ k ɔ kː ʊ
 pirtusu	p ɪ ɾ t u s ʊ
 pirtusu	p ʊ tː u s ʊ
 pirtusu	p ʊ ɪ̯ tː u s ʊ
@@ -834,7 +968,7 @@ pitàgghiu	p ɪ t̪ a̠ ɟː ʊ
 piḍḍigrina	p ɪ ɖ ɖ ɪ ɾ i n a
 piḍḍigrinu	p ɪ ɖ ɖ ɪ ɾ i n ʊ
 poju	p ɔ j ʊ
-porcu	p u ɔ̯ ɪ̯ k k ʊ
+porcu	p u ɔ̯ ɪ̯ kː ʊ
 porcu	p ɔ ɾ k ʊ
 porta	p u ɔ̯ ɪ̯ t t a
 porta	p ɔ ɾ t a
@@ -842,6 +976,7 @@ praja	p ɾ a j a
 prau	p ɾ a w
 prau	p ɾ a ʊ
 prestu	p r ɛ ʃ t u
+pricocu	p ɾ ɪ k ɔ k ʊ
 prijera	p ɾ ɪ j ɛ ɾ a
 prijera	p ɾ ɪ ɛ ɾ a
 pruvulazzu	p ɾ ʊ lː a t͡sː ʊ
@@ -849,8 +984,6 @@ pruvulazzu	p ɾ ʊ v ʊ l a t͡sː ʊ
 pruvulazzu	p ɾ ʊ ʊ l a t͡sː ʊ
 prègula	p ɾ j ɛ ʊ l a
 prègula	p ɾ ɛ ʊ l a
-prùvula	p ɾ u v ʊ l a
-prùvula	p ɾ u ʊ l a
 prùvula	p ɾ u β ʊ l a
 puddari	p ʊ̠ ɖ ɖ äː ɾ ɪ̟
 puddaru	p ʊ̠ ɖ ɖ äː ɾ ʊ̠
@@ -874,15 +1007,25 @@ putiri	p ʊ t̪ iː ɾ ɪ
 pàmpina	p a m m ɪ n a
 pàmpina	p a m p ɪ n a
 pàssula	p a sː ʊ l a
+pèrsicu	p ɛ sː ɪ k ʊ
+pèrsicu	p ɛ ɾ s ɪ k ʊ
 quagghia	k w a ɡ ɡ j a
 quistu	k w i s t̪ u
 quistu	k w i ʃ t̪ ʊ
 racina	ɾ ä ʃ iː n ä
 racina	ʐː ä ʃ iː n ä
 raggia	ʐ a d d͡ʒ a
+ragrunchia	ɾ a w ɾ u n c a
+ragrunchia	ɾ a ɣ ɾ u n c a
+ragrunchia	ɾ a ɾ u n c a
+ragrunchia	ɾ a ʊ ɾ u n c a
 rapu	ʐ a p ʊ
 ricchizza	ʐ i k k i t t s a
 riccu	ʐ i k k u
+rienu	ɾ j ɛ n ʊ
+rienu	ʐː j ɛ n ʊ
+riggina	ɾ ɪ d͡ʒː i n a
+riggina	ʐ ɪ d͡ʒː i n a
 rigulizzia	ʐː ɪ k ʊ l i t t͡s j a
 rijina	ɾ ɪ i n a
 rijina	ʐ ɪ i n a
@@ -892,7 +1035,9 @@ rini	ʐ i n ɪ
 ripusari	r i p u s a r i
 robba	ʐː ɔ b b a
 robbi	ʐː ɔ b b ɪ
+rosa	r ɔː s a
 runca	ʐ u ŋ k a
+russu	ɾː u sː ʊ
 russu	ʐː u sː ʊ
 ràdica	ʐ aː d ɪ k a
 ràpiri	dː a p ɪ ɾ ɪ
@@ -900,7 +1045,13 @@ ràpiri	ɾ a p ɪ ɾ ɪ
 râ	ɾ aː
 règula	ʐ j ɛ ʊ l a
 règula	ʐ ɛ ʊ l a
+rê	ɾ ɛː
+rê	ɾ ɪː
 rìdiri	ʐ iː d ɪ ɾ ɪ
+rìganu	ɾ i a n ʊ
+rìganu	ʐː i a n ʊ
+rî	ɾ ɛː
+rî	ɾ ɪː
 rô	ɾ ɔː
 sabbatudìa	s ä bː a t̪ ʊ ɾ iː ä
 sabbatudìa	s ä bː ʊ t̪ ʊ ɾ iː ä
@@ -924,6 +1075,7 @@ sausizza	s a n t s i t͡sː a
 sausizza	s a ʊ s i t͡sː a
 sautu	s a n t ʊ
 sautu	s a ʊ t ʊ
+sbagghiu	z b a ɟː ʊ
 sbarazzari	ʒ b a ɾ a t t s a ɾ i
 sbintari	z b ɪ n d a r ɪ
 sbintari	ʒ b ɨ n t̪ äː ɾ ɪ
@@ -956,6 +1108,7 @@ sculapasta	ʃ k u l a p a ʃ t a
 sculari	s k ʊ l a ɾ i
 scupa	s k u p a
 scupa	ʃ k u p a
+scupetta	s k ʊ p ɛ tː a
 scuru	s k u ɾ ʊ
 scuru	ʃ k u ɾ ʊ
 scurzària	s k ʊ ɾ t͡s a ɾ ɪ a
@@ -969,6 +1122,7 @@ serbu	s ɛ ɾ b ʊ
 serra	s ɛ ɾː a
 serra	s ɛ ʐː a
 sicutari	s ɪ k ʊ t a ɾ ɪ
+signa	s i ɲː a
 sinapi	s ɪ n a p ɪ
 sirbizzu	s ɪ ɾ b i d d͡z ʊ
 sirbizzu	s ʊ ɾ b i d d͡z ʊ
@@ -978,6 +1132,8 @@ sivu	s i ʊ
 sivu	s i β ʊ
 sonnu	s w ɔ nː ʊ
 sonnu	s ɔ nː ʊ
+soru	s w ɔ ɾ ʊ
+soru	s ɔ ɾ ʊ
 spacchimi	s p a kː i m ɪ
 spacchiu	s p a cː ʊ
 spacchiu	ʃ p a cː ʊ
@@ -988,6 +1144,7 @@ spinacia	s p ɪ n a ʃ a
 sporta	s p ɔ ɾ t a
 spàraciu	s p a ɾ a ʃ ʊ
 spàraciu	s p a ɾ ɪ ʃ ʊ
+ssu	sː ʊ
 sta	ʃ t a
 staggiuni	ʃ t a d d͡ʒ uː n ɪ
 stazzioni	ʃ t a t t͡s j ɔː n ɪ
@@ -998,11 +1155,14 @@ stigghi	ʃ t i ɟ ɟ ɪ
 stigghiolu	s t ɪ ɟː ɔ l ʊ
 stigghiu	s t i ɟ ɟ ʊ
 stigghiu	ʃ t i ɟ ɟ ʊ
+stissu	s t i sː ʊ
+stissu	ʃ t i sː ʊ
 stranutari	ʂ ɽ a n ʊ t̪ a ɾ ɪ
 stricari	ʃ ɽ ɪ k a ɾ ɪ
 strùmmula	ʂ ʂ u m m u̞ l a
 strùmmula	ʂ ʂ ɽ u m m u̞ l a
-stu	ʃ t u
+stu	s t ʊ
+stu	ʃ t ʊ
 studenti	s t̪ ʊ̠ d̪ ɛː ɳ ʈ̬ ɪ̟
 studenti	s t̪ ʊ̠ ɾ̪ ɛː ɳ ʈ̬ ɪ̟
 studenti	ʃ t̪ ʊ̠ d̪ ɛː ɳ ʈ̬ ɪ̟
@@ -1016,7 +1176,7 @@ stummu	s t u mː ʊ
 sturenti	s t̪ ʊ̠ d̪ ɛː ɳ ʈ̬ ɪ̟
 sturenti	s t̪ ʊ̠ ɾ̪ ɛː ɳ ʈ̬ ɪ̟
 sturenti	ʃ t̪ ʊ̠ ɾ̪ ɛː ɳ ʈ̬ ɪ̟
-sugnu	s u ɲ ɲ ʊ
+sugnu	s u ɲː ʊ
 suppa	s u pː a
 surdu	s u r d̪ ʊ
 susciari	s ʊ ç a ɾ ɪ
@@ -1029,7 +1189,7 @@ tagghiari	t̪ a ɡ ɡ j aː ɾ ɪ
 taliari	t̪ ä l j äː ɾ ɪ
 taliari	t̪ ä l ɪ äː ɾ ɪ
 tannura	t a nː u ɾ a
-taḍḍarita	t a ɖ ɖ a ɾ i t a
+taḍḍarita	t a ɖː a ɾ i t a
 tirari	t̪ ɪ ɾ äː ɾ ɪ̟
 tixanu	t ɪ k k ɪ s a n ʊ
 toscu	t ɔ s k ʊ
@@ -1038,6 +1198,7 @@ travagghi	ʈ ɽ ɑ̝ v ä ɟ ɟ ɪ̟
 travagghi	ʈ͡ʂ ɑ̝ v ä ɟ ɟ ɪ̟
 travagghiu	ʈ ɽ ɑ̝ v ä ɟ ɟ ʊ̠
 triaca	ʈ ɽ ɪ a k a
+triàngulu	ʈ ɽ ɪ a ŋː ʊ l ʊ
 tronu	ʈ ɽ ɔ n ʊ
 truvari	ʈ ɻ ʊ v äː ɾ ɪ
 truvari	ʈ͡ʂ ʊ v äː ɾ ɪ
@@ -1049,22 +1210,32 @@ udu	u d ʊ
 ugna	u ɲː a
 ugnu	u ɲː ʊ
 uliva	ʊ l i v a
+umirtà	ʊ m ɪ tː a
 umirtà	ʊ m ɪ ɾ t a
 ummra	u mː a ɾ a
 ummra	u mː ɪ ɾ a
 unni	u n n ɪ
+unu	u n ʊ
 uttavu	ʊ tː a v ʊ
 uttavu	ʊ tː a β ʊ
 vacanti	v a k a n d ɪ
 vacanti	v a k a n t ɪ
 vacca	v a kː a
 vacca	β a kː a
-vancu	v a ŋ k u
+vai	v a j
+vai	v a ɪ
+vai	β a j
+vai	β a ɪ
+vampa	v a m p a
+vampa	β a m p a
+vancu	β a ŋ k ʊ
 vara	v a ɾ a
 vasciu	v a ʃː ʊ
-vastuni	v a s t u n ɪ
+vastuni	β a s t u n ɪ
 vasu	v a s ʊ
 vaxu	v a ʃː ʊ
+vaḍḍra	v a ɖː a ɾ a
+vaḍḍra	v a ɖː ɪ ɾ a
 vaḍḍu	v a ɖ ʊ
 vaḍḍu	v a ɖː ʊ
 vecchi	v ɛː k̟ c̠ ɪ̟
@@ -1075,20 +1246,30 @@ ventu	v j ɛ n t ʊ
 ventu	v ɛ n t ʊ
 verra	v ɛ ʐː a
 vespa	v ɛ ʃ p a
+videmma	v ɪ d ɛ mː a
+videmma	v ɪ ɾ ɛ mː a
+videmmi	v ɪ d ɛ mː ɪ
+vidè	v ɪ d ɛ
+vidè	v ɪ ɾ ɛ
 vigna	v i ɲː a
 vinnigna	v ɪ nː i ɲː a
 vinticincu	v i n t ɪ ʃ i ŋ k ʊ
 vinu	v i n ʊ
 vinu	β i n ʊ
+viremma	v ɪ ɾ ɛ mː a
 virigogna	v ɪ ɾ ɪ β ɔ ɲː a
 virigogna	v ɪ ɾ β ɔ ɲː a
 virvogna	v ɪ ɾ β ɔ ɲː a
+virè	v ɪ ɾ ɛ
 vitru	v i ʈ ɹ ʊ
 viḍḍicu	m ɪ ɖ ɖ i k ʊ
-viḍḍicu	v ɪ ɖː i k ʊ
-voi	v ɔ j
-voi	v ɔ ɪ
-voscu	v ɔ s k ʊ
+viḍḍicu	β ɪ ɖː i k ʊ
+voi	β ɔ j
+voi	β ɔ ɪ
+voi	‿ bː ɔ
+voi	‿ bː ɔ j
+voi	‿ bː ɔ ɪ
+voscu	β ɔ s k ʊ
 vraca	b ɾ a k a
 vraca	β ɾ a k a
 vrazzu	f ɾ a t t͡s ʊ
@@ -1102,17 +1283,22 @@ vucca	u kː a
 vucca	v u kː a
 vucca	‿ bː u kː a
 vucca	‿ mː u kː a
+vucceri	ʊ t͡ʃː j ɛ ɾ ɪ
+vucceri	ʊ t͡ʃː ɛ ɾ ɪ
+vucceri	β ʊ t͡ʃː j ɛ ɾ ɪ
+vucceri	β ʊ t͡ʃː ɛ ɾ ɪ
 vuccuni	v ʊ k k uː n ɪ
 vuci	u ʃ ɪ
 vuci	v u ʃ ɪ
 vuci	β u ʃ ɪ
 vurpi	β u pː ɪ
 vurpi	β u ɾ p ɪ
-vuscenza	v ʊ ʃ ʃ ɛ n t͡s a
-vuscenza	ʊ ʃ ʃ ɛ n t͡s a
+vuscenza	β ʊ ʃː ɛ n t͡s a
 vutti	u tː ɪ
 vutti	v u tː ɪ
 vuḍḍu	u ɖ ɖ ʊ
+vâ	aː
+vâ	β aː
 vènniri	v ɛ nː ɪ ɾ ɪ
 vìdiri	a b b i d ɪ ɾ ɪ
 vìdiri	a b b i ɾ ɪ ɾ ɪ
@@ -1121,16 +1307,18 @@ vìdiri	v i d ɪ ɾ ɪ
 vìdiri	v i ɾ ɪ ɾ ɪ
 vìdiri	v i ʐː ɪ ɾ ɪ
 vìriga	v i ɾ ɪ a
+vùmmula	β u mː ʊ l a
 xara	ʃː a ɾ a
+xeccu	ʃː ɛ kː ʊ
 zagurdu	t͡s a u ɾ d ʊ
 zannu	d͡zː a nː ʊ
 zineffa	t͡s ɪ n ɛ fː a
 zita	t̪͡s̪ iː t̪ ä
-ziu	t s i ʊ
+ziu	t͡sː i ʊ
+zoccu	t͡sː ɔ kː ʊ
 zonna	t͡sː ɔ nː a
 zotta	t͡s ɔ tː a
-zu	t͡s u
-zu	t͡s ʊ
+zu	t͡sː ʊ
 zuccu	t͡sː u kː ʊ
 zuppa	t̪͡s̪ u pː a
 zàgara	t͡s a a ɾ a
@@ -1140,6 +1328,9 @@ zàgara	t͡s a ɪ ɾ a
 zàgara	t͡s aː ɾ a
 zàzzira	t͡sː a t͡sː ə ɾ a
 zàzzira	t͡sː a t͡sː ɪ ɾ a
+zùccaru	t͡s u kː a ɾ ʊ
+zùccaru	t͡sː u kː ɪ ɾ ʊ
+zùccaru	t͡sː u kː ʊ ɾ ʊ
 Àgata	a ɡ a t a
 Àgata	a ɪ t a
 Àjita	a ɪ t a
@@ -1148,9 +1339,6 @@ zàzzira	t͡sː a t͡sː ɪ ɾ a
 Ìnnia	i n n ɪ a
 Ìnnia	i n ɪ a
 àcitu	a ʃ ɪ t ʊ
-àguru	a j ɾ ʊ
-àguru	a v ʊ ɾ ʊ
-àguru	a w ɾ ʊ
 àguru	a ʊ ɾ ʊ
 àira	a j ɾ a
 àira	a ɪ ɾ a
@@ -1169,19 +1357,24 @@ zàzzira	t͡sː a t͡sː ɪ ɾ a
 àvutru	a β ʊ ʈ ɽ ʊ
 â	aː
 çacca	ç a kː a
+çagru	ç a ʊ ɾ ʊ
 çamma	ç a mː a
 çatu	ç a t ʊ
 çumi	ç u m ɪ
 çuri	ç u ɾ ɪ
+çàguru	ç a ʊ ɾ ʊ
 è	ɛ n ɪ
 èliu	ɛ l j ʊ
 èliu	ɛ l ɪ ʊ
 ô	ɔː
-ùmmara	u m m a ɾ a
-ùmmira	u m m ɪ ɾ a
+ùmili	u m ɪ l ɪ
+ùmmara	u mː a ɾ a
+ùmmira	u mː ɪ ɾ a
 ùnnici	u nː ɪ ʃ ɪ
 ùrtimu	u ɾ t̪ ɪ m u
+ḍḍa	ɖː a
 ḍḍocu	ɖː w ɔ k ʊ
 ḍḍocu	ɖː ɔ k ʊ
 ḍḍocu	ɟː ɔ k ʊ
+ḍḍu	ɖː ʊ
 ḍḍà	ɖː a

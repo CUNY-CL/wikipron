@@ -5,7 +5,6 @@
 'chote	t͡ʃ ɔː t
 'chull	t͡ʃ ʊ l
 'chull	ɪ t͡ʃ ʊ l
-'ngish	ŋ ɡ ɪ ʃ
 'ote	ɔː t
 'twas	t w a z
 'twas	t ʊ z
@@ -77,8 +76,8 @@ Erelhoan	iː r l ɔː n
 Erelhoan	iː r l ɔː n d
 Excellencie	ɛ k s ɛ l ɛ n s iː
 Faayth	f a i̯ θ
-Faney	f aː n iː
-Faney	f ɑː n iː
+Faney	f a n iː
+Faney	f ɑ n iː
 Fardy	f a r d iː
 Farnogue	f a r n oː ɡ
 Fearde	f ɛ r d
@@ -217,9 +216,15 @@ Wyllhaume	w ɪ l ɑː m
 Zailee	z a l iː
 Zailee	z ɛ l iː
 Zathardei	z a t̪ ə r d ə i̯
-Zimoon	z ɪ m aː n
-Zimoon	z ɪ m ɔː n
+Zimoon	z iː m aː n
+Zimoon	z iː m ɔː n
 Zindei	z ɪ n d ə i̯
+a	iː
+a	ð
+a	ð eː
+a	ð iː
+a	ð ə
+a	ə
 aagar	aː ɡ ə r
 aager	aː x ə r
 aake	aː k
@@ -278,7 +283,7 @@ an	a n
 an	a n d
 anaate	ə n aː t
 angerth	a ŋ ɡ ə r t̪
-angish	a ŋ ɡ ɪ ʃ
+angish	a n ɡ ɪ ʃ
 anoor	ə n uː r
 anooree	ə n oː r iː
 anooree	ə n uː r iː
@@ -330,8 +335,8 @@ ayenst	ə j ɛ n s t
 ayght	eː x t
 ayght	ɑː x t
 ayghteen	eː x t iː n
+ayth	eː t
 ayth	eː t̪
-ayth	eː x t
 az	a z
 ba	b
 ba	b iː
@@ -393,7 +398,7 @@ bebber	b ɛ b ə r
 bebber	b ɪ b ə r
 bebbereens	b ɛ b ə r iː n z
 bederup	b iː d r ʊ p
-bedreede	b ɛ d r iː d
+bedreede	b ɛ d r ɛː d
 bee	b iː
 beeley	b iː l iː
 been	b iː n
@@ -485,6 +490,7 @@ breal	b r iː l
 breed	b r ɛː d
 breede	b r iː d
 breedegroom	b r iː d ɡ r uː m
+brek	b r ɛ k
 brekvast	b r e̞ s f ə s t
 brekvast	b r ɛ k v a s t
 brides	b r iː d z
@@ -495,13 +501,12 @@ bringawn	b r ɪ ŋ ɒː n
 bris	b r ɪ s
 broan	b r oː n
 broan	b r ɔː n
-brocke	b r ɔ k
-brocke	b r ɛ k
 brode	b r ɔː d
 brogue	b r oː ɡ
 brogue	b r uː ɡ
 brough	b r aː k
 brough	b r uː x
+brough	b r ɔ k
 brover	b r oː v ə r
 brover	b r oː w ə r
 bryne	b r a i̯ n
@@ -563,9 +568,10 @@ cazed	k aː z d
 chaamer	t͡ʃ aː m ə r
 chapaal	t͡ʃ a p aː l
 chappy	t͡ʃ a p iː
-chemis	d͡ʒ ɛ m z
-chemis	d͡ʒ ɪ m z
+chemis	d͡ʒ ɛ m ə z
+chemis	d͡ʒ ɪ m ə z
 chemis	t͡ʃ ɛ m z
+chemis	t͡ʃ ɛ m ɪ z
 chi	t͡ʃ a i̯
 chick	t͡ʃ ɪ k
 chickès	t͡ʃ ɪ k s
@@ -618,6 +624,7 @@ coolecannan	k ɔː l k a n ə n
 cooloor	k ɔ l uː r
 cooloor	k ɔː l uː r
 cooloors	k ɔː l uː r z
+coome	k oː m
 coome	k uː m
 coome	k ʊ m
 coopen	k uː p ə n
@@ -642,7 +649,7 @@ cowdealeen	k uː d iː l iː n
 cowl	k ə ʊ l
 cowlee	k uː l iː
 cowm	k a i̯ m
-cowm	k uː m
+cowm	k ə ʊ m
 cozeen	k ʊ z iː n
 cozeens	k ʊ z iː n z
 craggès	k r a ɡ z
@@ -717,6 +724,7 @@ dezeen	d ɛ z ɛː n
 dhen	d̪ ɛ n
 dher	d̪ ɛ r
 dhernapès	d̪ ɛ r n aː p s
+dhernapès	t o r m ə t
 dhew	d̪ j uː
 dhew	ɡ j uː
 dhicka	d ɪ k ə
@@ -821,12 +829,13 @@ earch	ɛ r t͡ʃ ə
 earchee	ɛ r t͡ʃ iː
 earchee	ɛː t͡ʃ iː
 earle	ɛː r l
-earnough	ɛ r n ə ʊ
+earnough	iː r n ə ʊ
 east	ɛː s t
 eatheet	ɛː t̪ iː t
 eave	ɛː v
+ee	iː
 eeeloan	iː l ɔː n
-een	ɛː n
+een	iː n
 eenew	iː n uː
 eeren	iː r ə n
 eeth	iː f
@@ -837,7 +846,7 @@ eft	ɛ f t
 egast	ə ɡ a s t
 egasted	ə ɡ a s t ə d
 egges	ɛ ɡ z
-eighthest	eː x t̪ ɛ s t
+eighthest	eː t̪ ɛ s t
 elf	ɛ l f
 ellena	ɛ l ə n ə
 elles	ɛ l ə s
@@ -874,6 +883,7 @@ factes	f a k t s
 fad	f a d
 fadere	f a d ɛː r
 fagoghes	f a ɡ ɔ ɡ z
+fail	f eː l
 falloo	f a l uː
 falsakeen	f a l s ə k iː n
 fan	f a n
@@ -893,7 +903,7 @@ fatherlie	f a ð ə r l iː
 faulsa	f ɑ l s ə
 feand	f ɛː n d
 fearse	f iː r s
-feight	f a i̯ x t
+feight	f a i̯ x d
 feight	f eː x t
 felt	f ɛ l t
 ferde	f ɛ r d
@@ -952,7 +962,7 @@ garr	ɡ a r
 garraane	ɡ ə r aː n
 gaubbach	ɡ ɔː b a t͡ʃ
 gaubbach	ɡ ʊ b a t͡ʃ
-gaubbach	ɡ ʊ b ɑː t͡ʃ
+gaubbach	ɡ ʊ b ɑ t͡ʃ
 gaudés	ɡ ɑː d iː s
 gauntletès	ɡ ɑː n t l ɛː t s
 gawg	ɡ ɑː ɡ
@@ -1121,6 +1131,7 @@ haulyare	h ɑː l j eː r
 hawlse	h ɑ l s
 hea	h eː
 hea	h iː
+hea	h ə i
 hea'de	h iː d
 hea's	h iː z
 heaaven	h œː v ə n
@@ -1202,6 +1213,7 @@ ho	h ɔː
 hoane	h ɔː n
 hoanès	h ɔː n z
 hoat	h ɔː t
+hobble	h ɑ b ə l
 hock	h ɑ k
 hog	h ɔ ɡ
 hol	h ʊ l
@@ -1211,7 +1223,8 @@ holghe	h ɔ l ɡ aː v
 holghe	h ɔ l ɡ iː
 holghe	h ɔː l ɡ eː
 holly	h ɔ l iː
-hollydie	h ɔ l iː d a i̯
+hollydie	h ɔ l ɪ d a i̯
+hollydie	h ɔː l iː d a i̯
 hoorn	h ɔː r n
 hoornta	h uː r n t ə
 hoornta	h ɔ r n t ə
@@ -1235,7 +1248,6 @@ ieen	eː n
 ieen	iː n
 ill	ɪ l
 ing	iː
-ing	ɪ
 ing	ɪ n
 ing	ɪ ŋ
 ingsaury	ɪ ŋ s ɔː r iː
@@ -1265,6 +1277,7 @@ kearnt	k ɛ r n t
 keech	k iː t͡ʃ
 keeine	k eː n
 keeine	k iː n
+keek	k iː k
 keeler	k iː l ə r
 keen	k iː n
 keep	k iː p
@@ -1346,8 +1359,10 @@ laupe	l ɑː p
 laupeen	l a p iː n
 laupeen	l ɑː p iː n
 lauthest	l ɑː t̪ ɛ s t
+leader	l iː d̪ ə r
 leam	l iː m
 lear	l ɛː r
+ledge	l e̞ d͡ʒ
 lee	l iː
 lee	l ɪ d͡ʒ
 leech	l ɛː t͡ʃ
@@ -1372,7 +1387,7 @@ lethel	l ɪ t̪ aː
 lethel	l ɪ t̪ ə l
 lethel	l ɪ t̪ ɛː
 leveen	l ɑ v iː n
-leveen	l ɛ v ɛː n
+leveen	l ɛ v iː n
 levers	l ɛ v ə r z
 lewer	l iː w ə r
 lhauch	l ɑ k
@@ -1380,8 +1395,8 @@ lhauchès	l ɑ k s
 lhaung	l ɔ ŋ
 lhaung	l ɔː ŋ
 lhaungher	l ɔː ŋ ɡ ə r
-lhawm	l uː m
 lhawm	l ɑː m
+lhawm	l ə ʊ m
 lhoan	l oː n
 lhoan	l ɔː n
 lhoan	l ɔː n d
@@ -1424,7 +1439,7 @@ loughraan	l uː x r aː n
 lournagh	l uː r n ə x
 louthee	l uː θ iː
 lownnick	l ʊ n ɪ k
-loyale	l ɔ y aː l
+loyale	l ɔ j aː l
 luckie	l ʊ k iː
 luggès	l ʊ ɡ z
 luther	l ʊ ð ə r
@@ -1503,11 +1518,12 @@ mizluck	m ɪ z l ʊ k
 moan	m ɔː n
 moans	m ɔː n z
 moile	m ɔ ɪ l
+mona	m oː n ə
+mond	m oː n d
 monie	m ʊ n a i̯
 moodher	m uː d̪ ə r
 moodher	m uː t̪ ə r
 moolyogue	m uː l j oː ɡ
-moone	m oː n ə
 moone	m uː n
 mope	m ɔː p
 mor	m ʊ r
@@ -1625,6 +1641,7 @@ nuggeen	n ɔ ɡ iː n
 nuggeen	n ʊ ɡ iː n
 nypore	n a i̯ p oː r
 nyporès	n a i̯ p oː r z
+o	ɔː
 o'	ɔ
 o'	ə
 o'noghanes	ɔ n ɔ x aː n z
@@ -1653,7 +1670,7 @@ ouse	uː z
 ouse	ʊ z
 ov	a v
 ov	ɔ v
-ower	uː r
+ower	ɔ u r
 ower	ɔː r
 owze	ə ʊ z
 paaced	p aː s t
@@ -1727,6 +1744,7 @@ pomeale	p ʊ m ɛː l
 pooked	p ɔː k t
 poplare	p ɔ p l aː r
 porachès	p ɔ r ə t͡ʃ z
+porachès	p ɔ r ə t͡ʃ ɪ z
 porther	p ɔ r t̪ ə r
 portion	p ɔ r ʃ ə n
 potteen	p ə t iː n
@@ -1738,6 +1756,7 @@ praachin	p r aː t͡ʃ ɪ n
 praate	p r aː t
 prasaugh	p r a s ɔː
 praunyuk	p r ɑː n j ə k
+precious	p r e̞ ʃ ə s
 priesth	p r iː s t̪
 priesth	v r iː s t
 proo'th	p r uː θ
@@ -1759,7 +1778,7 @@ pyle	p a i̯ l
 pylès	p a i̯ l z
 queen	k w iː n
 querne	k w ɛ r n
-quile	k w a i̯ l
+quile	k w a i l
 raacoons	r aː k uː n z
 raaison	r a i̯ z ə n
 raaison	r eː z ə n
@@ -1798,7 +1817,7 @@ reem	r ɛː m
 reeshp	r iː ʃ p
 reeshp	r ɪ ʃ p
 reicht	r iː x t
-reicht	r j ɑː x t
+reicht	r ɪ ɑː x t
 reights	r iː x t s
 reights	r ɪ x t s
 rent	r ɛ n t
@@ -1942,10 +1961,12 @@ sleight	s l iː x t
 slendeare	s l ɛ n d ɛː r
 slepe	s l iː p
 slider	s l ɪ d ə r
+slims	s l ɪ m z
 slipper	s l ɪ p ə r
 slougherdhès	s l uː ɡ ɛ r d̪ z
 slougherdhès	s l ɔː ɡ ɛ r d̪ z
 slouk	s l uː k
+slouk	s l ə u k
 slouveen	s l ʊ v ɛː n
 slug	s l ʊ ɡ
 slut	s l ʊ t
@@ -2008,6 +2029,7 @@ sthall	s t̪ a l
 stharm	s t a r m
 stharm	s t̪ a r m
 stheel	s t̪ iː l
+stheeves	s t eː v
 stheeves	s t̪ ɛː v z
 sthiers	s t̪ a i̯ r z
 sthill	s t ɛ l
@@ -2021,6 +2043,7 @@ stholk	s t̪ ɔ l k
 sthraught	s t̪ r ɑː x t
 sthroane	s t r ɔː n d
 sthroane	s t̪ r ɔː n
+stife	s t ə i f
 stiff	s t ɪ f
 stir	s t o r
 stob	s t ɑ b
@@ -2032,6 +2055,7 @@ straayeare	s t r a i̯ a r t
 straayeare	s t r a i̯ ɛː r
 strabut	s t r ə b ʊ t
 strahanshair	s t̪ r a h ə n ʃ eː r
+strakes	s t r eː k s
 straps	s t r a p s
 strat	s t r a t
 straukaun	s t̪ r ɑ k ɑː n
@@ -2345,7 +2369,7 @@ weery	w iː r iː
 weft	w ɛ f t
 wefty	w ɛ f t iː
 weithest	w eː t̪ ɛ s t
-welkome	w ɛ l k ʊ m
+welkome	w ɛ l k oː m
 well	w ɛ l
 were	w ɛ r
 were	w ɛː r
@@ -2398,9 +2422,9 @@ wou'll	w uː l
 wough	w
 wough	w iː
 wough	w uː
+woul	w iː l
 woul	w uː l
 woul	w ɛ l
-woul	w ɛː l
 woul	w ɪ l
 woul	w ʊ l
 woul	ɪ l
@@ -2436,8 +2460,8 @@ yartha	j a r t̪ ə
 ye	j iː
 yee	j ɛː
 yeeit	j eː t
-yeeoure	j iː uː r
-yeeoure	j uː r
+yeeoure	j iː ɔ u r
+yeeoure	j ɔ u r
 yer	j ɛ r
 yersthei	j ɛ r s t eː
 yersthei	j ɛ r s t ə i̯

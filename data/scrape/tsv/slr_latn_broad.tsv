@@ -1,5 +1,6 @@
 Qaramañ	q ɑ r ɑ m ɑ n
 Qaramañ	q ɑ r ɑ m ɑ ŋ
+Xozağaş	χ o z i ɣ ɑ ʃ
 aba	ɑ b ɑ
 acü	ɑ ʝ u
 acü	ɑ ʝ y
@@ -13,12 +14,9 @@ agiğüsi	ɑ k i ɣ y s i
 agiğüsi	ɑ k iː ɣ y s i
 agu	ɑ k u
 agu	ɑː k u
-ahldə	ɑʰ l t ə
 alaci	ɑ l ɑ ʝ i
-altımış	a tʰ m i ʃ
-altımış	ɑ l tʰ ɨ m ɨ ʃ
-altımış	ɑʰ m u ʃ
-altımış	ɑʰ m ɨ ʃ
+altı	ɑ l tʰ ɨ
+altı	ɑ l t͡ʃ ɨ
 alğusı	ɑ l ʁ u s ɨ
 alğusı	ɑ ʁ u s ɨ
 ama	ɑ m ɑ
@@ -39,6 +37,8 @@ arıtqusı	ɑː r ɨ t q u s ɨ
 asan	ɑ s o n
 asan	ɑ s ɑ n
 asan	ɑ s ɨ n
+asit	ɑ s i t
+asit	ɑ s t
 aslan	ɑ s l ɑ n
 aslan	ɑ s l ɨ n
 asırağusı	ɑ s r ɑ
@@ -48,6 +48,10 @@ asırağusı	ɑ s ɨ r ɑ ʁ u s ɨ
 at	ɑ tʰ
 atlağusı	ɑʰ l ɑ
 atlağusı	ɑʰ l ɑ ʁ u s ɨ
+atmış	a tʰ m i ʃ
+atmış	ɑ l tʰ ɨ m ɨ ʃ
+atmış	ɑʰ m u ʃ
+atmış	ɑʰ m ɨ ʃ
 atqusı	ɑ tʰ
 atqusı	ɑʰ
 atqusı	ɑʰ t
@@ -60,6 +64,7 @@ axdarğusı	a x tʰ a r
 axqusı	ɑ χ ʁ u s ɨ
 axsaq	ɑ χ s ɑ χ
 axsağusı	ɑ χ s ɑ ʁ u s ɨ
+axsırğusı	ɑ χ s ɨ r ʁ u s ɨ
 axun	ɑ χ u n
 axun	ɑ χ u n b o
 axun	ɑ χ u n b u
@@ -68,6 +73,7 @@ ayaq	ɑ j ɑ χ
 ayaq	ɑ j ɨ χ
 ayi	ɑ j i
 aylağusı	ɑ j l ɑ ʁ u s ɨ
+ayılğusı	ɑ j i l ʁ u s ɨ
 aze	ɑ z i
 aze	ɑː z e
 aze	ɑː z i
@@ -75,6 +81,7 @@ azuq	ɑ s u χ
 azuq	ɑ z u χ
 açuq	ɑ t͡ɕ u χ
 açıq	ɑ t͡ɕ ɨ χ
+açıqlanqusı	ɑ t͡ɕ ɨ χ l ɑ n q u s ɨ
 açıxqusı	ɑ t͡ɕ ɨ χ χ u s ɨ
 añqaq	ɑ ŋ q ɑ χ
 ağarğusı	ɑ ʁ ɑ r
@@ -104,6 +111,9 @@ baba	p ɑ b ɑ
 baca	p ɑ ʝ ɑ
 bad	p ɑ d
 bad	p ɑ t
+badam	p ɑ d ɑ m
+badam	p ɑ d ɨ m
+badam	p ɑː t e m
 badangu	p ɑ d u ŋ ɡ u
 badangu	p ɑ d ɑ ŋ ɡ u
 badeğüsi	p aː d æ ɣ y s i
@@ -114,6 +124,7 @@ balğun	p ɑ l ʁ ɨ n
 bar	p ɑ r
 bas	p ɑ s
 basqusı	p ɑ s q u s ɨ
+basırğusı	p ɑ s i r ʁ u s ɨ
 bazar	p ɑ z ɑ r
 bañnağusı	p ɑ ŋ n ɑ
 bañnağusı	p ɑ ŋ n ɑ ʁ u s ɨ
@@ -128,6 +139,7 @@ bağzuq	p ɑ ʁ z u χ
 bağır	p ɑ ʁ ɨ r
 baş	p ɑ ɕ
 baş	v ɑ ɕ
+başlağusı	p ɑ ʃ l ɑ ʁ u s ɨ
 başqa	p ɑ ʃ q ɑ
 baʂ	p ɑ ʂ
 bel	b e l
@@ -167,13 +179,17 @@ bicin	p i ʝ i n
 bili	p i l i
 bili	p i l l æ
 bili	p i l y
+bilmaq	p i l e m ɨ χ
+bilmaq	p i l i m ɑ χ
+bilmaq	p i l m ɑ χ
 bilğüsi	p i ɣ y s i
 bilğüsi	p iː ɣ y s i
-bir	p e r
-bir	p e ɹ
+bingen	p i ɡ e n
+bingen	pʰ i ŋ ɡ e n
+bir	b i r
+bir	b iː r̥
 bir	p i r
-bir	p i ɹ
-bir	p ə ɹ
+bir	p ɤ ɹ
 birçük	p i r t͡ɕ y x
 birçük	p ɨ r t͡ɕ u x
 birğe	p i r ɣ e
@@ -188,13 +204,24 @@ bixi	p i j i
 bixi	p i j i x
 bixi	p i j k i
 bixi	p i x
+bixi	p i ç i
 bixi	p iː x i
 bixilengüsi	p e l e ɣ y s i
 bixilengüsi	p e l i ɣ y s i
 bixilengüsi	p i x i l e n ɣ y s i
+biz	p i z
+biz	p iː z
+bizmilük	p i z m i l i u x
+bizmilük	p i z m i l y ç
 borsuq	b o r s u ɡ
-boy	p o j
 boynaq	b o j n ɑ χ
+boyıntuluq	p o j n ɨ tʰ u l ɨ χ
+boyıntuluq	p o j n ɨ tʰ u r χ
+boyıntuluq	p o j n ɨ tʰ u χ
+boğdaq	p o ʁ t ɑ χ
+boğdaq	p o ʁ t ɘ χ
+boğdaq	p o ʁ ɨ r t ɑ ʁ i
+boğdaq	p o χ t ɑ χ
 boğdı	p o ʁ d͡ʒ i
 boğdı	p o ʁ t e
 boğdı	p o ʁ t i
@@ -222,6 +249,10 @@ buzqusı	b u z q u s ɨ
 buzuvaş	p u z i v ɑ ɕ
 buzuvaş	p u z u v ɑ ɕ
 buğu	p u ʁ u
+böy	p o iʲ
+böy	p o j
+böy	p o j ɨ
+böy	p ø j
 böz	p ø z
 böğrek	p o ɣ r e x
 böğrek	p oː ɡ ɹ e h
@@ -233,6 +264,9 @@ bürküt	p u r χ u t
 bürküt	p y r kʰ y tʰ
 büxü	p i u x u
 büxü	p y x e
+bānfáng	b ɑ n f ɑ ŋ
+bırğılağusı	b ɨ r ʁ ɨ l ɑ ʁ u s ɨ
+bǎndèng	b ɑ n d ɨ ŋ
 caca	ʒ ɑ ʝ ɑ
 caca	ʝ ɑ j ɑ
 caca	ʝ ɑ ʝ ɑ
@@ -288,7 +322,6 @@ cüyin	ʝ y j i n
 cüyin	ʝ y j y n
 dada	t a d a
 dadığusı	t ɑː d ɨ
-dahɢaɣı	t ɑ q ɑ ɣ ə
 dalaq	t ɑ l ɨ χ
 damba	t ɑ m b ɑ
 damnağusı	t ɑ m n ɑ
@@ -296,8 +329,12 @@ damnağusı	t ɑ m n ɑ ʁ u s ɨ
 damqusı	t ɑ m q u s ɨ
 damur	t ɑ m u r
 damur	t ɑ m ɨ r
+damğa	t ɑ m ʁ ɑ
+dana	t ɑ n ɑ
 danru	t ɑ n r u
+daplağusı	t ɑ b l ɑ ʁ u s ɨ
 dar	t ɑ r
+darmaq	t ɑ r m ɑ χ
 dasdar	t ɑ s t ɑ r
 datli	t æ h l i
 datli	t æʰ l i
@@ -306,13 +343,23 @@ datli	t ɑʰ l i
 datqusı	t ɑʰ t q u s ɨ
 datqusı	tʰ a tʰ q u s ɨ
 datqusı	tʰ aʰ q u s ɨ
+datıq	t ɑ tʰ ɨ χ
+datıq	t ɑ t͡ɕʰ ɨ χ
 daxılğusı	t ɑ ʁ ɨ l
 daxılğusı	t ɑ χ ɨ l
 dağ	t ɑ ʁ
+dağalğusı	t ɑ ʁ ɑ l ʁ u s ɨ
+dağalğusı	t ɑ ʁ ɨ l ʁ u s ɨ
 daşqusı	t ɑ ʃ ʁ u s ɨ
 daşığusı	t ɑ ʃ ɨ ʁ u s ɨ
 deggüsi	t e k k y s i
 delli	t e l l i
+demneğüsi	t e m n e ɣ u s i
+demneğüsi	t e m n ɛ ɣ y s i
+demneğüsi	t ɛ m n ɛ ɣ y s i
+der	t e r
+der	t ɛ r
+dereğüsi	t e r e ɣ y s i
 derilğen	t e r i l ɣ e n
 derilğen	t i r e n ɣ e n
 derilğen	t i r i l ɣ e n
@@ -320,8 +367,11 @@ derilğüsi	t e r i l
 derilğüsi	t e r i l ɣ y s i
 derilğüsi	t i r i l
 derilğüsi	t i r i l ɣ y s i
+derleğüsi	t e r l e ɣ y s i
 dermen	t e r m e n
 dezek	t e z e x
+dezgengüsi	t e z k e n k u s i
+dezgengüsi	t ɛ z k ɛ n k y s i
 deşdirğüsi	t e ʃ t e r ɣ y s i
 deşdirğüsi	t e ʃ t i r ɣ y s i
 deşdirğüsi	t e ʃ t y r ɣ y s i
@@ -366,12 +416,19 @@ dodırci	t o d ɨ r ʝ i
 dolağusı	t o l ɑ ʁ u s ɨ
 dombaq	t o m b ɑ χ
 dombaq	t o m b ɨ χ
-donquş	t o ŋ q u ʃ
+donquş	t o ŋ ɢ u ʃ
 doqqusı	t o q q u s ɨ
+doqus	t o q o s
+doqus	t o q u s
+doqus	t o q ɨ s
+doqus	t oː q u s
+doqus	t u q u s
 dor	t o r
 dor	tʰ o r
 dorağusı	t o r ɑ
 dorağusı	t o r ɑ ʁ u s ɨ
+dosqusı	t o̥ s q u s ɨ
+dosqusı	tʰ o s q u s ɨ
 dovaq	t o v ɑ χ
 dovaq	t o w ɑ χ
 dovaq	t oː χ
@@ -403,13 +460,12 @@ doxağusı	t oː χ u ʁ u s ɨ
 doxağusı	t u χ
 doxağusı	t u χ ʁ u s ɨ
 doxsan	t o χ s ɑ n
+doz	t o z
 doğrağusı	t o ʁ r ɑ
 doğrağusı	t o ʁ r ɑ ʁ u s ɨ
 doğrağusı	t o ʁ r ɨ
 doğrağusı	t o ʁ r ɨ ʁ u s ɨ
 du	t u
-dumcuq	t u m ʝ u χ
-dumcuq	t u n t͡ɕ u χ
 dumnanqusı	t u m n ɑ n
 dumnanqusı	t u m n ɑ n ʁ u s ɨ
 dumnaq	t u m n o χ
@@ -424,36 +480,54 @@ dumqusı	t u m u ʁ u s ɨ
 dumqusı	t u m ɨ
 dumqusı	t u m ɨ ʁ u s ɨ
 dumqusı	t u m ʁ u s ɨ
+dumçuq	t u m t͡ɕ i χ
+dumçuq	t u m ʝ u χ
+dumçuq	t u n t͡ɕ u χ
+dunuq	t u n u χ
 durı	d u r
 durı	d u r ɨ
 duz	t u s
 duz	tʰ u s
-dött	t i o tʰ
-dött	t ø tʰ
-dött	t øʰ t
+döt	t e̥ tʰ
+döt	t i o tʰ
+döt	t i u̥ tʰ
+döt	t i əː tʰ
+döt	t ø̥ tʰ
+döt	t ɔː tʰ
+döve	t i o ʋ e
 döve	t ø w æ
+döven	t øː v e n
+döy	t y b
 döy	t y j
 döy	t yː
+döy	t ø v y
 döy	t øː
-döy	t øː v e n
 döye	t ø j e
 döye	t ø w æ
-düge	t i u ɣ e
+döye	t øː j a
+döyik	t i u x
+döyik	t y ç i
+döyik	t ø j i x
+döyğüsi	t o j ʁ u s ɨ
+döyğüsi	t y j ɣ y s i
+döyğüsi	t ø j ɣ y s i
 düggüsi	t y k k y s i
 düggüsi	t y x k y s i
 dügme	t u ɣ m e
 dügme	t y ɣ m æ
+dümülük	t i u m u l i u x
+dümülük	t y m y l y ç
 dürlük	t y r l e x
 dürlük	t y r l y x
 dürğüsi	t y r
 dürğüsi	t y r ɣ y s i
 düssek	t yʰ s e x
-düssek	t yʰ s i x
-düssek	tʰ y s
+düssek	tʰ y s ɛ
 düz	t y z
 düzeğüsi	t y z eʰ ɣ y s i
 düzeğüsi	t y z æ ɣ y s i
 düzeğüsi	t y z æʰ ɣ y s i
+düğe	t i u ɣ e
 düğleğüsi	t y ɣ l e
 düğleğüsi	t y ɣ l e ɣ y s i
 düğme	t y ɣ m e
@@ -463,8 +537,6 @@ dıñnağusı	t ɨ ŋ n ɑ
 dıñnağusı	t ɨ ŋ n ɑ ʁ u s ɨ
 ediğüsi	e d i ɣ y s i
 ege	e ɣ e
-ehtek	eʰ tʰ e k
-ehtek	iʰ tʰ i k
 el	e l
 el	e n
 ele	e l e
@@ -477,29 +549,47 @@ emcek	e m ʝ y x
 emcek	e n t͡ɕ i x
 emerçik	e m e r t͡ɕ i x
 emerçik	e m ɨ r t͡ɕ i χ
+ene	e n e
+enek	e n e x
+engilik	e ŋ i l i u x
+engilik	e ŋ i l i x
+engilik	e ŋ ə r l e x
+engilik	e ŋ ɡ i l i x
+engilik	ɛ ŋ e l y x
+engilik	ɛ ŋ l i x
+engilik	ɛ ŋ l i ç
+esek	e s e x
 esgi	e s k i
 esneğüsi	e s n e ɣ y s i
-etgüsi	e tʰ k y s i )
+etgüsi	e tʰ k y s i
+etgüsi	eʰ t k y s i
 etmek	e m e x
-etmek	e tʰ m e x
 etmek	eʰ m e x
+etmek	e̥ tʰ m e x
 ette	eʰ t i
 ette	eʰ t æ
 ette	æ t æ
 exgüsi	e x k y s i
+exingi	e x i n k i
+exingi	i x i n k i
 eçek	e t͡ɕ e x
+eçek	e t͡ɕ i e x
 eçek	e t͡ɕ i x
-eñer	e ŋ e r
+eñek	e n e χ
+eñek	e ŋ æ kʰ
+eñer	e ŋ ɛ r
+eñer	i ŋ e r
+eñer	ə ŋ ɤ ɹ
 eñgek	e m k i x
 eñgek	e n kʰ i x
 eñgek	e ŋ ɡ e x
 eñgek	e ŋ ɡ i x
 eñgek	æ ŋ ɡ æ x
-eñlik	e ŋ e l y x
-eñlik	e ɳ l i χ
-eñlik	æ ŋ l i x
 eñse	e n s e
 eñse	e ŋ s e
+eğir	e ɣ i r
+eğir	e ɣ ɨ r
+eşgü	e ɕ k u
 eşgü	e ʃ ɡ y
 fürğüsi	f u r
 fürğüsi	f u r ɣ y s i
@@ -510,11 +600,15 @@ gacca	k ɑʰ ʝ ɑ
 galağusı	k ɑ l ɑ
 galağusı	k ɑ l ɑ ʁ u s ɨ
 galçañ	k ɑ l t͡ɕ ɑ ŋ
+gamagu	k ɑ m ɑ k u
+garlağusı	k ɑ r l ɑ ʁ u s ɨ
 gañli	qʰ a ŋ r i
 gañli	ɣ ɑ ŋ n i
 gañli	ʁ a ŋ l i
 gece	k e ʝ e
 gece	k e ʝ i
+gilağusı	k i l ɑ ʁ u s ɨ
+gillağusı	k i l l ɑ ʁ u s ɨ
 gindik	k i n d i x
 girden	k i r t e n
 girden	k ɨ r t ɨ n
@@ -565,6 +659,9 @@ götti	k ø h t i
 götti	k øʰ t i
 göz	k o z
 göz	k ø z
+göñelük	k o ŋ o l i u x
+göñelük	k o ŋ o l y ç
+göñelük	k ø ŋ e l i x
 göñni	k o ŋ l y
 göñni	k o ŋ n i
 göñni	k o ŋ n ɨ
@@ -579,6 +676,8 @@ göşeğüsi	k y ʃ e
 göşeğüsi	k y ʃ e ɣ y s i
 göşeğüsi	k ø ʃ e
 göşeğüsi	k ø ʃ e ɣ y s i
+göşgüsi	k o ʃ k y s i
+göşgüsi	k ø ʃ k y s i
 gülilük	k y l e l yː ʒʰ u x
 gülilük	k y l i l i x
 gülilük	k y l i x
@@ -598,6 +697,7 @@ güy	k u j
 güye	k u j e
 güye	k u j i
 güz	k y z
+hasgen	h ɑ s k e n
 hay	x ɑ j
 heli	h e l i
 heli	h e l l e
@@ -606,6 +706,10 @@ heli	h eː l e
 heli	h æ l l i
 heli	h æ l l æ
 heli	x eː l i
+heyze	h e j z e
+heyze	h ɛ j z ɛ
+ibilis	i b e l ɨ s
+ibilis	i b i l i s
 ica	i ʒ u
 ica	i ʝ e
 ica	i ʝ i
@@ -621,6 +725,7 @@ ilanqusı	i l e n
 ilanqusı	i l e n ɣ y s i
 ilanqusı	iː l ɑ n
 ilanqusı	iː l ɑ n ʁ u s ɨ
+ilanquş	j i l ɑ ŋ q u ʃ
 ilançük	i l ɑ n t͡ɕ u x
 ili	i l i
 ili	i l æ
@@ -634,6 +739,7 @@ inek	i n æ kʰ
 ini	i n e
 ini	i n i
 ini	i n ɨ
+iniş	i n i ʃ
 irbis	i r p i s
 iren	e r ɨ n
 iren	i r e n
@@ -655,20 +761,29 @@ itük	øː t y x
 ix	i x
 ixin	e x e n
 ixin	i x i n
-iğirğüsi	i ɣ i r
+ixüle	i kʰ l æ
+ixüle	i x y l e
+ixüle	i x y l i
+ixüle	j i x l o
+ixüle	o x l ɑ
+ixüle	ø x y l i
+iyi	i j
+iyi	i j e
+iyi	i j ɨ
+iyi	i ɣ i
+iyi	iː
 iğirğüsi	i ɣ i r ɣ y s i
-iğirğüsi	i ɣ ɨ r
-iğirğüsi	i ɣ ɨ r ɣ y s i
+iğirğüsi	i ɣ ɤ r ɣ u s i
 işdeğüsi	i ɕ t e
 işdeğüsi	i ɕ t e ɣ y s i
 işgen	i ʃ k e n
 işgen	i ʃ k i n
-işgi	i ʃ k i
+işgi	i̥ ɕ k i
 işmek	i ɕ m e x
-işt	i tʰ
-işt	i ʃ t u r
-işt	i ʃ t u ɹ
+işt	iː tʰ
+işt	i̥ tʰ
 işt	i̥ ɕ tʰ
+jiulağusı	ʝ i u l ɑ ʁ u s ɨ
 kala	kʰ ɑ l ɑ
 kalayi	kʰ ɑ l ɑ j
 kalayi	kʰ ɑ l ɑ j i
@@ -682,8 +797,15 @@ kema	kʰ e m ɑ
 kema	kʰ ɑ m ɑ
 kendilik	kʰ e n d i l e x
 kendilik	kʰ e n d i l i x
+kesgüsi	kʰ e s k y s i
+kesgüsi	kʰ ə s k y s i
 ketmen	kʰ e m e n
 ketmen	kʰ eʰ m e n
+kezek	kʰ e z e x
+kimu	kʰ e m e
+kimu	kʰ i m i
+kimu	kʰ i m u
+kimu	kʰ iː m u
 kirit	kʰ e r i tʰ
 kirit	kʰ i r i tʰ
 kirit	kʰ ɨ r ɨ tʰ
@@ -695,33 +817,15 @@ kiyik	kʰ i j i x
 kiyik	kʰ i j ɨ χ
 kiyik	kʰ i̥ χ
 kiyik	n e j i x
-kiyne	k eʲ n
-kiyne	k eʲ n e
-kiyne	k eʲ n u r
-kiyne	k eʲ n ɨ
-kiyne	k eː m
-kiyne	k eː n
-kiyne	k iʲ n
-kiyne	k iʲ n e
-kiyne	k iʲ n i
-kiyne	k iʲ n u ɹ
-kiyne	k iʲ n ɨ
-kiyne	k iː n
-kiyne	kʰ eʲ n
-kiyne	kʰ eʲ n e
-kiyne	kʰ eʲ n u r
-kiyne	kʰ eʲ n ɨ
-kiyne	kʰ eː m
-kiyne	kʰ eː n
-kiyne	kʰ i j n i
-kiyne	kʰ iʲ n
-kiyne	kʰ iʲ n e
-kiyne	kʰ iʲ n i
-kiyne	kʰ iʲ n u ɹ
-kiyne	kʰ iʲ n ɨ
-kiyne	kʰ iː n
+kiyn	k i n i
+kiyn	kʰ e n
+kiyn	kʰ e n i
+kiyn	kʰ i j i n
+kiyn	kʰ i n
 kiğirğüsi	kʰ e ɣ i r ɣ y s i
 kiğirğüsi	kʰ i ɣ ɨ r ɣ y s i
+kiş	kʰ i ʃ i̥
+kiş	kʰ i̥ ɕ
 kunse	kʰ u n s e
 kuğu	kʰ u ɣ u
 köderğüsi	kʰ ø d e r
@@ -732,14 +836,19 @@ köderğüsi	kʰ ø d y r
 köderğüsi	kʰ ø d y r ɣ y s i
 kön	kʰ o n
 kön	kʰ ø n
+köplengüsi	kʰ o pʰ l ɑ n k y s i
+köplengüsi	kʰ ø pʰ l e n k y s i
+körük	kʰ o ɻ ə x
+körük	kʰ ø ɻ u x
 kös	kʰ ø s
+kötgüsi	kʰ o t k u s i
+kötgüsi	kʰ ø pʰ k y s i
 kötgüsi	kʰ ø tʰ k y s i
+köx	k o x
 köxrek	kʰ y x r e x
 köxrek	kʰ ø x r e x
 köxrek	kʰ øʰ r e x
-kük	kʰ i x
-kük	kʰ u x
-kük	kʰ y j i x
+köxseğüsi	kʰ o b s e ɣ y s i
 kül	kʰ y l
 küliğüsi	kʰ y l
 küliğüsi	kʰ y l e
@@ -749,6 +858,7 @@ küliğüsi	kʰ y l i ɣ y s i
 küliğüsi	kʰ y l ɣ y s i
 küre	kʰ y r e
 küre	kʰ y r ɨ
+kürek	kʰ u ɻ ə x
 kürek	kʰ y r æ x
 kürlük	kʰ u l i x
 kürlük	kʰ u r l i x
@@ -757,28 +867,51 @@ kürlük	kʰ y r l i x
 kürlük	kʰ y r l y x
 kürlük	qʰ u l l ɨ χ
 kütgüsi	kʰ y t k y s i
+küx	kʰ i x
+küx	kʰ u x
+küx	kʰ y j i x
 lab	l ɑ b
 lanzaq	l ɑ n s ɨ χ
 lanzaq	l ɑ n z ɑ χ
 lappa	l ɑʰ p a
 lappa	n ɑʰ p a
+laxca	l ɑ χ ʝ i
+laxca	l ɑ χ ʝ ɑ
+lañsar	l ɑ ŋ s ɑ r
+lañsar	l ɑ ŋ s ɨ r
 leşgi	l e ʃ k i
 leşgi	n e ʃ k i
 lolağusı	l o l ɑ ʁ u s ɨ
 lolağusı	l o v l ɑ ʁ u s ɨ
 loñxa	l o ŋ χ ɑ
 loğluq	l o ʁ l u χ
+mali	m ɑ l i
+mali	m ɑː l i
 mamuq	m ɑ m u χ
 manqusı	m ɑ n
 manqusı	m ɑ n ʁ u s ɨ
+manzu	m ɑ n z u
+marsuq	m ɑ r s u χ
+marsuq	m ɑ s u χ
 masim	m ɑ s i m
 masim	m ɑː s i m
 matañ	m ɑ tʰ ɑ ŋ
+mañrağusı	m ɑ ŋ r ɑ ʁ u s ɨ
+mañrağusı	m ɑ ŋ ɨ r ɑ ʁ u s ɨ
 mağla	m ɑ ʁ l ɑ
 mağla	m ɑ χ l ɑ
 mağla	m ɑ χ ɑ l ɑ
+megger	m e h k ə r
+melleğüsi	m e l l e ɣ y s i
+melleğüsi	m e r l e ɣ y s i
+melleğüsi	m i l l i ɣ y s i
+men	m e
+men	m e n
+men	m æ n
+men	m ɛ n
 mett	m eʰ t
 mett	m æʰ t
+meñ	m e ŋ
 meñzi	m e n z i
 meñzi	m e n z i ŋ
 meñzi	m æ ŋ z i
@@ -795,27 +928,52 @@ miniği	m i n i ŋ k i
 miniği	m i n i ɣ i
 miniği	m i ŋ k i
 miniği	m i ɣ i
-miñ	m e ŋ
 miñ	m i ŋ
+miğil	m e ɣ i l
+miğil	m i ɣ ɨ l
 mişaq	j u m ɕ ɑ χ
 mişaq	m i ɕ ɑ χ
+mişmaq	m i ʃ m ɑ χ
+mo	m o
+mo	m uː
+mokkan	m o h k ɑ n
+mokkan	m øʰ k æ n
 moñıs	m o ŋ o s
 moñıs	m o ŋ u s
 moñıs	m o ŋ ɨ s
+munaq	m u n ɑ χ
+munqusı	m u n ɑ ʁ u s ɨ
+munqusı	m u n ʁ u s ɨ
+muz	m u z
+muz	m ɨ z
+muñ	m uː ŋ
+muñ	m uː ŋ ɨ r
+muñar	m o ŋ ɨ r
+muñar	m o ɣ ɑ r i
+muñar	m u ŋ ɑ r
+muñar	m ɨ ŋ ɨ r
 muñas	m o ŋ ɑ s
 muñas	m o ŋ ɨ s
 muñas	m u ŋ ɑ s
 muñas	m u ŋ ɨ s
+möxilğüsi	m o x ɨ l ʁ u s ɨ
+möxilğüsi	m y x i l ɣ y s i
+möxilğüsi	m ø x i l ɣ y s i
 müşük	m i ɕ i x
 müşük	m i ɕ y x
 müşük	m y ɕ i x
 müşük	m y ɕ y x
+nassa	n ɑ h s ɑ
+nañ	n e ŋ
+nañ	n i ŋ
+nañ	n ɑ ŋ
 necce	n e t͡ʃ e
 necce	n eʰ ʝ e
 nene	n e n e
 netme	n eʰ m e
 ningen	n i ŋ ɡ e n
 nisnas	n i s n ɑ s
+noğut	n o ʁ u tʰ
 nöhür	n ø h r æ
 nöhür	n ø h y r
 oc	o ʝ
@@ -828,39 +986,37 @@ odın	oː d u n
 odın	oː d ɨ n
 odın	u t͡s ɨ n
 ohol	o h o l
-olanqusı	o l ɑ n
-olanqusı	o l ɑ n ʁ u s ɨ
-olanqusı	o l ɨ l
+olanqusı	o l ɑ n q u s ɨ
 olanqusı	o l ɨ l ʁ u s ɨ
-olanqusı	o l ɨ n
-olanqusı	o l ɨ n ʁ u s ɨ
+olanqusı	o l ɨ n q u s ɨ )
 olaq	o l l ɑ χ
 olaq	o l ɑ χ
 olaq	o l ɨ χ
 olaq	oː l ɑ χ
 omaş	o m ɑ ɕ
 omaş	o m ɨ ɕ
+on	o n
+onağusı	o n ɑ ʁ u s ɨ
+onağusı	o n ɨ ʁ u s ɨ
 onduq	o n t u χ
 oraq	o r ɑ χ
 orxarı	o r χ ɑ r ɨ
 orxarı	u r χ a r
 orxarı	u r χ ɑ r ɨ
-orğusı	o r
 orğusı	o r ʁ u s ɨ
 ot	o tʰ
 ot	oʰ
 ot	oʰ t
-otağusı	o d ɑ
-otağusı	o d ɑ ʁ u s ɨ
-otağusı	o t ɑ
-otağusı	o t ɑ ʁ u s ɨ
-otağusı	o t ɨ
-otağusı	o t ɨ ʁ u s ɨ
+otacı	o t ɑː ʒ e
+otağusı	o tʰ t ɨ ʁ u s ɨ
+otağusı	o tʰ ɑ ʁ u s ɨ
 otkañ	o k ɑ ŋ
 otkañ	oʰ k o ŋ
 otkañ	oʰ k ɑ ŋ
 otta	oʰ t ɑ
-ottus	oʰ t u s
+ottus	o tʰ t u s
+otırğusı	o tʰ ɨ r ʁ u s ɨ
+otırğusı	oʰ t q u s ɨ
 oxağusı	o χ ɑ ʁ u s ɨ
 oxuş	o ʁ u ʃ
 oxuş	o χ u ʃ
@@ -878,18 +1034,35 @@ oççaq	oʰ t͡ɕ ɑ χ
 oççaq	oʰ t͡ɕ ɨ χ
 oña	o ŋ ɑ
 oña	u ŋ ɑ
+oñarlıq	o ŋ ɑ r l ɨ χ
+oñarçaq	o ŋ ɑ r ʝ ɑ χ
+oñarçaq	o ŋ ɨ r t͡ɕ ɨ χ
+oñarğusı	o ŋ ɑ r ʁ u s ɨ
+oñarğusı	o ŋ ɨ r ʁ u s ɨ
+oñağusı	o ŋ ɑ ʁ u s ɨ
+oñus	o ŋ o s
 oğrağusı	o ʁ r ɑ
 oğrağusı	o ʁ r ɑ ʁ u s ɨ
 oğrağusı	u ʁ r ɑ
 oğrağusı	u ʁ r ɑ ʁ u s ɨ
 oğrı	o ʁ r ɨ
+oğıl	o ʁ u l
+oğıl	o ʁ ɨ l
+oğıl	ɔ ʁ o l
 palmañ	pʰ ɑ l m u ŋ
 palmañ	pʰ ɑ l m ɑ ŋ
 palçıq	p ɑ l t͡ɕ ɨ χ
 palçıq	pʰ ɑ l t͡ɕ ɨ χ
 pancir	pʰ æ n ʝ i r
 pancir	pʰ ɑ n ʝ i r
+peyañ	pʰ e j i n
+peyañ	pʰ e j ɑ ŋ
 peyğüsi	pʰ e j ɣ y s i
+piser	j i pʰ u s ɤ ɹ
+piser	pʰ i s ɛ r
+piser	pʰ i s ɤ ɹ
+piser	pʰ u s ɤ ɹ
+piser	pʰ ɨ s ɨ r
 piñ	pʰ i ŋ
 piğür	pʰ i o ɣ u r
 piğür	pʰ i ɣ y r
@@ -904,7 +1077,8 @@ pişirğüsi	pʰ i ʃ i r
 pişirğüsi	pʰ i ʃ i r k y s i
 pişirğüsi	pʰ i ʃ u r
 pişirğüsi	pʰ i ʃ u r k y s i
-pişqu	pʰ i̥ ʃ q u
+pişqu	pʰ i̥ q u
+pişqu	pʰ i̥ ɕ q u
 pişt	pʰ i ɕ t
 pola	p o l ɑ
 pola	pʰ o l ɑ
@@ -921,6 +1095,7 @@ purun	pʰ u r u n
 puxrağusı	pʰ o χ r ɑ ʁ u s ɨ
 puxrağusı	pʰ u χ r ɑ ʁ u s ɨ
 püxgüsi	pʰ y̥ x k y s i
+püxürğüsi	pʰ u x u r ɣ y s i
 pıçaq	pʰ i t͡ɕ ɑ χ
 pıçaq	pʰ i t͡ʃ ɑ qʰ
 pıçaq	pʰ i t͡ʃ ɑ χ
@@ -941,6 +1116,7 @@ qadın	q ɑ d ɨ n
 qalağusı	q ɑ l ɑ ʁ u s ɨ
 qalğusı	q ɑ l ʁ u s ɨ
 qamcu	q ɑ m ʝ u
+qamuş	q ɑ m u ʃ
 qan	q ɑ n
 qanat	q ɑ n ɑ t
 qanat	q ɑ n ɑ tʰ
@@ -949,9 +1125,13 @@ qanağusı	q ɑ n ɑ ʁ u s ɨ
 qancıq	q ɑ n ʝ i x
 qaranqu	q ɑ r ɑ ŋ ɢ u
 qarğa	q ɑ r ʁ ɑ
+qarğalğusı	q ɑ r ʁ ɑ l ʁ u s ɨ
 qarın	q ɑ r ɨ n
+qarındaş	q ɑː r i n t ɑ ʃ
+qarındaş	q ɑː r ɨ n t ɑ ʃ
 qarışqusı	q ɑ r ɨ ʃ
 qarışqusı	q ɑ r ɨ ʃ ʁ u s ɨ
+qasqınaq	q ɑ s q ɨ n ɑ χ
 qayda	q ɑ j d ɑ
 qaynağusı	q ɑ j n ɑ ʁ u s ɨ
 qaz	q ɑ z
@@ -959,6 +1139,8 @@ qazan	q ɑ z ɑ n
 qazan	q ɑ z ɨ n
 qazmaq	q ɑ z m ɑ χ
 qazqan	q ɑ z q ɑ n
+qazqınaq	q ɑ s q ɨ n ɑ χ
+qazqınaq	q ɑ z q ɨ n ɑ χ
 qazuq	q ɑ z u χ
 qazığusı	q ɑ z ɨ ʁ u s ɨ
 qaşqusı	q ɑ ʃ
@@ -971,6 +1153,10 @@ qoduq	qʰ u d æ qʰ
 qol	q o l
 qonaq	q o n ɑ χ
 qonaq	q o n ə χ
+qoru	q o r u
+qoru	q o r ɑ
+qoru	q o r ɨ
+qorğusı	q o r ʁ u s ɨ
 qosqur	qʰ o s qʰ u r
 qox	k o x
 qox	q o χ
@@ -989,13 +1175,16 @@ qoylağusı	q o ɣ l ɑ ʁ u s ɨ
 qoyğusı	q o j ʁ u s ɨ
 qozı	q o z ɨ
 qozı	q u z ɨ
+qoñaq	q o ŋ o χ
 qoñır	q o ŋ o r
 qoñır	q o ŋ u r
 qoñır	q o ŋ ɨ r
-qoñırçıq	q o ŋ ɨ r t͡ʃ ɨ χ
+qoñırçıq	k o ŋ o r d͡ʒ ɑ χ
+qoñırçıq	q o ŋ ɨ r t͡ɕ ɨ χ
 qoñırçıq	q o ŋ ɨ r ʒʰ u χ
 qoş	q o ɕ
-qoşluq	q o ʃ l ɨ χ
+qoşluq	q o ʂ l ə χ
+qoşluq	q u ɕ l ə χ
 qoşqur	q o ʃ q u r
 quda	q u d ɑ
 qulaq	q u l ɑ qʰ
@@ -1009,6 +1198,13 @@ qumqusı	q u m
 qumqusı	q u m ʁ u s ɨ
 qumqusı	q u n
 qumqusı	q u n ʁ u s ɨ
+qumısqan	q u m u s q ɑ
+qumısqan	q u m u s q ɑ n
+qumısqan	q u m ɨ s q ɑ
+qumısqan	q u m ɨ s q ɑ n
+qumısqan	q u m ɨ s q ɨ n
+qumısqan	q ɨ m ɨ s q ɑ n
+qumısqan	tʰ ɑ m ɨ s q ɑ n
 qurlanqusı	q u r l ɑ n
 qurlanqusı	q u r l ɑ n ʁ u s ɨ
 quruq	q u r u χ
@@ -1016,14 +1212,15 @@ quruq	q u r ɨ χ
 quruq	q u r ʁ u
 qurğusı	q u r
 qurğusı	q u r ʁ u s ɨ
-qurı	q u r ɨ
+qurı	q u ɻ ɨ
 qut	q u t
 qut	q u tʰ
 qut	qʰ u t
 qut	qʰ u tʰ
 quş	q u ʃ
-quşqun	q u ʃ q u n
+quşqun	q u ʂ q u n
 qıl	q ɨ l
+qımzılğusı	q ɨ m z i l ʁ u s ɨ
 qın	q ɨ n
 qırqu	q i q u
 qırqu	q ɨ q u r
@@ -1036,23 +1233,31 @@ qıru	q ɨ r u
 qıru	q ɨː r u
 qırğı	q ɨ r ʁ ɑ
 qırğı	q ɨ r ʁ ɨ
-qırıq	q e r ɨ χ
-qırıq	q i r ɨ χ
+qırıq	q e ɻ ə χ
 qırıq	q ɨ r ɨ χ
+qıyrğusı	q i j r ɣ y s i
+qıyrğusı	q ɨ j r ʁ u s ɨ
 qız	q ɨ z
 qızqanqusı	q ɨ z q ɑ n q u s ɨ
+qızıl	q ə z ɨ l
 qızıl	q ɨ z i l
-qızıl	q ɨ z ɨ
 qızıq	q ɨ z ɨ x
 qızığusı	q ɨ z ɨ ʁ u s ɨ
+rovaq	r o w a χ
+rovaq	r oː χ
+rovaq	r u χ
+rovaq	r uː χ
 sadaq	s ɑ d ɑ χ
 sadaq	s ɑ d ɨ χ
+sal	s ɑ l
+sal	s ɑ̥ l
 salağusı	s ɑ l ɑ
 salağusı	s ɑ l ɑ ʁ u s ɨ
 salağusı	s ɑ l ɨ
 salağusı	s ɑ l ɨ ʁ u s ɨ
 sallançaq	s ɑ l e n t͡ɕ ɨ χ
 sallançaq	s ɑ l l ɑ n t ɕ ɨ χ
+salma	s ɑ l m ɑ
 saluq	s ɑ l u χ
 salğusı	s ɑ l
 salğusı	s ɑ l ʁ u s ɨ
@@ -1078,23 +1283,44 @@ sarğalğusı	s ɑ r ʁ ɑ n ʁ u s ɨ
 sarı	s ɑ r ɨ
 satqusı	s ɑ tʰ ʁ u s ɨ
 satqusı	s ɑʰ ʁ u s ɨ
+saxıs	s ɑ χ ɨ s
+saxıt	s ɑ χ ɨ t
+sağal	s ɑ ʁ ɑ l
+sağal	s ɑ ʁ ɑ l i
+sağal	s ɑ ʁ ɑ l u
+sağal	s ɑ χ ɑ l
+sağınqusı	s ɑ ʁ ɨ n q u s ɨ
 sağır	s ɑ ʁ ɨ r
 saş	s ɑ ɕ
 saş	s ɨ ɕ
+sece	s e d͡ʒ e
+sece	s e t͡ɕ i e
 sece	s e ʝ e
-sece	s e ʝ i
-sekkis	s eʰ k i s
+sece	s ɛ d͡ʒ ɑ
+sekis	s e̥ kʰ e s
+sekis	s e̥ kʰ i s
+sekis	s ɑ̥ kʰ i s
+sekis	s ɑ̥ kʰ ə s
 seksen	s e x s e n
+sel	s e l
+seler	s e l ɤ ɹ
+seler	s æ l æ r
+seler	s ɛ l ɛ r
 semüs	s e m i s
 semüs	s e m i z
 semüs	s e m u s
 semüs	s i m e s
 semüs	s i m u s
+sen	s e
+sen	s e n
+sen	s æ n
+sen	s ɛ n
 sengüsi	s e n
 sengüsi	s e n ɣ y s i
 sengüsi	s æ n
 sengüsi	s æ n ɣ y s i
-serek	s e r e x
+serek	s e ɻ e x
+silğeğüsi	s i l ɣ e ɣ y s i
 singañ	s i ŋ ɡ ɑ ŋ
 sinik	s i n e x
 sinik	s i n i x
@@ -1112,6 +1338,9 @@ siniği	s i ɣ i
 sirge	s i r kʰ æ
 sirge	s i r ɣ e
 sirge	s i r ɣ æ
+siru	s e r u
+siru	s i r e
+siru	s i r u
 siçirağusı	s i t͡ɕ r ɑ
 siçirağusı	s i ʝ i r ɑ
 siçirağusı	s i ʝ r ɑ
@@ -1122,15 +1351,21 @@ solaq	s o l o χ
 solaq	s o l u χ
 solaq	s o l ɑ χ
 solaq	s u l u χ
+soraq	s o r ɨ χ
+soraq	s o r ʁ u
 sorma	s o r m ɑ
+sorğusı	s o r ʁ u s ɨ
 sovcı	s oː ʝ i
 sovcı	s u ʒ ɨ
 sox	s o χ
+soxqusı	s o χ q u s ɨ
+soxqusı	s u χ q u s ɨ
 soğulcañ	s o ʁ o l ʝ ɑ ŋ
 soğulcañ	s o ʁ u l ʝ ɑ ŋ
 soğulcañ	s o ʁ ɑ l ʝ ɑ ŋ
 soğulcañ	s o ʁ ɨ l ʝ ɑ ŋ
 soğulcañ	s o ʁ ɨ r t͡ʂ ɑ ŋ
+sumurlağusı	s u m u r l ɑ ʁ u s ɨ
 sunqusı	s u n q u s ɨ
 susağusı	i s s ɑ
 susağusı	i s s ɑ ʁ u s ɨ
@@ -1140,11 +1375,15 @@ susağusı	s u s ɨ
 susağusı	s u s ɨ ʁ u s ɨ
 susağusı	s u v s ɑ
 susağusı	s u v s ɑ ʁ u s ɨ
-sutqusı	s u t
-sutqusı	s u t ʁ u s ɨ
+sutqusı	s u t q u s ɨ
+sutçaq	s u t t͡ɕ ɑ χ
+sutçaq	s u t͡ɕ ɑ χ
 suvarğusı	s u v ɑ r ʁ u s ɨ
 suvağusı	s u v ɑ
 suvağusı	s u v ɑ ʁ u s ɨ
+suxur	s u χ u r
+suxurğusı	s o χ u r ʁ u s ɨ
+suxurğusı	s u χ u r ʁ u s ɨ
 söge	s o ɣ e
 söge	s o ɣ u
 söge	s u x u
@@ -1155,22 +1394,29 @@ söxlen	s y̥ x l æ n
 söxlen	s ø x l e n
 söyingüsi	s o j i n ɣ y s i
 söyingüsi	s ø j i n ɣ y s i
+söyğüsi	s ø j ɣ y s i
 söğineğüsi	s ø ɣ i n e
 söğineğüsi	s ø ɣ i n e ɣ y s i
 südük	s y d y x
+süfse	s i p s ɛ
+süfse	s u f s e
+süfse	s y f s ɛ
+süfse	s y p s ɛ
 süle	s i u l i
 süle	s u l i
 süle	s uː l e
+sümirğüsi	s y m ə r ɣ y s i
+sürleğüsi	s y r l e ɣ y s i
 sürğüsi	s y r
 sürğüsi	s y r ɣ y s i
 sürğüsi	s yː r
 sürğüsi	s yː r ɣ y s i
 süt	s y t
-sütgüsi	s y tʰ
-sütgüsi	s y tʰ ɣ y s i
+sütgüsi	s y tʰ k y s i
 sırnaq	s i r n ɑ χ
 sırnaq	s ɨ r n ɑ χ
 sırğa	s ɨ r ʁ ɑ
+sıt	s ɨ tʰ
 sıx	s ɑ χ
 sıx	s ɨ χ
 sıxlağusı	s i χ l ɑ
@@ -1185,6 +1431,7 @@ sıxsağan	s ɨ χ s ɨ ɣ ɑ n
 sıxsağan	s ɨ χ z i ʁ ɨ n
 sıxsağan	s ɨ χ z ɑ ʁ ɑ n
 sıxır	s ɨ χ ɨ r
+sıñar	s i ŋ ɑ r
 tadağusı	tʰ ɑ d ɑ ʁ u s ɨ
 tallar	t ɑ l l ɑ r
 tangun	tʰ ɑ ŋ ɢ u n
@@ -1192,6 +1439,8 @@ tañnı	tʰ ɑ ŋ n ɨ
 terci	tʰ e r e ʝ e
 terci	tʰ e r i ʝ e
 terci	tʰ e r ʝ i
+terece	tʰ e r e ʝ e
+terece	tʰ e r ʝ e
 terengüsi	tʰ e r e n
 terengüsi	tʰ e r e n ɣ y s i
 terengüsi	tʰ ø r ø n
@@ -1207,8 +1456,6 @@ tiş	t͡ɕ i
 tiş	t͡ɕ i ɕ
 tolağusı	tʰ oː l ɑ ʁ u s ɨ
 tormu	tʰ o r m u
-tosqusı	tʰ o s
-tosqusı	tʰ o s ʁ u s ɨ
 tox	tʰ o χ
 toxmaq	tʰ o χ m ɑ χ
 toğıla	tʰ o ʁ l ɑ
@@ -1216,12 +1463,20 @@ toğıla	tʰ o ʁ o l ɑ
 toğıla	tʰ o ʁ ɨ l ɑ
 töngüsi	tʰ ø n
 töngüsi	tʰ ø n ɣ y s i
+tötgüsi	tʰ i o tʰ k y s i
+tötgüsi	tʰ i oʰ k y s i
+tötgüsi	tʰ y tʰ k y s i
+tötgüsi	tʰ yʰ k y s i
+tötgüsi	tʰ ø pʰ k y s i
+tötgüsi	tʰ ʏ̥ pʰ k y s i
 tüdün	tʰ y d e n
 tüdün	tʰ y d y n
 tüdün	tʰ y t y n
 tüdün	t͡ɕ i t͡ɕ i n
 tüle	tʰ i u l i
 tüle	tʰ y l e
+türe	tʰ y r æ
+türe	tʰ y ɻ ə
 türı	tʰ y r æ
 türı	tʰ y r ɨ
 tüx	tʰ i u x
@@ -1238,12 +1493,18 @@ tüxürğüsi	ʒʰ i x u r ɣ y s i
 tırna	tʰ i r n ɑ
 tırna	tʰ ɨ r n ɑ
 tıxda	tʰ ɨ χ t ɑ
+tıxqusı	tʰ ɨ χ q u s ɨ
 uc	u ʒ
 uc	u ʝ
 ullı	u l l ɨ
 ullı	u l u
 ullı	u l ɨ
+ulğağusı	u l ʁ ɑ ʁ u s ɨ
+ulğağusı	u l ʁ ɨ ʁ u s ɨ
+ulğağusı	u ʁ e ʁ u s ɨ
 un	u n
+unıtqusı	u n ɨ t q u s ɨ
+urluq	u r l u χ
 urxan	o r χ ɑ n
 urxan	u r χ ɑ n
 urxan	u r χ ɨ n
@@ -1260,11 +1521,16 @@ uxlağusı	u χ l ɑ
 uxlağusı	u χ l ɑ ʁ u s ɨ
 uxqusı	u χ
 uxqusı	u χ ʁ u s ɨ
+uzalğusı	u z ɑ l i ʁ u s ɨ
+uzalğusı	u z ɑ l ʁ u s ɨ
+uzalğusı	u z ɑ n l i ʁ u s ɨ
+uzalğusı	u z ɨ l ʁ u s ɨ
 uzaq	u z ɑ χ
 uzın	u z u n
 uzın	u z ɨ n
 uğutqusı	u ʁ u t q u s ɨ
 uşaq	u ʃ ɑ χ
+valağusı	v ɑ l ɑ ʁ u s ɨ
 vaxqusı	p ɑ χ
 vaxqusı	p ɑ χ ʁ u s ɨ
 vaxqusı	v ɑ χ
@@ -1273,21 +1539,28 @@ vağusı	p ɑ ʁ u s ɨ
 vağusı	p ɑː ʁ u s ɨ
 vağusı	v ɑ ʁ u s ɨ
 vağusı	v ɑː ʁ u s ɨ
-viğüsi	b eː ɣ y s i )
-viğüsi	v iː ɣ y s i
+viğüsi	p eː ɣ y s i )
+viğüsi	ʋ iː ɣ y s i
 voğusı	p o ʁ u s ɨ
 voğusı	p oː ʁ u s ɨ
 voğusı	v o ʁ u s ɨ
 voğusı	v oː ʁ u s ɨ
+vulağusı	w u l ɑ ʁ u s ɨ
 vurğusı	v u r ʁ u s ɨ
 xabagu	χ ɑ b ɑ k u
 xaluñ	χ ɑ l u ŋ
 xantar	χ ɑ n tʰ ɑ r
 xantar	χ ɑ n tʰ ɨ r
 xap	χ ɑ p
+xaplağusı	k e b l ɑ ʁ u s ɨ
+xaplağusı	qʰ ɑ p l ɑ ʁ u s ɨ
+xardağusı	χ ɑ r t ɑ ʁ u s ɨ
 xarsı	χ ɑ r s ɨ
 xarı	χ ɑ r ɨ
 xatqusı	χ ɑ tʰ q u s ɨ
+xağıt	χ ɑ ʁ ɑ t
+xağıt	χ ɑ ʁ ɨ t
+xağıt	χ ɑ χ ɨ t
 xaşuq	χ ɑ ʃ u χ
 xodarğusı	χ o d ɑ r
 xodarğusı	χ o d ɑ r ʁ u s ɨ
@@ -1297,7 +1570,7 @@ xoltuq	χ o l t u χ
 xoltuq	χ o l tʰ u χ
 xona	χ o n a
 xotqusı	χ o pʰ q u s ɨ
-xotqusı	χ o tʰ q u s ɨ )
+xotqusı	χ o tʰ q u s ɨ
 xovarğusı	χ o v ɑ r ʁ u s ɨ
 xovarğusı	χ o v ɨ r ʁ u s ɨ
 xovarğusı	χ o ɑː r ʁ u s ɨ
@@ -1314,7 +1587,7 @@ xoşmaq	χ o ɕ m ɑ χ
 xurlağusı	χ u r l ɑ
 xurlağusı	χ u r l ɑ ʁ u s ɨ
 xusaq	qʰ u s ɑ χ
-xusaq	χ u s ɑ ɣ i
+xusaq	x u s ɑ x ʌ
 xusaq	χ u s ɑ χ
 xusqusı	qʰ u s q u s ɨ
 xusqusı	χ u s q u s ɨ
@@ -1327,20 +1600,23 @@ xuñnağusı	χ uː n ɑ ʁ u s ɨ
 xuşañ	χ u ʃ ɑ ŋ
 xılçıq	χ ɨ l t͡ʃ ɨ χ
 xılçıq	χ ɨ l ʝ ɨ χ
+xırlağusı	χ ɑ r l ɑ ʁ u s ɨ
+xırlağusı	χ ɨ r l ɑ ʁ u s ɨ
 xısdağusı	χ ɨ s t ɑ ʁ u s ɨ
 xısqa	qʰ ɯ s q ɑ
 xısqa	qʰ ɯ s q ɨ
 xısqa	χ ɯ s q ɑ
 xısqa	χ ɯ s q ɨ
 xısqusı	χ ɨ s q u s ɨ
+xısquş	χ ɨ s q u ɕ
 xıtqusı	χ ɨ tʰ q u s ɨ
 xıttı	χ ɑʰ t ɨ
 xıttı	χ ɨ t ʝ i
 xıttı	χ ɨʰ t ɨ
 xığırdaq	χ ɨ ʁ ɨ r t ɑ χ
+xışlağusı	χ ɨ ʃ l ɑ ʁ u s ɨ
 yaba	j ɑ b ɑ
 yaba	j ɑ b ɨ
-yadağusı	j ɑ d ɑ
 yadağusı	j ɑ d ɑ ʁ u s ɨ
 yafqusı	j ɑ h q u s ɨ
 yafqusı	j ɑ pʰ q u s ɨ
@@ -1351,6 +1627,10 @@ yafraq	j ɑ r v ɑ χ
 yafraq	j ɑ ɹ f ɑ χ
 yafraq	j ɑ χ r ɑ χ
 yaltaci	j ɑ l tʰ ɑ d͡ʒ i
+yaman	j æ m æ n
+yaman	j ɑ m e n
+yaman	j ɑ m ɑ n
+yaman	j ɑː m ɑ n
 yamaq	j ɑ m ɑ χ
 yamus	j ɑ m u s
 yamus	j ɑ m ɨ s
@@ -1378,12 +1658,16 @@ yarasan	j e r e s e n
 yarasan	j e r s e n
 yarasan	j e r s i n
 yarasan	j e r s ɑ n
+yarasan	j i ɑ r ɑ s ɑ n
+yarasan	j i ə r ə s ɑ n
 yarasan	j ɑ r ɑ s ɑ n
 yarasan	j ɑ r ɑ s ə n
 yarvalğusı	j ɑ r ɑ l
 yarvalğusı	j ɑ r ɑ l ʁ u s ɨ
 yarvalğusı	j ɑ r ɨ l
 yarvalğusı	j ɑ r ɨ l ʁ u s ɨ
+yarğaq	j ɑ r ʁ ɑ χ
+yarğusı	j ɑ r ʁ u s ɨ
 yarı	j ɑ r ɨ
 yarımtuq	j ɑ r ɨ m tʰ u χ
 yarımtuq	j ɑ r ɨ n tʰ u χ
@@ -1415,12 +1699,14 @@ yaşınğusı	j ɑ ʃ i n
 yaşınğusı	j ɑ ʃ i n ɣ y s i
 yaşınğusı	j ɑ ʃ ɨ n
 yaşınğusı	j ɑ ʃ ɨ n ʁ u s ɨ
-yehlegüsi	j e h l e
-yehlegüsi	j e h l e ɣ y s i
+yehleğüsi	j e h l e ɣ y s i
+yehleğüsi	j e x l e ɣ y s i
 yekşembe	j e s ʃ e m b e
 yekşembe	j e x ʃ e m
 yekşembe	j e x ʃ e m b e
 yel	j e l
+yel	j i e l
+yel	j ɛ l
 yelinküt	j e l e ŋ kʰ y t
 yelinküt	j e l i n kʰ y t
 yelpüğüsi	j e l p y
@@ -1430,17 +1716,18 @@ yengü	j e ŋ k u
 yengü	j æ ŋ k y
 yengü	j ɑ ŋ k u
 yengü	j ɑ ŋ k y
+yeriş	j e r ɨ ʃ
 yetgüsi	j e t k y s i
+yetmiş	j e tʰ m i ʃ
+yetmiş	j eʰ m u ʃ
+yetmiş	j i t e m i ʃ
+yetmiş	j iʰ m i ʃ
 yetə	j e t ə
 yetə	j i t ə
 yide	j e d͡ʒ i
 yide	j i d i
 yide	j i t e
 yide	j i t ɨ
-yidemiş	j e tʰ m i ʃ
-yidemiş	j eʰ m u ʃ
-yidemiş	j i t e m i ʃ
-yidemiş	j iʰ m i ʃ
 yidigen	j i d i ɣ e n
 yigit	j i x t e
 yigit	j i x t i
@@ -1457,8 +1744,8 @@ yimaq	j i m ɑ χ
 yimiş	j i m i ɕ
 yimiş	j i m y ɕ
 yimiş	j y m i ɕ
-yirek	j i r e x
-yirek	j i r i x
+yirek	j i ɻ e x
+yirek	j i ɻ i x
 yirek	j y r e x
 yiriñ	j i r ɨ ŋ
 yirtaq	j e r tʰ ɑ χ
@@ -1472,6 +1759,11 @@ yitim	j i tʰ i m
 yitli	j i h l i
 yiy	j i j
 yiy	j iː
+yiğirme	j i ɣ i r m æ
+yiğirme	j i ɣ ə r m e
+yiğirme	j i ɣ ə r m i
+yiğirme	ʝ i ɣ i r m e
+yiğirme	ʝ i ɣ ə r m e
 yiğrengüsi	j i ɣ r e n k y s i
 yiğüsi	j e ɣ y s i
 yiğüsi	j i ɣ y s i
@@ -1480,15 +1772,26 @@ yolaq	j o l ɑ χ
 yolaq	j o l ɨ χ
 yoppa	j o h p a
 yorğan	j o r ʁ ɑ n
+yova	j o v ɑ
+yova	j o w ɑ
+yova	j oː v ɑ
 yox	j o χ
 yoxba	j o h p ɑ
 yoxba	j o χ p ɑ
 yoxba	j u χ p ɑ
 yoğan	j o ʁ ɑ n
+yoğmu	j o ʁ m u
+yoğmu	j o ʁ u m u
+yoğmu	j u ʁ m ɑ ʝ i
 yul	j u l
 yul	j y l
 yulduz	j u l d u z
 yumaq	j u m ɑ χ
+yumnaq	j y m n ɑ χ
+yumnağusı	j y m n ɑ ʁ u s ɨ
+yumqusı	j u m q u s ɨ
+yumqusı	j y m q u s ɨ
+yumul	j y m u l
 yumutta	j u m u t u
 yumutta	j u m u t ɑ
 yumutta	j u m u tʰ u
@@ -1497,6 +1800,7 @@ yumutta	j u m uʰ t ɑ
 yumutta	j ɨ m ɨ r t ɑ
 yumutta	j ɨ m ɨ r tʰ ɑ
 yuñ	j u ŋ
+yuñqusı	j u ŋ q u s ɨ
 yuñxuñ	j u ŋ x u ŋ
 yuğurdaq	j u ɣ u r d ɑ χ
 yuğurdaq	j u ʁ u r d u χ
@@ -1509,6 +1813,8 @@ yörğeğüsi	j ø r ɣ e
 yörğeğüsi	j ø r ɣ e ɣ y s i
 yörğeğüsi	j ø r ɣ ø
 yörğeğüsi	j ø r ɣ ø ɣ y s i
+yörğüsi	j y r ɣ y s i
+yörğüsi	j ø r ɣ y s i
 yükkürğüsi	j yʰ k y r
 yükkürğüsi	j yʰ k y r ɣ y s i
 yüküngüsi	j y k y n
@@ -1517,12 +1823,19 @@ yüküngüsi	j yʰ k u n
 yüküngüsi	j yʰ k u n ɣ y s i
 yür	j y r
 yürğüsi	j y r ɣ y s i
+yüvşen	j yː ʃ e n
+yüx	j u x
+yüx	j y x
+yüxleğüsi	j y x l e ɣ y s i
 yüz	j y z
+yüğüsi	j y ɣ y s i
 yıldırcañ	j ɨ l d ɨ r ʝ ɑ ŋ
 yıxağusı	j i χ
 yıxağusı	j i χ ɑ
 yıxağusı	j i χ ɑ ʁ u s ɨ
 yıxağusı	j i χ ʁ u s ɨ
+yıxqusı	j i χ q u s ɨ
+yıxılğusı	j ɨ χ ɨ l q u s ɨ
 yığılğusı	j i ʁ ɨ l ʁ u s ɨ
 yığılğusı	j ɨ ʁ ɨ l ʁ u s ɨ
 zaqarağusı	z ɑ q ɑ r ɑ
@@ -1531,17 +1844,21 @@ zaqarağusı	z ɑ q ɨ r
 zaqarağusı	z ɑ q ɨ r ʁ u s ɨ
 zassañ	z ɑ s ɑ ŋ
 zassañ	z ɑʰ s ɑ ŋ
+zañır	z ɑ ŋ ɨ r
 zen	z e n
 zen	z æ n
 ziqırağusı	z i q ɨ r ɑ
 ziqırağusı	z i q ɨ r ɑ ʁ u s ɨ
+zirek	z i r e x
 zoraq	z o r ɑ χ
-zoğzığusı	z o ʁ z ɑ
-zoğzığusı	z o ʁ z ɑ ʁ u s ɨ
-zoğzığusı	z o ʁ z ɨ
-zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
+zorlanqusı	z o r l ɑ n q u s ɨ
+zoğzağusı	z o ʁ z ɑ ʁ u s ɨ
+zoğzağusı	z o ʁ z ɨ ʁ u s ɨ
+zığağusı	s ɨ χ ɑ ʁ u s ɨ
+zığağusı	z i ʁ ɑ ʁ u s ɨ
 çad	t͡ɕ ɑ d
 çad	t͡ɕ ɑ d ɨ
+çadırğusı	t͡ɕ ɑ d ɨ r ʁ u s ɨ
 çalağusı	t͡ʃ ɑ l ɑ
 çalağusı	t͡ʃ ɑ l ɑ ʁ u s ɨ
 çalğum	t͡ɕ ɑ l ɨ ʁ u m
@@ -1562,6 +1879,8 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 çel	t͡ʃ æ l
 çeneğüsi	t͡ʃ e n e
 çeneğüsi	t͡ʃ e n e ɣ y s i
+çilleğüsi	t͡ɕ i l l e ɣ y s i
+çilleğüsi	t͡ɕ i ɕ l e ɣ y s i
 çira	t͡ʃ i r ɑ
 çira	t͡ʃ i r ɑː
 çiraluq	t͡ʃ i r ɑ l u χ
@@ -1579,7 +1898,8 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 çiyik	t͡ɕ i̥ x
 çiyğüsi	t͡ɕ i j
 çiyğüsi	t͡ɕ i j ɣ y s i
-çiçek	t͡s iː t͡s e x
+çiñgirek	t͡ɕ i ŋ ɡ i r e x
+çiñgirek	t͡ɕ i ŋ ɡ i r i x
 çiñnağusı	t͡ɕ i ŋ n ɑ ʁ u s ɨ
 çişgüsi	t͡ɕ i ʃ
 çişgüsi	t͡ɕ i ʃ ɣ y s i
@@ -1652,9 +1972,14 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 öre	ø r ø
 örmek	o r m e x
 örmek	ø r m ø x
+örmek	ø r m ɛ ç
+örğetgüci	ø r ɣ e t k y ʝ i
 örğetgüsi	ø r ɣ e tʰ k y s i
-öt	ø t
+öt	o̥ tʰ
 öt	ø tʰ
+öt	ø̥ t
+ötek	ø t e x
+ötek	ø t ʏ x
 ötgüsi	ø tʰ k y s i
 ötgüsi	øʰ tʰ k y s i
 ötük	y t y kʰ
@@ -1663,11 +1988,23 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 öxen	yʰ e n
 öxen	ø h h e n
 öxen	ø x e n
+öxsirik	o x s i r i x
+öxsirik	y x s y r y x
+öxsirğüsi	o x s i r ɣ y s i
+öxsirğüsi	y x s e r ɣ y s i
+öxsirğüsi	y x s i r ɣ y s i
+öxsirğüsi	y x s y r ɣ y s i
+öxsirğüsi	ø x s i r ɣ y s i
+öyğüsi	o j i ɣ y s i
+öyğüsi	o j ɣ y s i
 öyşi	o j ʃ i
 öyşi	uː ʃ
 öyşi	uː ʃ i
 öyşi	y ʃ i
+özek	o z e x
 özengü	ø z e ŋ ɡ u
+öşgüsi	o ʃ k u s i
+öşgüsi	ø ʃ k y s i
 üldürgüsi	y l d e r
 üldürgüsi	y l d e r ɣ y s i
 üldürgüsi	y l d i r
@@ -1690,10 +2027,6 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 üxgüsi	y x k y s i
 üxgüsi	y x y k y s i
 üxgüsi	ø x k y s i
-üxsirğüsi	y x s e r ɣ y s i
-üxsirğüsi	y x s i r ɣ y s i
-üxsirğüsi	y x s y r ɣ y s i
-üxsirğüsi	ø x s i r ɣ y s i
 üxüt	y x y t
 üçürgü	y t͡ɕ i r i x
 üçürgü	y t͡ɕ y r k y
@@ -1703,6 +2036,11 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 üğü	u ɣ i
 üğü	u ɣ u
 üğü	y ɣ e
+üş	o ʃ
+üş	u ʂ
+üş	y t͡ʃ
+üş	ɔ ʃ
+üş	ɯ ʃ
 üşgüsi	u ʃ q u s ɨ
 üşgüsi	y ʃ k y s i
 üşirğüsi	ü ʃ e r ( ɣ y s i
@@ -1710,7 +2048,9 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 üşirğüsi	ü ʃ i r ɣ y s i
 üşirğüsi	ü ʃ ø r
 üşirğüsi	ü ʃ ø r ɣ y s i
+şaban	ʃ ɑ b ɑ n
 şabaq	ʃ ɑ b ɑ χ
+şabaq	ʃ ɑ p ɑ χ
 şam	ʃ æ m
 şam	ʃ ɑ m
 şaraq	ʃ ɑ r ɑ χ
@@ -1720,5 +2060,7 @@ zoğzığusı	z o ʁ z ɨ ʁ u s ɨ
 şili	j i ʃ tʰ l i
 şili	ʃ i l i
 şinağa	ʃ i n ɑ ʁ ɑ
+şiriğüsi	s i r i ɣ y s i
+şiriğüsi	ʃ i r ə ɣ y s i
 şitgüsi	j i tʰ
 şitgüsi	ʃ i tʰ

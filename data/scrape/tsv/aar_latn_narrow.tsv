@@ -56,7 +56,9 @@ Yalla	j ʌ lː ʌ
 Yallaw	j ʌ l l ʌ w
 Yalli	j ʌ l l ɪ
 Yibuuti	j ɪ b uː t ɪ
+Yuuda	j uː d ʌ
 Zimbaabuwe	z ɪ m b aː b ʊ w ɛ
+a	ʔ ʌ
 aado	ʔ aː d ɔ
 aadoodi	ʔ aː d oː d ɪ
 aakam	ʔ aː k ʌ m
@@ -342,6 +344,7 @@ balqinaan	b ʌ l ʕ i n aː n
 balsa	b ʌ l s ʌ
 baqala	b ʌ ʕ a l ʌ
 baqla	b ʌ ʕ l ʌ
+baqolti	b ʌ ʕ o l t ɪ
 bara	b ʌ ɾ ʌ
 barise	b ʌ ɾ ɪ s ɛ
 barite	b ʌ ɾ ɪ t ɛ
@@ -571,8 +574,12 @@ datcaxa	d ʌ tʰ ħ ʌ ɽ ʌ
 daygir	d ʌ j ɡ ɪ ɾ
 dayla	d ʌ j l ʌ
 daytuun	d ʌ j t uː n
+deedale	d eː d ʌ l ɛ
+deedalise	d eː d ʌ l ɪ s ɛ
+deedalite	d eː d ʌ l ɪ t ɛ
 deeqe	d eː ʕ e
 deeqise	d eː ʕ i s ɛ
+deerak	d eː ɾ ʌʰ k
 deqsiise	d ɛ ʕ s iː s ɛ
 deqsite	d ɛ ʕ s ɪ t ɛ
 derre	d ɛ r r ɛ
@@ -710,6 +717,7 @@ gabat	ɡ ʌ b ʌʰ t
 gabbi	ɡ ʌ bː ɪ
 gabco	ɡ ʌ b ħ ɔ
 gaboobi	ɡ ʌ b oː b ɪ
+gace	ɡ ʌ ħ ɛ
 gad	ɡ ʌ d
 gadalu	ɡ ʌ d ʌ l ʊ
 gadcado	ɡ ʌ d ħ ʌ d ɔ
@@ -775,6 +783,8 @@ gexso	ɡ ɛ ɖ s ɔ
 geyite	ɡ ɛ j ɪ t ɛ
 gib	ɡ ɪ b
 giba	ɡ ɪ b ʌ
+gidah	ɡ ɪ d ʌ h
+gidih	ɡ ɪ d ɪ h
 giirise	ɡ iː ɾ ɪ s ɛ
 giiriseyna	ɡ iː ɾ ɪ s ɛ j n ʌ
 giiru	ɡ iː ɾ ʊ
@@ -944,6 +954,7 @@ kabba	k ʌ b b ʌ
 kabella	k ʌ b ɛ l l ʌ
 kabellaali	k ʌ b ɛ lː aː l ɪ
 kabir	k ʌ b ɪ ɾ
+kabqi	k ʌ b ʕ i
 kabxa	k ʌ b ɖ ʌ
 kaca	k ʌ ħ ʌ
 kacca	k ʌ ħ ħ ʌ
@@ -1400,6 +1411,9 @@ saare	s aː ɾ ɛ
 saax	s aː ɖ
 sabti	s ʌ b t ɪ
 sacni	s ʌ ħ n ɪ
+safar	s ʌ f ʌ ɾ
+safare	s ʌ f ʌ ɾ ɛ
+safre	s ʌ f ɾ ɛ
 saga	s ʌ ɡ ʌ
 sagaal	s ʌ ɡ aː l
 sagaala	s ʌ ɡ aː l ʌ
@@ -1524,6 +1538,7 @@ uduure	ʔ ʊ d uː ɾ ɛ
 uftuce	ʔ ʊ f t ʊ ħ ɛ
 ufuy	ʔ ʊ f ʊ j
 ugdube	ʔ ʊ ɡ d ʊ b ɛ
+ugte	ʔ ʊ ɡ t ɛ
 ugucta	ʔ ʊ ɡ ʊ ħ t ʌ
 ugute	ʔ ʊ ɡ ʊ t ɛ
 uguugumo	ʔ ʊ ɡ uː ɡ ʊ m ɔ
@@ -1611,7 +1626,10 @@ wakri	w ʌ k ɾ ɪ
 wale	w ʌ l ɛ
 walqini	w ʌ l ʕ i n ɪ
 wana	w ʌ n ʌ
+wankaraaraq	w ʌ ŋ k ʌ ɾ aː ɾ ʌ ʕ
 wanna	w ʌ n n ʌ
+wanni	w ʌ n n ɪ
+wanni	w ʌ nː ɪ
 wanxef	w ʌ ɳ ɖ ɛ f
 wanxefta	w ʌ ɳ ɖ ɛ f t ʌ
 wanxeftitte	w ʌ ɳ ɖ ɛ f t ɪ t t ɛ
@@ -1673,6 +1691,7 @@ xeflih	ɖ ɛ f l ɪ h
 xergeera	ɖ ɛ ɾ ɡ eː ɾ ʌ
 xiba	ɖ ɪ b ʌ
 xiiba	ɖ iː b ʌ
+xiiko	ɖ iː k ɔ
 xiine	ɖ iː n ɛ
 ximmo	ɖ ɪ m m ɔ
 ximo	ɖ ɪ m ɔ
