@@ -17,6 +17,7 @@ Hongipua	h ɔ ŋ i p ʉ ɐ
 Hopatāone	h ɔ p ɐ t ɑː ɔ n ɛ
 Huitene	h ʉ i t ɛ n ɛ
 Hune	h ʉ n ɛ
+Hāmoa	h ɑː m ɔ ɐ
 Hānuere	h ɑː n ʉ ɛ ɾ ɛ
 Hātarei	h ɑː t ɐ ɾ ɛ i
 Hōrana	h oː ɾ ɐ n ɐ
@@ -26,15 +27,18 @@ Ihowā	i h ɔ w ɑː
 Ingarihi	i ŋ ɐ ɾ i h i
 Kaiana	k ɐ i ɐ n ɐ
 Kaikōura	k ɐ i k oː ʉ ɾ ɐ
-Karon	k ɐ ɾ ɔ n
 Kirihimete	k i ɾ i h i m ɛ t ɛ
 Kirikiriroa	k i ɾ i k i ɾ i ɾ ɔ ɐ
 Kāha	k ɑː h ɐ
 Kānapera	k ɑː n ɐ p ɛ ɾ ɐ
+Kōpū	k oː p uː
+Kōpūnui	k oː p uː n ʉ i
+Kūwatawata	k uː w ɐ t ɐ w ɐ t ɐ
 Makanui	m ɐ k ɐ n ʉ i
 Mane	m ɐ n ɛ
 Manei	m ɐ n ɛ i
 Matariki	m ɐ t ɐ ɾ i k i
+Matawhero	m ɐ t ɐ f ɛ ɾ ɔ
 Matiu	m ɐ t i ʉ
 Mei	m ɛ i
 Mihi	m i h i
@@ -52,10 +56,12 @@ Nōwei	n oː w ɛ i
 Oketopa	ɔ k ɛ t ɔ p ɐ
 Paekākāriki	p ɐ ɛ k ɑː k ɑː ɾ i k i
 Pakangakite	p ɐ k ɐ ŋ ɐ k i t ɛ
+Papatūānuku	p ɐ p ɐ t uː ɑː n ʉ k ʉ
 Paraire	p ɐ ɾ ɐ i ɾ ɛ
 Paramata	p ɐ ɾ ɐ m ɐ t ɐ
 Paraparaumu	p ɐ ɾ ɐ p ɐ ɾ ɐ ʉ m ʉ
 Pararata	p ɐ ɾ ɐ ɾ ɐ t ɐ
+Pareārau	p ɐ ɾ ɛ ɑː ɾ ɐ ʉ
 Parihitini	p ɐ ɾ i h i t i n i
 Peterehema	p ɛ t ɛ ɾ ɛ h ɛ m ɐ
 Piripane	p i ɾ i p ɐ n ɛ
@@ -86,11 +92,15 @@ Rātū	ɾ ɑː t uː
 Rāwhā	ɾ ɑː f ɑː
 Rēnata	ɾ eː n ɐ t ɐ
 Rūhia	ɾ uː h i ɐ
+Takero	t ɐ k ɛ ɾ ɔ
 Tamanuiterā	t ɐ m ɐ n ʉ i t ɛ ɾ ɑː
 Tamatea	t ɐ m ɐ t ɛ ɐ
+Tangaroa	t ɐ ŋ ɐ ɾ ɔ ɐ
+Tararā	t ɐ ɾ ɐ ɾ ɑː
 Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu	t a u m a t a f a k a t a ŋ i h a ŋ a k ɔ a u a u ɔ t a m a t e a t u ɾ i p ʉ k a k a p i k i m a u ŋ a h o ɾ o n ʉ k ʉ p ɔ k a i f e n ʉ a k i t a n a t a h ʉ
 Taupō	t ɐ ʉ p oː
 Tauranga	t ɐ ʉ ɾ ɐ ŋ ɐ
+Tipene	t i p ɛ n ɛ
 Tuna	t ʉ n ɐ
 Tāite	t ɑː i t ɛ
 Tāke	t ɑː k ɛ
@@ -105,11 +115,14 @@ Wenerei	w ɛ n ɛ ɾ ɛ i
 Whakatāne	f ɐ k ɐ t ɑː n ɛ
 Whanganui	ˀw a ŋ a n u i
 Whangārei	f ɐ ŋ ɑː ɾ ɛ i
-Whangārei	h a ŋ aː r e i
+Whangārei	h a ŋ aː ɾ e i
 Whinirana	f i n i ɾ ɐ n ɐ
+Whiro	f i ɾ ɔ
+Whērangi	f eː ɾ ɐ ŋ i
 Wānaka	w ɑː n ɐ k ɐ
 Wīwī	w iː w iː
 Wūrongikongi	w uː ɾ ɔ ŋ i k ɔ ŋ i
+a	ɐ
 aha	ɐ h ɐ
 ahakoa	ɐ h ɐ k ɔ ɐ
 ahau	ɐ h ɐ ʉ
@@ -123,7 +136,9 @@ aikiha	ɐ i k i h ɐ
 aitu	ɐ i t ʉ
 aka	ɐ k ɐ
 akaaka	ɐ k ɐ ɐ k ɐ
+ake	ɐ k ɛ
 akeake	ɐ k ɛ ɐ k ɛ
+akepiro	ɐ k ɛ p i ɾ ɔ
 akiaki	ɐ k i ɐ k i
 ako	ɐ k ɔ
 aku	ɐ k ʉ
@@ -131,10 +146,12 @@ ama	ɐ m ɐ
 amapaea	ɐ m ɐ p ɐ ɛ ɐ
 amo	ɐ m ɔ
 ana	ɐ n ɐ
+anahera	ɐ n ɐ h ɛ ɾ ɐ
 anake	ɐ n ɐ k ɛ
 anaterope	ɐ n ɐ t ɛ ɾ ɔ p ɛ
 ane	ɐ n ɛ
 anea	ɐ n ɛ ɐ
+aneane	ɐ n ɛ ɐ n ɛ
 anga	ɐ ŋ ɐ
 angaanga	ɐ ŋ ɐ ɐ ŋ ɐ
 angiangi	ɐ ŋ i ɐ ŋ i
@@ -188,6 +205,8 @@ hanga	h ɐ ŋ ɐ
 hapa	h ɐ p ɐ
 hara	h ɐ ɾ ɐ
 harakeke	h ɐ ɾ ɐ k ɛ k ɛ
+harehare	h ɐ ɾ ɛ h ɐ ɾ ɛ
+hau	h ɐ ʉ
 haumaru	h ɐ ʉ m ɐ ɾ ʉ
 he	h ɛ
 hei	h ɛ i
@@ -226,9 +245,11 @@ hukapapa	h ʉ k ɐ p ɐ p ɐ
 huke	h ʉ k ɛ
 hune	h ʉ n ɛ
 hunga	h ʉ ŋ ɐ
+hupa	h ʉ p ɐ
 hura	h ʉ ɾ ɐ
 huri	h ʉ ɾ i
 huru	h ʉ ɾ ʉ
+hutihuti	h ʉ t i h ʉ t i
 hā	h ɑː
 hākaro	h ɑː k ɐ ɾ ɔ
 hākete	h ɑː k ɛ t ɛ
@@ -236,6 +257,8 @@ hāmana	h ɑː m ɐ n ɐ
 hāmonika	h ɑː m ɔ n i k ɐ
 hānara	h ɑː n ɐ ɾ ɐ
 hāngī	h ɑː ŋ iː
+hāpopo	h ɑː p ɔ p ɔ
+hāro	h ɑː ɾ ɔ
 hāwini	h ɑː w i n i
 hīkoi	h iː k ɔ i
 hītori	h iː t ɔ ɾ i
@@ -268,6 +291,7 @@ kahu	k ɐ h ʉ
 kahurangi	k ɐ h ʉ ɾ ɐ ŋ i
 kai	k ɐ i
 kaimoana	k ɐ i m ɔ ɐ n ɐ
+kaitangata	k ɐ i t ɐ ŋ ɐ t ɐ
 kaitiakitanga	k ɐ i t i ɐ k i t ɐ ŋ ɐ
 kakakaka	k ɐ k ɐ k ɐ k ɐ
 kakano	k ɐ k ɐ n ɔ
@@ -315,6 +339,7 @@ keke	k ɛ k ɛ
 kererū	k ɛ ɾ ɛ ɾ uː
 keri	k ɛ ɾ i
 kete	k ɛ t ɛ
+ketekete	k ɛ t ɛ k ɛ t ɛ
 kia	k i ɐ
 kiekie	k i ɛ k i ɛ
 kihikihitara	k i h i k i h i t ɐ ɾ ɐ
@@ -333,6 +358,7 @@ kiwi	k i w i
 kiwikiwi	k i w i k i w i
 koata	k ɔ ɐ t ɐ
 koe	k ɔ ɛ
+koe	kʷ ɛ
 kohe	k ɔ h ɛ
 kohekohe	k ɔ h ɛ k ɔ h ɛ
 kohu	k ɔ h ʉ
@@ -345,12 +371,15 @@ kope	k ɔ p ɛ
 kore	k ɔ ɾ ɛ
 koro	k ɔ ɾ ɔ
 koromatua	k ɔ ɾ ɔ m ɐ t ʉ ɐ
+kororā	k ɔ ɾ ɔ ɾ ɑː
 koru	k ɔ ɾ ʉ
 kotahi	k ɔ t ɐ h i
 kotiate	k ɔ t i ɐ t ɛ
 kotoreke	k ɔ t ɔ ɾ ɛ k ɛ
 koura	k ɔ ʉ ɾ ɐ
 koutou	k ɔ ʉ t ɔ ʉ
+kui	k ʉ i
+kuia	k ʉ i ɐ
 kuihi	k ʉ i h i
 kuihipere	k ʉ i h i p ɛ ɾ ɛ
 kuku	k ʉ k ʉ
@@ -373,6 +402,7 @@ kākāpō	k ɑː k ɑː p oː
 kākāriki	k ɑː k ɑː ɾ i k i
 kāmera	k ɑː m ɛ ɾ ɐ
 kānga	k ɑː ŋ ɐ
+kāore	k ɑː ɔ ɾ ɛ
 kāpata	k ɑː p ɐ t ɐ
 kārani	k ɑː ɾ ɐ n i
 kārapu	k ɑː ɾ ɐ p ʉ
@@ -383,6 +413,8 @@ kāwai	k ɑː w ɐ i
 kāwana	k ɑː w ɐ n ɐ
 kāwanatanga	k ɑː w ɐ n ɐ t ɐ ŋ ɐ
 kāwhe	k ɑː f ɛ
+kēhua	k eː h ʉ ɐ
+kēkē	k eː k eː
 kī	k iː
 kīnaki	k iː n ɐ k i
 kīngi	k iː ŋ i
@@ -391,12 +423,14 @@ kōauau	k oː ɐ ʉ ɐ ʉ
 kōhanga	k oː h ɐ ŋ ɐ
 kōhua	k oː h ʉ ɐ
 kōhue	k oː h ʉ ɛ
+kōkako	k oː k ɐ k ɔ
 kōkō	k oː k oː
 kōpaki	k oː p ɐ k i
 kōpī	k oː p iː
 kōpū	k oː p uː
 kōrero	k oː ɾ ɛ ɾ ɔ
 kōrua	k oː ɾ ʉ ɐ
+kōtare	k oː t ɐ ɾ ɛ
 kōura	k oː ʉ ɾ ɐ
 kōuraura	k oː ʉ ɾ ɐ ʉ ɾ ɐ
 kōwhai	k oː f ɐ i
@@ -475,6 +509,7 @@ motopaika	m ɔ t ɔ p ɐ i k ɐ
 motu	m ɔ t ʉ
 mua	m ʉ ɐ
 muhumuhu	m ʉ h ʉ m ʉ h ʉ
+muka	m ʉ k ɐ
 mura	m ʉ ɾ ɐ
 muri	m ʉ ɾ i
 mutu	m ʉ t ʉ
@@ -502,6 +537,9 @@ māua	m ɑː ʉ ɐ
 māwhero	m ɑː f ɛ ɾ ɔ
 mētara	m eː t ɐ ɾ ɐ
 mīti	m iː t i
+mō	m oː
+mō	m ɔ
+mōhio	m oː h i ɔ
 mōkō	m oː k oː
 mōmona	m oː m ɔ n ɐ
 mōrena	m oː ɾ ɛ n ɐ
@@ -569,6 +607,7 @@ parore	p a ɾ o ɾ e
 parāoa	p ɐ ɾ ɑː ɔ ɐ
 pata	p ɐ t ɐ
 patu	p ɐ t ʉ
+patupaiarehe	p ɐ t ʉ p ɐ i ɐ ɾ ɛ h ɛ
 pea	p ɛ ɐ
 peara	p ɛ ɐ ɾ ɐ
 peka	p ɛ k ɐ
@@ -600,6 +639,7 @@ pona	p ɔ n ɐ
 pongipongi	p ɔ ŋ i p ɔ ŋ i
 poniu	p ɔ n i ʉ
 pono	p ɔ n ɔ
+popo	p ɔ p ɔ
 poro	p ɔ ɾ ɔ
 poroporo	p ɔ ɾ ɔ p ɔ ɾ ɔ
 poti	p ɔ t i
@@ -622,12 +662,14 @@ puta	p ʉ t ɐ
 putiputi	p ʉ t i p ʉ t i
 pā	p ɑː
 pāhihi	p ɑː h i h i
+pākarutanga	p ɑː k ɐ ɾ ʉ t ɐ ŋ ɐ
 pākau	p ɑː k ɐ ʉ
 pākehā	p ɑː k ɛ h ɑː
 pākete	p ɑː k ɛ t ɛ
 pārara	p ɑː ɾ ɐ ɾ ɐ
 pāremata	p ɑː ɾ ɛ m ɐ t ɐ
 pāreti	p ɑː ɾ ɛ t i
+pāteke	p ɑː t ɛ k ɛ
 pāti	p ɑː t i
 pātiki	p ɑː t i k i
 pāua	p ɑː ʉ ɐ
@@ -665,6 +707,7 @@ raka	ɾ ɐ k ɐ
 raki	ɾ ɐ k i
 rakiraki	ɾ ɐ k i ɾ ɐ k i
 rama	ɾ ɐ m ɐ
+rangahau	ɾ ɐ ŋ ɐ h ɐ ʉ
 rangatira	ɾ ɐ ŋ ɐ t i ɾ ɐ
 rangatiratanga	ɾ ɐ ŋ ɐ t i ɾ ɐ t ɐ ŋ ɐ
 rangi	ɾ ɐ ŋ i
@@ -673,6 +716,7 @@ rapunga	ɾ ɐ p ʉ ŋ ɐ
 rara	ɾ ɐ ɾ ɐ
 raro	ɾ ɐ ɾ ɔ
 rau	ɾ ɐ ʉ
+rauemi	ɾ ɐ ʉ ɛ m i
 raumanga	ɾ ɐ ʉ m ɐ ŋ ɐ
 rawa	ɾ ɐ w ɐ
 rehu	ɾ ɛ h ʉ
@@ -682,6 +726,7 @@ reme	ɾ ɛ m ɛ
 renga	ɾ ɛ ŋ ɐ
 rengarenga	ɾ ɛ ŋ ɐ ɾ ɛ ŋ ɐ
 reo	ɾ ɛ ɔ
+rere	ɾ ɛ ɾ ɛ
 rewa	ɾ ɛ w ɐ
 riha	ɾ i h ɐ
 riki	ɾ i k i
@@ -690,6 +735,7 @@ rimu	ɾ i m ʉ
 ringa	ɾ i ŋ ɐ
 ripi	ɾ i p i
 ripo	ɾ i p ɔ
+riroriro	ɾ i ɾ ɔ ɾ i ɾ ɔ
 roa	ɾ ɔ ɐ
 roaka	ɾ ɔ ɐ k ɐ
 roha	ɾ ɔ h ɐ
@@ -734,14 +780,19 @@ tahito	t ɐ h i t ɔ
 tahu	t ɐ h ʉ
 tahua	t ɐ h ʉ ɐ
 tai	t ɐ i
+taiaki	t ɐ i ɐ k i
 taika	t ɐ i k ɐ
+taikoa	t ɐ i k ɔ ɐ
+taina	t ɐ i n ɐ
 taka	t ɐ k ɐ
 takahē	t ɐ k ɐ h eː
+take	t ɐ k ɛ
 takeketonga	t ɐ k ɛ k ɛ t ɔ ŋ ɐ
 takihī	t ɐ k i h iː
 takiwā	t ɐ k i w ɑː
 takiwātanga	t ɐ k i w ɑː t ɐ ŋ ɐ
 taku	t ɐ k ʉ
+takē	t ɐ k eː
 tama	t ɐ m ɐ
 tamahine	t ɐ m ɐ h i n ɛ
 tamaiti	t ɐ m ɐ i t i
@@ -767,12 +818,16 @@ tarākona	t ɐ ɾ ɑː k ɔ n ɐ
 tarāpunga	t ɐ ɾ ɑː p ʉ ŋ ɐ
 tatau	t ɐ t ɐ ʉ
 tau	t ɐ ʉ
+tauhou	t ɐ ʉ h ɔ ʉ
+tauira	t ɐ ʉ i ɾ ɐ
+tauiwi	t ɐ ʉ i w i
 taumata	t ɐ ʉ m ɐ t ɐ
 taura	t ɐ ʉ ɾ ɐ
 tauraki	t ɐ ʉ ɾ ɐ k i
 tauranga	t ɐ ʉ ɾ ɐ ŋ ɐ
 te	t ɛ
 tea	t ɛ ɐ
+teina	t ɛ i n ɐ
 teka	t ɛ k ɐ
 tekau	t ɛ k ɐ ʉ
 tenga	t ɛ ŋ ɐ
@@ -802,6 +857,7 @@ toko	t ɔ k ɔ
 tokotoko	t ɔ k ɔ t ɔ k ɔ
 tona	t ɔ n ɐ
 tonga	t ɔ ŋ ɐ
+tonu	t ɔ n ʉ
 tore	t ɔ ɾ ɛ
 toro	t ɔ ɾ ɔ
 toru	t ɔ ɾ ʉ
@@ -810,6 +866,7 @@ toto	t ɔ t ɔ
 tua	t ʉ ɐ
 tuahine	t ʉ ɐ h i n ɛ
 tuahiwi	t ʉ ɐ h i w i
+tuhi	t ʉ h i
 tui	t ʉ i
 tuitui	t ʉ i t ʉ i
 tuke	t ʉ k ɛ
@@ -849,16 +906,21 @@ tēpu	t eː p ʉ
 tētahi	t eː t ɐ h i
 tētē	t eː t eː
 tī	t iː
+tīaho	t iː ɐ h ɔ
 tīhi	t iː h i
+tīmata	t iː m ɐ t ɐ
+tīmatanga	t iː m ɐ t ɐ ŋ ɐ
 tīra	t iː ɾ ɐ
 tō	t oː
 tōhi	t oː h i
+tōkere	t oː k ɛ ɾ ɛ
 tōna	t oː n ɐ
 tōtara	t oː t ɐ ɾ ɐ
 tōu	t oː ʉ
 tū	t uː
 tūmanako	t uː m ɐ n ɐ k ɔ
 tūmau	t uː m ɐ ʉ
+tūpāpaku	t uː p ɑː p ɐ k ʉ
 tūtae	t uː t ɐ ɛ
 tūtaki	t uː t ɐ k i
 tūāuri	t uː ɑː ʉ ɾ i
@@ -890,6 +952,7 @@ wahakura	w ɐ h ɐ k ʉ ɾ ɐ
 wahawaha	w ɐ h ɐ w ɐ h ɐ
 wahine	w ɐ h i n ɛ
 wai	w ɐ i
+waihāro	w ɐ i h ɑː ɾ ɔ
 waimarie	w ɐ i m ɐ ɾ i ɛ
 waiporoporo	w ɐ i p ɔ ɾ ɔ p ɔ ɾ ɔ
 wairua	w ɐ i ɾ ʉ ɐ
@@ -911,10 +974,13 @@ wh	h
 wh	ˀw
 whaea	f ɐ ɛ ɐ
 whai	f ɐ i
+whakaahua	f ɐ k ɐ ɐ h ʉ ɐ
 whakaari	f ɐ k ɐ ɐ ɾ i
 whakaaro	f ɐ k ɐ ɐ ɾ ɔ
 whakaatu	f ɐ k ɐ ɐ t ʉ
 whakaauau	f ɐ k ɐ ɐ ʉ ɐ ʉ
+whakahaere	f ɐ k ɐ h ɐ ɛ ɾ ɛ
+whakaira	f ɐ k ɐ i ɾ ɐ
 whakamahara	f ɐ k ɐ m ɐ h ɐ ɾ ɐ
 whakamauī	f ɐ k ɐ m ɐ ʉ iː
 whakapakotanga	f ɐ k ɐ p ɐ k ɔ t ɐ ŋ ɐ
@@ -976,6 +1042,8 @@ wānanga	w ɑː n ɐ ŋ ɐ
 āhuahanga	ɑː h ʉ ɐ h ɐ ŋ ɐ
 āhuatanga	ɑː h ʉ ɐ t ɐ ŋ ɐ
 āhumehume	ɑː h ʉ m ɛ h ʉ m ɛ
+āki	ɑː k i
+ākonga	ɑː k ɔ ŋ ɐ
 āku	ɑː k ʉ
 āna	ɑː n ɐ
 ānau	ɑː n ɐ ʉ
@@ -992,6 +1060,7 @@ wānanga	w ɑː n ɐ ŋ ɐ
 ātea	ɑː t ɛ ɐ
 āu	ɑː ʉ
 āwhato	ɑː f ɐ t ɔ
+āwhio	ɑː f i ɔ
 āwhiowhio	ɑː f i ɔ f i ɔ
 āwhā	ɑː f ɑː
 ē	eː
@@ -1002,6 +1071,7 @@ wānanga	w ɑː n ɐ ŋ ɐ
 Ōpango	oː p ɐ ŋ ɔ
 Ōtākou	oː t ɑː k ɔ ʉ
 ō	oː
+ōi	oː i
 ōku	oː k ʉ
 ōna	oː n ɐ
 ōrea	oː ɾ ɛ ɐ

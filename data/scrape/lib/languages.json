@@ -9,6 +9,9 @@
     },
     "aau": {
         "iso639_name": "Abau",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "aau",
         "wiktionary_name": "Abau"
     },
@@ -57,6 +60,10 @@
     },
     "aeb": {
         "iso639_name": "Tunisian Arabic",
+        "script": {
+            "arab": "Arabic",
+            "hebr": "Hebrew"
+        },
         "wiktionary_code": "aeb",
         "wiktionary_name": "Tunisian Arabic"
     },
@@ -105,6 +112,9 @@
     },
     "aka": {
         "iso639_name": "Akan",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "ak",
         "wiktionary_name": "Akan"
     },
@@ -119,6 +129,9 @@
     },
     "akl": {
         "iso639_name": "Aklanon",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "akl",
         "wiktionary_name": "Aklanon"
     },
@@ -140,11 +153,17 @@
     },
     "alu": {
         "iso639_name": "'Are'are",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "alu",
         "wiktionary_name": "'Are'are"
     },
     "amf": {
         "iso639_name": "Hamer-Banna",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "amf",
         "wiktionary_name": "Hamar"
     },
@@ -253,6 +272,11 @@
     },
     "ave": {
         "iso639_name": "Avestan",
+        "script": {
+            "avst": "Avestan",
+            "deva": "Devanagari",
+            "gujr": "Gujarati"
+        },
         "wiktionary_code": "ae",
         "wiktionary_name": "Avestan"
     },
@@ -372,6 +396,9 @@
     },
     "bew": {
         "iso639_name": "Betawi",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "bew",
         "wiktionary_name": "Betawi"
     },
@@ -403,6 +430,9 @@
     },
     "blc": {
         "iso639_name": "Bella Coola",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "blc",
         "wiktionary_name": "Nuxalk"
     },
@@ -433,6 +463,10 @@
     },
     "bsk": {
         "iso639_name": "Burushaski",
+        "script": {
+            "arab": "Arabic",
+            "latn": "Latin"
+        },
         "wiktionary_code": "bsk",
         "wiktionary_name": "Burushaski"
     },
@@ -483,6 +517,9 @@
     },
     "cbk": {
         "iso639_name": "Chavacano",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "cbk",
         "wiktionary_name": "Chavacano"
     },
@@ -564,6 +601,9 @@
     },
     "chv": {
         "iso639_name": "Chuvash",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "cv",
         "wiktionary_name": "Chuvash"
     },
@@ -710,6 +750,9 @@
     },
     "cub": {
         "iso639_name": "Cubeo",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "cub",
         "wiktionary_name": "Cubeo"
     },
@@ -993,11 +1036,17 @@
     },
     "fur": {
         "iso639_name": "Friulian",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "fur",
         "wiktionary_name": "Friulian"
     },
     "gag": {
         "iso639_name": "Gagauz",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "gag",
         "wiktionary_name": "Gagauz"
     },
@@ -1019,6 +1068,9 @@
     },
     "gho": {
         "iso639_name": "Ghomara",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "gho",
         "wiktionary_name": "Ghomara"
     },
@@ -1223,6 +1275,9 @@
     },
     "hei": {
         "iso639_name": "Heiltsuk",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "hei",
         "wiktionary_name": "Heiltsuk"
     },
@@ -1246,6 +1301,10 @@
     },
     "hnn": {
         "iso639_name": "Hanunoo",
+        "script": {
+            "hano": "Hanunoo",
+            "latn": "Latin"
+        },
         "wiktionary_code": "hnn",
         "wiktionary_name": "Hanunoo"
     },
@@ -1328,6 +1387,9 @@
     },
     "ibl": {
         "iso639_name": "Ibaloi",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "ibl",
         "wiktionary_name": "Ibaloi"
     },
@@ -1441,6 +1503,10 @@
     },
     "jdt": {
         "iso639_name": "Judeo-Tat",
+        "script": {
+            "cyrl": "Cyrillic",
+            "latn": "Latin"
+        },
         "wiktionary_code": "jdt",
         "wiktionary_name": "Judeo-Tat"
     },
@@ -1466,6 +1532,10 @@
     },
     "kab": {
         "iso639_name": "Kabyle",
+        "script": {
+            "latn": "Latin",
+            "zyyy": "Common"
+        },
         "wiktionary_code": "kab",
         "wiktionary_name": "Kabyle"
     },
@@ -1525,6 +1595,9 @@
     },
     "kbc": {
         "iso639_name": "Kadiwéu",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "kbc",
         "wiktionary_name": "Kadiwéu"
     },
@@ -1538,6 +1611,9 @@
     },
     "ket": {
         "iso639_name": "Ket",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "ket",
         "wiktionary_name": "Ket"
     },
@@ -1551,6 +1627,9 @@
     },
     "kha": {
         "iso639_name": "Khasi",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "kha",
         "wiktionary_name": "Khasi"
     },
@@ -1574,6 +1653,9 @@
     },
     "khw": {
         "iso639_name": "Khowar",
+        "script": {
+            "arab": "Arabic"
+        },
         "wiktionary_code": "khw",
         "wiktionary_name": "Khowar"
     },
@@ -1604,6 +1686,9 @@
     },
     "kky": {
         "iso639_name": "Guugu Yimidhirr",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "kky",
         "wiktionary_name": "Guugu Yimidhirr"
     },
@@ -1635,6 +1720,9 @@
     },
     "kne": {
         "iso639_name": "Kankanaey",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "kne",
         "wiktionary_name": "Kankanaey"
     },
@@ -1737,6 +1825,9 @@
     },
     "laa": {
         "iso639_name": "Southern Subanen",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "laa",
         "wiktionary_name": "Lapuyan Subanun"
     },
@@ -1788,6 +1879,9 @@
     },
     "lep": {
         "iso639_name": "Lepcha",
+        "script": {
+            "lepc": "Lepcha"
+        },
         "wiktionary_code": "lep",
         "wiktionary_name": "Lepcha"
     },
@@ -1981,11 +2075,17 @@
     },
     "max": {
         "iso639_name": "North Moluccan Malay",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "max",
         "wiktionary_name": "North Moluccan Malay"
     },
     "maz": {
         "iso639_name": "Central Mazahua",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "maz",
         "wiktionary_name": "Central Mazahua"
     },
@@ -2016,11 +2116,19 @@
     },
     "mdr": {
         "iso639_name": "Mandar",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "mdr",
         "wiktionary_name": "Mandar"
     },
     "mfa": {
         "iso639_name": "Pattani Malay",
+        "script": {
+            "arab": "Arabic",
+            "latn": "Latin",
+            "thai": "Thai"
+        },
         "wiktionary_code": "mfa",
         "wiktionary_name": "Pattani Malay"
     },
@@ -2042,6 +2150,9 @@
     },
     "mhr": {
         "iso639_name": "Eastern Mari",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "mhr",
         "wiktionary_name": "Eastern Mari"
     },
@@ -2064,6 +2175,9 @@
     },
     "mkj": {
         "iso639_name": "Mokilese",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "mkj",
         "wiktionary_name": "Mokilese"
     },
@@ -2093,6 +2207,9 @@
     },
     "mni": {
         "iso639_name": "Manipuri",
+        "script": {
+            "mtei": "Meetei Mayek"
+        },
         "wiktionary_code": "mni",
         "wiktionary_name": "Manipuri"
     },
@@ -2157,6 +2274,9 @@
     },
     "mrj": {
         "iso639_name": "Western Mari",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "mrj",
         "wiktionary_name": "Western Mari"
     },
@@ -2179,6 +2299,9 @@
     },
     "mus": {
         "iso639_name": "Creek",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "mus",
         "wiktionary_name": "Creek"
     },
@@ -2195,6 +2318,9 @@
     },
     "mwl": {
         "iso639_name": "Mirandese",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "mwl",
         "wiktionary_name": "Mirandese"
     },
@@ -2218,11 +2344,17 @@
     },
     "myv": {
         "iso639_name": "Erzya",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "myv",
         "wiktionary_name": "Erzya"
     },
     "mzs": {
         "iso639_name": "Macanese",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "mzs",
         "wiktionary_name": "Macanese"
     },
@@ -2368,13 +2500,17 @@
     },
     "nod": {
         "iso639_name": "Northern Thai",
+        "script": {
+            "thai": "Thai"
+        },
         "wiktionary_code": "nod",
         "wiktionary_name": "Northern Thai"
     },
     "non": {
         "iso639_name": "Old Norse",
         "script": {
-            "latn": "Latin"
+            "latn": "Latin",
+            "runr": "Runic"
         },
         "wiktionary_code": "non",
         "wiktionary_name": "Old Norse"
@@ -2462,6 +2598,9 @@
     },
     "okz": {
         "iso639_name": "Old Khmer",
+        "script": {
+            "khmr": "Khmer"
+        },
         "wiktionary_code": "okz",
         "wiktionary_name": "Old Khmer"
     },
@@ -2483,6 +2622,10 @@
     },
     "orm": {
         "iso639_name": "Oromo",
+        "script": {
+            "latn": "Latin",
+            "zyyy": "Common"
+        },
         "wiktionary_code": "om",
         "wiktionary_name": "Oromo"
     },
@@ -2496,6 +2639,10 @@
     },
     "osa": {
         "iso639_name": "Osage",
+        "script": {
+            "latn": "Latin",
+            "osge": "Osage"
+        },
         "wiktionary_code": "osa",
         "wiktionary_name": "Osage"
     },
@@ -2592,6 +2739,9 @@
     },
     "pgu": {
         "iso639_name": "Pagu",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "pgu",
         "wiktionary_name": "Pagu"
     },
@@ -2630,6 +2780,9 @@
     },
     "pon": {
         "iso639_name": "Pohnpeian",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "pon",
         "wiktionary_name": "Pohnpeian"
     },
@@ -2648,6 +2801,9 @@
     },
     "pot": {
         "iso639_name": "Potawatomi",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "pot",
         "wiktionary_name": "Potawatomi"
     },
@@ -2701,6 +2857,9 @@
     },
     "que": {
         "iso639_name": "Quechua",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "qu",
         "wiktionary_name": "Quechua"
     },
@@ -2722,11 +2881,18 @@
     },
     "rif": {
         "iso639_name": "Tarifit",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "rif",
         "wiktionary_name": "Tarifit"
     },
     "rml": {
         "iso639_name": "Baltic Romani",
+        "script": {
+            "cyrl": "Cyrillic",
+            "latn": "Latin"
+        },
         "wiktionary_code": "rml",
         "wiktionary_name": "Baltic Romani"
     },
@@ -2796,7 +2962,8 @@
         "iso639_name": "Yakut",
         "script": {
             "cyrl": "Cyrillic",
-            "latn": "Latin"
+            "latn": "Latin",
+            "zyyy": "Common"
         },
         "wiktionary_code": "sah",
         "wiktionary_name": "Yakut"
@@ -2819,6 +2986,10 @@
     },
     "sat": {
         "iso639_name": "Santali",
+        "script": {
+            "latn": "Latin",
+            "olck": "Ol Chiki"
+        },
         "wiktionary_code": "sat",
         "wiktionary_name": "Santali"
     },
@@ -2872,6 +3043,12 @@
     },
     "sgh": {
         "iso639_name": "Shughni",
+        "script": {
+            "arab": "Arabic",
+            "cyrl": "Cyrillic",
+            "grek": "Greek",
+            "latn": "Latin"
+        },
         "wiktionary_code": "sgh",
         "wiktionary_name": "Shughni"
     },
@@ -2936,6 +3113,9 @@
     },
     "skb": {
         "iso639_name": "Saek",
+        "script": {
+            "thai": "Thai"
+        },
         "wiktionary_code": "skb",
         "wiktionary_name": "Saek"
     },
@@ -3001,6 +3181,11 @@
     },
     "som": {
         "iso639_name": "Somali",
+        "script": {
+            "arab": "Arabic",
+            "latn": "Latin",
+            "zyyy": "Common"
+        },
         "wiktionary_code": "so",
         "wiktionary_name": "Somali"
     },
@@ -3028,6 +3213,11 @@
     },
     "srb": {
         "iso639_name": "Sora",
+        "script": {
+            "latn": "Latin",
+            "orya": "Oriya",
+            "sora": "Sora Sompeng"
+        },
         "wiktionary_code": "srb",
         "wiktionary_name": "Sora"
     },
@@ -3075,6 +3265,11 @@
     },
     "sun": {
         "iso639_name": "Sundanese",
+        "script": {
+            "arab": "Arabic",
+            "latn": "Latin",
+            "sund": "Sundanese"
+        },
         "wiktionary_code": "su",
         "wiktionary_name": "Sundanese"
     },
@@ -3123,11 +3318,18 @@
     },
     "szy": {
         "iso639_name": "Sakizaya",
+        "script": {
+            "latn": "Latin",
+            "zyyy": "Common"
+        },
         "wiktionary_code": "szy",
         "wiktionary_name": "Sakizaya"
     },
     "taa": {
         "iso639_name": "Lower Tanana",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "taa",
         "wiktionary_name": "Lower Tanana"
     },
@@ -3150,6 +3352,11 @@
     },
     "tcy": {
         "iso639_name": "Tulu",
+        "script": {
+            "knda": "Kannada",
+            "mlym": "Malayalam",
+            "tutg": "Tulu Tigalari"
+        },
         "wiktionary_code": "tcy",
         "wiktionary_name": "Tulu"
     },
@@ -3172,6 +3379,9 @@
     },
     "tfn": {
         "iso639_name": "Tanaina",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "tfn",
         "wiktionary_name": "Dena'ina"
     },
@@ -3221,7 +3431,8 @@
     "tli": {
         "iso639_name": "Tlingit",
         "script": {
-            "latn": "Latin"
+            "latn": "Latin",
+            "zyyy": "Common"
         },
         "wiktionary_code": "tli",
         "wiktionary_name": "Tlingit"
@@ -3245,6 +3456,9 @@
     },
     "trc": {
         "iso639_name": "Copala Triqui",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "trc",
         "wiktionary_name": "Copala Triqui"
     },
@@ -3258,6 +3472,9 @@
     },
     "tsg": {
         "iso639_name": "Tausug",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "tsg",
         "wiktionary_name": "Tausug"
     },
@@ -3271,6 +3488,9 @@
     },
     "ttj": {
         "iso639_name": "Tooro",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "ttj",
         "wiktionary_name": "Tooro"
     },
@@ -3311,6 +3531,9 @@
     },
     "tyz": {
         "iso639_name": "Tày",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "tyz",
         "wiktionary_name": "Tày"
     },
@@ -3340,6 +3563,9 @@
     },
     "udm": {
         "iso639_name": "Udmurt",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "udm",
         "wiktionary_name": "Udmurt"
     },
@@ -3372,6 +3598,9 @@
     },
     "unm": {
         "iso639_name": "Unami",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "unm",
         "wiktionary_name": "Unami"
     },
@@ -3393,6 +3622,9 @@
     },
     "uum": {
         "iso639_name": "Urum",
+        "script": {
+            "cyrl": "Cyrillic"
+        },
         "wiktionary_code": "uum",
         "wiktionary_name": "Urum"
     },
@@ -3522,6 +3754,9 @@
     },
     "xbc": {
         "iso639_name": "Bactrian",
+        "script": {
+            "grek": "Greek"
+        },
         "wiktionary_code": "xbc",
         "wiktionary_name": "Bactrian"
     },
@@ -3529,7 +3764,8 @@
         "iso639_name": "Xhosa",
         "script": {
             "grek": "Greek",
-            "latn": "Latin"
+            "latn": "Latin",
+            "zzzz": "Unknown"
         },
         "wiktionary_code": "xh",
         "wiktionary_name": "Xhosa"
@@ -3594,6 +3830,11 @@
     },
     "yoi": {
         "iso639_name": "Yonaguni",
+        "script": {
+            "hani": "Han",
+            "hira": "Hiragana",
+            "kana": "Katakana"
+        },
         "wiktionary_code": "yoi",
         "wiktionary_name": "Yonaguni"
     },
@@ -3657,6 +3898,9 @@
     },
     "yur": {
         "iso639_name": "Yurok",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "yur",
         "wiktionary_name": "Yurok"
     },
@@ -3678,11 +3922,17 @@
     },
     "zko": {
         "iso639_name": "Kott",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "zko",
         "wiktionary_name": "Kott"
     },
     "zku": {
         "iso639_name": "Kaurna",
+        "script": {
+            "latn": "Latin"
+        },
         "wiktionary_code": "zku",
         "wiktionary_name": "Kaurna"
     },

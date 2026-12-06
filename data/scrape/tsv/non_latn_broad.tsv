@@ -21,6 +21,9 @@ Dómarr	d oː m a rː
 Dómarr	d õː m ɑ rː
 Eileifr	ɛ i l ɛ i v r̩
 Eiláfr	ɛ iː l ɒː v r̩
+Einriði	e i n r i ð i
+Einriði	ɛ̃ ĩ n r ɪ ð ɪ
+Einriði	ɛ̃ ĩ̯ n r i ð e
 Grǿnland	ɡ r ø̃ː n l a n d
 Heimdallr	h ɛ̃ ĩ m d ɑ lː r̩
 Hervarðr	h e r v a r ð r
@@ -58,6 +61,8 @@ Yngvildr	ỹ n ɡ w i l d r
 afar	a v a r
 afl	ɑ v l̩
 afr	a v r̩
+aka	a k a
+aki	a k i
 akkeri	ã kː e r i
 allr	ɑ lː r̩
 andsǿlis	a n d s øː l i s
@@ -73,7 +78,11 @@ atgørvi	a t ɡ ø r w i
 athugall	a t h u ɣ a lː
 aurr	ɑ u rː
 auðr	ɑ u ð r̩
+baka	b a k a
+bakki	b ã kː i
+baun	b ɔ u n
 bekkr	b ɛ kː r̩
+berg	b e r ɡ
 biðja	b i ð j ɑ
 bjó	b j oː
 bjósk	b j oː s k
@@ -83,35 +92,47 @@ blár	b l ɑː r
 blót	b l oː t
 blóð	b l oː ð
 blý	b l yː
+braka	b r a k a
 brestr	b r e s t r̩
 brúnn	b r uː nː
+brúðr	b r uː ð r̩
 burðugr	b u r ð u ɣ r
 bytna	b y t n a
 búfé	b uː f eː
 bý	b yː
+býr	b yː r̩
+bǫl	b ɔ l
 bǿr	b øː r
 dagr	d ɑ ɣ r̩
 dimmr	d ĩ mː r̩
 draugr	d r ɑ u ɣ r̩
 dróttinn	d r oː tː ɪ̃ nː
+dverg	d v e r ɡ
 dvergr	d w e r ɣ r̩
 dús	d uː s
+dýr	d yː r̩
 dýrr	d yː rː
+dǫgg	d ɔ ɡː
 edda	e dː a
 efna	e v n a
 eir	ɛ i r
 ek	e k
 ekki	ɛ k k ɪ
+erg	e r ɡ
 ey	e ɥ
 falr	f a l r
 faðir	f ɑ ð ɪ r
 feigr	f ɛ i ɣ r̩
 fiskr	f i s k r̩
 fjall	f j ɑ lː
+fjǫl	f j ɔ l
 fjǫrðr	f j ɒ r d r̩
 flekkr	f l ɛ kː r̩
 flóð	f l oː ð
 frægr	f r ɛː ɣ r
+fróðr	f r oː ð r̩
+fóðr	f oː ð r̩
+fǫlr	f ɔ l r̩
 galdr	ɡ a l d r̩
 galdramaðr	ɡ a l d r a m ã ð r̩
 gandr	ɡ a n d r̩
@@ -120,8 +141,10 @@ gap	ɡ ɑ p
 garðr	ɡ ɑ r ð r̩
 gefa	ɡ e v ɑ
 geir	ɡ ɛ i r
+gjǫf	ɡ j ɔ f
 glý	ɡ l yː
 gný	ɡ n yː
+gnýr	ɡ n yː r̩
 goð	ɡ o ð
 gras	ɡ r ɑ s
 grunnr	ɡ r ũ n n r
@@ -133,76 +156,118 @@ gull	ɡ u lː
 gulr	ɡ u l r̩
 gyðja	ɡ y ð j a
 gás	ɡ ɒ̃ː s
+góðr	ɡ oː ð r̩
 haf	h ɑ v
+haka	h a k a
+hauss	h ɔ u sː
 heimr	h ɛ̃ ĩ m r̩
+help	h e l p
 henda	h e n d a
 himinn	h ĩ m ĩ nː
 hjalt	h j ɑ l t
 hljóð	l̥ j oː ð
+hljóðr	l̥ j oː ð r̩
+hlýr	h l yː r̩
 hof	h o v
 hrafn	r̥ ɑ v n
+hróðr	r̥ oː ð r̩
 hundrað	h ũ n d r ɑ ð
 hvítr	ʍ iː t r̩
 hákarl	h ɑ̃ː k a r l
-híð	h i ð
+híð	h iː ð
 hóll	h oː lː
 hón	h ɒ̃ː n
 hý	h yː
+hýr	h yː r̩
+hǫgg	h ɔ ɡː
 hǫll	h ɒ lː
 hǫnd	h ɒ̃ n d
 hǫrgr	h ɒ r ɣ r̩
 hǫttr	h ɒ tː r̩
 hǫttr	h ɒ tː ɹ̝
+jaka	j a k a
+jaki	j a k i
+jarknasteinn	j ɑ r k n ɑ s t ɛ̃ ĩ nː
 jaðarr	j ɑ ð ɑ rː
 jálmr	j ɑː l m r
 jǫrð	j ɒ r ð
 jǫtnar	j ɒ t n ɑ̃ r
 jǫtunn	j ɒ t ʊ̃ nː
 jǫtunn	j ɔ t u nː
+kaka	k a k a
 kalfi	k ɑ l v ɪ
+kaun	k ɔ u n
 kjalki	k j a l k i
+kjǫl	k j ɔ l
+kjǫlr	k j ɔ l r̩
+knýr	k n yː r̩
 konungr	k o n u n ɡ r
 konungr	k o n u n ɡ ɹ̝
 kunnusta	k u nː u s t a
 kveld	k w ɛ l d
 kví	k w iː
 kvísl	k w iː s l̩
+kvǫl	k v ɔ l
 kyssiligr	k y sː i l i ɣ r
 kytja	k y t j a
 kærr	k ɛː rː
 kúga	k uː ɣ a
+kýr	k yː r̩
 kǫttr	k ɒ tː r̩
+laka	l a k a
+laki	l a k i
 laukr	l ɑ u k r̩
+laun	l ɔ u n
+lauss	l ɔ u sː
+leir	l æ i r
 lilja	l i l j a
 lit	l i t
 lið	l i ð
+ljúfr	l j uː f r̩
 láta	l ɑː t ɑ
 láta	l ɒː t a
 læknishǫnd	l ɛː k n ɪ̃ s h ɒ̃ n d
 lævíss	l ɛː w iː sː
 lík	l iː k
+lúðr	l uː ð r̩
+lǫgg	l ɔ ɡː
+maka	m a k a
+maki	m a k i
+makki	m ã kː i
 megin	m ɛ̃ ɣ ɪ̃ n
+mjǫl	m j ɔ l
 mjǫt	m j̃ ɒ̃ t
 mjǫðr	m j ɒ ð r
 mjǫðr	m j ɔ ð r
 mold	m õ l d
 morginn	m õ r ɣ ɪ̃ nː
 myki	m ỹ k ɪ
-mǫgr	m ɒ̃ ɣ r̩
+móðr	m oː ð r̩
+mǫgr	m ɒ ɣ r̩
+mǫl	m ɔ l
+mǫlr	m ɔ l r̩
 mǫpurr	m ɔ p u rː
 norðmaðr	n õ r ð m ɑ̃ ð r
 norðr	n o r ð r
 nátt	n ɑ̃ː tː
+níu	n iː u
 nótt	n oː tː
+nýr	n yː r̩
 nýr	n ỹː r
+nǫf	n ɔ f
 nǫ́tt	n ɒ̃ː tː
 ragnarǫk	r ɑ ɣ n ɑ̃ r ɒ k
+raka	r a k a
 rakki	r a k k ɪ
 rauðr	r ɑ u ð r̩
 regin	r ɛ ɣ ɪ̃ n
+rjóðr	r j oː ð r̩
 ráðsnjallr	r ɑː ð s n j̃ ɑ̃ lː r̩
+róðr	r oː ð r̩
+rýr	r yː r̩
 rǫk	r ɒ k
 rǫkstóll	r ɒ k s t oː lː
+saka	s a k a
 salr	s ɑ l r̩
 saltr	s ɑ l t r̩
 sandr	s ɑ̃ n d r̩
@@ -211,40 +276,58 @@ seiðkona	s ɛ i θ k õ n ɑ̃
 seiðmaðr	s ɛ i ð m ɑ̃ ð r
 seiðr	s ɛ i ð r̩
 sigrún	s i ɣ r ũː n
+skaka	s k a k a
 skip	s k i p
 skjótr	s k j oː t r̩
 skjǫldr	s k e ɒ̯ l d ɹ̝
 skjǫldr	s k j ɒ l d r̩
 skrælingi	s k r ɛː l ɪ̃ ŋ ɡ ɪ
 skyldr	s k y l d r̩
+skúfr	s k uː f r̩
 ský	s k yː
 slíta	s t l iː t a
 slǿgr	s l øː ɣ r̩
 snjallr	s n j̃ ɑ̃ lː r̩
 snær	s n ɛ̃ː r
+snýr	s n yː r̩
+spaka	s p a k a
+spaki	s p a k i
 spjall	s p j ɑ lː
 spánn	s p ɒ̃ː nː
 spý	s p yː
+spýr	s p yː r̩
+spǫlr	s p ɔ l r̩
 staðr	s t ɑ ð r̩
 steinn	s t ɛ̃ ĩ nː
+stjǫlr	s t j ɔ l r̩
 styrkr	s t y r k r̩
 stóll	s t oː lː
+stúfr	s t uː f r̩
 stǫng	s t ɒ ŋ ɡ
 stǿra	s t øː r a
 svartr	s w a r t r̩
-sær	s æ ɾ
 sær	s ɛː r
 sætt	s ɛː tː
 sætta	s ɛː tː ɑ
 síma	s iː m a
+súrr	s uː rː
+sýr	s yː r̩
+sǫl	s ɔ l
+taka	t a k a
+taki	t a k i
 tal	t ɑ l
+trǫf	t r ɔ f
 tvá	t v ɔ aː
+tíu	t iː u
 tíðr	t iː ð r̩
 tól	t oː l
 tún	t ũː n
 tý	t yː
+týr	t yː r̩
 ungr	ũ ŋ ɡ r
 unnr	ũ nː r̩
+vaka	w a k a
+vaki	w a k i
 valkyrja	w ɑ l k y r j ɑ
 valr	w ɑ l r̩
 valtr	w ɑ l t r̩
@@ -266,9 +349,11 @@ vængr	w ɛ̃ː ŋ ɡ r̩
 vér	v eː r
 víkingr	w iː k i n ɡ r
 víkingr	w iː k i n ɡ ɹ̝
+vǫl	v ɔ l
 vǫllr	v ɒ lː r̩
 vǫllr	v ɔ lː r̩
 vǫllr	w ɒ lː ɹ̝
+vǫlr	v ɔ l r̩
 vǫlva	v ɒ l v a
 vǫlva	w ɒ l w a
 vǫ́rum	w ɔː r u m
@@ -286,6 +371,7 @@ vǫ́rum	w ɔː r u m
 Þorbjǫrg	θ o r b j ø r ɡ
 Þorbjǫrg	θ õ r b j ɒ r ɡ
 Þróndheimr	θ r oː n d h ɛ i m r
+á	ɑː
 álfr	ɑː l v r
 ár	ɑː r
 ár	ɒː r
@@ -295,6 +381,8 @@ vǫ́rum	w ɔː r u m
 íviðja	ĩː w i ð j ɑ
 óðr	oː ð r̩
 óðr	oː ð ɹ̝
+úrr	uː rː
+ýr	yː r̩
 þau	θ ɑ u̯
 þeir	θ ɛ i r
 þess	θ e sː
@@ -302,6 +390,7 @@ vǫ́rum	w ɔː r u m
 þjófr	θ e͜oː β ɹ̝
 þjófr	θ j oː v r̩
 þoka	θ o k ɑ
+þurfa	θ u r v a
 þurs	θ u r s
 þváttr	θ v ɒː tː r̩
 þváttr	θ w ɒː tː ɹ̝
@@ -312,7 +401,9 @@ vǫ́rum	w ɔː r u m
 þýðverskr	θ yː ð w e r s k r̥
 œðr	øː ð r̩
 œðr	øː ð ɹ̝
+ǫl	ɔ l
 ǫld	ɒ l d
+ǫlr	ɔ l r̩
 ɴ	n n
 ꜰ	f f
 ꜱ	s s

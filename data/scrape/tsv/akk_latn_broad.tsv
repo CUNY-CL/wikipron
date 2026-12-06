@@ -30,6 +30,7 @@ Ninua	n i n u a
 Nisaba	n i s a b a
 Pazūzu	p a z uː z u
 Pazūzānu	p a z uː z aː n u
+Rammanu	r a m m a n u
 Sir'alāya	s i r ʔ a l aː j a
 Sîn	s iː n
 Sāmerīna	s aː m e r iː n a
@@ -38,24 +39,34 @@ Ugarit	u ɡ a r i t
 Urarṭu	u r a r tˤ u
 Urašṭu	u r a ʃ tˤ u
 Urušalim	u r u ʃ a l i m
-Yamanāya	j a w a n aː j a
+Yamanāya	j a m a n aː j a
 Yaru'u	j a r u ʔ u
-Yaua	j a u a
 Yaudu	j a u d u
 Yaudāya	j a u d aː j a
 Yaunāya	j a u n aː j a
 Yauḫazi	j a u χ a z i
+Yawa	j a w a
 a'īlu	a ʔ iː l u
 abdu	a b d u
 abnum	a b n u m
+abtum	a b t u m
 abullum	a b u l l u m
 abum	a b u m
+abātum	a b aː t u m
 abīlum	a b iː l u m
 abūbum	a b uː b u m
+adarum	a d a r u m
 addum	a d d u m
 adi	a d i
+adrum	a d r u m
+adāmu	a d aː m u
+adāmum	a d aː m u m
 adānum	a d aː n u m
+adāru	a d aː r u
+adārum	a d aː r u m
 agammum	a ɡ a m m u m
+agannu	a ɡ a n n u
+agannum	a ɡ a n n u m
 akalum	a k a l u m
 akkadûm	a k k a d uː m
 akkû	a k k uː
@@ -93,10 +104,13 @@ arnum	a r n u m
 arākum	a r aː k u m
 arārum	a r aː r u m
 asum	a s u m
+atarum	a t a r u m
 atta	a t t a
 atti	a t t i
 attina	a t t i n a
 attunu	a t t u n u
+atāmum	a t aː m u m
+atārum	a t aː r u m
 awātum	a w aː t u m
 awīltum	a w iː l t u m
 awīlum	a w iː l u m
@@ -111,6 +125,10 @@ aššum	a ʃ ʃ u m
 aḫum	a χ u m
 aḫûm	a χ uː m
 aḫātum	a χ aː t u m
+aḫāzu	a χ aː z u
+aḫāzum	a χ aː z u m
+aṭarum	a tˤ a r u m
+aṭārum	a tˤ aː r u m
 bakûm	b a k uː m
 balāṭum	b a l aː tˤ u m
 banûm	b a n uː m
@@ -120,6 +138,7 @@ bardum	b a r d u m
 bašûm	b a ʃ uː m
 bibbulum	b i b b u l u m
 bibbum	b i b b u m
+bintum	b i n t u m
 birkum	b i r k u m
 birqum	b i r q u m
 biṣṣūrum	b i sˤ sˤ uː r u m
@@ -154,6 +173,7 @@ dīnum	d iː n u m
 dūrum	d uː r u m
 ebbūbum	e b b uː b u m
 edûm	e d uː m
+edērum	e d eː r u m
 edēšum	e d eː ʃ u m
 egertu	e ɡ e r t u
 egu	e ɡ u
@@ -194,10 +214,12 @@ gamālum	ɡ a m aː l u m
 gamārum	ɡ a m aː r u m
 gardumu	ɡ a r d u m u
 gerginakku	ɡ e r ɡ i n a k k u
+gidlum	ɡ i d l u m
 gigurû	ɡ i ɡ u r uː
 girru	ɡ i r r u
 gitmālum	ɡ i t m aː l u m
 gišimmarum	ɡ i ʃ i m m a r u m
+gišrinnum	ɡ i ʃ r i n n u m
 gišrum	ɡ i ʃ r u m
 gubāru	ɡ u b aː r u
 gubārum	ɡ u b aː r u m
@@ -284,7 +306,9 @@ kīma	k iː m a
 kīnum	k iː n u m
 kītum	k iː t u m
 labirum	l a b i r u m
+labāšum	l a b aː ʃ u m
 lamassum	l a m a s s u m
+laḫannum	l a χ a n n u m
 le'ûm	l e ʔ uː m
 leqûm	l e q uː m
 libbum	l i b b u m
@@ -307,6 +331,7 @@ makārum	m a k aː r u m
 malkum	m a l k u m
 malāḫum	m a l aː χ u m
 mannum	m a n n u m
+manûm	m a n uː m
 maqātum	m a q aː t u m
 markasum	m a r k a s u m
 marrum	m a r r u m
@@ -330,12 +355,14 @@ miḫiṣtum	m i χ i sˤ t u m
 musukkannum	m u s u k k a n n u m
 mutqûm	m u t q uː m
 mutum	m u t u m
+mušarû	m u ʃ a r uː
 muškēnum	m u ʃ k eː n u m
 mušēniqtum	m u ʃ eː n i q t u m
 mušītum	m u ʃ iː t u m
 mušḫuššum	m u ʃ χ u ʃ ʃ u m
 muḫḫum	m u χ χ u m
 mâtum	m aː t u m
+mêšum	m eː ʃ u m
 mû	m uː
 mārtum	m aː r t u m
 mārum	m aː r u m
@@ -352,9 +379,12 @@ nabûm	n a b uː m
 nadānum	n a d aː n u m
 nadītum	n a d iː t u m
 nagbum	n a ɡ b u m
+nagārum	n a ɡ aː r u m
 nakkaptum	n a k k a p t u m
+nakrum	n a k r u m
 napištum	n a p i s t u m
 napištum	n a p i ʃ t u m
+napûm	n a p uː m
 napāšum	n a p aː ʃ u m
 napṭum	n a p tˤ u m
 narkabtum	n a r k a b t u m
@@ -506,12 +536,16 @@ warqum	w a r q u m
 warādum	w a r aː d u m
 warāqum	w a r aː q u m
 warḫum	w a r χ u m
+wazzunu	w a z z u n u
+wazzunum	w a z z u n u m
 wašṭum	w a ʃ tˤ u m
 waṣûm	w a sˤ uː m
+werûm	w e r uː m
 wālidum	w aː l i d u m
 wāšipum	w aː ʃ i p u m
 wēdum	w eː d u m
 yâti	j aː t i
+zakukītum	z a k u k iː t u m
 zamārum	z a m aː r u m
 zanānum	z a n aː n u m
 zarāqum	z a r aː q u m
@@ -597,6 +631,7 @@ zību	z iː b u
 šumum	ʃ u m u m
 šumēlum	ʃ u m eː l u m
 šunu	ʃ u n u
+šurmēnum	ʃ u r m eː n u m
 šurānum	ʃ u r aː n u m
 šuršum	ʃ u r ʃ u m
 šuttum	ʃ u t t u m
