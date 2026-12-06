@@ -44,6 +44,14 @@ Unreleased
    enough entries.
 -  Resolves `grn` to "Paraguayan Guarani", since Wiktionary no longer has a
    separate "Guaraní" category.
+-  Fixes a regression from \#593, which restricted pron extraction to IPA
+   spans that are direct children of a pronunciation line. That dropped
+   prons nested in a qualifier span on the line (e.g., Egyptian "/ʕaʔ/,
+   later dialectally /ʕoʔ/") and prons in nested sub-lines that have no
+   "key" link or accent label of their own (e.g., the Old Irish narrow
+   variants, which went from 3,430 entries to 0). Both are extracted again.
+   IPA inside labels and qualifiers (e.g., English "without /æ/ raising")
+   is still skipped. English now shares the default selector.
 -  Resolves `ppl` to "Pipil" explicitly and requires
    `python-iso639 >= 2026.11.7`. That release renamed `ppl` to
    "Central American Nawat", which has no Wiktionary category, so Pipil

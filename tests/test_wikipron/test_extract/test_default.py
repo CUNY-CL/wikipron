@@ -118,3 +118,103 @@ def test_general_outer_extracts_own_ipa_only(extract_func):
     # Only the outer line's own IPA is read; the nested /bʊs/ (a non-US accent
     # variant) is neither pulled onto the general line nor selected on its own.
     assert prons == ["b ʌ s"]
+
+
+def _ipa_key(language):
+    return (
+        '<a title="Wiktionary:International Phonetic Alphabet">IPA</a>'
+        f'<sup>(<a title="Appendix:{language} pronunciation">key</a>)</sup>: '
+    )
+
+
+def _qualifier(content):
+    return (
+        '<span class="ib-brac qualifier-brac">(</span>'
+        f'<span class="ib-content qualifier-content">{content}</span>'
+        '<span class="ib-brac qualifier-brac">)</span> '
+    )
+
+
+# Modeled on the live Wiktionary page for Old Irish "Ulod" (2026-12-06): the
+# narrow variants sit in nested sub-<li>s with a plain-text qualifier but no
+# "key" link, so they are never matched on their own line and must be read
+# with the enclosing line.
+_OLD_IRISH_NESTED_NARROW_HTML = f"""
+<ul><li>{_ipa_key("Old Irish")}<span class="IPA nowrap">/ˈu.luð/</span>
+<ul>
+<li>{_qualifier("McCone 1996")}<span class="IPA nowrap">[ˈu.luð]</span></li>
+<li>{_qualifier("Griffith 2016")}<span class="IPA nowrap">[ˈu.løð]</span></li>
+</ul></li></ul>
+"""
+
+
+def test_nested_sub_li_without_key_is_extracted():
+    config = config_factory(key="sga", narrow=True)
+    response = _offline_response(_OLD_IRISH_NESTED_NARROW_HTML)
+    prons = [p for _, p in extract_word_pron_default("Ulod", response, config)]
+    assert prons == ["ˈu . l u ð", "ˈu . l ø ð"]
+
+
+# Modeled on the live Wiktionary page for Egyptian "ꜥꜣ" (2026-12-06): a
+# second pron on the same line, inside a qualifier span.
+_EGYPTIAN_INLINE_QUALIFIER_HTML = f"""
+<ul><li>{_ipa_key("Egyptian")}<span class="IPA nowrap">/ʕaʔ/</span>
+<span class="qualifier-content">, later dialectally {_ipa_key("Egyptian")}
+<span class="IPA nowrap">/ʕoʔ/</span></span></li></ul>
+"""
+
+
+def test_ipa_inside_span_on_the_line_is_extracted():
+    config = config_factory(key="egy")
+    response = _offline_response(_EGYPTIAN_INLINE_QUALIFIER_HTML)
+    prons = [p for _, p in extract_word_pron_default("ꜥꜣ", response, config)]
+    assert prons == ["ʕ a ʔ", "ʕ o ʔ"]
+
+
+# Modeled on the live Wiktionary page for English "plant" (2026-12-06): IPA
+# inside an accent label ("without /æ/ raising") is not a pron of the word.
+# Likewise for IPA in a plain qualifier, as in Sicilian "jiri" ("when
+# preceded by /n/").
+_IPA_IN_LABELS_HTML = f"""
+<ul>
+<li><span class="ib-brac qualifier-brac">(</span><span
+class="ib-content qualifier-content"><span class="usage-label-accent"><a
+title="w:American English">US</a>, <a title="w:/æ/ raising">without
+<span class="IPA nowrap">/æ/</span> raising</a></span></span><span
+class="ib-brac qualifier-brac">)</span> {_ipa_key("English")}<span
+class="IPA nowrap">/plænt/</span></li>
+<li>{_ipa_key("English")}<span class="IPA nowrap">/plant/</span>,
+{_qualifier('when preceded by <span class="IPA nowrap">/n/</span>')}
+<span class="IPA nowrap">/blant/</span></li>
+</ul>
+"""
+
+
+@pytest.mark.parametrize(
+    "extract_func", [extract_word_pron_default, extract_word_pron_eng]
+)
+def test_ipa_inside_labels_is_not_extracted(extract_func):
+    config = config_factory(key="en")
+    response = _offline_response(_IPA_IN_LABELS_HTML)
+    prons = [p for _, p in extract_func("plant", response, config)]
+    assert prons == ["p l æ n t", "p l a n t", "b l a n t"]
+
+
+# A nested sub-<li> with a linked accent label but no "key" link is a
+# variant for another accent, so it is not read with the enclosing line.
+_NESTED_ACCENT_WITHOUT_KEY_HTML = f"""
+<ul><li>{_ipa_key("English")}<span class="IPA nowrap">/bʌs/</span>
+<ul><li><span class="ib-content"><span class="usage-label-accent"><a
+title="w:English language">Northern England</a></span></span>
+<span class="IPA nowrap">/bʊs/</span></li></ul></li></ul>
+"""
+
+
+@pytest.mark.parametrize(
+    "extract_func", [extract_word_pron_default, extract_word_pron_eng]
+)
+def test_nested_accent_sub_li_without_key_is_not_extracted(extract_func):
+    config = config_factory(key="en")
+    response = _offline_response(_NESTED_ACCENT_WITHOUT_KEY_HTML)
+    prons = [p for _, p in extract_func("bus", response, config)]
+    assert prons == ["b ʌ s"]
