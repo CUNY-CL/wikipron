@@ -25,7 +25,7 @@ dependencies = [
     'pandas >= 2.2.0',
     'prettytable >= 2.0.0',
     'pynini >= 2.1.0; sys_platform == "linux"',
-    'python-iso639 >= 2022.11.27',
+    'python-iso639 >= 2026.11.7',
     'regex >= 2019.12.9',
     'requests >= 2.32.3',
     'segments >= 2.2.0, < 3',

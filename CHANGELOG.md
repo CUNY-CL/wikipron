@@ -44,6 +44,10 @@ Unreleased
    enough entries.
 -  Resolves `grn` to "Paraguayan Guarani", since Wiktionary no longer has a
    separate "Guaraní" category.
+-  Resolves `ppl` to "Pipil" explicitly and requires
+   `python-iso639 >= 2026.11.7`. That release renamed `ppl` to
+   "Central American Nawat", which has no Wiktionary category, so Pipil
+   scraped nothing.
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.

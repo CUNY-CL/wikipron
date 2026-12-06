@@ -113,8 +113,11 @@ LANGUAGE_CODES = {
     "pms": "Piedmontese",
     "piedmontese": "Piedmontese",
     "piemontese": "Piedmontese",
-    # Pipil.
+    # Pipil. Would be "Central American Nawat" in ISO 639-3.
+    "ppl": "Pipil",
+    "pipil": "Pipil",
     "nawat": "Pipil",
+    "central american nawat": "Pipil",
     # Punjabi. Would be "Panjabi, Punjabi" in ISO 639-3.
     "pan": "Punjabi",
     "panjabi": "Punjabi",
