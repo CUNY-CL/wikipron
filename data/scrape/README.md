@@ -1,11 +1,11 @@
 * Languages: 433
-  * Broad transcription files: 410
+  * Broad transcription files: 408
   * Narrow transcription files: 241
 * Dialects: 31
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,557,130
+* Pronunciations: 6,596,970
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -19,14 +19,14 @@
 | [TSV](tsv/acm_arab_broad.tsv) | acm | Mesopotamian Arabic | Iraqi Arabic | Arabic |  | False | Broad | 162 |
 | [TSV](tsv/acw_arab_broad.tsv) | acw | Hijazi Arabic | Hijazi Arabic | Arabic |  | False | Broad | 2,651 |
 | [TSV](tsv/acw_arab_narrow.tsv) | acw | Hijazi Arabic | Hijazi Arabic | Arabic |  | False | Narrow | 807 |
-| [TSV](tsv/ady_cyrl_narrow.tsv) | ady | Adyghe | West Circassian | Cyrillic |  | False | Narrow | 5,119 |
-| [TSV](tsv/ady_cyrl_narrow_filtered.tsv) | ady | Adyghe | West Circassian | Cyrillic |  | True | Narrow | 4,878 |
+| [TSV](tsv/ady_cyrl_narrow.tsv) | ady | Adyghe | West Circassian | Cyrillic |  | False | Narrow | 5,124 |
+| [TSV](tsv/ady_cyrl_narrow_filtered.tsv) | ady | Adyghe | West Circassian | Cyrillic |  | True | Narrow | 4,882 |
 | [TSV](tsv/aeb_arab_narrow.tsv) | aeb | Tunisian Arabic | Tunisian Arabic | Arabic |  | False | Narrow | 844 |
 | [TSV](tsv/afb_arab_broad.tsv) | afb | Gulf Arabic | Gulf Arabic | Arabic |  | False | Broad | 795 |
 | [TSV](tsv/afr_latn_broad.tsv) | afr | Afrikaans | Afrikaans | Latin |  | False | Broad | 2,178 |
 | [TSV](tsv/afr_latn_broad_filtered.tsv) | afr | Afrikaans | Afrikaans | Latin |  | True | Broad | 2,134 |
 | [TSV](tsv/afr_latn_narrow.tsv) | afr | Afrikaans | Afrikaans | Latin |  | False | Narrow | 176 |
-| [TSV](tsv/aii_syrc_narrow.tsv) | aii | Assyrian Neo-Aramaic | Assyrian Neo-Aramaic | Syriac |  | False | Narrow | 7,851 |
+| [TSV](tsv/aii_syrc_narrow.tsv) | aii | Assyrian Neo-Aramaic | Assyrian Neo-Aramaic | Syriac |  | False | Narrow | 8,184 |
 | [TSV](tsv/ain_kana_broad.tsv) | ain | Ainu (Japan) | Ainu | Katakana |  | False | Broad | 288 |
 | [TSV](tsv/ain_kana_narrow.tsv) | ain | Ainu (Japan) | Ainu | Katakana |  | False | Narrow | 139 |
 | [TSV](tsv/ain_latn_broad.tsv) | ain | Ainu (Japan) | Ainu | Latin |  | False | Broad | 239 |
@@ -61,9 +61,9 @@
 | [TSV](tsv/ast_latn_narrow.tsv) | ast | Asturian | Asturian | Latin |  | False | Narrow | 6,262 |
 | [TSV](tsv/ave_avst_broad.tsv) | ave | Avestan | Avestan | Avestan |  | False | Broad | 126 |
 | [TSV](tsv/ayl_arab_broad.tsv) | ayl | Libyan Arabic | Libyan Arabic | Arabic |  | False | Broad | 182 |
-| [TSV](tsv/aze_latn_broad.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | False | Broad | 513 |
-| [TSV](tsv/aze_latn_narrow.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | False | Narrow | 6,105 |
-| [TSV](tsv/aze_latn_narrow_filtered.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | True | Narrow | 5,700 |
+| [TSV](tsv/aze_latn_broad.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | False | Broad | 278 |
+| [TSV](tsv/aze_latn_narrow.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | False | Narrow | 9,958 |
+| [TSV](tsv/aze_latn_narrow_filtered.tsv) | aze | Azerbaijani | Azerbaijani | Latin |  | True | Narrow | 8,689 |
 | [TSV](tsv/bak_cyrl_broad.tsv) | bak | Bashkir | Bashkir | Cyrillic |  | False | Broad | 212 |
 | [TSV](tsv/bak_cyrl_narrow.tsv) | bak | Bashkir | Bashkir | Cyrillic |  | False | Narrow | 2,289 |
 | [TSV](tsv/ban_latn_broad.tsv) | ban | Balinese | Balinese | Latin |  | False | Broad | 300 |
@@ -71,17 +71,17 @@
 | [TSV](tsv/bar_latn_narrow.tsv) | bar | Bavarian | Bavarian | Latin |  | False | Narrow | 202 |
 | [TSV](tsv/bbl_geor_broad.tsv) | bbl | Bats | Bats | Georgian |  | False | Broad | 564 |
 | [TSV](tsv/bbn_latn_broad.tsv) | bbn | Uneapa | Uneapa | Latin |  | False | Broad | 194 |
-| [TSV](tsv/bcl_latn_broad.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Broad | 5,432 |
-| [TSV](tsv/bcl_latn_narrow.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Narrow | 5,450 |
+| [TSV](tsv/bcl_latn_broad.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Broad | 5,517 |
+| [TSV](tsv/bcl_latn_narrow.tsv) | bcl | Central Bikol | Central Bikol | Latin |  | False | Narrow | 5,536 |
 | [TSV](tsv/bdq_latn_broad.tsv) | bdq | Bahnar | Bahnar | Latin |  | False | Broad | 198 |
 | [TSV](tsv/bej_latn_broad.tsv) | bej | Beja | Beja | Latin |  | False | Broad | 104 |
-| [TSV](tsv/bel_cyrl_narrow.tsv) | bel | Belarusian | Belarusian | Cyrillic |  | False | Narrow | 7,259 |
-| [TSV](tsv/ben_beng_dhaka_broad.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | False | Broad | 7,277 |
-| [TSV](tsv/ben_beng_dhaka_broad_filtered.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | True | Broad | 5,562 |
-| [TSV](tsv/ben_beng_dhaka_narrow.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | False | Narrow | 6,949 |
-| [TSV](tsv/ben_beng_rarh_broad.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | False | Broad | 7,525 |
-| [TSV](tsv/ben_beng_rarh_broad_filtered.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | True | Broad | 6,880 |
-| [TSV](tsv/ben_beng_rarh_narrow.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | False | Narrow | 7,187 |
+| [TSV](tsv/bel_cyrl_narrow.tsv) | bel | Belarusian | Belarusian | Cyrillic |  | False | Narrow | 13,979 |
+| [TSV](tsv/ben_beng_dhaka_broad.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | False | Broad | 7,744 |
+| [TSV](tsv/ben_beng_dhaka_broad_filtered.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | True | Broad | 5,957 |
+| [TSV](tsv/ben_beng_dhaka_narrow.tsv) | ben | Bengali | Bengali | Bengali | Dhaka | False | Narrow | 7,295 |
+| [TSV](tsv/ben_beng_rarh_broad.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | False | Broad | 7,999 |
+| [TSV](tsv/ben_beng_rarh_broad_filtered.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | True | Broad | 7,333 |
+| [TSV](tsv/ben_beng_rarh_narrow.tsv) | ben | Bengali | Bengali | Bengali | Rarh, Standard Bengali | False | Narrow | 7,536 |
 | [TSV](tsv/bew_latn_broad.tsv) | bew | Betawi | Betawi | Latin |  | False | Broad | 248 |
 | [TSV](tsv/bjb_latn_broad.tsv) | bjb | Banggarla | Barngarla | Latin |  | False | Broad | 136 |
 | [TSV](tsv/blc_latn_broad.tsv) | blc | Bella Coola | Nuxalk | Latin |  | False | Broad | 1,128 |
@@ -130,8 +130,8 @@
 | [TSV](tsv/cym_latn_sw_broad.tsv) | cym | Welsh | Welsh | Latin | South Wales | False | Broad | 20,577 |
 | [TSV](tsv/cym_latn_sw_broad_filtered.tsv) | cym | Welsh | Welsh | Latin | South Wales | True | Broad | 20,305 |
 | [TSV](tsv/cym_latn_sw_narrow.tsv) | cym | Welsh | Welsh | Latin | South Wales | False | Narrow | 1,485 |
-| [TSV](tsv/dan_latn_broad.tsv) | dan | Danish | Danish | Latin |  | False | Broad | 4,773 |
-| [TSV](tsv/dan_latn_narrow.tsv) | dan | Danish | Danish | Latin |  | False | Narrow | 9,139 |
+| [TSV](tsv/dan_latn_broad.tsv) | dan | Danish | Danish | Latin |  | False | Broad | 5,897 |
+| [TSV](tsv/dan_latn_narrow.tsv) | dan | Danish | Danish | Latin |  | False | Narrow | 10,200 |
 | [TSV](tsv/deu_latn_broad.tsv) | deu | German | German | Latin |  | False | Broad | 60,277 |
 | [TSV](tsv/deu_latn_broad_filtered.tsv) | deu | German | German | Latin |  | True | Broad | 57,662 |
 | [TSV](tsv/deu_latn_narrow.tsv) | deu | German | German | Latin |  | False | Narrow | 28,786 |
@@ -184,13 +184,13 @@
 | [TSV](tsv/gag_latn_broad.tsv) | gag | Gagauz | Gagauz | Latin |  | False | Broad | 565 |
 | [TSV](tsv/gan_hani_nanchang_broad.tsv) | gan | Gan Chinese | Gan | Han | Nanchang | False | Broad | 3,623 |
 | [TSV](tsv/gho_latn_narrow.tsv) | gho | Ghomara | Ghomara | Latin |  | False | Narrow | 1,696 |
-| [TSV](tsv/gla_latn_broad.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Broad | 6,000 |
-| [TSV](tsv/gla_latn_narrow.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Narrow | 865 |
+| [TSV](tsv/gla_latn_broad.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Broad | 6,624 |
+| [TSV](tsv/gla_latn_narrow.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Narrow | 968 |
 | [TSV](tsv/gld_cyrl_broad.tsv) | gld | Nanai | Nanai | Cyrillic |  | False | Broad | 111 |
 | [TSV](tsv/gle_latn_broad.tsv) | gle | Irish | Irish | Latin |  | False | Broad | 21,164 |
 | [TSV](tsv/gle_latn_narrow.tsv) | gle | Irish | Irish | Latin |  | False | Narrow | 1,722 |
-| [TSV](tsv/glg_latn_broad.tsv) | glg | Galician | Galician | Latin |  | False | Broad | 10,237 |
-| [TSV](tsv/glg_latn_narrow.tsv) | glg | Galician | Galician | Latin |  | False | Narrow | 9,579 |
+| [TSV](tsv/glg_latn_broad.tsv) | glg | Galician | Galician | Latin |  | False | Broad | 11,083 |
+| [TSV](tsv/glg_latn_narrow.tsv) | glg | Galician | Galician | Latin |  | False | Narrow | 10,449 |
 | [TSV](tsv/glv_latn_broad.tsv) | glv | Manx | Manx | Latin |  | False | Broad | 786 |
 | [TSV](tsv/glv_latn_narrow.tsv) | glv | Manx | Manx | Latin |  | False | Narrow | 114 |
 | [TSV](tsv/gmh_latn_broad.tsv) | gmh | Middle High German (ca. 1050-1500) | Middle High German | Latin |  | False | Broad | 2,173 |
@@ -218,8 +218,8 @@
 | [TSV](tsv/hbs_cyrl_broad_filtered.tsv) | hbs | Serbo-Croatian | Serbo-Croatian | Cyrillic |  | True | Broad | 23,993 |
 | [TSV](tsv/hbs_latn_broad.tsv) | hbs | Serbo-Croatian | Serbo-Croatian | Latin |  | False | Broad | 27,457 |
 | [TSV](tsv/hbs_latn_broad_filtered.tsv) | hbs | Serbo-Croatian | Serbo-Croatian | Latin |  | True | Broad | 26,933 |
-| [TSV](tsv/heb_hebr_broad.tsv) | heb | Hebrew | Hebrew | Hebrew |  | False | Broad | 6,811 |
-| [TSV](tsv/heb_hebr_narrow.tsv) | heb | Hebrew | Hebrew | Hebrew |  | False | Narrow | 1,277 |
+| [TSV](tsv/heb_hebr_broad.tsv) | heb | Hebrew | Hebrew | Hebrew |  | False | Broad | 9,848 |
+| [TSV](tsv/heb_hebr_narrow.tsv) | heb | Hebrew | Hebrew | Hebrew |  | False | Narrow | 1,587 |
 | [TSV](tsv/hei_latn_broad.tsv) | hei | Heiltsuk | Heiltsuk | Latin |  | False | Broad | 118 |
 | [TSV](tsv/hil_latn_broad.tsv) | hil | Hiligaynon | Hiligaynon | Latin |  | False | Broad | 512 |
 | [TSV](tsv/hil_latn_narrow.tsv) | hil | Hiligaynon | Hiligaynon | Latin |  | False | Narrow | 498 |
@@ -246,7 +246,7 @@
 | [TSV](tsv/ibl_latn_broad.tsv) | ibl | Ibaloi | Ibaloi | Latin |  | False | Broad | 256 |
 | [TSV](tsv/ibl_latn_narrow.tsv) | ibl | Ibaloi | Ibaloi | Latin |  | False | Narrow | 153 |
 | [TSV](tsv/ibo_latn_broad.tsv) | ibo | Igbo | Igbo | Latin |  | False | Broad | 118 |
-| [TSV](tsv/ido_latn_broad.tsv) | ido | Ido | Ido | Latin |  | False | Broad | 7,874 |
+| [TSV](tsv/ido_latn_broad.tsv) | ido | Ido | Ido | Latin |  | False | Broad | 8,396 |
 | [TSV](tsv/igl_latn_broad.tsv) | igl | Igala | Igala | Latin |  | False | Broad | 118 |
 | [TSV](tsv/iii_yiii_broad.tsv) | iii | Sichuan Yi | Nuosu | Yi |  | False | Broad | 105 |
 | [TSV](tsv/ilo_latn_broad.tsv) | ilo | Iloko | Ilocano | Latin |  | False | Broad | 1,079 |
@@ -255,9 +255,7 @@
 | [TSV](tsv/ind_latn_broad.tsv) | ind | Indonesian | Indonesian | Latin |  | False | Broad | 18,590 |
 | [TSV](tsv/ind_latn_narrow.tsv) | ind | Indonesian | Indonesian | Latin |  | False | Narrow | 17,708 |
 | [TSV](tsv/inh_cyrl_broad.tsv) | inh | Ingush | Ingush | Cyrillic |  | False | Broad | 334 |
-| [TSV](tsv/isl_latn_broad.tsv) | isl | Icelandic | Icelandic | Latin |  | False | Broad | 10,719 |
-| [TSV](tsv/isl_latn_broad_filtered.tsv) | isl | Icelandic | Icelandic | Latin |  | True | Broad | 10,547 |
-| [TSV](tsv/isl_latn_narrow.tsv) | isl | Icelandic | Icelandic | Latin |  | False | Narrow | 525 |
+| [TSV](tsv/isl_latn_narrow.tsv) | isl | Icelandic | Icelandic | Latin |  | False | Narrow | 17,061 |
 | [TSV](tsv/ita_latn_broad.tsv) | ita | Italian | Italian | Latin |  | False | Broad | 89,608 |
 | [TSV](tsv/ita_latn_broad_filtered.tsv) | ita | Italian | Italian | Latin |  | True | Broad | 89,403 |
 | [TSV](tsv/izh_latn_broad.tsv) | izh | Ingrian | Ingrian | Latin |  | False | Broad | 9,755 |
@@ -292,8 +290,8 @@
 | [TSV](tsv/kgp_latn_broad.tsv) | kgp | Kaingang | Kaingang | Latin |  | False | Broad | 107 |
 | [TSV](tsv/kha_latn_broad.tsv) | kha | Khasi | Khasi | Latin |  | False | Broad | 113 |
 | [TSV](tsv/khb_talu_broad.tsv) | khb | Lü | Lü | New Tai Lue |  | False | Broad | 537 |
-| [TSV](tsv/khm_khmr_broad.tsv) | khm | Khmer | Khmer | Khmer |  | False | Broad | 7,108 |
-| [TSV](tsv/khm_khmr_broad_filtered.tsv) | khm | Khmer | Khmer | Khmer |  | True | Broad | 7,084 |
+| [TSV](tsv/khm_khmr_broad.tsv) | khm | Khmer | Khmer | Khmer |  | False | Broad | 7,197 |
+| [TSV](tsv/khm_khmr_broad_filtered.tsv) | khm | Khmer | Khmer | Khmer |  | True | Broad | 7,172 |
 | [TSV](tsv/khw_arab_broad.tsv) | khw | Khowar | Khowar | Arabic |  | False | Broad | 149 |
 | [TSV](tsv/kik_latn_broad.tsv) | kik | Kikuyu | Kikuyu | Latin |  | False | Broad | 1,668 |
 | [TSV](tsv/kir_cyrl_broad.tsv) | kir | Kirghiz | Kyrgyz | Cyrillic |  | False | Broad | 926 |
@@ -323,7 +321,7 @@
 | [TSV](tsv/kyu_kali_broad.tsv) | kyu | Western Kayah | Western Kayah | Kayah Li |  | False | Broad | 129 |
 | [TSV](tsv/laa_latn_broad.tsv) | laa | Southern Subanen | Lapuyan Subanun | Latin |  | False | Broad | 232 |
 | [TSV](tsv/lad_latn_broad.tsv) | lad | Ladino | Ladino | Latin |  | False | Broad | 145 |
-| [TSV](tsv/lao_laoo_narrow.tsv) | lao | Lao | Lao | Lao |  | False | Narrow | 7,387 |
+| [TSV](tsv/lao_laoo_narrow.tsv) | lao | Lao | Lao | Lao |  | False | Narrow | 7,532 |
 | [TSV](tsv/lat_latn_clas_narrow.tsv) | lat | Latin | Latin | Latin | Classical | False | Narrow | 44,907 |
 | [TSV](tsv/lat_latn_eccl_narrow.tsv) | lat | Latin | Latin | Latin | Ecclesiastical | False | Narrow | 42,988 |
 | [TSV](tsv/lav_latn_narrow.tsv) | lav | Latvian | Latvian | Latin |  | False | Narrow | 1,805 |
@@ -356,10 +354,10 @@
 | [TSV](tsv/mai_deva_narrow.tsv) | mai | Maithili | Maithili | Devanagari |  | False | Narrow | 187 |
 | [TSV](tsv/mak_latn_broad.tsv) | mak | Makasar | Makasar | Latin |  | False | Broad | 2,183 |
 | [TSV](tsv/mak_latn_narrow.tsv) | mak | Makasar | Makasar | Latin |  | False | Narrow | 2,275 |
-| [TSV](tsv/mal_mlym_broad.tsv) | mal | Malayalam | Malayalam | Malayalam |  | False | Broad | 10,406 |
-| [TSV](tsv/mal_mlym_narrow.tsv) | mal | Malayalam | Malayalam | Malayalam |  | False | Narrow | 1,322 |
-| [TSV](tsv/mar_deva_broad.tsv) | mar | Marathi | Marathi | Devanagari |  | False | Broad | 4,872 |
-| [TSV](tsv/mar_deva_narrow.tsv) | mar | Marathi | Marathi | Devanagari |  | False | Narrow | 1,278 |
+| [TSV](tsv/mal_mlym_broad.tsv) | mal | Malayalam | Malayalam | Malayalam |  | False | Broad | 11,112 |
+| [TSV](tsv/mal_mlym_narrow.tsv) | mal | Malayalam | Malayalam | Malayalam |  | False | Narrow | 836 |
+| [TSV](tsv/mar_deva_broad.tsv) | mar | Marathi | Marathi | Devanagari |  | False | Broad | 5,380 |
+| [TSV](tsv/mar_deva_narrow.tsv) | mar | Marathi | Marathi | Devanagari |  | False | Narrow | 1,441 |
 | [TSV](tsv/max_latn_broad.tsv) | max | North Moluccan Malay | North Moluccan Malay | Latin |  | False | Broad | 161 |
 | [TSV](tsv/maz_latn_broad.tsv) | maz | Central Mazahua | Central Mazahua | Latin |  | False | Broad | 126 |
 | [TSV](tsv/mch_latn_narrow.tsv) | mch | Maquiritari | Ye'kwana | Latin |  | False | Narrow | 1,746 |
@@ -392,15 +390,15 @@
 | [TSV](tsv/mri_latn_narrow.tsv) | mri | Maori | Māori | Latin |  | False | Narrow | 1,082 |
 | [TSV](tsv/mrj_cyrl_broad.tsv) | mrj | Western Mari | Western Mari | Cyrillic |  | False | Broad | 139 |
 | [TSV](tsv/msa_arab_narrow.tsv) | msa | Malay (macrolanguage) | Malay | Arabic |  | False | Narrow | 106 |
-| [TSV](tsv/msa_latn_broad.tsv) | msa | Malay (macrolanguage) | Malay | Latin |  | False | Broad | 6,672 |
-| [TSV](tsv/msa_latn_narrow.tsv) | msa | Malay (macrolanguage) | Malay | Latin |  | False | Narrow | 7,581 |
+| [TSV](tsv/msa_latn_broad.tsv) | msa | Malay (macrolanguage) | Malay | Latin |  | False | Broad | 7,773 |
+| [TSV](tsv/msa_latn_narrow.tsv) | msa | Malay (macrolanguage) | Malay | Latin |  | False | Narrow | 8,983 |
 | [TSV](tsv/mtq_latn_broad.tsv) | mtq | Muong | Muong | Latin |  | False | Broad | 197 |
 | [TSV](tsv/mus_latn_narrow.tsv) | mus | Creek | Creek | Latin |  | False | Narrow | 156 |
 | [TSV](tsv/mwl_latn_broad.tsv) | mwl | Mirandese | Mirandese | Latin |  | False | Broad | 288 |
 | [TSV](tsv/mwl_latn_narrow.tsv) | mwl | Mirandese | Mirandese | Latin |  | False | Narrow | 356 |
 | [TSV](tsv/mww_latn_broad.tsv) | mww | Hmong Daw | White Hmong | Latin |  | False | Broad | 496 |
-| [TSV](tsv/mya_mymr_broad.tsv) | mya | Burmese | Burmese | Myanmar |  | False | Broad | 8,288 |
-| [TSV](tsv/mya_mymr_broad_filtered.tsv) | mya | Burmese | Burmese | Myanmar |  | True | Broad | 8,265 |
+| [TSV](tsv/mya_mymr_broad.tsv) | mya | Burmese | Burmese | Myanmar |  | False | Broad | 8,817 |
+| [TSV](tsv/mya_mymr_broad_filtered.tsv) | mya | Burmese | Burmese | Myanmar |  | True | Broad | 8,788 |
 | [TSV](tsv/myv_cyrl_broad.tsv) | myv | Erzya | Erzya | Cyrillic |  | False | Broad | 322 |
 | [TSV](tsv/mzs_latn_broad.tsv) | mzs | Macanese | Macanese | Latin |  | False | Broad | 389 |
 | [TSV](tsv/nan_hani_hokkien_broad.tsv) | nan | Min Nan Chinese | Min Nan | Han | Hokkien | False | Broad | 46,238 |
@@ -423,8 +421,8 @@
 | [TSV](tsv/nld_latn_broad_filtered.tsv) | nld | Dutch | Dutch | Latin |  | True | Broad | 58,535 |
 | [TSV](tsv/nld_latn_narrow.tsv) | nld | Dutch | Dutch | Latin |  | False | Narrow | 1,029 |
 | [TSV](tsv/nmy_latn_narrow.tsv) | nmy | Namuyi | Namuyi | Latin |  | False | Narrow | 354 |
-| [TSV](tsv/nno_latn_broad.tsv) | nno | Norwegian Nynorsk | Norwegian Nynorsk | Latin |  | False | Broad | 5,644 |
-| [TSV](tsv/nno_latn_narrow.tsv) | nno | Norwegian Nynorsk | Norwegian Nynorsk | Latin |  | False | Narrow | 1,010 |
+| [TSV](tsv/nno_latn_broad.tsv) | nno | Norwegian Nynorsk | Norwegian Nynorsk | Latin |  | False | Broad | 5,974 |
+| [TSV](tsv/nno_latn_narrow.tsv) | nno | Norwegian Nynorsk | Norwegian Nynorsk | Latin |  | False | Narrow | 1,019 |
 | [TSV](tsv/nob_latn_broad.tsv) | nob | Norwegian Bokmål | Norwegian Bokmål | Latin |  | False | Broad | 12,350 |
 | [TSV](tsv/nob_latn_broad_filtered.tsv) | nob | Norwegian Bokmål | Norwegian Bokmål | Latin |  | True | Broad | 5,764 |
 | [TSV](tsv/nob_latn_narrow.tsv) | nob | Norwegian Bokmål | Norwegian Bokmål | Latin |  | False | Narrow | 7,466 |
@@ -494,10 +492,10 @@
 | [TSV](tsv/rml_cyrl_broad.tsv) | rml | Baltic Romani | Baltic Romani | Cyrillic |  | False | Broad | 108 |
 | [TSV](tsv/rml_latn_broad.tsv) | rml | Baltic Romani | Baltic Romani | Latin |  | False | Broad | 350 |
 | [TSV](tsv/rom_latn_broad.tsv) | rom | Romany | Romani | Latin |  | False | Broad | 198 |
-| [TSV](tsv/ron_latn_broad.tsv) | ron | Romanian | Romanian | Latin |  | False | Broad | 9,286 |
-| [TSV](tsv/ron_latn_narrow.tsv) | ron | Romanian | Romanian | Latin |  | False | Narrow | 5,923 |
-| [TSV](tsv/ron_latn_narrow_filtered.tsv) | ron | Romanian | Romanian | Latin |  | True | Narrow | 5,822 |
-| [TSV](tsv/rsk_cyrl_narrow.tsv) | rsk | Ruthenian | Pannonian Rusyn | Cyrillic |  | False | Narrow | 6,695 |
+| [TSV](tsv/ron_latn_broad.tsv) | ron | Romanian | Romanian | Latin |  | False | Broad | 9,548 |
+| [TSV](tsv/ron_latn_narrow.tsv) | ron | Romanian | Romanian | Latin |  | False | Narrow | 5,865 |
+| [TSV](tsv/ron_latn_narrow_filtered.tsv) | ron | Romanian | Romanian | Latin |  | True | Narrow | 5,767 |
+| [TSV](tsv/rsk_cyrl_narrow.tsv) | rsk | Ruthenian | Pannonian Rusyn | Cyrillic |  | False | Narrow | 16,843 |
 | [TSV](tsv/rue_cyrl_narrow.tsv) | rue | Rusyn | Carpathian Rusyn | Cyrillic |  | False | Narrow | 121 |
 | [TSV](tsv/rup_latn_narrow.tsv) | rup | Macedo-Romanian | Aromanian | Latin |  | False | Narrow | 203 |
 | [TSV](tsv/rus_cyrl_narrow.tsv) | rus | Russian | Russian | Cyrillic |  | False | Narrow | 466,668 |
@@ -531,10 +529,10 @@
 | [TSV](tsv/slk_latn_narrow.tsv) | slk | Slovak | Slovak | Latin |  | False | Narrow | 16,690 |
 | [TSV](tsv/slr_latn_broad.tsv) | slr | Salar | Salar | Latin |  | False | Broad | 2,066 |
 | [TSV](tsv/slr_latn_narrow.tsv) | slr | Salar | Salar | Latin |  | False | Narrow | 346 |
-| [TSV](tsv/slv_latn_broad.tsv) | slv | Slovenian | Slovene | Latin |  | False | Broad | 5,955 |
-| [TSV](tsv/slv_latn_broad_filtered.tsv) | slv | Slovenian | Slovene | Latin |  | True | Broad | 5,814 |
-| [TSV](tsv/slv_latn_narrow.tsv) | slv | Slovenian | Slovene | Latin |  | False | Narrow | 180 |
-| [TSV](tsv/sme_latn_broad.tsv) | sme | Northern Sami | Northern Sami | Latin |  | False | Broad | 5,506 |
+| [TSV](tsv/slv_latn_broad.tsv) | slv | Slovenian | Slovene | Latin |  | False | Broad | 6,031 |
+| [TSV](tsv/slv_latn_broad_filtered.tsv) | slv | Slovenian | Slovene | Latin |  | True | Broad | 5,882 |
+| [TSV](tsv/slv_latn_narrow.tsv) | slv | Slovenian | Slovene | Latin |  | False | Narrow | 182 |
+| [TSV](tsv/sme_latn_broad.tsv) | sme | Northern Sami | Northern Sami | Latin |  | False | Broad | 5,507 |
 | [TSV](tsv/sms_latn_broad.tsv) | sms | Skolt Sami | Skolt Sami | Latin |  | False | Broad | 120 |
 | [TSV](tsv/snd_arab_broad.tsv) | snd | Sindhi | Sindhi | Arabic |  | False | Broad | 392 |
 | [TSV](tsv/snd_arab_narrow.tsv) | snd | Sindhi | Sindhi | Arabic |  | False | Narrow | 445 |
@@ -547,8 +545,8 @@
 | [TSV](tsv/spa_latn_la_broad.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Broad | 133,146 |
 | [TSV](tsv/spa_latn_la_broad_filtered.tsv) | spa | Spanish | Spanish | Latin | Latin America | True | Broad | 133,085 |
 | [TSV](tsv/spa_latn_la_narrow.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Narrow | 133,137 |
-| [TSV](tsv/sqi_latn_broad.tsv) | sqi | Albanian | Albanian | Latin |  | False | Broad | 5,376 |
-| [TSV](tsv/sqi_latn_narrow.tsv) | sqi | Albanian | Albanian | Latin |  | False | Narrow | 1,628 |
+| [TSV](tsv/sqi_latn_broad.tsv) | sqi | Albanian | Albanian | Latin |  | False | Broad | 6,208 |
+| [TSV](tsv/sqi_latn_narrow.tsv) | sqi | Albanian | Albanian | Latin |  | False | Narrow | 1,645 |
 | [TSV](tsv/srd_latn_broad.tsv) | srd | Sardinian | Sardinian | Latin |  | False | Broad | 724 |
 | [TSV](tsv/srd_latn_narrow.tsv) | srd | Sardinian | Sardinian | Latin |  | False | Narrow | 106 |
 | [TSV](tsv/srn_latn_broad.tsv) | srn | Sranan Tongo | Sranan Tongo | Latin |  | False | Broad | 873 |
@@ -557,20 +555,20 @@
 | [TSV](tsv/stq_latn_broad.tsv) | stq | Saterfriesisch | Saterland Frisian | Latin |  | False | Broad | 820 |
 | [TSV](tsv/sun_latn_broad.tsv) | sun | Sundanese | Sundanese | Latin |  | False | Broad | 390 |
 | [TSV](tsv/swa_latn_broad.tsv) | swa | Swahili (macrolanguage) | Swahili | Latin |  | False | Broad | 1,371 |
-| [TSV](tsv/swe_latn_broad.tsv) | swe | Swedish | Swedish | Latin |  | False | Broad | 5,856 |
-| [TSV](tsv/swe_latn_narrow.tsv) | swe | Swedish | Swedish | Latin |  | False | Narrow | 607 |
-| [TSV](tsv/syc_syrc_broad.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Broad | 133 |
-| [TSV](tsv/syc_syrc_narrow.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Narrow | 8,319 |
+| [TSV](tsv/swe_latn_broad.tsv) | swe | Swedish | Swedish | Latin |  | False | Broad | 6,030 |
+| [TSV](tsv/swe_latn_narrow.tsv) | swe | Swedish | Swedish | Latin |  | False | Narrow | 604 |
+| [TSV](tsv/syc_syrc_broad.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Broad | 134 |
+| [TSV](tsv/syc_syrc_narrow.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Narrow | 8,330 |
 | [TSV](tsv/syl_sylo_broad.tsv) | syl | Sylheti | Sylheti | Syloti Nagri |  | False | Broad | 480 |
 | [TSV](tsv/szl_latn_broad.tsv) | szl | Silesian | Silesian | Latin |  | False | Broad | 36,499 |
 | [TSV](tsv/szy_latn_broad.tsv) | szy | Sakizaya | Sakizaya | Latin |  | False | Broad | 711 |
 | [TSV](tsv/szy_latn_narrow.tsv) | szy | Sakizaya | Sakizaya | Latin |  | False | Narrow | 756 |
 | [TSV](tsv/taa_latn_broad.tsv) | taa | Lower Tanana | Lower Tanana | Latin |  | False | Broad | 2,910 |
-| [TSV](tsv/tam_taml_broad.tsv) | tam | Tamil | Tamil | Tamil |  | False | Broad | 10,492 |
-| [TSV](tsv/tam_taml_narrow.tsv) | tam | Tamil | Tamil | Tamil |  | False | Narrow | 7,347 |
+| [TSV](tsv/tam_taml_broad.tsv) | tam | Tamil | Tamil | Tamil |  | False | Broad | 10,938 |
+| [TSV](tsv/tam_taml_narrow.tsv) | tam | Tamil | Tamil | Tamil |  | False | Narrow | 2,709 |
 | [TSV](tsv/tcy_knda_broad.tsv) | tcy | Tulu | Tulu | Kannada |  | False | Broad | 146 |
-| [TSV](tsv/tel_telu_broad.tsv) | tel | Telugu | Telugu | Telugu |  | False | Broad | 5,117 |
-| [TSV](tsv/tel_telu_narrow.tsv) | tel | Telugu | Telugu | Telugu |  | False | Narrow | 1,600 |
+| [TSV](tsv/tel_telu_broad.tsv) | tel | Telugu | Telugu | Telugu |  | False | Broad | 5,334 |
+| [TSV](tsv/tel_telu_narrow.tsv) | tel | Telugu | Telugu | Telugu |  | False | Narrow | 1,651 |
 | [TSV](tsv/tew_latn_broad.tsv) | tew | Tewa (USA) | Tewa | Latin |  | False | Broad | 143 |
 | [TSV](tsv/tew_latn_narrow.tsv) | tew | Tewa (USA) | Tewa | Latin |  | False | Narrow | 142 |
 | [TSV](tsv/tfn_latn_broad.tsv) | tfn | Tanaina | Dena'ina | Latin |  | False | Broad | 994 |
@@ -609,8 +607,8 @@
 | [TSV](tsv/ukr_cyrl_narrow.tsv) | ukr | Ukrainian | Ukrainian | Cyrillic |  | False | Narrow | 53,021 |
 | [TSV](tsv/ulw_latn_broad.tsv) | ulw | Ulwa | Ulwa (Nicaragua) | Latin |  | False | Broad | 113 |
 | [TSV](tsv/unm_latn_broad.tsv) | unm | Unami | Unami | Latin |  | False | Broad | 199 |
-| [TSV](tsv/urd_arab_broad.tsv) | urd | Urdu | Urdu | Arabic |  | False | Broad | 7,709 |
-| [TSV](tsv/urd_arab_narrow.tsv) | urd | Urdu | Urdu | Arabic |  | False | Narrow | 309 |
+| [TSV](tsv/urd_arab_broad.tsv) | urd | Urdu | Urdu | Arabic |  | False | Broad | 8,504 |
+| [TSV](tsv/urd_arab_narrow.tsv) | urd | Urdu | Urdu | Arabic |  | False | Narrow | 358 |
 | [TSV](tsv/urk_thai_broad.tsv) | urk | Urak Lawoi' | Urak Lawoi' | Thai |  | False | Broad | 635 |
 | [TSV](tsv/urk_thai_narrow.tsv) | urk | Urak Lawoi' | Urak Lawoi' | Thai |  | False | Narrow | 616 |
 | [TSV](tsv/uum_cyrl_narrow.tsv) | uum | Urum | Urum | Cyrillic |  | False | Narrow | 140 |
@@ -644,10 +642,10 @@
 | [TSV](tsv/yah_cyrl_broad.tsv) | yah | Yazgulyam | Yazghulami | Cyrillic |  | False | Broad | 100 |
 | [TSV](tsv/ybi_deva_broad.tsv) | ybi | Yamphu | Yamphu | Devanagari |  | False | Broad | 136 |
 | [TSV](tsv/ycl_latn_narrow.tsv) | ycl | Lolopo | Lolopo | Latin |  | False | Narrow | 111 |
-| [TSV](tsv/yid_hebr_broad.tsv) | yid | Yiddish | Yiddish | Hebrew |  | False | Broad | 5,421 |
-| [TSV](tsv/yid_hebr_narrow.tsv) | yid | Yiddish | Yiddish | Hebrew |  | False | Narrow | 474 |
+| [TSV](tsv/yid_hebr_broad.tsv) | yid | Yiddish | Yiddish | Hebrew |  | False | Broad | 5,542 |
+| [TSV](tsv/yid_hebr_narrow.tsv) | yid | Yiddish | Yiddish | Hebrew |  | False | Narrow | 494 |
 | [TSV](tsv/yol_latn_broad.tsv) | yol | Yola | Yola | Latin |  | False | Broad | 2,570 |
-| [TSV](tsv/yor_latn_broad.tsv) | yor | Yoruba | Yoruba | Latin |  | False | Broad | 4,937 |
+| [TSV](tsv/yor_latn_broad.tsv) | yor | Yoruba | Yoruba | Latin |  | False | Broad | 4,960 |
 | [TSV](tsv/yrk_cyrl_narrow.tsv) | yrk | Nenets | Tundra Nenets | Cyrillic |  | False | Narrow | 522 |
 | [TSV](tsv/yrl_latn_narrow.tsv) | yrl | Nhengatu | Nheengatu | Latin |  | False | Narrow | 222 |
 | [TSV](tsv/yua_latn_broad.tsv) | yua | Yucateco | Yucatec Maya | Latin |  | False | Broad | 122 |

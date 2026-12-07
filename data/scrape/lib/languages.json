@@ -2060,7 +2060,8 @@
         "iso639_name": "Malayalam",
         "script": {
             "arab": "Arabic",
-            "mlym": "Malayalam"
+            "mlym": "Malayalam",
+            "zzzz": "Unknown"
         },
         "wiktionary_code": "ml",
         "wiktionary_name": "Malayalam"
@@ -3205,6 +3206,7 @@
     "sqi": {
         "iso639_name": "Albanian",
         "script": {
+            "cyrl": "Cyrillic",
             "grek": "Greek",
             "latn": "Latin"
         },
@@ -3607,7 +3609,8 @@
     "urd": {
         "iso639_name": "Urdu",
         "script": {
-            "arab": "Arabic"
+            "arab": "Arabic",
+            "deva": "Devanagari"
         },
         "wiktionary_code": "ur",
         "wiktionary_name": "Urdu"
@@ -3823,7 +3826,8 @@
     "yid": {
         "iso639_name": "Yiddish",
         "script": {
-            "hebr": "Hebrew"
+            "hebr": "Hebrew",
+            "latn": "Latin"
         },
         "wiktionary_code": "yi",
         "wiktionary_name": "Yiddish"

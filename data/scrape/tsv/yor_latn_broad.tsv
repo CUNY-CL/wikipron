@@ -273,6 +273,7 @@ Gẹẹsi	ɡ ɛ̀ ɛ́ s ì
 H	h
 H	h í
 Habakuku	h á b á k ú k ù
+Halowiini	h ā l ō w í ì n ì
 I	i
 I	í
 Ibadan	ì b à d ã̀
@@ -354,7 +355,7 @@ Irosun	ì ɾ ō s ũ̀
 Iroyinogunkiitan	ì ɾ ò j ĩ̀ ō ɡ ũ̄ k ì í t ã́
 Irẹtẹ	ì ɾ ɛ̀ t ɛ̀
 Irẹtẹ	ì ɾ ɛ̄ t ɛ̀
-Isaba	ì s ā b à
+Isaba	ì s á b ā
 Isiaka	ī s í á k à
 Isikiẹli	ì s í k í ɛ́ l ì
 Isirẹli	í s í ɾ ɛ́ l ì
@@ -662,6 +663,9 @@ Yisa	j í s á
 Yoruba	j ō ɾ ù b á
 Yukireeni	j ū k í ɾ é è n ì
 Yuroopu	j ú ɾ ó ò k͡p ù
+a	a
+a	á
+a	ā
 aa	à á
 aa	á á
 aadọrin	à á d ɔ́ꜜ ɾ ĩ̄
@@ -1082,6 +1086,7 @@ alase	ā l á s è
 alatagba	ā l á t ā ɡ͡b à
 alatilẹyin	ā l á t ì l ɛ́ j ĩ̀
 alawada	ā l á w à d à
+alawo	ā l á w ō
 alaye	à l à j é
 alaye	ā l á j é
 alaṣẹrẹ	ā l á ʃ ɛ̀ ɾ ɛ́
@@ -1124,6 +1129,7 @@ alẹ	ā l ɛ́
 alẹde	ā l ɛ̀ d ē
 alọ	à l ɔ́
 amala	à m à l à
+amesiere	à m é s j è ɾ é
 ami	à m ĩ̀
 ami	à m ĩ́
 ami	ā m ĩ́
@@ -1400,8 +1406,14 @@ baali	b á á l ì
 baaluu	b à à l ú ù
 baalẹ	b ā á l ɛ̀
 baara	b á á ɾ à
+baba	b à b à
+baba	b à b á
+baba	b á b à
+baba	b á b á
+baba	b ā b ā
 babaganran	b à b à ɡ ã̄ ɾ ã̄
 babalawo	b ā b ā l á w ō
+babalaṣẹ	b ā b ā l á ʃ ɛ̄
 babalooṣa	b ā b ā l ó ò ʃ à
 babaloriṣa	b ā b ā l ó ɾ ì ʃ à
 baibai	b à ì b à ì
@@ -1578,6 +1590,9 @@ dọ	d ɔ́
 dọbalẹ	d ɔ̀ b á l ɛ̀
 dọla	d ɔ́ l à
 dọti	d ɔ̀ t í
+e	e
+e	é
+e	ē
 ebibo	è b í b ó
 ebiripo	è b ì ɾ ì k͡p ò
 ebute	è b ú t é
@@ -2058,6 +2073,9 @@ hẹrimọ	h ɛ̀ ɾ ì m ɔ̃̀
 họ	h ɔ̀
 họ	h ɔ́
 họ	h ɔ̄
+i	i
+i	í
+i	ī
 iaye	ī á j é
 iba	ì b à
 iba	ì b á
@@ -2097,6 +2115,7 @@ iboji	ī b ō d͡ʒ ì
 ibomii	ī b ò m ĩ́ ĩ̀
 ibomiran	ī b ò m ĩ́ ɾ ã̀
 iboorun	ì b ō ō ɾ ũ̀
+ibori	ì b ō ɾ í
 iborun	ì b ō ɾ ũ̀
 ibu	ì b ù
 ibu	ì b ú
@@ -2494,6 +2513,8 @@ iya	ì j à
 iya	ì j á
 iyaalu	ì j á à l ù
 iyadudu	ì j à d ú d ú
+iyalawo	ì j á l á w ō
+iyalaṣẹ	ì j á l á ʃ ɛ̄
 iyalooṣa	ì j á l ó ò ʃ à
 iyaloriṣa	ì j á l ó ɾ ì ʃ à
 iyalẹnu	ì j à l ɛ́ n ũ̄
@@ -2989,6 +3010,7 @@ mẹjọ	m ɛ́ꜜ d͡ʒ ɔ̄
 mẹkunnu	m ɛ̀ k ṹ n ũ̀
 mẹkunu	m ɛ̀ k ú n ũ̀
 mẹrin	m ɛ́ꜜ ɾ ĩ̄
+mẹrindinlogun	m ɛ́ ɾ ĩ̀ d ĩ́ l ó ɡ ṹ
 mẹrẹẹrin	m ɛ́ ɾ ɛ̀ ɛ̀ ɾ ĩ̄
 mẹta	m ɛ́ꜜ t ā
 mẹtẹẹta	m ɛ́ t ɛ̀ ɛ̀ t ā
@@ -3198,10 +3220,12 @@ ojule	ō d͡ʒ ú l é
 ojulowo	ō d͡ʒ ú l ó w ó
 ojulumọ	ō d͡ʒ ú l ù m ɔ̃̀
 ojumọ	ō d͡ʒ ú m ɔ̃́
+ojupo	ō d͡ʒ ú k͡p ò
 ojurọ	ō d͡ʒ ú ɾ ɔ̀
 ojuti	ō d͡ʒ ú t ì
 oke	ò k è
 okeere	ò k è è ɾ è
+okerekere	ò k è ɾ é k è ɾ é
 okete	ò k é t é
 okeṣiṣi	ò k é ʃ í ʃ í
 okiki	ò k ì k í
@@ -3653,7 +3677,6 @@ rẹfiri	ɾ ɛ̄ f ī ɾ í
 rẹjẹ	ɾ ɛ́ d͡ʒ ɛ̄
 rẹkorẹko	ɾ ɛ́ k ó ɾ ɛ́ k ó
 rẹn	ɾ ɛ̃̀
-rẹn	ɾ ɛ̃́
 rẹn	ɾ ɛ̃̄
 rẹnfẹnrẹnfẹn	ɾ ɛ̃̄ f ɛ̃́ ɾ ɛ̃̄ f ɛ̃́
 rẹwa	ɾ ɛ̄ w à

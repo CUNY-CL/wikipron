@@ -7,14 +7,14 @@ ace_latn_broad.tsv	ace	Achinese	Acehnese	Latin		False	Broad	292
 acm_arab_broad.tsv	acm	Mesopotamian Arabic	Iraqi Arabic	Arabic		False	Broad	162
 acw_arab_broad.tsv	acw	Hijazi Arabic	Hijazi Arabic	Arabic		False	Broad	2651
 acw_arab_narrow.tsv	acw	Hijazi Arabic	Hijazi Arabic	Arabic		False	Narrow	807
-ady_cyrl_narrow.tsv	ady	Adyghe	West Circassian	Cyrillic		False	Narrow	5119
-ady_cyrl_narrow_filtered.tsv	ady	Adyghe	West Circassian	Cyrillic		True	Narrow	4878
+ady_cyrl_narrow.tsv	ady	Adyghe	West Circassian	Cyrillic		False	Narrow	5124
+ady_cyrl_narrow_filtered.tsv	ady	Adyghe	West Circassian	Cyrillic		True	Narrow	4882
 aeb_arab_narrow.tsv	aeb	Tunisian Arabic	Tunisian Arabic	Arabic		False	Narrow	844
 afb_arab_broad.tsv	afb	Gulf Arabic	Gulf Arabic	Arabic		False	Broad	795
 afr_latn_broad.tsv	afr	Afrikaans	Afrikaans	Latin		False	Broad	2178
 afr_latn_broad_filtered.tsv	afr	Afrikaans	Afrikaans	Latin		True	Broad	2134
 afr_latn_narrow.tsv	afr	Afrikaans	Afrikaans	Latin		False	Narrow	176
-aii_syrc_narrow.tsv	aii	Assyrian Neo-Aramaic	Assyrian Neo-Aramaic	Syriac		False	Narrow	7851
+aii_syrc_narrow.tsv	aii	Assyrian Neo-Aramaic	Assyrian Neo-Aramaic	Syriac		False	Narrow	8184
 ain_kana_broad.tsv	ain	Ainu (Japan)	Ainu	Katakana		False	Broad	288
 ain_kana_narrow.tsv	ain	Ainu (Japan)	Ainu	Katakana		False	Narrow	139
 ain_latn_broad.tsv	ain	Ainu (Japan)	Ainu	Latin		False	Broad	239
@@ -49,9 +49,9 @@ ast_latn_broad.tsv	ast	Asturian	Asturian	Latin		False	Broad	6220
 ast_latn_narrow.tsv	ast	Asturian	Asturian	Latin		False	Narrow	6262
 ave_avst_broad.tsv	ave	Avestan	Avestan	Avestan		False	Broad	126
 ayl_arab_broad.tsv	ayl	Libyan Arabic	Libyan Arabic	Arabic		False	Broad	182
-aze_latn_broad.tsv	aze	Azerbaijani	Azerbaijani	Latin		False	Broad	513
-aze_latn_narrow.tsv	aze	Azerbaijani	Azerbaijani	Latin		False	Narrow	6105
-aze_latn_narrow_filtered.tsv	aze	Azerbaijani	Azerbaijani	Latin		True	Narrow	5700
+aze_latn_broad.tsv	aze	Azerbaijani	Azerbaijani	Latin		False	Broad	278
+aze_latn_narrow.tsv	aze	Azerbaijani	Azerbaijani	Latin		False	Narrow	9958
+aze_latn_narrow_filtered.tsv	aze	Azerbaijani	Azerbaijani	Latin		True	Narrow	8689
 bak_cyrl_broad.tsv	bak	Bashkir	Bashkir	Cyrillic		False	Broad	212
 bak_cyrl_narrow.tsv	bak	Bashkir	Bashkir	Cyrillic		False	Narrow	2289
 ban_latn_broad.tsv	ban	Balinese	Balinese	Latin		False	Broad	300
@@ -59,17 +59,17 @@ bar_latn_broad.tsv	bar	Bavarian	Bavarian	Latin		False	Broad	2097
 bar_latn_narrow.tsv	bar	Bavarian	Bavarian	Latin		False	Narrow	202
 bbl_geor_broad.tsv	bbl	Bats	Bats	Georgian		False	Broad	564
 bbn_latn_broad.tsv	bbn	Uneapa	Uneapa	Latin		False	Broad	194
-bcl_latn_broad.tsv	bcl	Central Bikol	Central Bikol	Latin		False	Broad	5432
-bcl_latn_narrow.tsv	bcl	Central Bikol	Central Bikol	Latin		False	Narrow	5450
+bcl_latn_broad.tsv	bcl	Central Bikol	Central Bikol	Latin		False	Broad	5517
+bcl_latn_narrow.tsv	bcl	Central Bikol	Central Bikol	Latin		False	Narrow	5536
 bdq_latn_broad.tsv	bdq	Bahnar	Bahnar	Latin		False	Broad	198
 bej_latn_broad.tsv	bej	Beja	Beja	Latin		False	Broad	104
-bel_cyrl_narrow.tsv	bel	Belarusian	Belarusian	Cyrillic		False	Narrow	7259
-ben_beng_dhaka_broad.tsv	ben	Bengali	Bengali	Bengali	Dhaka	False	Broad	7277
-ben_beng_dhaka_broad_filtered.tsv	ben	Bengali	Bengali	Bengali	Dhaka	True	Broad	5562
-ben_beng_dhaka_narrow.tsv	ben	Bengali	Bengali	Bengali	Dhaka	False	Narrow	6949
-ben_beng_rarh_broad.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	False	Broad	7525
-ben_beng_rarh_broad_filtered.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	True	Broad	6880
-ben_beng_rarh_narrow.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	False	Narrow	7187
+bel_cyrl_narrow.tsv	bel	Belarusian	Belarusian	Cyrillic		False	Narrow	13979
+ben_beng_dhaka_broad.tsv	ben	Bengali	Bengali	Bengali	Dhaka	False	Broad	7744
+ben_beng_dhaka_broad_filtered.tsv	ben	Bengali	Bengali	Bengali	Dhaka	True	Broad	5957
+ben_beng_dhaka_narrow.tsv	ben	Bengali	Bengali	Bengali	Dhaka	False	Narrow	7295
+ben_beng_rarh_broad.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	False	Broad	7999
+ben_beng_rarh_broad_filtered.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	True	Broad	7333
+ben_beng_rarh_narrow.tsv	ben	Bengali	Bengali	Bengali	Rarh, Standard Bengali	False	Narrow	7536
 bew_latn_broad.tsv	bew	Betawi	Betawi	Latin		False	Broad	248
 bjb_latn_broad.tsv	bjb	Banggarla	Barngarla	Latin		False	Broad	136
 blc_latn_broad.tsv	blc	Bella Coola	Nuxalk	Latin		False	Broad	1128
@@ -118,8 +118,8 @@ cym_latn_nw_narrow.tsv	cym	Welsh	Welsh	Latin	North Wales	False	Narrow	1377
 cym_latn_sw_broad.tsv	cym	Welsh	Welsh	Latin	South Wales	False	Broad	20577
 cym_latn_sw_broad_filtered.tsv	cym	Welsh	Welsh	Latin	South Wales	True	Broad	20305
 cym_latn_sw_narrow.tsv	cym	Welsh	Welsh	Latin	South Wales	False	Narrow	1485
-dan_latn_broad.tsv	dan	Danish	Danish	Latin		False	Broad	4773
-dan_latn_narrow.tsv	dan	Danish	Danish	Latin		False	Narrow	9139
+dan_latn_broad.tsv	dan	Danish	Danish	Latin		False	Broad	5897
+dan_latn_narrow.tsv	dan	Danish	Danish	Latin		False	Narrow	10200
 deu_latn_broad.tsv	deu	German	German	Latin		False	Broad	60277
 deu_latn_broad_filtered.tsv	deu	German	German	Latin		True	Broad	57662
 deu_latn_narrow.tsv	deu	German	German	Latin		False	Narrow	28786
@@ -172,13 +172,13 @@ fur_latn_broad.tsv	fur	Friulian	Friulian	Latin		False	Broad	194
 gag_latn_broad.tsv	gag	Gagauz	Gagauz	Latin		False	Broad	565
 gan_hani_nanchang_broad.tsv	gan	Gan Chinese	Gan	Han	Nanchang	False	Broad	3623
 gho_latn_narrow.tsv	gho	Ghomara	Ghomara	Latin		False	Narrow	1696
-gla_latn_broad.tsv	gla	Scottish Gaelic	Scottish Gaelic	Latin		False	Broad	6000
-gla_latn_narrow.tsv	gla	Scottish Gaelic	Scottish Gaelic	Latin		False	Narrow	865
+gla_latn_broad.tsv	gla	Scottish Gaelic	Scottish Gaelic	Latin		False	Broad	6624
+gla_latn_narrow.tsv	gla	Scottish Gaelic	Scottish Gaelic	Latin		False	Narrow	968
 gld_cyrl_broad.tsv	gld	Nanai	Nanai	Cyrillic		False	Broad	111
 gle_latn_broad.tsv	gle	Irish	Irish	Latin		False	Broad	21164
 gle_latn_narrow.tsv	gle	Irish	Irish	Latin		False	Narrow	1722
-glg_latn_broad.tsv	glg	Galician	Galician	Latin		False	Broad	10237
-glg_latn_narrow.tsv	glg	Galician	Galician	Latin		False	Narrow	9579
+glg_latn_broad.tsv	glg	Galician	Galician	Latin		False	Broad	11083
+glg_latn_narrow.tsv	glg	Galician	Galician	Latin		False	Narrow	10449
 glv_latn_broad.tsv	glv	Manx	Manx	Latin		False	Broad	786
 glv_latn_narrow.tsv	glv	Manx	Manx	Latin		False	Narrow	114
 gmh_latn_broad.tsv	gmh	Middle High German (ca. 1050-1500)	Middle High German	Latin		False	Broad	2173
@@ -206,8 +206,8 @@ hbs_cyrl_broad.tsv	hbs	Serbo-Croatian	Serbo-Croatian	Cyrillic		False	Broad	24349
 hbs_cyrl_broad_filtered.tsv	hbs	Serbo-Croatian	Serbo-Croatian	Cyrillic		True	Broad	23993
 hbs_latn_broad.tsv	hbs	Serbo-Croatian	Serbo-Croatian	Latin		False	Broad	27457
 hbs_latn_broad_filtered.tsv	hbs	Serbo-Croatian	Serbo-Croatian	Latin		True	Broad	26933
-heb_hebr_broad.tsv	heb	Hebrew	Hebrew	Hebrew		False	Broad	6811
-heb_hebr_narrow.tsv	heb	Hebrew	Hebrew	Hebrew		False	Narrow	1277
+heb_hebr_broad.tsv	heb	Hebrew	Hebrew	Hebrew		False	Broad	9848
+heb_hebr_narrow.tsv	heb	Hebrew	Hebrew	Hebrew		False	Narrow	1587
 hei_latn_broad.tsv	hei	Heiltsuk	Heiltsuk	Latin		False	Broad	118
 hil_latn_broad.tsv	hil	Hiligaynon	Hiligaynon	Latin		False	Broad	512
 hil_latn_narrow.tsv	hil	Hiligaynon	Hiligaynon	Latin		False	Narrow	498
@@ -234,7 +234,7 @@ iba_latn_narrow.tsv	iba	Iban	Iban	Latin		False	Narrow	179
 ibl_latn_broad.tsv	ibl	Ibaloi	Ibaloi	Latin		False	Broad	256
 ibl_latn_narrow.tsv	ibl	Ibaloi	Ibaloi	Latin		False	Narrow	153
 ibo_latn_broad.tsv	ibo	Igbo	Igbo	Latin		False	Broad	118
-ido_latn_broad.tsv	ido	Ido	Ido	Latin		False	Broad	7874
+ido_latn_broad.tsv	ido	Ido	Ido	Latin		False	Broad	8396
 igl_latn_broad.tsv	igl	Igala	Igala	Latin		False	Broad	118
 iii_yiii_broad.tsv	iii	Sichuan Yi	Nuosu	Yi		False	Broad	105
 ilo_latn_broad.tsv	ilo	Iloko	Ilocano	Latin		False	Broad	1079
@@ -243,9 +243,7 @@ ina_latn_broad.tsv	ina	Interlingua (International Auxiliary Language Association
 ind_latn_broad.tsv	ind	Indonesian	Indonesian	Latin		False	Broad	18590
 ind_latn_narrow.tsv	ind	Indonesian	Indonesian	Latin		False	Narrow	17708
 inh_cyrl_broad.tsv	inh	Ingush	Ingush	Cyrillic		False	Broad	334
-isl_latn_broad.tsv	isl	Icelandic	Icelandic	Latin		False	Broad	10719
-isl_latn_broad_filtered.tsv	isl	Icelandic	Icelandic	Latin		True	Broad	10547
-isl_latn_narrow.tsv	isl	Icelandic	Icelandic	Latin		False	Narrow	525
+isl_latn_narrow.tsv	isl	Icelandic	Icelandic	Latin		False	Narrow	17061
 ita_latn_broad.tsv	ita	Italian	Italian	Latin		False	Broad	89608
 ita_latn_broad_filtered.tsv	ita	Italian	Italian	Latin		True	Broad	89403
 izh_latn_broad.tsv	izh	Ingrian	Ingrian	Latin		False	Broad	9755
@@ -280,8 +278,8 @@ ket_cyrl_narrow.tsv	ket	Ket	Ket	Cyrillic		False	Narrow	1079
 kgp_latn_broad.tsv	kgp	Kaingang	Kaingang	Latin		False	Broad	107
 kha_latn_broad.tsv	kha	Khasi	Khasi	Latin		False	Broad	113
 khb_talu_broad.tsv	khb	Lü	Lü	New Tai Lue		False	Broad	537
-khm_khmr_broad.tsv	khm	Khmer	Khmer	Khmer		False	Broad	7108
-khm_khmr_broad_filtered.tsv	khm	Khmer	Khmer	Khmer		True	Broad	7084
+khm_khmr_broad.tsv	khm	Khmer	Khmer	Khmer		False	Broad	7197
+khm_khmr_broad_filtered.tsv	khm	Khmer	Khmer	Khmer		True	Broad	7172
 khw_arab_broad.tsv	khw	Khowar	Khowar	Arabic		False	Broad	149
 kik_latn_broad.tsv	kik	Kikuyu	Kikuyu	Latin		False	Broad	1668
 kir_cyrl_broad.tsv	kir	Kirghiz	Kyrgyz	Cyrillic		False	Broad	926
@@ -311,7 +309,7 @@ kxd_latn_broad.tsv	kxd	Brunei	Brunei Malay	Latin		False	Broad	364
 kyu_kali_broad.tsv	kyu	Western Kayah	Western Kayah	Kayah Li		False	Broad	129
 laa_latn_broad.tsv	laa	Southern Subanen	Lapuyan Subanun	Latin		False	Broad	232
 lad_latn_broad.tsv	lad	Ladino	Ladino	Latin		False	Broad	145
-lao_laoo_narrow.tsv	lao	Lao	Lao	Lao		False	Narrow	7387
+lao_laoo_narrow.tsv	lao	Lao	Lao	Lao		False	Narrow	7532
 lat_latn_clas_narrow.tsv	lat	Latin	Latin	Latin	Classical	False	Narrow	44907
 lat_latn_eccl_narrow.tsv	lat	Latin	Latin	Latin	Ecclesiastical	False	Narrow	42988
 lav_latn_narrow.tsv	lav	Latvian	Latvian	Latin		False	Narrow	1805
@@ -344,10 +342,10 @@ mah_latn_narrow.tsv	mah	Marshallese	Marshallese	Latin		False	Narrow	1261
 mai_deva_narrow.tsv	mai	Maithili	Maithili	Devanagari		False	Narrow	187
 mak_latn_broad.tsv	mak	Makasar	Makasar	Latin		False	Broad	2183
 mak_latn_narrow.tsv	mak	Makasar	Makasar	Latin		False	Narrow	2275
-mal_mlym_broad.tsv	mal	Malayalam	Malayalam	Malayalam		False	Broad	10406
-mal_mlym_narrow.tsv	mal	Malayalam	Malayalam	Malayalam		False	Narrow	1322
-mar_deva_broad.tsv	mar	Marathi	Marathi	Devanagari		False	Broad	4872
-mar_deva_narrow.tsv	mar	Marathi	Marathi	Devanagari		False	Narrow	1278
+mal_mlym_broad.tsv	mal	Malayalam	Malayalam	Malayalam		False	Broad	11112
+mal_mlym_narrow.tsv	mal	Malayalam	Malayalam	Malayalam		False	Narrow	836
+mar_deva_broad.tsv	mar	Marathi	Marathi	Devanagari		False	Broad	5380
+mar_deva_narrow.tsv	mar	Marathi	Marathi	Devanagari		False	Narrow	1441
 max_latn_broad.tsv	max	North Moluccan Malay	North Moluccan Malay	Latin		False	Broad	161
 maz_latn_broad.tsv	maz	Central Mazahua	Central Mazahua	Latin		False	Broad	126
 mch_latn_narrow.tsv	mch	Maquiritari	Ye'kwana	Latin		False	Narrow	1746
@@ -380,15 +378,15 @@ mri_latn_broad.tsv	mri	Maori	Māori	Latin		False	Broad	1074
 mri_latn_narrow.tsv	mri	Maori	Māori	Latin		False	Narrow	1082
 mrj_cyrl_broad.tsv	mrj	Western Mari	Western Mari	Cyrillic		False	Broad	139
 msa_arab_narrow.tsv	msa	Malay (macrolanguage)	Malay	Arabic		False	Narrow	106
-msa_latn_broad.tsv	msa	Malay (macrolanguage)	Malay	Latin		False	Broad	6672
-msa_latn_narrow.tsv	msa	Malay (macrolanguage)	Malay	Latin		False	Narrow	7581
+msa_latn_broad.tsv	msa	Malay (macrolanguage)	Malay	Latin		False	Broad	7773
+msa_latn_narrow.tsv	msa	Malay (macrolanguage)	Malay	Latin		False	Narrow	8983
 mtq_latn_broad.tsv	mtq	Muong	Muong	Latin		False	Broad	197
 mus_latn_narrow.tsv	mus	Creek	Creek	Latin		False	Narrow	156
 mwl_latn_broad.tsv	mwl	Mirandese	Mirandese	Latin		False	Broad	288
 mwl_latn_narrow.tsv	mwl	Mirandese	Mirandese	Latin		False	Narrow	356
 mww_latn_broad.tsv	mww	Hmong Daw	White Hmong	Latin		False	Broad	496
-mya_mymr_broad.tsv	mya	Burmese	Burmese	Myanmar		False	Broad	8288
-mya_mymr_broad_filtered.tsv	mya	Burmese	Burmese	Myanmar		True	Broad	8265
+mya_mymr_broad.tsv	mya	Burmese	Burmese	Myanmar		False	Broad	8817
+mya_mymr_broad_filtered.tsv	mya	Burmese	Burmese	Myanmar		True	Broad	8788
 myv_cyrl_broad.tsv	myv	Erzya	Erzya	Cyrillic		False	Broad	322
 mzs_latn_broad.tsv	mzs	Macanese	Macanese	Latin		False	Broad	389
 nan_hani_hokkien_broad.tsv	nan	Min Nan Chinese	Min Nan	Han	Hokkien	False	Broad	46238
@@ -411,8 +409,8 @@ nld_latn_broad.tsv	nld	Dutch	Dutch	Latin		False	Broad	58539
 nld_latn_broad_filtered.tsv	nld	Dutch	Dutch	Latin		True	Broad	58535
 nld_latn_narrow.tsv	nld	Dutch	Dutch	Latin		False	Narrow	1029
 nmy_latn_narrow.tsv	nmy	Namuyi	Namuyi	Latin		False	Narrow	354
-nno_latn_broad.tsv	nno	Norwegian Nynorsk	Norwegian Nynorsk	Latin		False	Broad	5644
-nno_latn_narrow.tsv	nno	Norwegian Nynorsk	Norwegian Nynorsk	Latin		False	Narrow	1010
+nno_latn_broad.tsv	nno	Norwegian Nynorsk	Norwegian Nynorsk	Latin		False	Broad	5974
+nno_latn_narrow.tsv	nno	Norwegian Nynorsk	Norwegian Nynorsk	Latin		False	Narrow	1019
 nob_latn_broad.tsv	nob	Norwegian Bokmål	Norwegian Bokmål	Latin		False	Broad	12350
 nob_latn_broad_filtered.tsv	nob	Norwegian Bokmål	Norwegian Bokmål	Latin		True	Broad	5764
 nob_latn_narrow.tsv	nob	Norwegian Bokmål	Norwegian Bokmål	Latin		False	Narrow	7466
@@ -482,10 +480,10 @@ rif_latn_narrow.tsv	rif	Tarifit	Tarifit	Latin		False	Narrow	2812
 rml_cyrl_broad.tsv	rml	Baltic Romani	Baltic Romani	Cyrillic		False	Broad	108
 rml_latn_broad.tsv	rml	Baltic Romani	Baltic Romani	Latin		False	Broad	350
 rom_latn_broad.tsv	rom	Romany	Romani	Latin		False	Broad	198
-ron_latn_broad.tsv	ron	Romanian	Romanian	Latin		False	Broad	9286
-ron_latn_narrow.tsv	ron	Romanian	Romanian	Latin		False	Narrow	5923
-ron_latn_narrow_filtered.tsv	ron	Romanian	Romanian	Latin		True	Narrow	5822
-rsk_cyrl_narrow.tsv	rsk	Ruthenian	Pannonian Rusyn	Cyrillic		False	Narrow	6695
+ron_latn_broad.tsv	ron	Romanian	Romanian	Latin		False	Broad	9548
+ron_latn_narrow.tsv	ron	Romanian	Romanian	Latin		False	Narrow	5865
+ron_latn_narrow_filtered.tsv	ron	Romanian	Romanian	Latin		True	Narrow	5767
+rsk_cyrl_narrow.tsv	rsk	Ruthenian	Pannonian Rusyn	Cyrillic		False	Narrow	16843
 rue_cyrl_narrow.tsv	rue	Rusyn	Carpathian Rusyn	Cyrillic		False	Narrow	121
 rup_latn_narrow.tsv	rup	Macedo-Romanian	Aromanian	Latin		False	Narrow	203
 rus_cyrl_narrow.tsv	rus	Russian	Russian	Cyrillic		False	Narrow	466668
@@ -519,10 +517,10 @@ slk_latn_broad.tsv	slk	Slovak	Slovak	Latin		False	Broad	15950
 slk_latn_narrow.tsv	slk	Slovak	Slovak	Latin		False	Narrow	16690
 slr_latn_broad.tsv	slr	Salar	Salar	Latin		False	Broad	2066
 slr_latn_narrow.tsv	slr	Salar	Salar	Latin		False	Narrow	346
-slv_latn_broad.tsv	slv	Slovenian	Slovene	Latin		False	Broad	5955
-slv_latn_broad_filtered.tsv	slv	Slovenian	Slovene	Latin		True	Broad	5814
-slv_latn_narrow.tsv	slv	Slovenian	Slovene	Latin		False	Narrow	180
-sme_latn_broad.tsv	sme	Northern Sami	Northern Sami	Latin		False	Broad	5506
+slv_latn_broad.tsv	slv	Slovenian	Slovene	Latin		False	Broad	6031
+slv_latn_broad_filtered.tsv	slv	Slovenian	Slovene	Latin		True	Broad	5882
+slv_latn_narrow.tsv	slv	Slovenian	Slovene	Latin		False	Narrow	182
+sme_latn_broad.tsv	sme	Northern Sami	Northern Sami	Latin		False	Broad	5507
 sms_latn_broad.tsv	sms	Skolt Sami	Skolt Sami	Latin		False	Broad	120
 snd_arab_broad.tsv	snd	Sindhi	Sindhi	Arabic		False	Broad	392
 snd_arab_narrow.tsv	snd	Sindhi	Sindhi	Arabic		False	Narrow	445
@@ -535,8 +533,8 @@ spa_latn_ca_narrow.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	False	Narrow	1
 spa_latn_la_broad.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Broad	133146
 spa_latn_la_broad_filtered.tsv	spa	Spanish	Spanish	Latin	Latin America	True	Broad	133085
 spa_latn_la_narrow.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Narrow	133137
-sqi_latn_broad.tsv	sqi	Albanian	Albanian	Latin		False	Broad	5376
-sqi_latn_narrow.tsv	sqi	Albanian	Albanian	Latin		False	Narrow	1628
+sqi_latn_broad.tsv	sqi	Albanian	Albanian	Latin		False	Broad	6208
+sqi_latn_narrow.tsv	sqi	Albanian	Albanian	Latin		False	Narrow	1645
 srd_latn_broad.tsv	srd	Sardinian	Sardinian	Latin		False	Broad	724
 srd_latn_narrow.tsv	srd	Sardinian	Sardinian	Latin		False	Narrow	106
 srn_latn_broad.tsv	srn	Sranan Tongo	Sranan Tongo	Latin		False	Broad	873
@@ -545,20 +543,20 @@ srs_latn_broad.tsv	srs	Sarsi	Tsuut'ina	Latin		False	Broad	137
 stq_latn_broad.tsv	stq	Saterfriesisch	Saterland Frisian	Latin		False	Broad	820
 sun_latn_broad.tsv	sun	Sundanese	Sundanese	Latin		False	Broad	390
 swa_latn_broad.tsv	swa	Swahili (macrolanguage)	Swahili	Latin		False	Broad	1371
-swe_latn_broad.tsv	swe	Swedish	Swedish	Latin		False	Broad	5856
-swe_latn_narrow.tsv	swe	Swedish	Swedish	Latin		False	Narrow	607
-syc_syrc_broad.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Broad	133
-syc_syrc_narrow.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Narrow	8319
+swe_latn_broad.tsv	swe	Swedish	Swedish	Latin		False	Broad	6030
+swe_latn_narrow.tsv	swe	Swedish	Swedish	Latin		False	Narrow	604
+syc_syrc_broad.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Broad	134
+syc_syrc_narrow.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Narrow	8330
 syl_sylo_broad.tsv	syl	Sylheti	Sylheti	Syloti Nagri		False	Broad	480
 szl_latn_broad.tsv	szl	Silesian	Silesian	Latin		False	Broad	36499
 szy_latn_broad.tsv	szy	Sakizaya	Sakizaya	Latin		False	Broad	711
 szy_latn_narrow.tsv	szy	Sakizaya	Sakizaya	Latin		False	Narrow	756
 taa_latn_broad.tsv	taa	Lower Tanana	Lower Tanana	Latin		False	Broad	2910
-tam_taml_broad.tsv	tam	Tamil	Tamil	Tamil		False	Broad	10492
-tam_taml_narrow.tsv	tam	Tamil	Tamil	Tamil		False	Narrow	7347
+tam_taml_broad.tsv	tam	Tamil	Tamil	Tamil		False	Broad	10938
+tam_taml_narrow.tsv	tam	Tamil	Tamil	Tamil		False	Narrow	2709
 tcy_knda_broad.tsv	tcy	Tulu	Tulu	Kannada		False	Broad	146
-tel_telu_broad.tsv	tel	Telugu	Telugu	Telugu		False	Broad	5117
-tel_telu_narrow.tsv	tel	Telugu	Telugu	Telugu		False	Narrow	1600
+tel_telu_broad.tsv	tel	Telugu	Telugu	Telugu		False	Broad	5334
+tel_telu_narrow.tsv	tel	Telugu	Telugu	Telugu		False	Narrow	1651
 tew_latn_broad.tsv	tew	Tewa (USA)	Tewa	Latin		False	Broad	143
 tew_latn_narrow.tsv	tew	Tewa (USA)	Tewa	Latin		False	Narrow	142
 tfn_latn_broad.tsv	tfn	Tanaina	Dena'ina	Latin		False	Broad	994
@@ -597,8 +595,8 @@ uig_arab_broad.tsv	uig	Uighur	Uyghur	Arabic		False	Broad	2750
 ukr_cyrl_narrow.tsv	ukr	Ukrainian	Ukrainian	Cyrillic		False	Narrow	53021
 ulw_latn_broad.tsv	ulw	Ulwa	Ulwa (Nicaragua)	Latin		False	Broad	113
 unm_latn_broad.tsv	unm	Unami	Unami	Latin		False	Broad	199
-urd_arab_broad.tsv	urd	Urdu	Urdu	Arabic		False	Broad	7709
-urd_arab_narrow.tsv	urd	Urdu	Urdu	Arabic		False	Narrow	309
+urd_arab_broad.tsv	urd	Urdu	Urdu	Arabic		False	Broad	8504
+urd_arab_narrow.tsv	urd	Urdu	Urdu	Arabic		False	Narrow	358
 urk_thai_broad.tsv	urk	Urak Lawoi'	Urak Lawoi'	Thai		False	Broad	635
 urk_thai_narrow.tsv	urk	Urak Lawoi'	Urak Lawoi'	Thai		False	Narrow	616
 uum_cyrl_narrow.tsv	uum	Urum	Urum	Cyrillic		False	Narrow	140
@@ -632,10 +630,10 @@ xsl_latn_narrow.tsv	xsl	South Slavey	South Slavey	Latin		False	Narrow	304
 yah_cyrl_broad.tsv	yah	Yazgulyam	Yazghulami	Cyrillic		False	Broad	100
 ybi_deva_broad.tsv	ybi	Yamphu	Yamphu	Devanagari		False	Broad	136
 ycl_latn_narrow.tsv	ycl	Lolopo	Lolopo	Latin		False	Narrow	111
-yid_hebr_broad.tsv	yid	Yiddish	Yiddish	Hebrew		False	Broad	5421
-yid_hebr_narrow.tsv	yid	Yiddish	Yiddish	Hebrew		False	Narrow	474
+yid_hebr_broad.tsv	yid	Yiddish	Yiddish	Hebrew		False	Broad	5542
+yid_hebr_narrow.tsv	yid	Yiddish	Yiddish	Hebrew		False	Narrow	494
 yol_latn_broad.tsv	yol	Yola	Yola	Latin		False	Broad	2570
-yor_latn_broad.tsv	yor	Yoruba	Yoruba	Latin		False	Broad	4937
+yor_latn_broad.tsv	yor	Yoruba	Yoruba	Latin		False	Broad	4960
 yrk_cyrl_narrow.tsv	yrk	Nenets	Tundra Nenets	Cyrillic		False	Narrow	522
 yrl_latn_narrow.tsv	yrl	Nhengatu	Nheengatu	Latin		False	Narrow	222
 yua_latn_broad.tsv	yua	Yucateco	Yucatec Maya	Latin		False	Broad	122
