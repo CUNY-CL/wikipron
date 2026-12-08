@@ -33,6 +33,7 @@ Frolkka	f r o l kː ɑ
 Föödermaa	f øː d e r m ɑː
 Gorjki	ɡ o rʲ k i
 Haililooto	h ɑ i̯ l i l oː t o
+Hanikki	h ɑ n i kː i
 Herra	h e rː ɑ
 Hirvihavvat	h i r ʋ i h ɑ ʋː ɑ t
 Hospodi	h o s p o d i
@@ -242,6 +243,7 @@ Rantave	r ɑ n t ɑ ʋ e
 Reimisaari	r e i̯ m i s ɑː r i
 Repola	r e p o i̯ l ɑ
 Repola	r e p o l ɑ
+Repola	r e p oː l ɑ
 Rohosaari	r o h o s ɑː r i
 Rootsi	r oː t͡s i
 Rusko	r u s k o
@@ -256,6 +258,7 @@ Saarove	s ɑː r o ʋ e
 Saatana	s ɑː t ɑ n ɑ
 Saira	s ɑ i̯ r ɑ
 Saksa	s ɑ k s ɑ
+Saksanmaa	s ɑ k s ɑ n m ɑː
 Savasti	s ɑ ʋ ɑ s t i
 Seitsekaarto	s e i̯ t͡s e k ɑː r t o
 Semena	s e m e n ɑ
@@ -314,6 +317,8 @@ Vassu	ʋ ɑ sː u
 Vašington	ʋ ɑ ʃ i ŋ ɡ t o n
 Veera	ʋ eː r ɑ
 Vehkasoo	ʋ e h k ɑ s oː
+Vennäenmaa	ʋ e n æː h e n m ɑː
+Vennäenmaa	ʋ e n æː n m ɑː
 Venät	ʋ e n æ t
 Vera	ʋ e r ɑ
 Verba	ʋ e r b ɑ
@@ -329,6 +334,7 @@ Viljam	ʋ i l j ɑ m
 Vöglä	ʋ ø ɡ l æ
 Vökö	ʋ ø k ø
 Vökö	ʋ ø k ø i̯
+a	ɑ
 aada	ɑː d ɑ
 aaloi	ɑː l o i̯
 aampuussen	ɑː m p uː sː e n
@@ -590,7 +596,7 @@ anne	ɑ nː e
 ansa	ɑ n s ɑ
 ansoitella	ɑ n s o i̯ t e lː ɑ
 antaa	ɑ n t ɑː
-antaa	ɑ n tː ɑ k
+antaa	ɑ n t ɑː k
 antakaa	ɑ n t ɑ k ɑː
 antelikas	ɑ n t e l i k ɑ s
 antiissa	ɑ n t iː sː ɑ
@@ -605,6 +611,7 @@ apilain	ɑ p i l ɑ i̯ n e
 apinikka	ɑ p i n i kː ɑ
 aposteli	ɑ p o s t e l i
 apreli	ɑ p r e l i
+aprelikuu	ɑ p r e l i k uː
 apu	ɑ p u
 apulain	ɑ p u l ɑ i̯ n
 apulain	ɑ p u l ɑ i̯ n e
@@ -841,11 +848,13 @@ cesnokka	t͡ʃ e s n o kː ɑ
 cihissä	t͡ʃ i h i sː æ
 ciižikka	t͡ʃ iː ʒ i kː ɑ
 cikerrellä	t͡ʃ i k e rː e lː æ
+cikertäjä	t͡ʃ i k e r t æ j æ
 cikertää	t͡ʃ i k e r t æː
 cinovnikka	t͡ʃ i n o ʋ n i kː ɑ
 cirkka	t͡ʃ i r kː ɑ
 cirkkulain	t͡ʃ i r kː u l ɑ i̯ n
 cirkkulain	t͡ʃ i r kː u l ɑ i̯ n e
+cirra	t͡ʃ i rː ɑ
 cisla	t͡ʃ i s l ɑ
 cislasana	t͡ʃ i s l ɑ s ɑ n ɑ
 ciukkaa	t͡ʃ i u̯ kː ɑː
@@ -1392,8 +1401,12 @@ hammas	h ɑ mː ɑ s
 hampaat	h ɑ m p ɑ h ɑ t
 hampaat	h ɑ m p ɑː t
 hana	h ɑ n ɑ
+hanhenpaju	h ɑ n e n p ɑ j u
+hanhenpaju	h ɑ n h e n p ɑ j u
+hanhi	h ɑ n e
 hanhi	h ɑ n h i
-hanhi	h ɑ n i
+hanhiparvi	h ɑ n e p ɑ r ʋ i
+hanhiparvi	h ɑ n h i p ɑ r ʋ i
 hanki	h ɑ ŋ k i
 hankkia	h ɑ ŋ kː i ɑ
 hankkia	h ɑ ŋ kː i ɑ k
@@ -1553,6 +1566,7 @@ henkäämiin	h e ŋ k æː m iː n
 hepo	h e p o
 hepoin	h e p o i̯ n
 hepoin	h e p o i̯ n e
+hepoin	h e p o i̯ n e n
 hepoisenjooksu	h e p o i̯ s e n j oː k s u
 hepoisenriissat	h e p o i̯ s e n r iː sː ɑ t
 hepoislangokset	h e p o i̯ s l ɑ ŋ ɡ o k s e t
@@ -1577,7 +1591,11 @@ herne	h e r n e h
 hernua	h e r n u ɑ
 hernua	h e r n u ɑ k
 herra	h e rː ɑ
+hers	h e r s
+hers	h i r s
+hers	h i r s i
 hersi	h e r s i
+hersi	h i r s i
 herttä	h e r tː æ
 hervi	h e r ʋ i
 hervitä	h e r ʋ i t æ
@@ -1824,6 +1842,8 @@ hyväntapain	h y ʋ æ n t ɑ p ɑ i̯ n
 hyväntapain	h y ʋ æ n t ɑ p ɑ i̯ n e
 hyväst	h y ʋ æ s t
 hyväst	h y ʋ æ s t æ
+hyvätapain	h y ʋ æ t ɑ p ɑ i̯ n
+hyvätapain	h y ʋ æ t ɑ p ɑ i̯ n e
 hyymä	h yː m æ
 hyypiäs	h yː p i æ s
 häglä	h æ ɡ l æ
@@ -2196,6 +2216,7 @@ jammoa	j ɑ m oː j ɑ
 jano	j ɑ n o
 janottaa	j ɑ n o tː ɑː
 janvari	j ɑ n ʋ ɑ r i
+janvarikuu	j ɑ n ʋ ɑ r i k uː
 jaotus	j ɑ o t u s
 jaslit	j ɑ s l i t
 jatkaa	j ɑ t k ɑː
@@ -2397,6 +2418,7 @@ kaaska	k ɑː s k ɑ
 kaataa	k ɑː t ɑː
 kaatiat	k ɑː t i ɑ t
 kaatiat	k ɑː t j ɑ t
+kaatiat	k ɑː tʲ ɑː t
 kaatua	k ɑː t u ɑ
 kaavi	k ɑː ʋ i
 kabakka	k ɑ b ɑ kː ɑ
@@ -2557,8 +2579,8 @@ kammari	k ɑ mː ɑ r i
 kammitsa	k ɑ mː i t͡s ɑ
 kamppania	k ɑ m pː ɑ n i ɑ
 kana	k ɑ n ɑ
+kanahanhi	k ɑ n ɑ h ɑ n e
 kanahanhi	k ɑ n ɑ h ɑ n h i
-kanahanhi	k ɑ n ɑ h ɑ n i
 kanain	k ɑ n ɑ i̯ n
 kanain	k ɑ n ɑ i̯ n e
 kanajoukko	k ɑ n ɑ j o u̯ kː o
@@ -2726,6 +2748,7 @@ kauhtana	k ɑ u̯ h t ɑ n ɑ
 kaunis	k ɑ u̯ n i s
 kaupanmees	k ɑ u̯ p ɑ n m eː s
 kauppa	k ɑ u̯ pː ɑ
+kaupunki	k ɑ u̯ p u ŋ k i
 kaus	k ɑ u̯ s
 kautta	k ɑ u̯ tː ɑ
 kavala	k ɑ ʋ ɑ l ɑ
@@ -2812,8 +2835,10 @@ kelvata	k e l ʋ ɑ t ɑ
 ken	k e n
 kena	k e n ɑ
 kenen	k e n e n
+kengätä	k e ŋ ɡ æ t æ
 kenkä	k e ŋ k æ
 kenkää	k e ŋ k æː
+kenkää	k e ŋ k æː n
 kenle	k e n l e
 kenlee	k e n l eː
 kepka	k e p k ɑ
@@ -2839,6 +2864,8 @@ kerraal	k e rː ɑ lː ɑ
 kerraal	k e rː ɑː l
 kerralle	k e rː ɑ lː e
 kerros	k e rː o s
+kerrääjä	k e r æː j æ
+kerrääjät	k e r æː j æ t
 kerrääläin	k e r æː l æ i̯ n
 kerrääläin	k e r æː l æ i̯ n e
 kersi	k e r s i
@@ -3047,6 +3074,8 @@ kloksuttaa	k l o k s u tː ɑː
 klonksu	k l o ŋ k s u
 kluuba	k l uː b ɑ
 ko	k o
+koblata	k o b l ɑ t ɑ
+koblia	k o b l i ɑ
 kocegara	k o t͡ʃ e ɡ ɑ r ɑ
 kocevnikka	k o t͡ʃ e ʋ n i kː ɑ
 kohallee	k o h ɑ lː eː
@@ -3100,6 +3129,9 @@ koivuvasta	k o i̯ ʋ u ʋ ɑ s t ɑ
 kokka	k o kː ɑ
 kokkain	k o kː ɑ i̯ n
 kokkain	k o kː ɑ i̯ n e
+kokkaleuka	k o kː ɑ l e u̯ k ɑ
+kokkaleukain	k o kː ɑ l e u̯ k ɑ i̯ n
+kokkaleukain	k o kː ɑ l e u̯ k ɑ i̯ n e
 kokki	k o kː i
 kokkia	k o kː i j ɑ
 kokkia	k o kː i ɑ
@@ -3122,6 +3154,7 @@ kolkuttaa	k o l k u tː ɑː
 kolmanneks	k o l m ɑ nː e k s e
 kolmanneks	k o l m ɑ nː eː k s
 kolmas	k o l m ɑ s
+kolmas	k o l m ɑː s
 kolmaskymmenäs	k o l m ɑ s k y mː e n æ s
 kolmaspäivä	k o l m ɑ s p æ i̯ ʋ æ
 kolmidjuimain	k o l m i dʲ u i̯ m ɑ i̯ n
@@ -3181,6 +3214,7 @@ konnankiisseli	k o nː ɑ n k iː sː e l i
 konnankutu	k o nː ɑ n k u t u
 konnikkain	k o nː i kː ɑ i̯ n
 konnikkain	k o nː i kː ɑ i̯ n e
+konovala	k o n o ʋ ɑ l ɑ
 kons	k o n s
 konsaa	k o n s ɑː
 konservat	k o n s e r ʋ ɑ t
@@ -3291,6 +3325,8 @@ kotain	k o t ɑ i̯ n
 kotain	k o t ɑ i̯ n e
 koti	k o t i
 kotihaltias	k o t i h ɑ l t i ɑ s
+kotihanhi	k o t i h ɑ n e
+kotihanhi	k o t i h ɑ n h i
 kotiisäntä	k o t i i s æ n t æ
 kotikana	k o t i k ɑ n ɑ
 kotikukko	k o t i k u kː o
@@ -3409,7 +3445,7 @@ kukkia	k u kː i j ɑ
 kukkia	k u kː i ɑ
 kukko	k u kː o
 kukko	k u kː o i̯
-kukkohanhi	k u kː o h ɑ n i
+kukkohanhi	k u kː o h ɑ n e
 kukkohanhi	k u kː o i̯ h ɑ n h i
 kukkoi	k u kː o i̯
 kukkoi	k u kː o i̯ sː e
@@ -3480,6 +3516,7 @@ kunis	k u n i s
 kunitsa	k u n i t͡s ɑ
 kunne	k u nː e
 kunnia	k u nː i ɑ
+kuokki	k u o kː i
 kupahain	k u p ɑ h ɑ i̯ n
 kupahain	k u p ɑ i̯ n e
 kupata	k u p ɑ t ɑ
@@ -3548,6 +3585,7 @@ kussaa	k u sː ɑː
 kust	k u s t
 kust	k u s t ɑ
 kutoja	k u t o j ɑ
+kutoja	k u t oː j ɑ
 kutsu	k u t͡s u
 kutsua	k u t͡s u ɑ
 kutsumus	k u t͡s u m u s
@@ -4039,6 +4077,7 @@ lens	l e n s i
 lentiissä	l e n t iː sː æ
 lentiissä	lʲ e n t iː sː æ
 lento	l e n t o
+lentäjä	l e n t æ j æ
 lentämä	l e n t æ m æ
 lentävälaps	l e n t æ ʋ æ l ɑ p s
 lentää	l e n t æː
@@ -4472,6 +4511,7 @@ mahuttaa	m ɑ h u tː ɑː
 mai	m ɑ i̯
 maijokas	m ɑ i̯ j o k ɑ s
 maijonvaahto	m ɑ i̯ j o n ʋ ɑː h t o
+maikuu	m ɑ i̯ k uː
 mailma	m ɑ i̯ l m ɑ
 maina	m ɑ i̯ n ɑ
 mainia	m ɑ i̯ n i ɑ
@@ -5030,6 +5070,7 @@ mäkkyläin	m æ kː y l æ i̯ n e
 mämlä	m æ m l æ
 mänettää	m æ n e tː æː
 männä	m æ nː æ
+männä	m æ nː æ k
 männävootiin	m æ nː æ ʋ oː t i n e
 männävootiin	m æ nː æ ʋ oː t iː n
 männöö	m æ n øː
@@ -5057,6 +5098,7 @@ määrätty	m æː r æ tː y
 määrätä	m æː r æ t æ
 möit	m ø i̯ t
 mököttää	m ø k ø tː æː
+mömmöttää	m ø mː ø tː æː
 mörnäksennellä	m ø r n æ k s e nː e lː æ
 mörnää	m ø r n æː
 möry	m ø r y
@@ -5359,6 +5401,8 @@ nostajain	n o s t ɑ j ɑ i̯ n
 nostajain	n o s t ɑ j ɑ i̯ n e
 notkia	n o t k i ɑ
 notko	n o t k o
+notkua	n o t k u ɑ
+notkuttaa	n o t k u tː ɑː
 nu	n u
 nuka	n u k ɑ
 nukahtaa	n u k ɑ h t ɑː
@@ -5419,8 +5463,10 @@ näntkä	n æ n t k æ
 näpissellä	n æ p i sː e lː æ
 näppi	n æ pː i
 näpykkä	n æ p y kː æ
+näre	n æ r e
 närriä	n æ r e æ
 närriä	n æ r i æ
+näsä	n æ s æ
 näyte	n æ y̯ t e
 näyttiissä	n æ y̯ tː iː sː æ
 näyttää	n æ y̯ tː æː
@@ -5527,7 +5573,6 @@ olenitalohus	o l eː n i t ɑ l o h u s
 oleva	o l e ʋ ɑ
 oleva	o l eː ʋ ɑ
 oli	o l i
-oli	o lʲ i
 olimma	o l i mː ɑ
 olimma	o lʲ i mː ɑ
 olin	o l i n
@@ -5695,9 +5740,13 @@ pahalain	p ɑ h ɑ l ɑ i̯ n
 pahalain	p ɑ h ɑ l ɑ i̯ n e
 pahameeliin	p ɑ h ɑ m eː l i n e
 pahameeliin	p ɑ h ɑ m eː l iː n
+pahantapain	p ɑ h ɑ n t ɑ p ɑ i̯ n
+pahantapain	p ɑ h ɑ n t ɑ p ɑ i̯ n e
 pahantekijä	p ɑ h ɑ n t e k i j æ
 pahantekijä	p ɑ h ɑ n t e k iː j æ
 pahapäivä	p ɑ h ɑ p æ i̯ ʋ æ
+pahatapain	p ɑ h ɑ t ɑ p ɑ i̯ n
+pahatapain	p ɑ h ɑ t ɑ p ɑ i̯ n e
 pahemp	p ɑ h e m p
 pahemp	p ɑ h e m p i
 pahemp	p ɑ h e p i
@@ -5877,6 +5926,7 @@ pavunpalko	p ɑ ʋ u n p ɑ l k o
 pecka	p e t͡ʃ k ɑ
 pecnikka	p e t͡ʃ n i kː ɑ
 pecurka	p e t͡ʃ u r k ɑ
+pedro	p e d r o
 peehtaroija	p eː h t ɑ r o i̯ j ɑ
 peeksää	p eː k s æː
 peeli	p eː l i
@@ -5955,6 +6005,8 @@ perrää	p e r æː
 pers	p e r s
 pers	p e r s e
 persikka	p e r s i kː ɑ
+persmarja	p e r s e m ɑ r j ɑ
+persmarja	p e r s m ɑ r j ɑ
 perta	p e r t ɑ
 pertsu	p e r t͡s u
 pertsupalko	p e r t͡s u p ɑ l k o
@@ -6181,6 +6233,7 @@ pitkittee	p i t k i tː eː
 pitkulain	p i t k u l ɑ i̯ n
 pitkulain	p i t k u l ɑ i̯ n e
 pitkä	p i t k æ
+pitkähäntä	p i t k æ h æ n t æ
 pitkäkoipiin	p i t k æ k o i̯ p i n e
 pitkäkoipiin	p i t k æ k o i̯ p iː n
 pitkäsiipiin	p i t k æ s iː p i n e
@@ -6629,6 +6682,8 @@ päivöttyä	p æ i̯ ʋ ø tː y æ
 päpi	p æ p i
 päppä	p æ pː æ
 päre	p æ r e
+päre	p æ r e h
+päre	p æ r e k
 pärehiin	p æ r e h i n e
 pärehiin	p æ r e h iː n
 pärekatto	p æ r e k ɑ tː o
@@ -6716,6 +6771,7 @@ päässä	p æː sː æ
 pääst	p æː s t
 pääst	p æː s t æ
 päästää	p æː s t æː
+päästää	p æː s t æː k
 pääsuka	p æː s u k ɑ
 pääsö	p æː s ø
 pääsönpisama	p æː s ø i̯ n p i s ɑː m ɑ
@@ -7073,10 +7129,12 @@ rohonpäin	r o h o n p æ i̯ n
 rohonpäin	r o h o n p æ i̯ n e
 rohosorsa	r o h o s o r s ɑ
 rohottaa	r o h o tː ɑː
+rohtia	r o h t i ɑ
 rokka	r o kː ɑ
 romaška	r o m ɑ ʃ k ɑ
 romaškacaaju	r o m ɑ ʃ k ɑ t͡ʃ ɑː j u
 rooho	r oː h o
+roohtia	r o h t i ɑ
 roohtia	r oː h t i ɑ
 rooja	r oː j ɑ
 roojakas	r oː j ɑ k ɑ s
@@ -7268,8 +7326,9 @@ salakavala	s ɑ l ɑ k ɑ ʋ ɑ l ɑ
 salakavala	s ɑ l ɑ k ɑ ʋ ɑː l ɑ
 salakivi	s ɑ l ɑ k i ʋ i
 salapaikka	s ɑ l ɑ p ɑ i̯ kː ɑ
-sallia	s ɑ lʲː i ɑ
 sallia	s ɑ lː i ɑ
+sallimatoin	s ɑ lː i m ɑ t o i̯ n
+sallimatoin	s ɑ lː i m ɑ t o i̯ n e
 salmi	s ɑ l m i
 salvata	s ɑ l ʋ ɑ t ɑ
 salvattu	s ɑ l ʋ ɑ tː u
@@ -7334,6 +7393,7 @@ sata	s ɑ t ɑ
 sataoksa	s ɑ t ɑ o k s ɑ
 sattaa	s ɑ t ɑː
 sattais	s ɑ t ɑ i̯ s
+sattais	s ɑ t ɑː s
 satula	s ɑ t u l ɑ
 satula	s ɑ t uː l ɑ
 satuloija	s ɑ t u l o i̯ j ɑ
@@ -7395,6 +7455,8 @@ seemensööjä	s eː m e n s øː j æ
 seemenvoi	s eː m e n ʋ o i̯
 seen	s eː n
 seeni	s eː n i
+seenisikko	s eː n i s i kː o
+seenisikko	s eː n i s i kː o i̯
 seestara	s eː s t ɑ r ɑ
 seestarain	s eː s t ɑ r ɑ i̯ n
 seestarain	s eː s t ɑ r ɑ i̯ n e
@@ -7439,6 +7501,7 @@ sejalka	s e j ɑ l k ɑ
 sekametsä	s e k ɑ m e t͡s æ
 sekametsäzoona	s e k ɑ m e t͡s æ z oː n ɑ
 sekkaa	s e k ɑː
+seldi	s e l d i
 selkiä	s e l k i j æ
 selkiä	s e l k i æ
 selkiäst	s e l k i æ s t æ
@@ -7451,12 +7514,15 @@ selkänahkain	s e l k æ n ɑ h k ɑ i̯ n
 selkänahkain	s e l k æ n ɑ h k ɑ i̯ n e
 selkäosa	s e l k æ o s ɑ
 selkäpii	s e l k æ p iː
+selkäpiikäs	s e l k æ p iː k æ s
 selkäpiiluu	s e l k æ p iː l uː
+selkäpiitöin	s e l k æ p iː t ø i̯ n
 sellain	s e lː ɑ i̯ n
 sellain	s e lː ɑ i̯ n e
 selskoi	s e l s k o i̯
 selsovetti	s e l s o ʋ e tː i
 selvä	s e l ʋ æ
+selvälentäjä	s e l ʋ æ l e n t æ j æ
 selys	s e l y s
 semmoin	s e mː o i̯ n
 semmoin	s e mː o i̯ n e
@@ -7626,6 +7692,7 @@ sistematiceskoi	s i s t e m ɑ t i t͡ʃ e s k o i̯
 sisus	s i s u s
 sisuskorva	s i s u s k o r ʋ ɑ
 sisusorgana	s i s u s o r ɡ ɑ n ɑ
+sisusskiletti	s i s u s s k i l e tː i
 sisusstrojenja	s i s u s s t r o j e n j ɑ
 sisäpooli	s i s æ p oː l i
 sit	s i t
@@ -7915,6 +7982,7 @@ syenliika	s y e n l iː k ɑ
 syenliika	s y e n lʲ iː k ɑ
 syerliika	s y e r l iː k ɑ
 syksy	s y k s y
+syksy	s y k yː s y
 syksyhaili	s y k s y h ɑ i̯ l i
 syksyin	s y k s y i̯ n
 syksyin	s y k s y i̯ n e
@@ -8104,6 +8172,7 @@ tallata	t ɑ lː ɑ t ɑ
 talli	t ɑ lʲː i
 talli	t ɑ lː i
 talloa	t ɑ lː o j ɑ
+talloa	t ɑ lː o j ɑ k
 talloa	t ɑ lː o ɑ
 talloja	t ɑ lː o j ɑ
 tallukka	t ɑ lː u kː ɑ
@@ -8158,6 +8227,7 @@ tantarikko	t ɑ n t ɑ r i kː o
 tantarikko	t ɑ n t ɑ r i kː o i̯
 tantsi	t ɑ n t͡s i
 tantsia	t ɑ n t͡s i ɑ
+tantsia	t ɑ n t͡s i ɑ k
 tantsittaa	t ɑ n t͡s i tː ɑː
 tantsu	t ɑ n t͡s u
 tantsukoti	t ɑ n t͡s u k o t i
@@ -8178,11 +8248,14 @@ tapain	t ɑ p ɑ i̯ n
 tapain	t ɑ p ɑ i̯ n e
 tapella	t ɑ p e lː ɑ
 tappaa	t ɑ p ɑː
+tappaa	t ɑ p ɑː k
 tappaa	t ɑ pː ɑː
+tappaa	t ɑ pː ɑː k
 tappaja	t ɑ pː ɑ j ɑ
 tappajaiset	t ɑ pː ɑ j ɑ i̯ s e t
 tappajaiset	t ɑ pː ɑ j ɑ i̯ s t
 tappelo	t ɑ pː e l o
+tappelu	t ɑ pː e l u
 tappimet	t ɑ pː i m e t
 tappura	t ɑ pː u r ɑ
 tappurarihma	t ɑ pː u r ɑ r i h m ɑ
@@ -8199,9 +8272,11 @@ tarita	t ɑ r i t ɑ
 taritsija	t ɑ r i t͡s i j ɑ
 tarkastaa	t ɑ r k ɑ s t ɑː
 tarkata	t ɑ r k ɑ t ɑ
+tarkata	t ɑ r k ɑ t ɑ k
 tarkka	t ɑ r kː ɑ
 tarkkaa	t ɑ r kː ɑː
 tarkkahua	t ɑ r kː ɑ h u ɑ
+tarkkahua	t ɑ r kː ɑ h u ɑ k
 tarkoitella	t ɑ r k o i̯ t e lː ɑ
 tarkoittaa	t ɑ r k o i̯ tː ɑː
 tarpeelliin	t ɑ r p e h e lː iː n
@@ -8209,6 +8284,7 @@ tarpeelliin	t ɑ r p eː lː i n e
 tarpevalliin	t ɑ r p e ʋ ɑ lː i n e
 tarpevalliin	t ɑ r p e ʋ ɑ lː iː n
 tarttua	t ɑ r tː u ɑ
+tarttua	t ɑ r tː u ɑ k
 tarttuva	t ɑ r tː u ʋ ɑ
 tarve	t ɑ r ʋ e
 tarvis	t ɑ r ʋ i s
@@ -8218,6 +8294,7 @@ tasain	t ɑ s ɑ i̯ n
 tasain	t ɑ s ɑ i̯ n e
 tasanko	t ɑ s ɑ ŋ k o
 tasanko	t ɑ s ɑ ŋ k o i̯
+tatti	t ɑ tː i
 taukeemiin	t ɑ u̯ k eː m i n e
 taukeemiin	t ɑ u̯ k eː m iː n
 taus	t ɑ u̯ s
@@ -8229,7 +8306,9 @@ tavallisest	t ɑ ʋ ɑ l l i s e s t ɑ
 tavara	t ɑ ʋ ɑ r ɑ
 tavara	t ɑ ʋ ɑː r ɑ
 tavata	t ɑ ʋ ɑ t ɑ
+tavata	t ɑ ʋ ɑ t ɑ k
 tavoittaa	t ɑ ʋ o i̯ tː ɑː
+tavoittaa	t ɑ ʋ o i̯ tː ɑː k
 tavveta	t ɑ ʋː e t ɑ
 tedri	t e d r i
 tedrinmuna	t e d r i n m u n ɑ
@@ -8463,14 +8542,13 @@ tuhmus	t u h m u s
 tuima	t u i̯ m ɑ
 tuisata	t u i̯ s ɑ t ɑ
 tuisku	t u i̯ s k u
+tuju	t u j u
 tuki	t u k i
 tukka	t u kː ɑ
 tukkia	t u k i ɑ
 tukkia	t u kː i ɑ
 tulekas	t u l e k ɑ s
 tulekki	t u l e kː i
-tuleva	t u l e ʋ ɑ
-tuleva	t u l eː ʋ ɑ
 tuli	t u l i
 tulikerä	t u l i k e r æ
 tulilintu	t u l i l i n t u
@@ -8481,6 +8559,8 @@ tulla	t u lː ɑ
 tulla	t u lː ɑ k
 tulo	t u l o
 tulokas	t u l o k ɑ s
+tulova	t u l e ʋ ɑ
+tulova	t u l oː ʋ ɑ
 tulppa	t u l pː ɑ
 tulus	t u l u s
 tumakka	t u m ɑ kː ɑ
@@ -8494,6 +8574,7 @@ tunniin	t u nː iː n
 tunniks	t u nː i k s
 tunniks	t u nː i k s e
 tunniloittee	t u nː i l o i̯ tː eː
+tunniloittee	t u nː iː tː eː
 tunnus	t u nː u s
 tunnusmerkki	t u nː u s m e r kː i
 tunnustaa	t u nː u s t ɑː
@@ -9595,7 +9676,6 @@ ympärkäin	y m p æ r k æ i̯ n e
 ympärys	y m p æ r y s
 ympäröittää	y m p æ r ø i̯ tː æː
 ympäröivä	y m p æ r ø i̯ ʋ æ
-ympäröivä	y m p æ r ø j ʋ æ
 ympäär	y m p æ r i
 ympäär	y m p æː r
 yrittää	y r i tː æː
@@ -9620,6 +9700,8 @@ zveeri	z ʋ eː r i
 ägrämöin	æ ɡ r æ m ø i̯ n
 ägrämöin	æ ɡ r æ m ø i̯ n e
 äijä	æ i̯ j æ
+äijäin	æ i̯ j æ i̯ n
+äijäin	æ i̯ j æ i̯ n e
 äijöin	æ i̯ j ø i̯ n
 äkki	æ kː i
 äkkiammus	æ kː i ɑ mː u s
@@ -9631,6 +9713,8 @@ zveeri	z ʋ eː r i
 äkätä	æ k æ t æ
 äly	æ l y
 ämmä	æ mː æ
+ämmäin	æ mː æ i̯ n
+ämmäin	æ mː æ i̯ n e
 ämmö	æ mː ø
 ämmö	æ mː ø i̯
 ängeli	æ n ɡ e l i
