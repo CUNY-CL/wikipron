@@ -5,7 +5,7 @@
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,639,301
+* Pronunciations: 6,648,776
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -223,9 +223,9 @@
 | [TSV](tsv/hei_latn_broad.tsv) | hei | Heiltsuk | Heiltsuk | Latin |  | False | Broad | 118 |
 | [TSV](tsv/hil_latn_broad.tsv) | hil | Hiligaynon | Hiligaynon | Latin |  | False | Broad | 512 |
 | [TSV](tsv/hil_latn_narrow.tsv) | hil | Hiligaynon | Hiligaynon | Latin |  | False | Narrow | 498 |
-| [TSV](tsv/hin_deva_broad.tsv) | hin | Hindi | Hindi | Devanagari |  | False | Broad | 33,057 |
-| [TSV](tsv/hin_deva_broad_filtered.tsv) | hin | Hindi | Hindi | Devanagari |  | True | Broad | 32,081 |
-| [TSV](tsv/hin_deva_narrow.tsv) | hin | Hindi | Hindi | Devanagari |  | False | Narrow | 29,439 |
+| [TSV](tsv/hin_deva_broad.tsv) | hin | Hindi | Hindi | Devanagari |  | False | Broad | 35,602 |
+| [TSV](tsv/hin_deva_broad_filtered.tsv) | hin | Hindi | Hindi | Devanagari |  | True | Broad | 34,302 |
+| [TSV](tsv/hin_deva_narrow.tsv) | hin | Hindi | Hindi | Devanagari |  | False | Narrow | 31,735 |
 | [TSV](tsv/hnn_latn_broad.tsv) | hnn | Hanunoo | Hanunoo | Latin |  | False | Broad | 368 |
 | [TSV](tsv/hnn_latn_narrow.tsv) | hnn | Hanunoo | Hanunoo | Latin |  | False | Narrow | 368 |
 | [TSV](tsv/hrx_latn_broad.tsv) | hrx | Hunsrik | Hunsrik | Latin |  | False | Broad | 2,116 |
@@ -265,13 +265,13 @@
 | [TSV](tsv/jav_latn_broad.tsv) | jav | Javanese | Javanese | Latin |  | False | Broad | 109 |
 | [TSV](tsv/jdt_latn_broad.tsv) | jdt | Judeo-Tat | Judeo-Tat | Latin |  | False | Broad | 270 |
 | [TSV](tsv/jje_hang_narrow.tsv) | jje | Jejueo | Jeju | Hangul |  | False | Narrow | 1,229 |
-| [TSV](tsv/jpn_hani_narrow.tsv) | jpn | Japanese | Japanese | Han |  | False | Narrow | 31,339 |
-| [TSV](tsv/jpn_hani_narrow_filtered.tsv) | jpn | Japanese | Japanese | Han |  | True | Narrow | 16,767 |
-| [TSV](tsv/jpn_hira_narrow.tsv) | jpn | Japanese | Japanese | Hiragana |  | False | Narrow | 4,665 |
-| [TSV](tsv/jpn_hira_narrow_filtered.tsv) | jpn | Japanese | Japanese | Hiragana |  | True | Narrow | 2,320 |
-| [TSV](tsv/jpn_kana_narrow.tsv) | jpn | Japanese | Japanese | Katakana |  | False | Narrow | 8,254 |
-| [TSV](tsv/jpn_kana_narrow_filtered.tsv) | jpn | Japanese | Japanese | Katakana |  | True | Narrow | 2,623 |
-| [TSV](tsv/jpn_latn_narrow.tsv) | jpn | Japanese | Japanese | Latin |  | False | Narrow | 174 |
+| [TSV](tsv/jpn_hani_narrow.tsv) | jpn | Japanese | Japanese | Han |  | False | Narrow | 33,140 |
+| [TSV](tsv/jpn_hani_narrow_filtered.tsv) | jpn | Japanese | Japanese | Han |  | True | Narrow | 17,693 |
+| [TSV](tsv/jpn_hira_narrow.tsv) | jpn | Japanese | Japanese | Hiragana |  | False | Narrow | 4,783 |
+| [TSV](tsv/jpn_hira_narrow_filtered.tsv) | jpn | Japanese | Japanese | Hiragana |  | True | Narrow | 2,388 |
+| [TSV](tsv/jpn_kana_narrow.tsv) | jpn | Japanese | Japanese | Katakana |  | False | Narrow | 8,807 |
+| [TSV](tsv/jpn_kana_narrow_filtered.tsv) | jpn | Japanese | Japanese | Katakana |  | True | Narrow | 2,763 |
+| [TSV](tsv/jpn_latn_narrow.tsv) | jpn | Japanese | Japanese | Latin |  | False | Narrow | 180 |
 | [TSV](tsv/kab_latn_broad.tsv) | kab | Kabyle | Kabyle | Latin |  | False | Broad | 328 |
 | [TSV](tsv/kal_latn_broad.tsv) | kal | Kalaallisut | Greenlandic | Latin |  | False | Broad | 1,582 |
 | [TSV](tsv/kal_latn_narrow.tsv) | kal | Kalaallisut | Greenlandic | Latin |  | False | Narrow | 1,464 |
@@ -615,12 +615,12 @@
 | [TSV](tsv/uzb_latn_broad.tsv) | uzb | Uzbek | Uzbek | Latin |  | False | Broad | 432 |
 | [TSV](tsv/uzb_latn_narrow.tsv) | uzb | Uzbek | Uzbek | Latin |  | False | Narrow | 315 |
 | [TSV](tsv/vec_latn_broad.tsv) | vec | Venetian | Venetan | Latin |  | False | Broad | 195 |
-| [TSV](tsv/vie_latn_hanoi_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Hà Nội | False | Narrow | 27,684 |
-| [TSV](tsv/vie_latn_hanoi_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Hà Nội | True | Narrow | 27,684 |
-| [TSV](tsv/vie_latn_hue_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Huế | False | Narrow | 30,242 |
-| [TSV](tsv/vie_latn_hue_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Huế | True | Narrow | 30,229 |
-| [TSV](tsv/vie_latn_saigon_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | False | Narrow | 32,559 |
-| [TSV](tsv/vie_latn_saigon_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | True | Narrow | 32,550 |
+| [TSV](tsv/vie_latn_hanoi_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Hà Nội | False | Narrow | 28,343 |
+| [TSV](tsv/vie_latn_hanoi_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Hà Nội | True | Narrow | 28,341 |
+| [TSV](tsv/vie_latn_hue_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Huế | False | Narrow | 30,962 |
+| [TSV](tsv/vie_latn_hue_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Huế | True | Narrow | 30,947 |
+| [TSV](tsv/vie_latn_saigon_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | False | Narrow | 33,336 |
+| [TSV](tsv/vie_latn_saigon_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | True | Narrow | 33,325 |
 | [TSV](tsv/vol_latn_broad.tsv) | vol | Volapük | Volapük | Latin |  | False | Broad | 458 |
 | [TSV](tsv/vol_latn_narrow.tsv) | vol | Volapük | Volapük | Latin |  | False | Narrow | 574 |
 | [TSV](tsv/vot_latn_broad.tsv) | vot | Votic | Votic | Latin |  | False | Broad | 3,436 |

@@ -3660,6 +3660,7 @@
         },
         "iso639_name": "Vietnamese",
         "script": {
+            "hani": "Han",
             "latn": "Latin"
         },
         "skip_spaces_pron": false,

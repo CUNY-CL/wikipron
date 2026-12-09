@@ -211,9 +211,9 @@ heb_hebr_narrow.tsv	heb	Hebrew	Hebrew	Hebrew		False	Narrow	1587
 hei_latn_broad.tsv	hei	Heiltsuk	Heiltsuk	Latin		False	Broad	118
 hil_latn_broad.tsv	hil	Hiligaynon	Hiligaynon	Latin		False	Broad	512
 hil_latn_narrow.tsv	hil	Hiligaynon	Hiligaynon	Latin		False	Narrow	498
-hin_deva_broad.tsv	hin	Hindi	Hindi	Devanagari		False	Broad	33057
-hin_deva_broad_filtered.tsv	hin	Hindi	Hindi	Devanagari		True	Broad	32081
-hin_deva_narrow.tsv	hin	Hindi	Hindi	Devanagari		False	Narrow	29439
+hin_deva_broad.tsv	hin	Hindi	Hindi	Devanagari		False	Broad	35602
+hin_deva_broad_filtered.tsv	hin	Hindi	Hindi	Devanagari		True	Broad	34302
+hin_deva_narrow.tsv	hin	Hindi	Hindi	Devanagari		False	Narrow	31735
 hnn_latn_broad.tsv	hnn	Hanunoo	Hanunoo	Latin		False	Broad	368
 hnn_latn_narrow.tsv	hnn	Hanunoo	Hanunoo	Latin		False	Narrow	368
 hrx_latn_broad.tsv	hrx	Hunsrik	Hunsrik	Latin		False	Broad	2116
@@ -253,13 +253,13 @@ jav_java_broad.tsv	jav	Javanese	Javanese	Javanese		False	Broad	1296
 jav_latn_broad.tsv	jav	Javanese	Javanese	Latin		False	Broad	109
 jdt_latn_broad.tsv	jdt	Judeo-Tat	Judeo-Tat	Latin		False	Broad	270
 jje_hang_narrow.tsv	jje	Jejueo	Jeju	Hangul		False	Narrow	1229
-jpn_hani_narrow.tsv	jpn	Japanese	Japanese	Han		False	Narrow	31339
-jpn_hani_narrow_filtered.tsv	jpn	Japanese	Japanese	Han		True	Narrow	16767
-jpn_hira_narrow.tsv	jpn	Japanese	Japanese	Hiragana		False	Narrow	4665
-jpn_hira_narrow_filtered.tsv	jpn	Japanese	Japanese	Hiragana		True	Narrow	2320
-jpn_kana_narrow.tsv	jpn	Japanese	Japanese	Katakana		False	Narrow	8254
-jpn_kana_narrow_filtered.tsv	jpn	Japanese	Japanese	Katakana		True	Narrow	2623
-jpn_latn_narrow.tsv	jpn	Japanese	Japanese	Latin		False	Narrow	174
+jpn_hani_narrow.tsv	jpn	Japanese	Japanese	Han		False	Narrow	33140
+jpn_hani_narrow_filtered.tsv	jpn	Japanese	Japanese	Han		True	Narrow	17693
+jpn_hira_narrow.tsv	jpn	Japanese	Japanese	Hiragana		False	Narrow	4783
+jpn_hira_narrow_filtered.tsv	jpn	Japanese	Japanese	Hiragana		True	Narrow	2388
+jpn_kana_narrow.tsv	jpn	Japanese	Japanese	Katakana		False	Narrow	8807
+jpn_kana_narrow_filtered.tsv	jpn	Japanese	Japanese	Katakana		True	Narrow	2763
+jpn_latn_narrow.tsv	jpn	Japanese	Japanese	Latin		False	Narrow	180
 kab_latn_broad.tsv	kab	Kabyle	Kabyle	Latin		False	Broad	328
 kal_latn_broad.tsv	kal	Kalaallisut	Greenlandic	Latin		False	Broad	1582
 kal_latn_narrow.tsv	kal	Kalaallisut	Greenlandic	Latin		False	Narrow	1464
@@ -603,12 +603,12 @@ uum_cyrl_narrow.tsv	uum	Urum	Urum	Cyrillic		False	Narrow	140
 uzb_latn_broad.tsv	uzb	Uzbek	Uzbek	Latin		False	Broad	432
 uzb_latn_narrow.tsv	uzb	Uzbek	Uzbek	Latin		False	Narrow	315
 vec_latn_broad.tsv	vec	Venetian	Venetan	Latin		False	Broad	195
-vie_latn_hanoi_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Hà Nội	False	Narrow	27684
-vie_latn_hanoi_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Hà Nội	True	Narrow	27684
-vie_latn_hue_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Huế	False	Narrow	30242
-vie_latn_hue_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Huế	True	Narrow	30229
-vie_latn_saigon_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Saigon	False	Narrow	32559
-vie_latn_saigon_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Saigon	True	Narrow	32550
+vie_latn_hanoi_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Hà Nội	False	Narrow	28343
+vie_latn_hanoi_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Hà Nội	True	Narrow	28341
+vie_latn_hue_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Huế	False	Narrow	30962
+vie_latn_hue_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Huế	True	Narrow	30947
+vie_latn_saigon_narrow.tsv	vie	Vietnamese	Vietnamese	Latin	Saigon	False	Narrow	33336
+vie_latn_saigon_narrow_filtered.tsv	vie	Vietnamese	Vietnamese	Latin	Saigon	True	Narrow	33325
 vol_latn_broad.tsv	vol	Volapük	Volapük	Latin		False	Broad	458
 vol_latn_narrow.tsv	vol	Volapük	Volapük	Latin		False	Narrow	574
 vot_latn_broad.tsv	vot	Votic	Votic	Latin		False	Broad	3436
