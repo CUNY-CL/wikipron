@@ -66,6 +66,17 @@ Unreleased
    categories list instead of the main page. These subpages are now fetched
    and their pronunciations attributed to the word ("a"); previously they
    were skipped as multiword titles. (\#596)
+-  Makes the English extractor skip, in dialect scrapes, prons labeled
+   "some accents". The prons after the label on its line (usually the whole
+   line), or the whole line if an enclosing line has the label. Lines that
+   also have a linked label or a label naming the dialect are kept.
+   Wiktionary renders "some accents" as plain text, so the dialect
+   selector's "no accent" fallback put these prons in both the US and the
+   UK files (e.g., `me` got `m e ɪ` next to `m i`). On the live pages
+   (2026-12-09) this changes 7 of the 118 English pages that contain
+   "some accents": `horror`, `jaunty`, `launder`, `me`, `paunch`, `raunch`,
+   and `scythe` (which keeps `s a ɪ ð`, before the label, and drops
+   `s a ɪ θ`). Scrapes without a dialect are unchanged.
 -  Adds a Polish extractor that skips pronunciation lines labelled
    "Middle Polish" (16th-18th c.), which were previously scraped as ordinary
    Polish pronunciations (e.g., `który` got `k t o r ɨ` next to modern
