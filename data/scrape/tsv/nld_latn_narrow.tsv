@@ -1,9 +1,12 @@
 'ns	n̩ s
 'ns	ə n s
 Aadje	aː c ə
-Afrikaans	aː f r i k ãː s
-Agga	ɑ ɡ a
+Agga	ɑ χ a
+Arem	aː r ə m
+Arem	ɔː r ə m
 Arthur	ɑ r t yː r
+Aukje	ʔ ö ʊ̯ c̠͡ç̠ ø̜
+Aukje	ʔ ʌ̞̈ ʊ̯ c̠͡ç̠ ø̜
 Bagdad	b ɑ ɣ d ɑ t
 Barcelona	b ɑ r s ə l o ʊ̯ n a
 Barcelona	b ɑ r s ə l oː n a
@@ -21,6 +24,7 @@ Chan	c ɑ n
 Cornelis	k ɔ r n e i̯ l ɪ s
 Cornelis	k ɔ r n eː l ɪ s
 Daniel	d aː n j ɛ l
+Diem	d iː m
 Diksmuide	d ɪ k s m œ y̯ d ə
 Duitsland	d œ y̯ t s l ɑ n t
 Duitsland	d œː t s l ɑ n t
@@ -51,9 +55,18 @@ Lier	l i ə̯ r
 Lier	l iː r
 Meer	m ɪː r
 Mheer	m ɪː r
+Nederlander	n e ɪ̯ d ə r l ɑ n d ə r
+Nederlander	n e ɪ̯ d ə ɐ̯ l ɑ n d ə ɐ̯
 Niel	n i l
+Nimwegen	n ɪ m ʋ eː ɣ ə
+Nimwegen	n ɪ m ʋ ɛː ɣ ə
 Oezbekistan	u s b eː k i s t ɑ n
-Overijssel	oː v ə r ɛ i̯ s ə ɫ
+Overijssel	oː w ə r ɛ̞ ɪ̯ s ə ɤ̯ˤ
+Overijssel	oː w ə r ɛ̞ ɪ̯ s ə ɫ
+Overijssel	ö ʊ̯ v ə r ɛ̞ ɪ̯ s ə ɤ̯ˤ
+Overijssel	ö ʊ̯ v ə r ɛ̞ ɪ̯ s ə ɫ
+Overijssel	ɵ̞ː v ə r ɛ ɪ̯ s ə ɤ̯ˤ
+Overijssel	ɵ̞ː v ə r ɛ ɪ̯ s ə ɫ
 Palermo	p a l ɛ r m o ʊ̯
 Palermo	p a l ɛ r m oː
 Pietje	p i c ə
@@ -83,6 +96,7 @@ Turkije	t ʏ r k ɛ i̯ j ə
 Turkije	t ʏ r k ɛ i̯ ə
 Turkije	t ʏ r k ɛː j ə
 Turkije	t ʏ r k ɛː ə
+Twentismen	t ʋ ɛ n t ɪ s m ə n
 Vandenbroucke	v ɑ n d ə m b r u k ə
 Veere	v ɪː ʀ ə
 Veurne	v øː r n ə
@@ -106,6 +120,10 @@ acupunctuur	ɑ k y p ʏ ŋ k t yː r
 afvoer	ɑ f uː r
 afvoeren	ɑ f uː r ə
 afvoeren	ɑ f uː r ə n
+alcohol	ɑ ɫ k o ɦ ɔ ɫ
+alcohol	ɑ ɫ k ɔ ɫ
+alcohol	ɑ ɫ k ɔː ɫ
+alcohol	ɑ ɫ k ə ɦ ɔ ɫ
 allemaal	ɑ l ə m aː ɫ
 allemaal	ɑ ɫ ə m aː ɫ
 als	ɑ s
@@ -123,11 +141,16 @@ appel	ɑ p ə ɫ
 armsnoer	ɑ r m s n uː r
 asbak	ɑ s b ɑ k
 asbak	ɑ z b ɑ k
+audicien	oː d i ʃ ɛ̃
+audicien	oː d i ʃ ɛ̃ː
+audicien	ɑ u̯ d i ʃ ɛ̃
+audicien	ɑ u̯ d i ʃ ɛ̃ː
 augurk	ɑ u̯ ɣ ʏ r k
 augurk	ɑ u̯ ɣ ʏ r ə k
 avontuur	aː v ɔ n t yː r
 baal	b aː l
 baal	b aː ɫ
+bacon	b aː k ɔ̃
 badjas	b ɑ c ɑ s
 badjuf	b ɑ c ʏ f
 badjuf	b ɑ t j ʏ f
@@ -176,11 +199,14 @@ bezeerd	b ə z ɪː r t
 bier	b i ə r
 bier	b i ɻ
 bier	b iː r
+bigender	b ɑ i̯ d͡ʑ ɛ n d ø̜
+bigender	b ɑ i̯ d͡ʑ ɛ n d ə r̥
 bijltjesdag	b ɛ i̯ l c ə s d ɑ x
 binnenpretje	b ɪ n ə n p r ɛ c ə
 binnenpretje	b ɪ n ə p r ɛ c ə
 bisdom	b ɪ s d ɔ m
 bisdom	b ɪ z d ɔ m
+bistu	b ɪ s t ʉ̞ ʉ̞̊
 blaze	b l aː z ə
 bleekgeel	b l eː k x ɪː l
 blijheid	b l ɛ i ɦ ɛ i t
@@ -219,7 +245,6 @@ brandewijn	b r ɑ n d ə β̞ ɛː n
 brandweer	b r ɑ n t ʋ ɪː r
 breed	b r e ɪ̯ t
 breed	b r eː t
-bridge	ɹ
 broer	b r uː r
 brr	b rː
 bucketlist	b ɑ k ə t l ɪ s t
@@ -236,6 +261,7 @@ buitenvrouw	b œ y t ə v r ɑ u̯
 buitenvrouw	b œ y t ə v r ʌ u̯
 buitenwipper	b œː t ə n β̞ ɪ p ə r
 buitenwipper	b œː t ə β̞ ɪ p ə r
+bzz	b zː
 cancan	k ɑ̃ k ɑ̃
 cast	k ɑː s t
 casten	k ɑː s t ə
@@ -254,6 +280,7 @@ cheers	t ʃ ɪː r s
 chirurg	x i r ʏ r x
 chirurg	ʃ i r ʏ r x
 chirurg	ʃ i r ʏ r ə x
+clownschool	k l ʌ̞̈ ʊ̯ n s χ ö ʊ̯ ɫ
 coach	k o ʊ̯ t ʃ
 coach	k oː t ʃ
 constitueren	k ɔ n s t i t y ɥ eː r ə
@@ -274,7 +301,6 @@ curling	k ʏː r l ɪ ŋ
 daalder	d a l d ə r
 daarstraks	d aː r s t r ɑ k s
 dakgoot	d ɑ k x oː t
-deathmetal	d ɛ θ
 december	d e ɪ s ɛ m b ə r
 deel	d eː ɫ
 deepthroaten	d iː p θ ɹ oː t ə
@@ -292,6 +318,8 @@ dominee	d oː m i n eː
 donjon	d ɔ n ʒ ɔ n
 donjon	d ɔ̃ ʒ ɔ̃
 dope	d oː p ə
+drie	d r i̽ i̥
+drie	ʔ d r i̽ i̥
 drij	d ɾ a̠ː
 dronk	d r ɔ ŋ k
 druif	d r œ y̯ f
@@ -302,12 +330,11 @@ duren	d yː r ə
 duren	d yː r ə n
 duur	d y ə r
 duur	d yː r
+eb	ɛ p
 een	e ɪ̯ n
 een	eː n
 eend	e i̯ n t
 eend	eː n t
-eenhoorn	eː n ɦ oː r n
-eenhoorn	eː n ɦ oː r ə n
 eerst	ɪː r s t
 eet	e ɪ̯ t
 eet	eː t
@@ -332,11 +359,19 @@ etend	eː t ə n t
 etui	e t ʋ i
 fabelleer	f aː b ə l ɪː r
 fabelleer	f aː b ə ɫ l ɪː r
+farm	f ɑː m
+fee	f e ɪ̯
+fee	f eː
 fel	f ɛ ɫ
 fier	f iː r
 fiets	f i t s
+figuur	f i ɣ yː r
 fluor	f l y ɥ ɔ r
 franchepane	f r ɑ̃ː ʃ ə p aː n ə
+fuck	f a k
+fuck	f ɑ k
+fuck	f ɔ k
+fuck	f ɵ k
 gaan	x aː n
 gaan	ɣ aː n
 gapend	ɣ aː p ə n t
@@ -351,6 +386,9 @@ geen	ɣ e ɪ̯ n
 geen	ɣ eː n
 geen	ʝ eː n
 geen	χ e ɪ̯ n
+gei	ç̠ ɛ ɪ
+gei	χ ɛ ɪ̯
+gei	χ ɛ̞ ɪ̯
 geintje	ɣ ɛ i̯ n c ə
 geld	x ɛ l t
 geld	ɣ ɛ l t
@@ -373,9 +411,13 @@ grootmeester	x r o ʊ̯ t m e ɪ̯ s t ə r
 gulder	ɣ̟ ʏ l d ə r
 guur	ɣ yː r
 guur	χ yː r
+hallo	ɦ ɑ l oː
+hallo	ɦ ɑ l ö ʊ̯
+halloën	ɦ ɑ l ö ʊ̯
 halte	ɦ ɑ ɫ t ə
+hebst	ɦ ɛ p s t
+hebstu	ɦ ɛ p s t ʉ̞ ʉ̞̊
 heerlie	ɦ ɪː r l i
-heerlijk	ɦ ɪː r l ə k
 heeroom	ɦ ɪː r o ʊ̯ m
 heeroom	ɦ ɪː r oː m
 helm	h ɛ l ə m
@@ -386,6 +428,8 @@ hemd	ɦ ɛ m p t
 herfst	ɦ ɛ r f s t
 herfst	ɦ ɛ r ə f s t
 herik	ɦ ɪː r ɪ k
+hest	ɦ ɛ s t
+hestu	ɦ ɛ s t ʉ̞ ʉ̞̊
 hier	ɦ i ə r
 hier	ɦ iː r
 hoer	ɦ uː r
@@ -393,6 +437,15 @@ hommel	ɦ ɔ m ə ɫ
 hoofddoek	ɦ o ʊ̯ f d u k
 hoofddoek	ɦ oː f d u k
 hoofddoek	ɦ oː v d u k
+horen	ɦ oː r ø̜
+horen	ɦ oː r ə n̥
+horen	ɦ ʊ ə ɐ̯ n
+horen	ɦ ʊ ə̯ r ø̜
+horen	ɦ ʊ ə̯ r ə n̥
+hork	ɦ ɔ ɐ̯ k
+horken	ɦ ɔ ɐ̯ k ŋ̍
+horkt	ɦ ɔ ɐ̯ k t
+horkte	ɦ ɔ ɐ̯ k t ə
 houdoe	ɑ u d u
 houdoe	ɦ ɑ u d u
 hufterproof	ɦ ʏ f t ə r p ɹ u f
@@ -400,6 +453,7 @@ hufterproof	ɦ ʏ f t ə r p ɹ uː f
 huid	ɦ œː t
 huid	ɦ ɐ y̯ t
 huid	ɦ ɜ y̯ t
+huidteint	ɦ œ y̯ t ɛ̃
 huis	ɦ œː s
 huis	ɦ ɐ ʏ̯ s̠
 huis	ɦ ɜ ʏ̯ s̠
@@ -412,6 +466,8 @@ ideaal	i d e j aː l
 ideaal	i d eː j aː l
 ideaal	i d i j aː l
 idee	i d eː
+ie	i i̥
+ie	ʔ i i̥
 ijsje	ɛ i̯ ʃ ə
 infecteren	ɪ ɱ f ɛ k t ɪː r ə
 infecteren	ɪ ɱ f ɛ k t ɪː r ə n
@@ -429,13 +485,26 @@ jaloers	j aː l uː r s
 jee	j e ɪ̯
 jee	j eː
 joystick	d͡ʒ ɔ i̯ s t ɪ k
+kaatselen	k aː t s ə l ə
+kaatselen	k ɑ t s l n̩
+kaatselen	k ɑ t s l̩̃
+kaatselen	k ɛ t s ə l ə
+kaatselen	k ʊ t s l ə n
 karaoke	k aː r aː ʔ oː k ə
 karaoken	k aː r aː ʔ oː k ə
 karaoken	k aː r aː ʔ oː k ə n
 karikatuur	k aː r i k aː t yː r
 karper	k ɑ r p ə r
+kast	k ɑ s t
+katjang	k ɑ c a ŋ
+katjang	k ɑ t͡ʃ ɑ ŋ
+katje	k ɑ t͡ɕ ə
+katjes	k ɑ t͡ɕ ə ɕ
+kats	k ɑ t s
 kauw	k ɑ u̯
 kauw	k ʌ u̯
+kearl	k ɛ ɐ ɤ̯ˤ
+kearlke	k ɛ ɐ ɤ̯ˤ k ə
 keel	k eː ɫ
 keer	k ɪː r
 keerzang	k ɪː r z ɑ ŋ
@@ -495,20 +564,30 @@ liefdeloos	l i f d ə l oː s
 liefdeloos	l i v d ə l oː s
 lier	l i ə̯ r
 lier	l iː r
+liggen	l ɪ ɣ ø̜
+liggen	l ɪ ɣ ə n
+liggen	l ɪ χ ɴ̩
 literatuur	l i t ə r aː t yː r
+lo	l oː
+lo	l ö ʊ̯
+lo	l ɔ
 locomotief	l o ʊ̯ k o ʊ̯ m o ʊ̯ t i f
 locomotief	l oː k oː m oː t i f
 loer	l uː r
+lork	l ɔ ɐ̯ k
 luchtvaartverkeer	l ʏ x t f aː r t f ə r k ɪː r
 lul	l ʏ ɫ
 macaron	m ɑ k ɑ r ɔ̃ː
 macarons	m ɑ k ɑ r ɔ̃ː s
 magnifiek	m ɑ ɲ i f i k
 magnifieke	m ɑ ɲ i f i k ə
+mainstream	m e ɪ̯ n s t r iː m̥
 markeerboei	m ɑ r k ɪː r b u i̯
 markt	m ɑ r k t
 markt	m ɑ r t
 markt	m ɑ r ə k t
+med	m ɛ t
+meds	m ɛ t s
 meedelen	m eː d eː l ə
 meedelen	m eː d eː l ə n
 meedeling	m eː d eː l ɪ ŋ
@@ -530,7 +609,10 @@ meticuleust	m e t i k y l ø ʏ̯ s t
 meticuleust	m e t i k y l øː s t
 meticuleuste	m e t i k y l ø ʏ̯ s t ə
 meticuleuste	m e t i k y l øː s t ə
+mets	m ɛ t s
 metselaar	m ɛ t s ə l aː r
+metsen	m ɛ t s ø̜
+metsen	m ɛ t s ə n
 meutte	m ɘ t ɘ
 mier	m i ə r
 mier	m i ɻ
@@ -539,13 +621,21 @@ mierik	m iː r ɪ k
 mietje	m i c ə
 moeilijk	m u l ə k
 moer	m uː r
+moi	m u ɑ̯
+moi	m w ɑ
+moi	ɱ ʋ ɑ
 muur	m yː r
-mwa	m w ɑ
+mwa	m w à
 naatje	n aː c ə
 nam	n ɑ m
 natuur	n a t yː r
 natuur	n aː t yː r
 natuurlijk	n aː t yː r l ə k
+nautisch	n a ʊ̯ t i s
+nautisch	n ɔ ʊ̯ t i s
+nautisch	n ɔ̈ ʊ̯ t i s
+nautisch	n ɔ̞̈ ʊ̯ t i s
+nautisch	n ʌ̞̈ ʊ̯ t i s
 nauw	n ɑ u̯
 nauw	n ɔː
 nauw	n ʌ o̯
@@ -566,6 +656,7 @@ nestje	n ɛ sʲ ə
 neukfeest	n øː k f eː s t
 nevelvlek	n eː v ə ɫ v l ɛ k
 nier	n iː r
+noaberschap	n ɔː b ə ɐ̯ s χ ä p
 noot	n o ʊ̯ t
 noot	n oː t
 nuance	n y ɑ̃ s ə
@@ -578,9 +669,9 @@ omlopen	ɔ m l oː p ə
 omlopen	ɔ m l oː p ə n
 ommetje	ɔ m ə c ə
 omver	ɔ m v ɛ r
-oncoloog	ɔ n k o ʊ̯ l o ʊ̯ x
-oncoloog	ɔ n k oː l oː x
 oncoloog	ɔ n k oː l oː ʝ
+oncoloog	ɔ ŋ k o ʊ̯ l o ʊ̯ x
+oncoloog	ɔ ŋ k oː l oː x
 ons	õ s
 onwaardig	ɔ n ʋ aː r d ə x
 onwettig	o n w ɛ t ɪ x
@@ -609,6 +700,8 @@ overstroming	oː v ə r s t r oː m ɪ ŋ
 oöcyt	o ʔ o s i t
 pais	p ɑ ɪ̯ s
 pandjesjas	p ɑ n c ə s j ɑ s
+paper	p e ɪ̯ p ə ɹ
+paper	p e ɪ̯ p ə ɻ
 paperback	p eː p ə ɹ b ɛ k
 paperback	p eː p ɚ b ɛ k
 partijtje	p ɑ r t ɛ i̯ c ə
@@ -644,6 +737,9 @@ poentje	p u n c ə
 poffertje	p ɔ f ə r c ə
 pokkenweer	p ɔ k ə ʋ ɪː r
 poëtaster	p oː w eː t ɑ s t ə r
+praten	p r äː t n̩
+praten	p r äː t ø̜
+praten	p r äː t ə n
 prinsheerlijk	p r ɪ n s ɦ ɪː r l ə k
 pterosauriër	p t ɪː r o ʊ̯ s ɑ u̯ r i ə r
 pterosauriër	p t ɪː r oː s ɑ u̯ r i ə r
@@ -657,11 +753,15 @@ ramp	ɹ æ m p
 ransomware	ɹ ɛ n s ə m w ɛː ɹ
 relateren	r e l a t ɪː r ə
 relateren	r e l a t ɪː r ə n
+rembours	r ɑ̃ b uː r
+remboursabel	r ɑ̃ b u r s aː b ə l
+rembourseren	r ɑ̃ b u r s eː r ə
+rembourseren	r ɑ̃ b u r s eː r ə n
+remboursering	r ɑ̃ b u r s eː r ɪ ŋ
 repareren	r eː p a r ɪː r ə
 repareren	r eː p a r ɪː r ə n
 repareren	r eː p aː r ɪː r ə
 repareren	r eː p aː r ɪː r ə n
-richtig	r ɪ x t ɪ x
 rijs	r a ɪ̯ s
 rijs	r ɛː s
 rijs	r ɛ̞ i̯ s
@@ -675,6 +775,7 @@ rotje	r ɔ c ə
 rukbeer	r ʏ k b ɪː r
 rupsvoertuig	r ʏ p s f uː r t œ y̯ x
 saffiaantje	s ɑ f i aː n c ə
+sanshin	s ɑ ɲ̊ ʃ i n̥
 scheerkwast	s x ɪː r k ʋ ɑ s t
 scheet	s x e i̯ t
 scheet	s x eː t
@@ -691,6 +792,7 @@ schoonmaker	s x o ʊ̯ m aː k ə r
 schoonmaker	s x o ʊ̯ n m aː k ə r
 schoonmaker	s x oː m aː k ə r
 schoonmaker	s x oː n m aː k ə r
+schor	sʷ χ ɔ̜̈ ə̯ ʀ̥
 schouder	s ç ɔː d ə r
 schouder	s̠ χ ɑ u̯ d ə r
 schrijf	s̠ x r ɛ i̯ f
@@ -704,6 +806,7 @@ shredder	ʃ ɹ ɛ d ə r
 sieren	s iː r ə
 sieren	s iː r ə n
 signaal	s ɪ ɲ aː l
+signeert	s ɪ ɲ eː r t
 simpel	s ɪ m p ə l
 sjaal	ʃ aː l
 slangetje	s l ɑ ŋ ə t͡ɕ ə
@@ -717,6 +820,12 @@ smoothie	s m uː ð i
 smoothie	s m uː θ i
 snijkoek	s̠ n ɛ i̯ k u k
 snoer	s n uː r
+spaaien	s p aː i̯ ə
+spaaien	s p oː i̯ ə
+spaaien	s p ɑː i̯ ə
+spaaien	s p ɔː i̯ ə
+spaaien	s p ʊː a
+spaaien	s p ʊː i̯ ə
 speerhaai	s p ɪː r ɦ aː i̯
 speler	s p e ɪ̯ l ə r
 speler	s p eː l ə r
@@ -725,6 +834,7 @@ speurwerk	s p ʏː r ʋ ɛ r k
 spier	s p iː r
 spoliëren	s p oː l i j eː r ə
 spoliëren	s p oː l i j eː r ə n
+spork	s p ɔ ɐ̯ k
 springveer	s p r ɪ ŋ v ɪː r
 spruitje	s p r œ y̯ c ə
 sst	sː t
@@ -734,6 +844,7 @@ steeds	s t e ɪ̯ t s
 steeds	s t eː t s
 steen	s t e ɪ̯ n
 steen	s t eː n
+ster	s t ɛ̈ ə̆ r̠
 stereotyperen	s t ɪː r eː oː t i p ɪː r ə
 stereotyperen	s t ɪː r eː oː t i p ɪː r ə n
 stereotyperen	s t ɪː r ɪː o ʊ̯ t i p ɪː r ə
@@ -758,8 +869,6 @@ studeerkamer	s t y d ɪː r k a m ə r
 studeerkamer	s t y d ɪː r k aː m ə r
 sturen	s t yː r ə
 sturen	s t yː r ə n
-surfen	s ʏ r f ə
-surfen	s ʏ r f ə n
 tandpasta	t ɑ m p ɑ s t a
 tapir	t aː p i r
 tatoeage	t a t u aː ʒ ə
@@ -768,14 +877,16 @@ tee	t iː
 teerzand	t ɪː r z ɑ n t
 tegendeel	t eː ɣ ə d eː l
 tegendeel	t eː ɣ ə n d eː l
+teint	t ɛ̃
 telluur	t ɛ l yː r
 tepel	t e i̯ p ə l
 tepel	t eː p ə l
 tering	t ɪː r ɪ ŋ
 thee	t e ɪ̯
 thee	t eː
-thrash	θ ɹ ɛ ʃ
-thrashmetal	θ ɹ ɛ ʃ
+thrift	θ r ɪ f t
+thriften	θ r ɪ f t ə
+thriften	θ r ɪ f t ə n
 thriller	θ r ɪ l ə r
 thrillers	θ r ɪ l ə r s
 tjanten	c ɑ n t ə
@@ -804,6 +915,8 @@ tweetalig	t ʋ eː t aː l ə x
 tweetallig	t ʋ eː t ɑ l ə x
 tweeëndertig	t ʋ eː j ə n d ɛ r t ə x
 tweeëntwintig	t ʋ eː j ə n t ʋ ɪ n t ə x
+twentisme	t ʋ ɛ n t ɪ s m ø̜
+twentismen	t ʋ ɛ n t ɪ s m ə n
 uitbleven	œː d b l eː v ə
 uitbleven	œː d b l eː v ə n
 uitdruk	œː d r ʏ k
@@ -840,8 +953,6 @@ uitspraakwoordenboekjes	œ y̯ t s p r aː k ʋ ʊː r d ə b u k j ə s
 uitspraakwoordenboekjes	œ y̯ t s p r aː k ʋ ʊː r d ə m b u k j ə s
 uittocht	œː t ɔ x t
 uittocht	ʌ y̯ t ɔ x t
-understatement	ə
-understatement	ɚ
 uren	yː r ə
 uren	yː r ə n
 uur	yː r
@@ -855,6 +966,8 @@ vandaag	f ə n d aː χ
 vandaag	v ɑ n d aː ç
 vandaag	v ɑ n d aː χ
 vandaag	v ə n d aː ç
+vee	v e ɪ̯
+vee	v eː
 veer	v ɪː r
 veertiende	v ɪː r t i n d ə
 vel	v ɛ ɫ
@@ -869,6 +982,7 @@ verpleegster	v ə r p l eː x s t ə r
 verpleger	v ə r p l e ɪ̯ x ə r
 verpleger	v ə r p l e ɪ̯ ɣ ə r
 verpleger	v ə r p l eː ɣ ə r
+verschuiving	v ə r̝̊ s̠ x œ ʏ̯ v ɪ ŋ
 vertaalwoordenboek	v ə r t aː ɫ ʋ ʊː r d ə b u k
 vertaalwoordenboek	v ə r t aː ɫ ʋ ʊː r d ə m b u k
 vertaalwoordenboeken	v ə r t aː ɫ ʋ ʊː r d ə b u k ə
@@ -886,6 +1000,8 @@ verwelken	v ə r ʋ ɛ l ə k ə n
 verwelken	v ə r ʋ ɛ ɫ k ə
 verwelken	v ə r ʋ ɛ ɫ k ə n
 vetleer	v ɛ t l ɪː r
+vibede	v ɑ i̯ p d ø̜
+vibet	v ɑ i̯ p t
 vier	v i ə r
 vier	v iː r
 vierde	v iː r d ə
@@ -934,6 +1050,12 @@ wanneer	β ɑ n eː r
 wasbeer	ʋ ɑ z b ɪː r
 water	ʋ aː t ə r
 water	β̞ aː t ə r
+waterballon	ʋ aː t ə r b ɑ l ɔ n
+waterballon	β̞ aː t ə r b ɑ l ɔ n
+waterballonnen	ʋ aː t ə r b ɑ l ɔ n ə
+waterballonnen	ʋ aː t ə r b ɑ l ɔ n ə n
+waterballonnen	β̞ aː t ə r b ɑ l ɔ n ə
+waterballonnen	β̞ aː t ə r b ɑ l ɔ n ə n
 waterfiets	ʋ a t ə r f i t s
 waterfiets	ʋ aː t ə r f i t s
 waterfiets	β̞ aː t ə r f i t s
@@ -963,6 +1085,7 @@ wenen	β̞ eː n ə
 wenen	β̞ eː n ə n
 wezen	ʋ e ɪ̯ z ə
 wezen	ʋ e ɪ̯ z ə n
+whatsapp	ʋ ɑ t s ɛ p
 wier	ʋ iː r
 wierp	ʋ i r p
 wijsgeer	ʋ ɛ i̯ s x ɪː r
@@ -989,8 +1112,13 @@ wreed	v r eː t
 wrevel	v r eː v ə lˤ
 xerofyt	k s ɪː r o ʊ̯ f i t
 xerofyt	k s ɪː r oː f i t
+yaoi	j ʌ̞̈ ʊ̯ w i i̥
+yaoi	ʝ aː ɔ i̯
 yoghurtje	j ɔ x ʏ r c ə
 yoghurtjes	j ɔ x ʏ r c ə s
+yuri	j uː r i i̥
+yuri	j u̟ː r i i̥
+yuri	j u̽ ə̯ r i i̥
 zakdoek	z ɑ k d̥ u k
 zakdoek	z ɑ ɡ d u k
 zee	s e ɪ̯
