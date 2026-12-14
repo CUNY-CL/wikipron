@@ -225,6 +225,7 @@
 㟍	l ɑ ŋ
 㟎	tʰ u ʌ i X
 㟏	h ʌ m
+㟏岈	h ʌ m
 㟐	m ɑ ŋ X
 㟛	d͡z ɑ m X
 㟞	d͡ʒˠ ɛ n X
@@ -270,7 +271,6 @@
 㡝	b ɨ o ŋ H
 㡟	t͡s ɑ u
 㡥	ʔ ɨ n H
-㡧	ʈˠ æ ŋ H
 㡨	t͡sʰ i ᴇ m
 㡲	ɦˠ u a n
 㡷	p u ə n X
@@ -445,6 +445,7 @@
 㩾	ʈˠ i u ᴇ
 㩿	kʰ u ə t̚
 㪁	ɡˠ i ɪ m
+㪃	h ɑ X
 㪆	t e i X
 㪇	s e n H
 㪉	k ʌ p̚
@@ -457,7 +458,6 @@
 㪒	ŋ e i
 㪖	l u k̚
 㪙	kʰ u ɑ H
-㪜	t͡ʃʰˠ i u ᴇ X
 㪝	l e n H
 㪡	kʰ ɑ i H
 㪤	p i ɪ t̚
@@ -597,27 +597,45 @@
 㱍	l u ɑ n
 㱎	k u ə n
 㱖	d͡z i u ɪ H
+㱞	ŋˠ i ɪ p̚
 㱟	pʰˠ i ᴇ
+㱦	kʰˠ i ᴇ
 㱬	ʔ u ʌ i X
 㱯	k ʌ i
+㱲	ʔ i ᴇ H
 㱻	l u ɑ i H
+㱽	ɡˠ i ɪ m
+㱽	ʈˠ i ɪ m X
+㱾	kʰ ʌ i
 㱿	kʰˠ ʌ k̚
 㲀	t͡ɕ i ɪ n
 㲉	kʰ u k̚
 㲋	ʈʰ ɨ ɐ k̚
+㲍	t͡ɕ i ᴇ
+㲏	pʰ ɑ u
 㲓	ɕ ɨ o H
+㲔	s i ᴇ n
+㲕	l u ɑ i H
+㲖	s e u
+㲗	pʰ ɨ o
 㲚	ʃˠ a
 㲞	s u ə t̚
+㲟	ʔˠ i æ ŋ X
 㲡	n ɑ i H
+㲥	d ɑ ŋ
 㲦	ɦ ɑ n H
 㲪	t ə ŋ
+㲬	t͡s i ᴇ u
+㲰	ɳˠ æ ŋ
 㲲	d e p̚
 㲳	ʈˠ i ɪ t̚
 㲺	t͡s i ɪ t̚
 㲼	ŋ ɨ ɐ i H
+㳗	t͡ʃʰˠ ɛ H
 㳦	ɦˠ ɛ i H
 㳧	t͡ɕʰ i ᴇ p̚
 㳬	z i u ᴇ n
+㴦	k ɨ u ŋ
 㴧	s ɨ k̚
 㴫	k u ə n H
 㴴	ɖˠ ɛ m X
@@ -677,6 +695,7 @@
 㹱	t͡sʰ ɨ o k̚
 㹲	hˠ a u
 㹳	ŋ u o
+㹶	d e ŋ
 㹼	k ɨ u k̚
 㺎	j ɨ o ŋ
 㺏	l ɨ o
@@ -684,6 +703,9 @@
 㺑	ʃˠ ɛ m X
 㺒	ɦˠ a u X
 㺔	h ɑ i H
+㺕	b ʉ ɐ n
+㺕	bˠ i ᴇ n H
+㺗	t͡ɕʰˠ ɛ n
 㺜	n u o ŋ
 㺞	j ɨ ʌ
 㺦	l i ᴇ n
@@ -736,10 +758,12 @@
 㽱	kˠ a u X
 㾀	kʰ ɨ ɐ p̚
 㾁	h u ə t̚
+㾉	l e ŋ
 㾏	kˠ ɛ H
 㾓	ʔ w e n
 㾕	ʃ ɪ n
 㾞	j ɨ u
+㾩	kˠ u ɛ i
 㾪	ʃˠ i æ ŋ X
 㾯	h u ʌ i
 㾶	k u ə t̚
@@ -751,6 +775,7 @@
 㿃	t ɑ i H
 㿃	ʈˠ i ᴇ i H
 㿋	s ɑ u H
+㿖	l u o
 㿪	ɦ u ɑ n
 㿬	pˠ a
 㿮	ʔˠ i æ ŋ
@@ -765,6 +790,7 @@
 䀀	pʰ ɨ ɐ m H
 䀁	ɦ ɨ u X
 䀂	ʔ ɑ n
+䀈	kʰ ɨ H
 䀐	ʃˠ ɛ m
 䀠	k ɨ o
 䀫	kˠ ɛ p̚
@@ -781,23 +807,27 @@
 䁔	h ʉ ɐ n
 䁝	j w i ᴇ ŋ
 䁦	t͡sʰ ɨ ʌ H
+䁨	h w ɑ k̚
 䁱	ʔ ə u
+䁲	mˠ ɛ
+䁵	pˠ i ᴇ n X
 䁽	l i ᴇ p̚
 䁿	m ə k̚
 䂇	ɳ ɨ u k̚
 䂈	d u o ŋ
 䂌	t͡ɕʰ ɨ o ŋ
-䂎	t͡s u ɑ n X
 䂏	t e u
 䂑	t͡s e i
 䂒	kʰˠ ɛ t̚
 䂕	h ʉ ɐ i H
+䂫	ɦ u ŋ
 䂬	ɡ ɨ o ŋ
 䂮	l ɨ ɐ k̚
 䂳	t͡sʰ u ɑ X
 䂻	ɖˠ æ ŋ H
 䂽	d e u X
 䃚	t͡sʰ u k̚
+䃧	l u o ŋ
 䃭	k ʌ m X
 䃴	t͡ɕ ɨ ʌ
 䃸	s e m H
@@ -829,6 +859,7 @@
 䉶	ʃˠ ʌ ŋ
 䉷	ŋ ɨ ɐ m
 䊆	ɡ ɨ u X
+䊟	m u ə n
 䊡	m u ɑ n
 䊦	ʔ e t̚
 䊬	ʈʰˠ u a X
@@ -836,7 +867,9 @@
 䊮	d e k̚
 䊵	ɡ ɨ u
 䊷	t͡ʃ ɨ
+䋃	m ɑ u H
 䋎	ɖˠ ɛ n H
+䋏	d͡z ɑ k̚
 䋖	j i u ɪ t̚
 䋙	ȵ ɨ X
 䋪	ʔ ɑ
@@ -875,8 +908,10 @@
 䏙	tʰ ʌ m X
 䏟	b e t̚
 䏣	t͡sʰ ɨ ʌ
+䏪	ȵ ɨ H
 䐁	t u k̚
 䐄	ɦ ʌ m H
+䐈	t͡ɕ ɨ k̚
 䐓	ȵ ɨ u
 䐜	t͡ɕʰ i ɪ n
 䐥	ʔ u ŋ X
@@ -887,9 +922,12 @@
 䐷	t ɑ n
 䑂	j ʌ i X
 䑃	m u ŋ
+䑘	d͡z ɑ
+䑜	tʰ e p̚
 䑠	l e u X
 䑣	ʈʰˠ i ɪ m
 䑦	k ə u
+䒀	pʰ ɨ o
 䒆	ʈʰˠ i ᴇ t̚
 䒉	m ɨ o X
 䒊	h e i
@@ -912,6 +950,7 @@
 䓳	ɦˠ ɛ i
 䓴	ȵ i u ᴇ n X
 䔁	l i ɪ t̚
+䔂	t͡ʃ ɨ X
 䔄	j i ᴇ u
 䔄	j i ᴇ u H
 䔏	t͡ʃʰ ɨ u H
@@ -943,6 +982,9 @@
 䗘	k ɑ p̚
 䗤	j ɨ o ŋ
 䗥	t͡s u ŋ
+䗱	b u k̚
+䗱	b u o k̚
+䗱𧐒	b u k̚
 䗽	j i u ɪ H
 䘆	h ɨ n X
 䘎	ʔˠ u a n
@@ -958,6 +1000,9 @@
 䙬	ʔˠ ɛ ŋ H
 䙵	ɦ w e i
 䙽	h e t̚
+䚔	p i ɪ n
+䚔	p i ɪ n H
+䚔	pʰ i ɪ n H
 䚕	l i ɪ H
 䚦	ɖˠ i ᴇ X
 䚧	l ɨ u
@@ -972,6 +1017,7 @@
 䛘	ȵ i ɪ m
 䛩	ʔ u o X
 䛻	j ɨ u X
+䜃	t u ʌ i
 䜈	t͡ʃʰˠ a u
 䜋	ɦ u ʌ i X
 䜌	l u ɑ n
@@ -1039,6 +1085,8 @@
 䣧	j ɨ k̚
 䣪	pʰ u ɑ t̚
 䣮	b u ɑ t̚
+䣸	ȵ i ᴇ m X
+䤏	bˠ i ɪ X
 䤐	t͡sʰ i ɪ m X
 䤥	kˠ i u ᴇ X
 䤨	pʰ e k̚
@@ -1065,30 +1113,37 @@
 䨻	bˠ ɛ ŋ H
 䨼	ɦ u o H
 䩂	hˠ ɛ m
+䩆	t͡ʃˠ a n X
 䩕	ŋ ɑ ŋ
 䩞	tʰ e p̚
 䩸	ȵ ɨ o ŋ
 䩺	ʔ u ŋ
 䩽	ʔ ɨ o
+䪈	kʰ i ᴇ n H
 䪊	l u ŋ
 䪐	pˠ i ɪ H
+䪒	t͡ɕ ɨ o H
 䪙	pʰ w ɑ k̚
 䪜	t͡ɕʰ i ᴇ m
 䪝	ʔˠ w æ k̚
 䪞	d͡z ɑ p̚
 䪤	b ʉ ɐ n
 䪥	ɦˠ ɛ i H
+䪫	ɦˠ ɛ ŋ
 䪬	pʰ u ə t̚
+䪳	j i u ɪ n X
 䪴	t͡ɕ i ɪ m X
 䪷	h ə u H
 䪼	t͡ɕ i u ᴇ t̚
 䪾	t͡ɕ i ɪ n X
 䫀	k ə n X
+䫁	b i ɪ H
 䫂	t ɑ X
 䫄	ʈʰˠ u a t̚
 䫅	s ʌ m H
 䫆	ɡˠ i æ ŋ
 䫌	pʰ e i X
+䫎	t͡ɕ i u ᴇ t̚
 䫏	kʰ ɨ
 䫒	m u ə n
 䫔	kʰ e i H
@@ -1367,6 +1422,7 @@
 䴷	ɦ u ə n
 䴹	k u ɑ X
 䴺	b ə u X
+䴺𪌘	b ə u X
 䴻	l i ɪ
 䴼	t͡ʃʰˠ a n H
 䴽	b i ᴇ
@@ -1453,6 +1509,7 @@
 丁口	t e ŋ
 丁夫	t e ŋ
 丁寧	t e ŋ
+丁憂	t e ŋ
 丁母憂	t e ŋ
 丁父憂	t e ŋ
 丁男	ʈˠ ɛ ŋ
@@ -1496,11 +1553,15 @@
 上	d͡ʑ ɨ ɐ ŋ X
 上京	d͡ʑ ɨ ɐ ŋ H
 上古	d͡ʑ ɨ ɐ ŋ H
+上壽	d͡ʑ ɨ ɐ ŋ H
+上奏	d͡ʑ ɨ ɐ ŋ H
+上層	d͡ʑ ɨ ɐ ŋ H
 上帝	d͡ʑ ɨ ɐ ŋ H
 上手	d͡ʑ ɨ ɐ ŋ H
 上書	d͡ʑ ɨ ɐ ŋ X
 上游	d͡ʑ ɨ ɐ ŋ H
 上窮碧落下黃泉	d͡ʑ ɨ ɐ ŋ X
+上藥	d͡ʑ ɨ ɐ ŋ H
 上黨	d͡ʑ ɨ ɐ ŋ X
 下	ɦˠ a H
 下	ɦˠ a X
@@ -1511,6 +1572,8 @@
 不	p ɨ u
 不	p ɨ u X
 不	p ɨ u t̚
+不亦	p ɨ u t̚
+不亦樂乎	p ɨ u t̚
 不仁	p ɨ u
 不倦	p ɨ u
 不及	p ɨ u
@@ -1545,6 +1608,7 @@
 不覺	p ɨ u t̚
 不論	p ɨ u
 不貳過	p ɨ u
+不逮	p ɨ u t̚
 丏	m e n X
 丐	k ɑ i H
 丑	ʈʰ ɨ u X
@@ -1552,6 +1616,7 @@
 且	t͡sʰ i a X
 且末	t͡s ɨ ʌ
 丕	pʰˠ i ɪ
+丕績	pʰˠ i ɪ
 丕顯	pʰˠ i ɪ
 世	ɕ i ᴇ i H
 世代	ɕ i ᴇ i H
@@ -1592,7 +1657,6 @@
 中行	ʈ ɨ u ŋ
 中陰	ʈ ɨ u ŋ
 丮	kˠ i æ k̚
-丯	kˠ ɛ i H
 丰	pʰ ɨ o ŋ
 丱	kˠ u a n H
 串	kˠ u a n H
@@ -1603,6 +1667,7 @@
 丹	t ɑ n
 主	t͡ɕ ɨ o X
 主人	t͡ɕ ɨ o X
+主祭	t͡ɕ ɨ o X
 主義	t͡ɕ ɨ o X
 丼	t ʌ m X
 丿	j i ᴇ i H
@@ -1637,6 +1702,7 @@
 九十	k ɨ u X
 九天	k ɨ u X
 九日	k ɨ u X
+九樑	k ɨ u X
 九河	k ɨ u X
 九泉	k ɨ u X
 九烏	k ɨ u X
@@ -1644,10 +1710,15 @@
 乞	kʰ ɨ i H
 乞	kʰ ɨ t̚
 乞人	kʰ ɨ t̚
+乞大	kʰ ɨ i H
 乞骸骨	kʰ ɨ t̚
 也	j i a X
 乳	ȵ ɨ o X
+乳吹	ȵ ɨ o X
+乳嗽	ȵ ɨ o X
 乳母	ȵ ɨ o X
+乳臭	ȵ ɨ o X
+乳酒	ȵ ɨ o X
 乾	k ɑ n
 乾	ɡˠ i ᴇ n
 乾闥婆	ɡˠ i ᴇ n
@@ -1706,6 +1777,7 @@
 亡魂	m ʉ ɐ ŋ
 亢	k ɑ ŋ
 亢	kʰ ɑ ŋ H
+亢龍	kʰ ɑ ŋ H
 交	kˠ a u
 交媾	kˠ a u
 交州	kˠ a u
@@ -1867,6 +1939,7 @@
 伉	kʰ ɑ ŋ H
 伉儷	kʰ ɑ ŋ H
 伊	ʔ i ɪ
+伊大	ʔ i ɪ
 伊始	ʔ i ɪ
 伋	kˠ i ɪ p̚
 伍	ŋ u o X
@@ -1950,6 +2023,7 @@
 佖	b i ɪ t̚
 佗	d ɑ
 佗	tʰ ɑ
+佘	d͡ʑ i a
 余	j ɨ ʌ
 佚	j i ɪ t̚
 佛	b ɨ u t̚
@@ -2019,8 +2093,10 @@
 來朝	l ʌ i
 來歲	l ʌ i
 來者	l ʌ i
+來裔	l ʌ i
 侈	t͡ɕʰ i ᴇ X
 侉	ʔ ɑ H
+侊	k w ɑ ŋ
 例	l i ᴇ i H
 侍	d͡ʑ ɨ H
 侎	m i ᴇ X
@@ -2070,7 +2146,6 @@
 俄	ŋ ɑ
 俄頃	ŋ ɑ
 俅	ɡ ɨ u
-俆	z ɨ ʌ
 俇	ɡ ʉ ɐ ŋ X
 俊	t͡s i u ɪ n H
 俋	ɖˠ i ɪ p̚
@@ -2080,6 +2155,7 @@
 俑	tʰ u ŋ
 俒	ɦ u ə n
 俓	ŋ e n
+俔	kʰ e n H
 俔	ɦ e n X
 俕	s ʌ m H
 俖	pʰ ʌ i X
@@ -2109,11 +2185,11 @@
 修仙	s ɨ u
 修多羅	s ɨ u
 修德	s ɨ u
+修心	s ɨ u
 修業	s ɨ u
 修禊	s ɨ u
 修身	s ɨ u
 俯	p ɨ o X
-俰	ɦ u ɑ H
 俱	k ɨ o
 俱收並蓄	k ɨ o
 俱盧舍	k ɨ o
@@ -2137,7 +2213,6 @@
 倄	ɦˠ a u
 倅	t͡sʰ u ʌ i H
 倇	ʔ ʉ ɐ n X
-倈	l ɨ
 倉	t͡sʰ ɑ ŋ
 倉庫	t͡sʰ ɑ ŋ
 倉廩	t͡sʰ ɑ ŋ
@@ -2148,9 +2223,9 @@
 倍	b ʌ i X
 倏	ɕ ɨ u k̚
 倏忽	ɕ ɨ u k̚
-倐	ɕ ɨ u k̚
 倒	t ɑ u H
 倒	t ɑ u X
+倒睫	t ɑ u H
 倓	d ɑ m
 倔	ɡ ɨ u t̚
 倕	d͡ʑ i u ᴇ
@@ -2206,6 +2281,7 @@
 偈	ɡˠ i ᴇ t̚
 偈陀	ɡˠ i ᴇ i H
 偉	ɦ ʉ i X
+偉麗	ɦ ʉ i X
 偋	b i ᴇ ŋ H
 偎	ʔ u ʌ i
 偏	pʰ i ᴇ n
@@ -2294,6 +2370,7 @@
 傳真	ɖˠ i u ᴇ n
 傴	ʔ ɨ o X
 債	t͡ʃˠ ɛ H
+債主	t͡ʃˠ ɛ H
 傷	ɕ ɨ ɐ ŋ
 傷害	ɕ ɨ ɐ ŋ
 傷心	ɕ ɨ ɐ ŋ
@@ -2339,6 +2416,7 @@
 僢	t͡ɕʰ i u ɪ n X
 僣	tʰ e t̚
 僤	d ɑ n X
+僤	d͡ʑ i ᴇ n
 僥	ŋ e u
 僥倖	ŋ e u
 僦	t͡s ɨ u H
@@ -2354,6 +2432,7 @@
 僮	d u ŋ
 僯	l i ɪ n X
 僰	b ə k̚
+僱	k u o H
 僵	k ɨ ɐ ŋ
 僶	m i ɪ n X
 僶俛	m i ɪ n X
@@ -2382,6 +2461,7 @@
 儑	ŋ ʌ m H
 儒	ȵ ɨ o
 儒士	ȵ ɨ o
+儒宗	ȵ ɨ o
 儒教	ȵ ɨ o
 儒生	ȵ ɨ o
 儒者	ȵ ɨ o
@@ -2395,12 +2475,13 @@
 儗	ŋ ɨ H
 儗	ŋ ɨ X
 儗	ŋ ʌ i H
-儛	m ɨ o X
+儘	t͡s i ɪ n X
 儜	ɳˠ ɛ ŋ
 償	d͡ʑ ɨ ɐ ŋ
 儠	l i ᴇ p̚
 儡	l u ʌ i
 儢	l ɨ ʌ X
+儤	pˠ a u H
 儥	d u k̚
 儥	j ɨ u k̚
 儦	pˠ i ᴇ u
@@ -2451,10 +2532,13 @@
 兇	h ɨ o ŋ
 先	s e n
 先	s e n H
+先儒	s e n
 先哲	s e n
 先帝	s e n
 先王	s e n
 先生	s e n
+先聖	s e n
+先聲	s e n
 先輩	s e n
 先達	s e n
 光	k w ɑ ŋ
@@ -2475,6 +2559,7 @@
 兔罝	tʰ u o H
 兔走烏飛	tʰ u o H
 兕	zˠ i ɪ X
+兗	j i u ᴇ n X
 兜	t ə u
 兜率	t ə u
 兜率天	t ə u
@@ -2500,6 +2585,7 @@
 全身	d͡z i u ᴇ n
 兩	l ɨ ɐ ŋ H
 兩	l ɨ ɐ ŋ X
+兩手	l ɨ ɐ ŋ X
 八	pˠ ɛ t̚
 八十	pˠ ɛ t̚
 八卦	pˠ ɛ t̚
@@ -2573,6 +2659,7 @@
 冬	t u o ŋ
 冬天	t u o ŋ
 冬日	t u o ŋ
+冬瓜	t u o ŋ
 冰	p ɨ ŋ
 冰凌	p ɨ ŋ
 冰雪	p ɨ ŋ
@@ -2583,6 +2670,7 @@
 冷	lˠ æ ŋ X
 冷落	lˠ æ ŋ X
 冹	p ɨ u t̚
+冼	s e n X
 冽	l i ᴇ t̚
 凅	k u o H
 准	t͡ɕ i u ɪ n X
@@ -2672,11 +2760,11 @@
 初弦	t͡ʃʰ ɨ ʌ
 初心	t͡ʃʰ ɨ ʌ
 初魄	t͡ʃʰ ɨ ʌ
-刞	t͡sʰ ɨ ʌ H
 刡	m i ɪ n X
 刢	l e ŋ
 判	pʰ u ɑ n H
 別	bˠ i ᴇ t̚
+別失八里	bˠ i ᴇ t̚
 別離	bˠ i ᴇ t̚
 刨	bˠ a u
 刨	bˠ a u H
@@ -2699,6 +2787,7 @@
 刺	t͡sʰ i ᴇ k̚
 刺促	t͡sʰ i ᴇ k̚
 刺史	t͡sʰ i ᴇ H
+刺絡	t͡sʰ i ᴇ k̚
 刺繡	t͡sʰ i ᴇ k̚
 刻	kʰ ə k̚
 刻石	kʰ ə k̚
@@ -2718,6 +2807,7 @@
 前世	d͡z e n
 前定	d͡z e n
 前庭	d͡z e n
+前情	d͡z e n
 前日	d͡z e n
 前途	d͡z e n
 剎	t͡ʃʰˠ a t̚
@@ -2766,11 +2856,14 @@
 創鉅痛深	t͡ʃʰ ɨ ɐ ŋ
 剶	t͡s i u ᴇ n
 剸	d u ɑ n
+剸	t͡ɕ i u ᴇ n H
 剹	l ɨ u k̚
 剺	l ɨ
 剻	pʰ ə ŋ X
 剽	b i ᴇ u
 剾	ʔ ə u
+剿	t͡s i ᴇ u X
+劀	kˠ u ɛ t̚
 劁	d͡z i ᴇ u
 劂	k ʉ ɐ t̚
 劃	ɦˠ w ɛ k̚
@@ -2790,13 +2883,13 @@
 劐	h w ɑ k̚
 劑	t͡s i u ᴇ
 劓	ŋˠ i ɪ H
-劕	t͡ɕ i ɪ t̚
 劗	d͡z u ɑ n
 劘	m u ɑ
 劙	l i ᴇ
 力	l ɨ k̚
 劜	ʔˠ a t̚
 功	k u ŋ
+功令	k u ŋ
 功名	k u ŋ
 功德	k u ŋ
 功成身退	k u ŋ
@@ -2807,7 +2900,6 @@
 加害	kˠ a
 加減	kˠ a
 劣	l i u ᴇ t̚
-劤	k ɨ n H
 劥	kʰˠ æ ŋ
 劦	ɦ e p̚
 助	d͡ʒ ɨ ʌ H
@@ -2821,7 +2913,6 @@
 劻	kʰ ʉ ɐ ŋ
 劻勷	kʰ ʉ ɐ ŋ
 劼	kʰˠ ɛ t̚
-劾	kʰˠ ɛ i H
 勁	k i ᴇ ŋ H
 勃	b u ə t̚
 勃律	b u ə t̚
@@ -2852,9 +2943,9 @@
 勞	l ɑ u H
 勞動	l ɑ u
 勞勞	l ɑ u
+勞酒	l ɑ u H
 募	m u o H
 勠	l ɨ u
-勡	pʰ i ᴇ u H
 勢	ɕ i ᴇ i H
 勢必	ɕ i ᴇ i H
 勣	t͡s e k̚
@@ -2886,6 +2977,7 @@
 勿	m ɨ u t̚
 包	pˠ a u
 包舉	pˠ a u
+匆	t͡sʰ u ŋ
 匈	h ɨ o ŋ
 匈奴	h ɨ o ŋ
 匉	pʰˠ ɛ ŋ
@@ -2969,6 +3061,7 @@
 千載恨	t͡sʰ e n
 千里馬	t͡sʰ e n
 千金	t͡sʰ e n
+卅	s ɑ p̚
 升	ɕ ɨ ŋ
 午	ŋ u o X
 卉	h ʉ i X
@@ -3026,9 +3119,12 @@
 占	t͡ɕ i ᴇ m
 占	t͡ɕ i ᴇ m H
 占城	t͡ɕ i ᴇ m
+占書	t͡ɕ i ᴇ m
+占筮	t͡ɕ i ᴇ m
 卣	j ɨ u
 卦	kˠ u ɛ H
 卬	ŋ ɑ ŋ
+卮	t͡ɕ i ᴇ
 卯	mˠ a u X
 印	ʔ i ɪ n H
 印度	ʔ i ɪ n H
@@ -3055,6 +3151,7 @@
 厊	ŋˠ a X
 厎	t͡ɕˠ i ɪ X
 厏	t͡ʃˠ a X
+厒	kʰ ɨ ɐ p̚
 厓	ŋˠ ɛ
 厖	mˠ ʌ ŋ
 厗	d e i
@@ -3071,9 +3168,9 @@
 原宥	ŋ ʉ ɐ n
 原情	ŋ ʉ ɐ n
 原野	ŋ ʉ ɐ n
+厤	l e k̚
 厥	k ɨ u t̚
 厥	k ʉ ɐ t̚
-厧	t e n
 厬	kˠ i u ɪ X
 厭	ʔ i ᴇ m X
 厭浥	ʔ i ᴇ m X
@@ -3081,6 +3178,7 @@
 厲	l i ᴇ i H
 厲風	l i ᴇ i H
 厴	ʔ i ᴇ m X
+厸	m e m X
 厹	ɡ ɨ u
 去	kʰ ɨ ʌ H
 去	kʰ ɨ ʌ X
@@ -3100,6 +3198,7 @@
 友	ɦ ɨ u X
 反	p ʉ ɐ n X
 反	pʰ ʉ ɐ n
+反切	pʰ ʉ ɐ n
 反叛	p ʉ ɐ n X
 反哺	p ʉ ɐ n X
 反噬	pʰ ʉ ɐ n
@@ -3189,11 +3288,13 @@
 吉禮	k i ɪ t̚
 吉貝	k i ɪ t̚
 吊	t e u H
+吊唁	t e u H
 同	d u ŋ
 同人	d u ŋ
 同儕	d u ŋ
 同姓	d u ŋ
 同年而語	d u ŋ
+同心	d u ŋ
 同心同德	d u ŋ
 同日而語	d u ŋ
 同濟	d u ŋ
@@ -3266,7 +3367,6 @@
 吺	t ə u
 吻	m ɨ u n X
 吼	h ə u X
-吽	h ə u X
 吾	ŋ u o
 吾	ŋˠ a
 吾儕	ŋ u o
@@ -3276,6 +3376,7 @@
 呀	ŋˠ a
 呁	k i u ɪ n H
 呂	l ɨ ʌ X
+呂尚	l ɨ ʌ X
 呂氏春秋	l ɨ ʌ X
 呂覽	l ɨ ʌ X
 呃	ʔˠ ɛ i H
@@ -3301,7 +3402,6 @@
 周章	t͡ɕ ɨ u
 呫	tʰ e p̚
 呬	hˠ i ɪ H
-呭	j i ᴇ i H
 呰	t͡s i ᴇ X
 呱	k u o
 味	m ʉ i H
@@ -3515,6 +3615,7 @@
 善政	d͡ʑ i ᴇ n X
 善知識	d͡ʑ i ᴇ n X
 善賈	d͡ʑ i ᴇ n X
+善逝	d͡ʑ i ᴇ n X
 喅	j ɨ u k̚
 喈	kˠ ɛ i
 喉	ɦ ə u
@@ -3553,6 +3654,7 @@
 喧嘩	h ʉ ɐ n
 喪	s ɑ ŋ
 喪	s ɑ ŋ H
+喪主	s ɑ ŋ
 喪氣	s ɑ ŋ H
 喪身	s ɑ ŋ H
 喫	kʰ e k̚
@@ -3574,6 +3676,7 @@
 嗊	h u ŋ X
 嗋	h ɨ ɐ p̚
 嗌	ʔ i ᴇ k̚
+嗑	k ɑ p̚
 嗑	ɦ ɑ p̚
 嗒	t ʌ p̚
 嗒	tʰ ɑ p̚
@@ -3801,6 +3904,7 @@
 國家	k w ə k̚
 國政	k w ə k̚
 國書	k w ə k̚
+國粹	k w ə k̚
 國都	k w ə k̚
 國門	k w ə k̚
 國難	k w ə k̚
@@ -3813,6 +3917,7 @@
 圓滿	z i u ᴇ n
 圔	ʔˠ ɛ p̚
 圖	d u o
+圖牒	d u o
 團	d u ɑ n
 團圓	d u ɑ n
 團圞	d u ɑ n
@@ -3848,6 +3953,7 @@
 地支	d i ɪ H
 地方	d i ɪ H
 地獄	d i ɪ H
+地絡	d i ɪ H
 地藏	d i ɪ H
 地衣	d i ɪ H
 地震	d i ɪ H
@@ -3979,7 +4085,9 @@
 培	b ə u X
 培植	b u ʌ i
 基	k ɨ
+基宇	k ɨ
 基本	k ɨ
+基業	k ɨ
 埻	t͡ɕ i u ɪ n X
 埽	s ɑ u X
 埾	d͡z ɨ o H
@@ -3988,6 +4096,8 @@
 堂	d ɑ ŋ
 堂堂	d ɑ ŋ
 堂皇	d ɑ ŋ
+堂頭	d ɑ ŋ
+堂頭和尚	d ɑ ŋ
 堄	ŋ e i X
 堅	k e n
 堅守	k e n
@@ -4162,6 +4272,8 @@
 壯士	t͡ʃ ɨ ɐ ŋ H
 壯志	t͡ʃ ɨ ɐ ŋ H
 壯氣	t͡ʃ ɨ ɐ ŋ H
+壯美	t͡ʃ ɨ ɐ ŋ H
+壯麗	t͡ʃ ɨ ɐ ŋ H
 壴	ʈ ɨ o H
 壹	ʔ i ɪ t̚
 壺	ɦ u o
@@ -4272,7 +4384,9 @@
 天地	tʰ e n
 天子	tʰ e n
 天寶	tʰ e n
+天帝	tʰ e n
 天府	tʰ e n
+天庭	tʰ e n
 天性	tʰ e n
 天成	tʰ e n
 天才	tʰ e n
@@ -4286,10 +4400,12 @@
 天漢	tʰ e n
 天災	tʰ e n
 天王	tʰ e n
+天生	tʰ e n
 天皇	tʰ e n
 天祿	tʰ e n
 天竺	tʰ e n
 天罰	tʰ e n
+天聲	tʰ e n
 天花	tʰ e n
 天長地久	tʰ e n
 天長節	tʰ e n
@@ -4335,12 +4451,14 @@
 夷悅	j i ɪ
 夷愉	j i ɪ
 夷數	j i ɪ
+夷洲	j i ɪ
 夷狄	j i ɪ
 夸	kʰˠ u a
 夽	ŋ ɨ u n X
 夾	kˠ ɛ p̚
 奃	t e i
 奄	ʔˠ i ᴇ m X
+奄蔡	ʔˠ i ᴇ m X
 奅	pʰˠ a u H
 奇	kˠ i ᴇ
 奇	ɡˠ i ᴇ
@@ -4374,6 +4492,7 @@
 奞	s i u ɪ
 奠	d e n H
 奠	t e ŋ H
+奠定	d e n H
 奡	ŋ ɑ u H
 奢	ɕ i a
 奢靡	ɕ i a
@@ -4401,6 +4520,7 @@
 女王	ɳ ɨ ʌ X
 女真	ɳ ɨ ʌ X
 女英	ɳ ɨ ʌ X
+女裝	ɳ ɨ ʌ X
 女郎	ɳ ɨ ʌ X
 奴	n u o
 奴婢	n u o
@@ -4421,6 +4541,7 @@
 好色	h ɑ u H
 好色	h ɑ u X
 好逑	h ɑ u X
+奿	pʰ ʉ ɐ n H
 妀	k ɨ X
 妁	t͡ɕ ɨ ɐ k̚
 如	ȵ ɨ ʌ
@@ -4458,6 +4579,7 @@
 妓	ɡˠ i ᴇ X
 妖	ʔˠ i ᴇ u
 妖冶	ʔˠ i ᴇ u
+妖怪	ʔˠ i ᴇ u
 妗	h e m
 妗	hˠ ɛ m
 妘	ɦ ɨ u n
@@ -4537,6 +4659,7 @@
 姪	ɖˠ i ɪ t̚
 姬	j ɨ
 姬	k ɨ
+姬妾	k ɨ
 姭	h ɨ ɐ m H
 姰	s i u ɪ n
 姱	kʰˠ u a
@@ -4674,6 +4797,7 @@
 媦	ɦ ʉ i H
 媧	kˠ u ɛ
 媨	t͡s ɨ u H
+媯	kˠ i u ᴇ
 媰	d͡ʒ ɨ o
 媱	j i ᴇ u
 媲	pʰ e i H
@@ -4782,6 +4906,7 @@
 孌	l i u ᴇ n X
 孎	ʈ ɨ o k̚
 子	t͡s ɨ X
+子婦	t͡s ɨ X
 子子孫孫	t͡s ɨ X
 子孫	t͡s ɨ X
 子曰	t͡s ɨ X
@@ -4897,6 +5022,7 @@
 完顏	ɦ u ɑ n
 宏	ɦˠ w ɛ ŋ
 宏圖	ɦˠ w ɛ ŋ
+宏量	ɦˠ w ɛ ŋ
 宓	m i ɪ t̚
 宔	t͡ɕ ɨ o X
 宕	d ɑ ŋ H
@@ -4915,6 +5041,7 @@
 宙	ɖ ɨ u H
 定	d e ŋ H
 定	t e ŋ H
+定相	d e ŋ H
 定都	d e ŋ H
 宛	ʔ ʉ ɐ n
 宛	ʔ ʉ ɐ n X
@@ -4926,6 +5053,7 @@
 宣傳	s i u ᴇ n
 宣室	s i u ᴇ n
 室	ɕ i ɪ t̚
+室利佛逝	ɕ i ɪ t̚
 室女	ɕ i ɪ t̚
 室韋	ɕ i ɪ t̚
 宥	ɦ ɨ u H
@@ -4958,6 +5086,7 @@
 宸翰	d͡ʑ i ɪ n
 宸遊	d͡ʑ i ɪ n
 容	j ɨ o ŋ
+容受	j ɨ o ŋ
 容易	j ɨ o ŋ
 宿	s ɨ u H
 宿	s ɨ u k̚
@@ -5005,6 +5134,7 @@
 寡	kˠ u a X
 寡人	kˠ u a X
 寡助	kˠ u a X
+寡言	kˠ u a X
 寢	t͡sʰ i ɪ m X
 寢宮	t͡sʰ i ɪ m X
 寢息	t͡sʰ i ɪ m X
@@ -5032,6 +5162,7 @@
 寰	ɦˠ u a n
 寴	t͡sʰ i ɪ n H
 寵	ʈʰ ɨ o ŋ X
+寵妾	ʈʰ ɨ o ŋ X
 寵愛	ʈʰ ɨ o ŋ X
 寶	p ɑ u X
 寶貝	p ɑ u X
@@ -5059,7 +5190,9 @@
 將相	t͡s ɨ ɐ ŋ H
 將軍	t͡s ɨ ɐ ŋ
 專	t͡ɕ i u ᴇ n
+專征	t͡ɕ i u ᴇ n
 專心致志	t͡ɕ i u ᴇ n
+專政	t͡ɕ i u ᴇ n
 尉	ʔ ɨ u t̚
 尉	ʔ ʉ i H
 尉遲	ʔ ɨ u t̚
@@ -5088,6 +5221,7 @@
 小年	s i ᴇ u X
 小康	s i ᴇ u X
 小心	s i ᴇ u X
+小房	s i ᴇ u X
 小暑	s i ᴇ u X
 小水	s i ᴇ u X
 小禮	s i ᴇ u X
@@ -5436,6 +5570,7 @@
 左	t͡s ɑ X
 左右	t͡s ɑ X
 左手	t͡s ɑ X
+左遷	t͡s ɑ X
 左馮翊	t͡s ɑ X
 巧	kʰˠ a u X
 巨	ɡ ɨ ʌ X
@@ -5516,6 +5651,7 @@
 帷	ɦˠ i u ɪ
 帷幄	ɦˠ i u ɪ
 常	d͡ʑ ɨ ɐ ŋ
+常住	d͡ʑ ɨ ɐ ŋ
 常刑	d͡ʑ ɨ ɐ ŋ
 常理	d͡ʑ ɨ ɐ ŋ
 常軌	d͡ʑ ɨ ɐ ŋ
@@ -5523,6 +5659,7 @@
 帺	ɡ ɨ H
 帽	m ɑ u H
 帾	t u o X
+幀	ʈˠ æ ŋ H
 幃	ɦ ʉ i
 幄	ʔˠ ʌ k̚
 幅	p ɨ k̚
@@ -5596,7 +5733,11 @@
 幼主	ʔ i ɪ u H
 幽	ʔ i ɪ u
 幽冥戒	ʔ i ɪ u
+幽囚	ʔ i ɪ u
 幽州	ʔ i ɪ u
+幽愁	ʔ i ɪ u
+幽趣	ʔ i ɪ u
+幽邃	ʔ i ɪ u
 幽門	ʔ i ɪ u
 幽陽	ʔ i ɪ u
 幽靈	ʔ i ɪ u
@@ -5616,6 +5757,7 @@
 庌	ŋˠ a X
 庍	pˠ ɛ H
 序	z ɨ ʌ X
+序奏	z ɨ ʌ X
 底	t e i X
 底野迦	t e i X
 庖	bˠ a u
@@ -5635,6 +5777,7 @@
 庥	h ɨ u
 度	d u o H
 度	d ɑ k̚
+度牒	d u o H
 座	d͡z u ɑ H
 庨	hˠ a u
 庩	tʰ u o
@@ -5655,6 +5798,7 @@
 庶子	ɕ ɨ ʌ H
 庶幾	ɕ ɨ ʌ H
 庶民	ɕ ɨ ʌ H
+庶羞	ɕ ɨ ʌ H
 康	kʰ ɑ ŋ
 康樂	kʰ ɑ ŋ
 庸	j ɨ o ŋ
@@ -5685,6 +5829,7 @@
 廝	s i ᴇ
 廞	hˠ i ɪ m
 廟	mˠ i ᴇ u H
+廟堂	mˠ i ᴇ u H
 廠	t͡ɕʰ ɨ ɐ ŋ X
 廡	m ɨ o X
 廢	p ʉ ɐ i H
@@ -5692,6 +5837,7 @@
 廣	k w ɑ ŋ X
 廣信	k w ɑ ŋ X
 廣州	k w ɑ ŋ X
+廣府	k w ɑ ŋ X
 廣度	k w ɑ ŋ X
 廣眾	k w ɑ ŋ X
 廣開言路	k w ɑ ŋ X
@@ -5711,6 +5857,7 @@
 延	j i ᴇ n
 延年益壽	j i ᴇ n
 延燒	j i ᴇ n
+延眺	j i ᴇ n
 延蔓	j i ᴇ n H
 廷	d e ŋ
 建	k ɨ ɐ n H
@@ -5726,6 +5873,7 @@
 异	j ɨ
 弄	l u ŋ H
 弄權	l u ŋ H
+弄璋	l u ŋ H
 弅	b ɨ u n X
 弆	k ɨ ʌ X
 弇	k ʌ m
@@ -5779,7 +5927,6 @@
 強盜	ɡ ɨ ɐ ŋ
 弸	pʰˠ ɛ ŋ
 弼	bˠ i ɪ t̚
-弽	ɕ i ᴇ p̚
 彀	k ə u H
 彃	p i ɪ t̚
 彄	kʰ ə u
@@ -5836,6 +5983,7 @@
 彳	ʈʰ i ᴇ k̚
 彳亍	ʈʰ i ᴇ k̚
 彴	t͡ɕ ɨ ɐ k̚
+彶	kˠ i ɪ p̚
 彷	b ɑ ŋ
 彷	pʰ ʉ ɐ ŋ X
 彷彿	pʰ ʉ ɐ ŋ X
@@ -5876,6 +6024,8 @@
 後來居上	ɦ ə u X
 後宮	ɦ ə u X
 後庭	ɦ ə u X
+後梁	ɦ ə u X
+後涼	ɦ ə u X
 後胤	ɦ ə u X
 後裔	ɦ ə u X
 後類	ɦ ə u X
@@ -6007,6 +6157,8 @@
 怐	k ɨ o H
 怐愗	kʰ ə u H
 怒	n u o X
+怒張	n u o X
+怒潮	n u o X
 怓	ɳˠ a u
 怔	t͡ɕ i ᴇ ŋ
 怔忡	t͡ɕ i ᴇ ŋ
@@ -6172,6 +6324,7 @@
 情	d͡z i ᴇ ŋ
 情態	d͡z i ᴇ ŋ
 情懷	d͡z i ᴇ ŋ
+情操	d͡z i ᴇ ŋ
 惆	kʰ ɨ u
 惆	ʈʰ ɨ u
 惆悵	ʈʰ ɨ u
@@ -6246,6 +6399,7 @@
 意思	ʔ ɨ H
 意氣	ʔ ɨ H
 愐	m i ᴇ n X
+愒	kʰ ɑ i H
 愒	kʰˠ i ᴇ i H
 愓	d ɑ ŋ X
 愔	ʔ i ɪ m
@@ -6327,6 +6481,7 @@
 慗	ʈʰ ɨ k̚
 慘	t͡sʰ ʌ m X
 慚	d͡z ɑ m
+慚愧	d͡z ɑ m
 慛	d͡z u ʌ i
 慜	mˠ i ɪ n X
 慝	tʰ ə k̚
@@ -6641,7 +6796,6 @@
 抃	bˠ i ᴇ n H
 抄	t͡ʃʰˠ a u
 抆	m ɨ u n X
-抇	ɦ u ə t̚
 抈	ŋ ʉ ɐ t̚
 抉	k w e t̚
 把	pˠ a X
@@ -6742,6 +6896,7 @@
 拸	j i ᴇ
 拹	h ɨ ɐ p̚
 拺	t͡ʃʰˠ ɛ k̚
+拺	ʃˠ ɛ k̚
 拼	pˠ ɛ ŋ
 拽	d͡ʒˠ u ɛ i
 拾	d͡ʑ i ɪ p̚
@@ -6823,6 +6978,7 @@
 捨	ɕ i a X
 捩	l e i H
 捫	m u ə n
+捫隙發罅	m u ə n
 捭	pˠ ɛ X
 据	k ɨ ʌ
 捲	ɡˠ i u ᴇ n
@@ -6872,6 +7028,7 @@
 掠	l ɨ ɐ ŋ H
 採	t͡sʰ ʌ i X
 採擷	t͡sʰ ʌ i X
+採珠	t͡sʰ ʌ i X
 探	tʰ ʌ m
 掣	t͡ɕʰ i ᴇ i H
 掤	p ɨ ŋ
@@ -7009,6 +7166,7 @@
 摟	l ɨ o
 摡	h ɨ i H
 摣	ɳˠ a
+摥	tʰ ɑ ŋ H
 摦	ɦˠ u a H
 摧	d͡z u ʌ i
 摨	ɳˠ ɛ i
@@ -7033,6 +7191,7 @@
 摳	kʰ ɨ o
 摴	ʈʰ ɨ ʌ
 摵	ʃ ɨ u k̚
+摵	ʃˠ ɛ k̚
 摶	d u ɑ n
 摷	l e u
 摸	m u o
@@ -7049,6 +7208,7 @@
 撈	l ɑ u
 撋	ȵ i u ᴇ n
 撍	t͡ʃˠ i ɪ m
+撎	ʔˠ i ɪ H
 撏	z i ɪ m
 撐犁	l e i
 撓	h ɑ u
@@ -7113,6 +7273,7 @@
 擢	ɖˠ ʌ k̚
 擢升	ɖˠ ʌ k̚
 擣	t ɑ u X
+擦	t͡sʰ ɑ t̚
 擨	j i a
 擨歈	j i a
 擩	ȵ i u ɪ
@@ -7187,7 +7348,6 @@
 改悔	k ʌ i X
 改革	k ʌ i X
 攺	j ɨ X
-攺	z ɨ X
 攻	k u ŋ
 攻城	k u ŋ
 攻擊	k u ŋ
@@ -7204,6 +7364,7 @@
 放蕩	p ʉ ɐ ŋ H
 政	t͡ɕ i ᴇ ŋ H
 政府	t͡ɕ i ᴇ ŋ H
+政法	t͡ɕ i ᴇ ŋ H
 敀	pˠ æ k̚
 敁	t e m
 敁敠	t e m
@@ -7254,6 +7415,7 @@
 敦	t u ə n H
 敦	t u ʌ i
 敦煌	t u ə n
+敦睦	t u ə n
 敫	k e u H
 敬	kˠ i æ ŋ H
 敬畏	kˠ i æ ŋ H
@@ -7341,6 +7503,7 @@
 新	s i ɪ n
 新人	s i ɪ n
 新年	s i ɪ n
+新拖	s i ɪ n
 新羅	s i ɪ n
 新野	s i ɪ n
 斲	ʈˠ ʌ k̚
@@ -7366,6 +7529,7 @@
 施	ɕ i ᴇ
 施	ɕ i ᴇ H
 施予	ɕ i ᴇ
+施施	ɕ i ᴇ
 施與	ɕ i ᴇ
 斿	j ɨ u
 旁	b ɑ ŋ
@@ -7373,6 +7537,7 @@
 旃荼羅	t͡ɕ i ᴇ n
 旄	m ɑ u
 旅	l ɨ ʌ X
+旅愁	l ɨ ʌ X
 旅館	l ɨ ʌ X
 旆	b ɑ i H
 旇	bˠ i ᴇ H
@@ -7394,7 +7559,6 @@
 旗幟	ɡ ɨ
 旚	pʰ i ᴇ u
 旛	b ʉ ɐ n
-旜	t͡ɕ i ᴇ n
 旝	k u ɑ i H
 旞	z i u ɪ H
 旟	j ɨ ʌ
@@ -7549,7 +7713,6 @@
 晃	ɦ w ɑ ŋ X
 晃晃	ɦ w ɑ ŋ X
 晃朗	ɦ w ɑ ŋ X
-晈	k e u X
 晉	t͡s i ɪ n H
 晊	t͡ɕ i ɪ t̚
 晏	ʔ ɑ n H
@@ -7598,6 +7761,7 @@
 智勇	ʈˠ i ᴇ H
 智慧	ʈˠ i ᴇ H
 智牙	ʈˠ i ᴇ H
+智謀	ʈˠ i ᴇ H
 智識	ʈˠ i ᴇ H
 晻	ʔ ʌ m X
 晻	ʔˠ i ᴇ m X
@@ -7666,6 +7830,7 @@
 曆	l e k̚
 曇	d ʌ m
 曈	d u ŋ
+曈曨	d u ŋ
 曉	h e u X
 曉河	h e u X
 曉然	h e u X
@@ -7713,6 +7878,8 @@
 書信	ɕ ɨ ʌ
 書函	ɕ ɨ ʌ
 書廚	ɕ ɨ ʌ
+書手	ɕ ɨ ʌ
+書數	ɕ ɨ ʌ
 書札	ɕ ɨ ʌ
 書法	ɕ ɨ ʌ
 書牘	ɕ ɨ ʌ
@@ -7752,12 +7919,15 @@
 月氏	ŋ ʉ ɐ t̚
 月色	ŋ ʉ ɐ t̚
 有	ɦ ɨ u X
+有主	ɦ ɨ u X
 有事	ɦ ɨ u X
 有去無回	ɦ ɨ u X
 有司	ɦ ɨ u X
 有恆	ɦ ɨ u X
 有意	ɦ ɨ u X
+有數	ɦ ɨ u X
 有無	ɦ ɨ u X
+有終	ɦ ɨ u X
 有身	ɦ ɨ u X
 朋	b ə ŋ
 朋僚	b ə ŋ
@@ -7779,6 +7949,7 @@
 朕躬	ɖˠ i ɪ m X
 朖	l ɑ ŋ X
 朗	l ɑ ŋ X
+朗暢	l ɑ ŋ X
 朘	t͡s i u ᴇ n
 朚	m ʉ ɐ ŋ
 望	m ʉ ɐ ŋ
@@ -8016,6 +8187,7 @@
 染色	ȵ i ᴇ m X
 柔	ȵ ɨ u
 柔然	ȵ ɨ u
+柔脆	ȵ ɨ u
 柔遠	ȵ ɨ u
 柖	d͡ʑ i ᴇ u
 柘	t͡ɕ i a H
@@ -8045,6 +8217,7 @@
 柲	pˠ i ɪ H
 柳	l ɨ u X
 柳中	l ɨ u X
+柳宿	l ɨ u X
 柳州	l ɨ u X
 柳絮	l ɨ u X
 柴	d͡ʒˠ ɛ
@@ -8090,6 +8263,7 @@
 核實	ɦˠ ɛ k̚
 根	k ə n
 栺	t͡ɕ i ɪ
+栺	ŋ e i H
 栻	ʈʰ ɨ k̚
 格	k ɑ k̚
 格律	k ɑ k̚
@@ -8150,6 +8324,7 @@
 桾	k ɨ u n
 梀	s u k̚
 梁	l ɨ ɐ ŋ
+梁書	l ɨ ɐ ŋ
 梂	ɡ ɨ u
 梃	d e ŋ X
 梄	j ɨ u X
@@ -8326,6 +8501,7 @@
 楪	j i ᴇ p̚
 楪子	j i ᴇ p̚
 楫	t͡s i ᴇ p̚
+楬	kʰˠ a t̚
 楬	ɡ ɨ ɐ t̚
 業	ŋ ɨ ɐ p̚
 業報	ŋ ɨ ɐ p̚
@@ -8747,6 +8923,7 @@
 正朔	t͡ɕ i ᴇ ŋ
 正本清源	t͡ɕ i ᴇ ŋ H
 正氣	t͡ɕ i ᴇ ŋ H
+正法	t͡ɕ i ᴇ ŋ H
 正直	t͡ɕ i ᴇ ŋ H
 正音	t͡ɕ i ᴇ ŋ H
 此	t͡sʰ i ᴇ X
@@ -8775,6 +8952,7 @@
 歲	s i u ᴇ i H
 歲星	s i u ᴇ i H
 歲暮	s i u ᴇ i H
+歲首	s i u ᴇ i H
 歷	l e k̚
 歷史	l e k̚
 歷歷	l e k̚
@@ -8857,6 +9035,7 @@
 殺青	ʃˠ ɛ t̚
 殼	kʰˠ ʌ k̚
 殿	d e n H
+殿庭	d e n H
 毀	hˠ i u ᴇ X
 毅	ŋ ɨ i H
 毆	ʔ ə u X
@@ -9244,7 +9423,9 @@
 流	l ɨ u
 流亡	l ɨ u
 流形	l ɨ u
+流水	l ɨ u
 流汗	l ɨ u
+流注	l ɨ u
 流派	l ɨ u
 流浪	l ɨ u
 流眄	l ɨ u
@@ -9443,6 +9624,7 @@
 淹	ʔˠ i ᴇ m
 淺	t͡s e n
 淺	t͡sʰ i ᴇ n X
+淺見	t͡sʰ i ᴇ n X
 添	tʰ e m
 渃	ȵ i a H
 清	t͡sʰ i ᴇ ŋ
@@ -9451,10 +9633,14 @@
 清平	t͡sʰ i ᴇ ŋ
 清廉	t͡sʰ i ᴇ ŋ
 清明	t͡sʰ i ᴇ ŋ
+清水	t͡sʰ i ᴇ ŋ
 清淺	t͡sʰ i ᴇ ŋ
 清漢	t͡sʰ i ᴇ ŋ
 清白	t͡sʰ i ᴇ ŋ
 清真	t͡sʰ i ᴇ ŋ
+清秀	t͡sʰ i ᴇ ŋ
+清秋	t͡sʰ i ᴇ ŋ
+清酒	t͡sʰ i ᴇ ŋ
 清風	t͡sʰ i ᴇ ŋ
 渒	p i ᴇ
 渙	h u ɑ i H
@@ -9462,6 +9648,7 @@
 減	ɦˠ ɛ m X
 渜	n u ɑ n X
 渝	j ɨ o
+渝州	j ɨ o
 渟	d e ŋ
 渠	ɡ ɨ ʌ
 渠犁	ɡ ɨ ʌ
@@ -10197,6 +10384,7 @@
 熑	l e m
 熒	ɦ w e ŋ
 熒惑	ɦ w e ŋ
+熔	j ɨ o ŋ
 熙	h ɨ
 熚	p i ɪ t̚
 熛	p i ᴇ u
@@ -10361,6 +10549,7 @@
 牨	k ɑ ŋ
 物	m ɨ u t̚
 物化	m ɨ u t̚
+物怪	m ɨ u t̚
 物故	m ɨ u t̚
 牭	s i ɪ H
 牯	k u o X
@@ -10450,6 +10639,7 @@
 狄鞮	d e k̚
 狊	k w e k̚
 狋	ŋ i ɪ
+狋	ɡˠ i u ᴇ n
 狍	bˠ a u
 狎	ɦˠ a p̚
 狐	ɦ u o
@@ -10540,6 +10730,7 @@
 猰	ʔˠ ɛ t̚
 猰貐	ʔˠ ɛ t̚
 猱	n ɑ u
+猲	h ɑ t̚
 猲	h ɨ ɐ t̚
 猳	kˠ a
 猴	ɦ ə u
@@ -10579,6 +10770,7 @@
 獢	hˠ i ᴇ u
 獥	k e u H
 獦	k ɑ t̚
+獦	l i ᴇ p̚
 獧	k w e n H
 獨	d u k̚
 獨夫	d u k̚
@@ -10598,6 +10790,7 @@
 獲	ɦˠ w ɛ k̚
 獳	ȵ ɨ o
 獵	l i ᴇ p̚
+獵書	l i ᴇ p̚
 獶	ʔ ɨ u
 獶獀	ʔ ɨ u
 獷	k ʉ ɐ ŋ X
@@ -10641,6 +10834,7 @@
 王朝	ɦ ʉ ɐ ŋ
 王母	ɦ ʉ ɐ ŋ
 王者	ɦ ʉ ɐ ŋ
+王道	ɦ ʉ ɐ ŋ
 玎	ʈˠ ɛ ŋ
 玏	l ə k̚
 玐	pˠ ɛ t̚
@@ -10736,6 +10930,7 @@
 琇	j ɨ u X
 琈	b ɨ u
 琉	l ɨ u
+琉球	l ɨ u
 琉璃	l ɨ u
 琙	ɦ w ɨ k̚
 琚	k ɨ ʌ
@@ -10795,6 +10990,7 @@
 瑞	d͡ʑ i u ᴇ H
 瑞兆	d͡ʑ i u ᴇ H
 瑞月	d͡ʑ i u ᴇ H
+瑞獸	d͡ʑ i u ᴇ H
 瑞鳥	d͡ʑ i u ᴇ H
 瑟	ʃ ɪ t̚
 瑟瑟	ʃ ɪ t̚
@@ -10956,10 +11152,12 @@
 甥	ʃˠ æ ŋ
 甦	s u o
 用	j ɨ o ŋ H
+用水	j ɨ o ŋ H
 甫	p ɨ o X
 甬	j ɨ o ŋ X
 甬道	j ɨ o ŋ X
 田	d e n
+田丁	d e n
 田園	d e n
 田鼠	d e n
 由	j ɨ u
@@ -11000,13 +11198,15 @@
 畖	ʔˠ u a
 留	l ɨ u
 留	l ɨ u H
+留中	l ɨ u
+留住	l ɨ u
 留守	l ɨ u
 留戀	l ɨ u
 畚	p u ə n X
 畛	t͡ɕ i ɪ n
 畜	h ɨ u k̚
 畜	ʈʰ ɨ u H
-畜生	ʈʰ ɨ u H
+畜生	ʈʰ ɨ u k̚
 畝	m ə u X
 畟	t͡ʃʰ ɨ k̚
 畟然	t͡ʃʰ ɨ k̚
@@ -11132,6 +11332,7 @@
 痢	l i ɪ H
 痣	t͡ɕ ɨ H
 痤	d͡z u ɑ
+痥	d u ɑ t̚
 痬	j i ᴇ k̚
 痮	ʈ ɨ ɐ ŋ H
 痯	k u ɑ n X
@@ -11353,6 +11554,7 @@
 盛壯	d͡ʑ i ᴇ ŋ H
 盛夏	d͡ʑ i ᴇ ŋ H
 盛暑	d͡ʑ i ᴇ ŋ H
+盛秋	d͡ʑ i ᴇ ŋ H
 盛筵	d͡ʑ i ᴇ ŋ H
 盜	d ɑ u H
 盜用	d ɑ u H
@@ -11631,6 +11833,7 @@
 石膏	d͡ʑ i ᴇ k̚
 石英	d͡ʑ i ᴇ k̚
 石頭	d͡ʑ i ᴇ k̚
+石龍	d͡ʑ i ᴇ k̚
 矴	t e ŋ H
 矸	k ɑ n H
 矸	k ɑ n X
@@ -11753,6 +11956,7 @@
 磊落	l u ʌ i X
 磋	t͡sʰ ɑ
 磌	t͡ɕ i ɪ n
+磍	kʰˠ a t̚
 磍	kˠ ɛ t̚
 磐	b u ɑ n
 磑	ŋ u ʌ i
@@ -11885,7 +12089,9 @@
 祫	ɦˠ ɛ p̚
 祭	t͡s i ᴇ i H
 祭	t͡ʃˠ ɛ i H
+祭主	t͡s i ᴇ i H
 祭祀	t͡s i ᴇ i H
+祭酒	t͡s i ᴇ i H
 祰	kʰ ɑ u X
 祳	d͡ʑ i ɪ n X
 祴	k ʌ i
@@ -11925,6 +12131,7 @@
 禨	k ɨ i
 禪	d͡ʑ i ᴇ n
 禪	d͡ʑ i ᴇ n H
+禪讓	d͡ʑ i ᴇ n
 禪那	d͡ʑ i ᴇ n
 禫	d ʌ m X
 禬	ɦ u ɑ i H
@@ -12126,7 +12333,9 @@
 窉	pˠ i æ ŋ X
 窊	ʔˠ u a
 窋	ʈ i u ɪ t̚
+窌	l ɨ u H
 窌	lˠ a u
+窌	pʰˠ a u H
 窐	k w e i
 窒	ʈˠ i ɪ t̚
 窔	ʔ e u H
@@ -12151,6 +12360,8 @@
 窮乏	ɡ ɨ u ŋ
 窮兵黷武	ɡ ɨ u ŋ
 窮奇	ɡ ɨ u ŋ
+窮究	ɡ ɨ u ŋ
+窮苦	ɡ ɨ u ŋ
 窯	j i ᴇ u
 窱	tʰ e u X
 窳	j ɨ o X
@@ -12190,7 +12401,6 @@
 童蒙	d u ŋ
 童謠	d u ŋ
 竦	s ɨ o ŋ X
-竩	ŋˠ i ᴇ H
 竫	d͡z i ᴇ ŋ X
 竭	ɡ ɨ ɐ t̚
 竮	pʰ e ŋ
@@ -12207,6 +12417,7 @@
 竹	ʈ ɨ u k̚
 竹夫人	ʈ ɨ u k̚
 竹竿	ʈ ɨ u k̚
+竹里真	ʈ ɨ u k̚
 竺	t u k̚
 竺	ʈ ɨ u k̚
 竺乾	ʈ ɨ u k̚
@@ -12332,6 +12543,7 @@
 箜篌	kʰ u ŋ
 箝	ɡˠ i ᴇ m
 箟	kʰˠ i u ɪ n
+箠	t͡ɕ i u ᴇ X
 箠	ʈˠ i u ᴇ
 管	k u ɑ n X
 管中窺豹	k u ɑ n X
@@ -12402,7 +12614,6 @@
 篸	t͡s ʌ m H
 篻	m i ᴇ u
 篼	t ə u
-篽	ŋ ɨ ʌ X
 篾	m e t̚
 篿	d u ɑ n
 簀	t͡ʃˠ ɛ k̚
@@ -12520,6 +12731,7 @@
 精光	t͡s i ᴇ ŋ
 精力	t͡s i ᴇ ŋ
 精神	t͡s i ᴇ ŋ
+精粹	t͡s i ᴇ ŋ
 精舍	t͡s i ᴇ ŋ
 精誠	t͡s i ᴇ ŋ
 粿	k u ɑ X
@@ -12580,11 +12792,13 @@
 紋	m ɨ u n
 納	n ʌ p̚
 納言	n ʌ p̚
+納貢	n ʌ p̚
 紐	ɳ ɨ u X
 紑	pʰ ɨ u
 紓	ɕ ɨ ʌ
 純	d͡ʑ i u ɪ n
 純	t͡ɕ i u ɪ n X
+純粹	d͡ʑ i u ɪ n
 紕	b i ᴇ
 紕	pʰ i ɪ
 紖	ɖˠ i ɪ n X
@@ -12734,6 +12948,7 @@
 綞	t u ɑ X
 綟	l e i H
 綠	l ɨ o k̚
+綠衫	l ɨ o k̚
 綠鬢	l ɨ o k̚
 綡	l ɨ ɐ ŋ
 綢	tʰ ɑ u
@@ -13144,6 +13359,7 @@
 翣	ʃˠ a p̚
 翥	t͡ɕ ɨ ʌ H
 翦	t͡s i ᴇ n X
+翦定	t͡s i ᴇ n X
 翦落	t͡s i ᴇ n X
 翧	h ʉ ɐ n
 翨	ɕ i ᴇ H
@@ -13179,16 +13395,21 @@
 耀森文	j i ᴇ u H
 耀靈	j i ᴇ u H
 老	l ɑ u X
+老丈	l ɑ u X
 老人	l ɑ u X
+老僧	l ɑ u X
+老叟	l ɑ u X
 老大	l ɑ u X
 老夫	l ɑ u X
 老嫗	l ɑ u X
 老子	l ɑ u X
+老手	l ɑ u X
 老母	l ɑ u X
 老當益壯	l ɑ u X
 老者	l ɑ u X
 老聃	l ɑ u X
 老臣	l ɑ u X
+老莊	l ɑ u X
 老陽	l ɑ u X
 老鴉	l ɑ u X
 老鼠	l ɑ u X
@@ -13259,6 +13480,7 @@
 聒	k u ɑ t̚
 聖	ɕ i ᴇ ŋ H
 聖上	ɕ i ᴇ ŋ H
+聖主	ɕ i ᴇ ŋ H
 聖人	ɕ i ᴇ ŋ H
 聖子	ɕ i ᴇ ŋ H
 聖旨	ɕ i ᴇ ŋ H
@@ -13366,6 +13588,7 @@
 胎生	tʰ ʌ i
 胏	t͡ʃ ɨ X
 胐	kʰ u ə t̚
+胓	bˠ i æ ŋ
 胔	d͡z i ᴇ
 胗	t͡ɕ i ɪ n X
 胘	ɦ e n
@@ -13417,6 +13640,7 @@
 脆	t͡sʰ i u ᴇ i H
 脈	mˠ ɛ k̚
 脊	t͡s i ᴇ k̚
+脊樑	t͡s i ᴇ k̚
 脕	m ʉ ɐ n X
 脖	b u ə t̚
 脘	k u ɑ n X
@@ -13496,6 +13720,7 @@
 膃肭	ʔ u ə t̚
 膃肭臍	ʔ u ə t̚
 膆	s u o H
+膇	ɖˠ i u ᴇ H
 膈	kˠ ɛ k̚
 膉	ʔ i ᴇ k̚
 膊	pʰ w ɑ k̚
@@ -13613,6 +13838,7 @@
 自縊	d͡z i ɪ H
 自裁	d͡z i ɪ H
 自足	d͡z i ɪ H
+自陳	d͡z i ɪ H
 自首	d͡z i ɪ H
 臬	ŋ e t̚
 臭	t͡ɕʰ ɨ u H
@@ -13623,6 +13849,7 @@
 至	t͡ɕ i ɪ H
 至今	t͡ɕ i ɪ H
 至尊	t͡ɕ i ɪ H
+至樂	t͡ɕ i ɪ H
 至那	t͡ɕ i ɪ H
 致	ʈˠ i ɪ H
 致仕	ʈˠ i ɪ H
@@ -13693,7 +13920,7 @@
 舫	p ʉ ɐ ŋ H
 般	b u ɑ n
 般	p u ɑ n
-般涅槃	b u ɑ n
+般涅槃	pˠ a n
 般舟三昧	b u ɑ n
 般若	pˠ a n
 舲	l e ŋ
@@ -13738,6 +13965,7 @@
 良家	l ɨ ɐ ŋ
 良朋	l ɨ ɐ ŋ
 良知	l ɨ ɐ ŋ
+良種	l ɨ ɐ ŋ
 艱	kˠ ɛ n
 艱難	kˠ ɛ n
 色	ʃ ɨ k̚
@@ -13804,7 +14032,6 @@
 芮	ȵ i u ᴇ i H
 芰	ɡˠ i ᴇ H
 花	hˠ u a
-花地	hˠ u a
 花徑	hˠ u a
 花萼	hˠ u a
 芳	pʰ ʉ ɐ ŋ
@@ -13853,6 +14080,7 @@
 若其	ȵ ɨ ɐ k̚
 若夫	ȵ ɨ ɐ k̚
 若榴	ȵ ɨ ɐ k̚
+若鞮	ȵ ɨ ɐ k̚
 苦	kʰ u o X
 苦痛	kʰ u o X
 苦菜	kʰ u o X
@@ -13969,6 +14197,7 @@
 荒野	h w ɑ ŋ
 荔	l i ᴇ H
 荔枝	l i ᴇ H
+荰	d u o X
 荲	h ɨ u k̚
 荵	ȵ i ɪ n X
 荶	ŋˠ i ɪ m
@@ -14233,7 +14462,6 @@
 蒗	l ɑ ŋ H
 蒘	ȵ ɨ ʌ
 蒙	m u ŋ
-蒙兀	m u ŋ
 蒙古	m u ŋ
 蒙古新字	m u ŋ
 蒙塵	m u ŋ
@@ -14483,6 +14711,7 @@
 薜	pˠ ɛ k̚
 薜荔	b e i H
 薡	t e ŋ X
+薢	kˠ ɛ i
 薤	ɦˠ ɛ i H
 薦	t͡s e n H
 薧	h ɑ u
@@ -14577,14 +14806,18 @@
 蘅	ɦˠ æ ŋ
 蘆	l u o
 蘆	l ɨ ʌ
+蘆笙	l u o
+蘆草	l u o
 蘆菔	l u o
 蘆薈	l u o
+蘆錐	l u o
 蘇	s u o
 蘇波呵	s u o
 蘈	d u ʌ i
 蘉	m ɑ ŋ
 蘊	ʔ ɨ u n
 蘋	b i ɪ n
+蘌	ŋ ɨ ʌ X
 蘙	ʔ e i H
 蘚	s i ᴇ n X
 蘞	l i ᴇ m
@@ -14683,9 +14916,11 @@
 蚏	ɦ ʉ ɐ t̚
 蚑	ɡ i ᴇ
 蚓	j i ɪ n X
+蚔	ɡ i ᴇ
 蚕	tʰ e n X
 蚖	ŋ u ɑ n
 蚖	ŋ ʉ ɐ n
+蚗	k w e t̚
 蚞	m u k̚
 蚟	ɦ ʉ ɐ ŋ
 蚢	ɦ ɑ ŋ
@@ -15004,6 +15239,7 @@
 蟪蛄	ɦ w e i H
 蟫	j i ɪ m
 蟬	d͡ʑ i ᴇ n
+蟬蛻	d͡ʑ i ᴇ n
 蟭	t͡s i ᴇ u
 蟯	ȵ i ᴇ u
 蟰	s e u
@@ -15078,6 +15314,7 @@
 蠹	t u o H
 蠻	mˠ a n
 蠻夷	mˠ a n
+蠻子	mˠ a n
 蠽	t͡s i u ᴇ t̚
 蠾	t͡ɕ ɨ o k̚
 蠾蝓	t͡ɕ ɨ o k̚
@@ -15168,7 +15405,6 @@
 袏	t͡s ɑ H
 袑	d͡ʑ i ᴇ u X
 袒	d ɑ n X
-袒	ɖˠ ɛ n H
 袓	d͡z ɨ ʌ X
 袓	t͡s i a
 袔	ɦ ɑ H
@@ -15206,6 +15442,7 @@
 裂	l i ᴇ t̚
 裊	n e u X
 裊裊	n e u X
+裋	d͡ʑ ɨ o X
 裌	kˠ ɛ p̚
 裎	ɖ i ᴇ ŋ
 裒	b ə u
@@ -15223,6 +15460,7 @@
 裝	t͡ʃ ɨ ɐ ŋ
 裝潢	t͡ʃ ɨ ɐ ŋ
 裝神弄鬼	t͡ʃ ɨ ɐ ŋ
+裞	ɕ i u ᴇ i H
 裟	ʃˠ a
 裡	l ɨ X
 裧	t͡ɕʰ i ᴇ m
@@ -15239,6 +15477,8 @@
 裴	b u ʌ i
 裴	b ʉ i
 裶	pʰ ʉ i
+裷	kʰ ʉ ɐ n X
+裷	ʔ ʉ ɐ n
 裸	l u ɑ X
 裸蟲	l u ɑ X
 裹	k u ɑ X
@@ -15326,7 +15566,7 @@
 襟	kˠ i ɪ m
 襠	t ɑ ŋ
 襡	t ə u X
-襢	ʈˠ i ᴇ n H
+襢	ʈˠ i ᴇ n X
 襣	b i ɪ H
 襤	l ɑ m
 襤褸	l ɑ m
@@ -15354,6 +15594,7 @@
 西南	s e i
 西南夷	s e i
 西周	s e i
+西垂	s e i
 西域	s e i
 西戎	s e i
 西方	s e i
@@ -15361,10 +15602,13 @@
 西湖	s e i
 西王母	s e i
 西甌	s e i
+西疇	s e i
+西陲	s e i
 西風	s e i
 要	ʔ i ᴇ u
 要	ʔ i ᴇ u H
 要之	ʔ i ᴇ u H
+要地	ʔ i ᴇ u H
 要害	ʔ i ᴇ u H
 要求	ʔ i ᴇ u
 要領	ʔ i ᴇ u
@@ -15459,6 +15703,7 @@
 觱栗	p i ɪ t̚
 觱沸	p i ɪ t̚
 觱篥	p i ɪ t̚
+觳	kʰˠ ʌ k̚
 觳	ɦ u k̚
 觴	ɕ ɨ ɐ ŋ
 觵	kˠ w æ ŋ
@@ -15537,6 +15782,7 @@
 詈	l i ᴇ H
 詉	ɳˠ a
 詍	j i ᴇ i H
+詍詍	j i ᴇ i H
 詎	ɡ ɨ ʌ X
 詐	t͡ʃˠ a H
 詐稱	t͡ʃˠ a H
@@ -15604,6 +15850,7 @@
 誑	k ʉ ɐ ŋ H
 誒	h ɨ
 誓	d͡ʑ i ᴇ i H
+誓水	d͡ʑ i ᴇ i H
 誓約	d͡ʑ i ᴇ i H
 誓言	d͡ʑ i ᴇ i H
 誔	d e ŋ X
@@ -15733,6 +15980,8 @@
 謇	kˠ i ᴇ n X
 謈	bˠ ʌ k̚
 謉	t u ʌ i X
+謊	h w ɑ ŋ
+謋	hˠ w æ k̚
 謍	hˠ w æ ŋ
 謎	m e i H
 謐	m i ɪ t̚
@@ -15755,6 +16004,7 @@
 謞	hˠ ʌ k̚
 謟	tʰ ɑ u
 謠	j i ᴇ u
+謠俗	j i ᴇ u
 謠言	j i ᴇ u
 謠諑	j i ᴇ u
 謣	ɦ ɨ o
@@ -15846,6 +16096,7 @@
 讒	d͡ʒˠ ɛ m
 讒臣	d͡ʒˠ ɛ m
 讓	ȵ ɨ ɐ ŋ H
+讓書	ȵ ɨ ɐ ŋ H
 讕	l ɑ n
 讖	t͡ʃʰˠ i ɪ m H
 讖緯	t͡ʃʰˠ i ɪ m H
@@ -15868,6 +16119,7 @@
 谻	kˠ i æ k̚
 谼	ɦ u ŋ
 谽	h ʌ m
+谽谺	h ʌ m
 谾	h u ŋ
 谿	kʰ e i
 豁	h u ɑ t̚
@@ -15963,6 +16215,7 @@
 負	b ɨ u X
 負日	b ɨ u X
 財	d͡z ʌ i
+財寶	d͡z ʌ i
 貢	k u ŋ H
 貢道	k u ŋ H
 貣	tʰ ə k̚
@@ -15972,6 +16225,7 @@
 貧瘠	bˠ i ɪ n
 貧窮	bˠ i ɪ n
 貧者	bˠ i ɪ n
+貧苦	bˠ i ɪ n
 貧賤	bˠ i ɪ n
 貨	h u ɑ H
 貨殖	h u ɑ H
@@ -16050,6 +16304,7 @@
 賢豆	ɦ e n
 賣	mˠ ɛ H
 賤	d͡z i ᴇ n H
+賤生	d͡z i ᴇ n H
 賥	s i u ɪ H
 賦	p ɨ o H
 賦斂	p ɨ o H
@@ -16386,6 +16641,8 @@
 躦	d͡z ɑ
 躧	ʃˠ i ᴇ X
 躨	ɡˠ i u ɪ
+躩	k ʉ ɐ k̚
+躩	kʰ ʉ ɐ k̚
 身	ɕ i ɪ n
 身材	ɕ i ɪ n
 身根	ɕ i ɪ n
@@ -16504,6 +16761,7 @@
 輲	d͡ʑ i u ᴇ n
 輳	t͡sʰ ə u H
 輴	ʈʰ i u ɪ n
+輵	k ɑ t̚
 輶	j ɨ u
 輷	hˠ w ɛ ŋ
 輸	ɕ ɨ o
@@ -16527,6 +16785,7 @@
 轈	d͡ʒˠ a u
 轉	ʈˠ i u ᴇ n H
 轉	ʈˠ i u ᴇ n X
+轉折	ʈˠ i u ᴇ n X
 轉法輪	ʈˠ i u ᴇ n X
 轊	ɦˠ i u ᴇ i H
 轍	ɖˠ i ᴇ t̚
@@ -16740,6 +16999,8 @@
 遊俠	j ɨ u
 遊子	j ɨ u
 遊戲	j ɨ u
+遊手	j ɨ u
+遊藝	j ɨ u
 遊行	j ɨ u
 遊說	j ɨ u
 運	ɦ ɨ u n H
@@ -16771,6 +17032,7 @@
 違憲	ɦ ʉ i
 遘	k ə u H
 遙	j i ᴇ u
+遙授	j i ᴇ u
 遙遠	j i ᴇ u
 遛	l ɨ u
 遜	s u ə n H
@@ -16781,6 +17043,7 @@
 遠	ɦ ʉ ɐ n X
 遠慮	ɦ ʉ ɐ n X
 遠望	ɦ ʉ ɐ n X
+遠水不救近火	ɦ ʉ ɐ n X
 遠色	ɦ ʉ ɐ n H
 遠色	ɦ ʉ ɐ n X
 遠行	ɦ ʉ ɐ n X
@@ -16817,7 +17080,9 @@
 遺孤	j i u ɪ
 遺書	j i u ɪ
 遺書	j i u ɪ H
+遺珠	j i u ɪ
 遺稿	j i u ɪ
+遺籌	j i u ɪ
 遺腹子	j i u ɪ
 遻	ŋ u o H
 遼	l e u
@@ -16925,6 +17190,7 @@
 郜	k ɑ u H
 郝	h ɑ k̚
 郟	kˠ ɛ p̚
+郠	kˠ æ ŋ X
 郡	ɡ ɨ u n H
 郡縣	ɡ ɨ u n H
 郢	j i ᴇ ŋ X
@@ -17415,6 +17681,7 @@
 鍊	l e n H
 鍋	k u ɑ
 鍍	d u o
+鍎	d u ə t̚
 鍏	ɦ ʉ i
 鍑	p ɨ u H
 鍒	ȵ ɨ u
@@ -17430,7 +17697,6 @@
 鍥	k e t̚
 鍦	ɕ i ᴇ
 鍧	hˠ w ɛ ŋ
-鍨	ɡˠ i u ɪ
 鍪	m ɨ u
 鍫	t͡sʰ i ᴇ u
 鍭	ɦ ə u
@@ -17493,6 +17759,7 @@
 鏗	kʰˠ ɛ ŋ
 鏗鏘	kʰˠ ɛ ŋ
 鏘	t͡sʰ ɨ ɐ ŋ
+鏙	t͡sʰ u ʌ i X
 鏜	tʰ ɑ ŋ
 鏝	m u ɑ n
 鏞	j ɨ o ŋ
@@ -17598,6 +17865,8 @@
 長壽	ɖ ɨ ɐ ŋ
 長子	ʈ ɨ ɐ ŋ X
 長安	ɖ ɨ ɐ ŋ
+長年	ɖ ɨ ɐ ŋ
+長年	ʈ ɨ ɐ ŋ X
 長庚	ɖ ɨ ɐ ŋ
 長春	ɖ ɨ ɐ ŋ
 長江	ɖ ɨ ɐ ŋ
@@ -17616,6 +17885,7 @@
 門	m u ə n
 門人	m u ə n
 門第	m u ə n
+閂	ʃˠ u a n
 閃	ɕ i ᴇ m X
 閃閃	ɕ i ᴇ m X
 閇	p e i H
@@ -17777,7 +18047,10 @@
 阿耨多羅	ʔ ɑ
 阿耨多羅三藐三菩提	ʔ ɑ
 阿荔散	ʔ ɑ
+阿蘭	ʔ ɑ
+阿蘭聊	ʔ ɑ
 阿蘭若	ʔ ɑ
+阿蘭若書	ʔ ɑ
 阿誰	ʔ ɑ
 阿諂	ʔ ɑ
 阿諛	ʔ ɑ
@@ -17830,6 +18103,7 @@
 除	ɖ ɨ ʌ
 除	ɖ ɨ ʌ H
 除去	ɖ ɨ ʌ
+除喪	ɖ ɨ ʌ
 陪	b u ʌ i
 陪臚	b u ʌ i
 陫	b ʉ i X
@@ -17860,6 +18134,7 @@
 陽	j ɨ ɐ ŋ
 陽城	j ɨ ɐ ŋ
 陽日	j ɨ ɐ ŋ
+陽暑	j ɨ ɐ ŋ
 陽曜	j ɨ ɐ ŋ
 陽烏	j ɨ ɐ ŋ
 陽秋	j ɨ ɐ ŋ
@@ -17942,7 +18217,6 @@
 雌	t͡sʰ i ᴇ
 雌雄	t͡sʰ i ᴇ
 雍	ʔ ɨ o ŋ
-雍	ʔ ɨ o ŋ H
 雍容	ʔ ɨ o ŋ
 雍州	ʔ ɨ o ŋ H
 雎	t͡sʰ ɨ ʌ
@@ -18071,11 +18345,16 @@
 霱	j i u ɪ t̚
 露	l u o H
 露宿風餐	l u o H
+露柱	l u o H
+露珠	l u o H
+露草	l u o H
+露酒	l u o H
 霳	l ɨ u ŋ
 霵	t͡ʃ i ɪ p̚
 霶	pʰ ɑ ŋ
 霸	pˠ a H
 霸王	pˠ a H
+霸道	pˠ a H
 霹	pʰ e k̚
 霹靂	pʰ e k̚
 霼	h ɨ i X
@@ -18095,6 +18374,7 @@
 靈津	l e ŋ
 靈漢	l e ŋ
 靈犀	l e ŋ
+靈魂	l e ŋ
 靉	ʔ ɨ i X
 靉	ʔ ʌ i H
 靉霼	ʔ ɨ i X
@@ -18105,14 +18385,17 @@
 青丘	t͡sʰ e ŋ
 青史	t͡sʰ e ŋ
 青天	t͡sʰ e ŋ
+青山	t͡sʰ e ŋ
 青梅竹馬	t͡sʰ e ŋ
 青海	t͡sʰ e ŋ
 青皮木	t͡sʰ e ŋ
 青盲	t͡sʰ e ŋ
 青睞	t͡sʰ e ŋ
+青翠	t͡sʰ e ŋ
 青草	t͡sʰ e ŋ
 青蓮	t͡sʰ e ŋ
 青青	t͡sʰ e ŋ
+青鵻	t͡sʰ e ŋ
 青黃不接	t͡sʰ e ŋ
 靖	d͡z i ᴇ ŋ X
 靗	ʈʰ i ᴇ ŋ H
@@ -18279,12 +18562,17 @@
 頒	b ɨ u n
 頒	pˠ a n
 頓	t u ə n H
+頓手	t u ə n H
 頔	d e k̚
 頕	t ɑ m
 頖	pʰ u ɑ n H
 頗	pʰ u ɑ
 領	l i ᴇ ŋ X
+領取	l i ᴇ ŋ X
+領受	l i ᴇ ŋ X
 領會	l i ᴇ ŋ X
+領水	l i ᴇ ŋ X
+領袖	l i ᴇ ŋ X
 頛	l u ʌ i X
 頜	ɦ ʌ m X
 頝	kʰˠ a u
@@ -18351,6 +18639,7 @@
 顛沛	t e n
 顝	kʰ u ʌ i
 類	l i u ɪ H
+類聚	l i u ɪ H
 顟	lˠ a u
 顠	b i ᴇ u X
 顡	ŋ u ʌ i X
@@ -18386,6 +18675,7 @@
 風雨	p ɨ u ŋ
 風雪	p ɨ u ŋ
 風雲際會	p ɨ u ŋ
+颫	b ɨ o
 颬	hˠ a
 颭	t͡ɕ i ᴇ m X
 颮	bˠ a u
@@ -18501,6 +18791,7 @@
 餯	h ʉ ɐ i H
 餰	t͡ɕ i ᴇ n
 餱	ɦ ə u
+餱糧	ɦ ə u
 餲	ɦ ɑ t̚
 餲	ʔˠ i ᴇ i H
 餴	p ɨ u n
@@ -18904,6 +19195,7 @@
 魁	kʰ u ʌ i
 魁壘	kʰ u ʌ i
 魂	ɦ u ə n
+魂靈	ɦ u ə n
 魃	b u ɑ t̚
 魄	pʰˠ æ k̚
 魄	tʰ ɑ k̚
@@ -18945,6 +19237,8 @@
 魬	bˠ a n X
 魮	b i ɪ
 魯	l u o X
+魯桑	l u o X
+魯酒	l u o X
 魱	ɦ u o
 魳	t͡s ʌ p̚
 魴	b ʉ ɐ ŋ
@@ -19174,6 +19468,7 @@
 鴞	ɦˠ i ᴇ u
 鴟	t͡ɕʰ i ɪ
 鴟吻	t͡ɕʰ i ɪ
+鴟夷	t͡ɕʰ i ɪ
 鴟尾	t͡ɕʰ i ɪ
 鴟鴞	t͡ɕʰ i ɪ
 鴟鵂	t͡ɕʰ i ɪ
@@ -19411,6 +19706,7 @@
 鹽	j i ᴇ m
 鹽	j i ᴇ m H
 鹿	l u k̚
+鹿角	l u k̚
 麀	ʔ ɨ u
 麂	k i ɪ X
 麃	bˠ a u
@@ -19429,7 +19725,6 @@
 麒麟	ɡ ɨ
 麓	l u k̚
 麔	ɡ ɨ u X
-麕	kˠ i u ɪ n
 麖	kˠ i æ ŋ
 麗	l e i H
 麗	l i ᴇ
@@ -19477,6 +19772,8 @@
 黊	ɦ w e i
 黌	ɦˠ w æ ŋ
 黍	ɕ ɨ ʌ X
+黍米酒	ɕ ɨ ʌ X
+黍酒	ɕ ɨ ʌ X
 黎	l e i
 黎庶	l e i
 黎民	l e i
@@ -19498,7 +19795,10 @@
 黜	ʈʰ i u ɪ t̚
 黝	ʔ i ɪ
 點	t e m X
+點定	t e m X
 點心	t e m X
+點睛	t e m X
+點綴	t e m X
 點頭	t e m X
 黟	ʔ i ɪ
 黠	ɦˠ ɛ t̚
@@ -19657,10 +19957,12 @@
 龍	l ɨ o ŋ
 龍城	l ɨ o ŋ
 龍川	l ɨ o ŋ
+龍樹	l ɨ o ŋ
 龍盤虎踞	l ɨ o ŋ
 龍眼	l ɨ o ŋ
 龍軒	l ɨ o ŋ
 龍鍾	l ɨ o ŋ
+龍集	l ɨ o ŋ
 龍骨	l ɨ o ŋ
 龍鬚	l ɨ o ŋ
 龏	k ɨ o ŋ H
@@ -19679,6 +19981,7 @@
 龠	j ɨ ɐ k̚
 龣	l u k̚
 龤	ɦˠ ɛ i
+𠀽	l u ə t̚
 𠁁	d ə u X
 𠁭	ɡ i ᴇ
 𠂆	j i ᴇ i H
@@ -19704,6 +20007,7 @@
 𠌖倯	ɡ ɨ o ŋ
 𠌮	t͡ɕ i a
 𠍹	ʈˠ ɛ p̚
+𠐀	j i ᴇ
 𠔼	m ə u H
 𠗉	ɦ e p̚
 𠗨	d e p̚
@@ -19725,6 +20029,7 @@
 𠬪	bˠ i ᴇ u X
 𠭴	t͡ʃ i u ɪ t̚
 𠯑	ɦˠ u a t̚
+𠱝	ʔˠ i ᴇ t̚
 𠱠	l e ŋ
 𠴫	t͡s ɨ u k̚
 𠷎	ɖ ɨ u
@@ -19749,10 +20054,12 @@
 𢆶	ʔ ɨ u
 𢆸	pˠ ɛ ŋ
 𢇇	kˠ u a n
+𢋅	j ɨ o
 𢍏	kˠ i u ᴇ n H
 𢎘	ɦ ʌ m
 𢖳	h ɨ o
 𢗿	m u ɑ t̚
+𢘽	j i ᴇ i H
 𢜭	ɡˠ i æ k̚
 𢟪	h ɨ i H
 𢣏	ʔ ɑ i H
@@ -19776,11 +20083,13 @@
 𣖾	bˠ i ɪ H
 𣙿	pʰ ʉ i H
 𣚕	ʔ i ᴇ p̚
+𣟌	l e i H
 𣟼	t͡sʰ i ᴇ u
 𣡶	j i ᴇ m
 𣥂	tʰ ɑ t̚
 𣦻	d͡z ɑ n
 𣧖	t͡s i u ᴇ t̚
+𣨍	k u k̚
 𣪠	kʰ e k̚
 𣲷	ɳˠ i ɪ p̚
 𣳦	s e i H
@@ -19793,6 +20102,7 @@
 𤓾	t ɑ u H
 𤔔	l u ɑ n H
 𤖼	pʰˠ æ k̚
+𤘘	kʰ ə u X
 𤜡	ɦ u ʌ i
 𤝕	m ə u X
 𤝱	ʔ e t̚
@@ -19802,6 +20112,7 @@
 𤫉	s e p̚
 𤭢	s u ʌ i H
 𤰈	bˠ i ɪ H
+𤴘	ɳˠ i ᴇ p̚
 𤵽	h ɑ i H
 𤶘	h u ə t̚
 𤷇	hˠ w ɛ k̚
@@ -19809,6 +20120,7 @@
 𤸎	kʰ ɑ t̚
 𤸬	ʃˠ i u ɪ
 𤺊	s e i
+𤻱	l u o H
 𤿙	bˠ i ᴇ H
 𤿙	t͡ʃˠ i ᴇ H
 𥁕	ʔ u ə n
@@ -19845,18 +20157,22 @@
 𦨉	ŋ u ə t̚
 𦨖	t͡ʃʰˠ a u H
 𦨴	d u ŋ
+𦫳	kˠ u ɛ X
 𦫶	pʰˠ a u
 𦬁	d͡z ʌ i
+𦵯	ɦˠ a t̚
 𦸉	kʰˠ ɛ t̚
 𦿊	l u o
 𧂈	t͡s e u X
 𧃝	t͡ɕʰ ɨ u X
 𧄔	t͡ɕ ɨ ʌ
+𧄼	t ə ŋ H
 𧉄	m i ᴇ n
 𧉟	tʰ ʌ i
 𧌏	d ʌ p̚
 𧌑	kʰ ɨ u t̚
 𧑎	t͡sʰ i u ᴇ i H
+𧑐	ʑ i u ɪ t̚
 𧕇	s i ᴇ n X
 𧕝	n e ŋ
 𧝋	d u ʌ i
@@ -19873,6 +20189,7 @@
 𧪞	s i u ɪ t̚
 𧪡	t͡ɕʰ i ɪ
 𧫚	d e i H
+𧬁	ɦ ɑ u H
 𧬅	ʈˠ a
 𧬇	ʔ e i H
 𧬌	ŋˠ ɛ m
@@ -19889,10 +20206,12 @@
 𧽤	p i ᴇ u
 𧿳	pʰ ɨ u t̚
 𨂝	bˠ a m
+𨆁	tʰ e n X
 𨇯	ʃˠ ʌ ŋ
 𨙷	t͡s i ᴇ ŋ X
 𨙸	ɡ i ᴇ
 𨚵	t͡s ʌ i H
+𨛫	l e i
 𨜏	j i ᴇ ŋ
 𨟠	kʰˠ i u ᴇ n
 𨥂	kˠ i ᴇ t̚
@@ -19909,6 +20228,7 @@
 𩆷	t͡s i ᴇ m
 𩇠	ʔ ʌ p̚
 𩊚	l ɑ k̚
+𩊯	ʃˠ ɛ k̚
 𩏩	h ɨ ɐ m
 𩏪	ɖˠ æ k̚
 𩐭	n e p̚
@@ -19916,6 +20236,7 @@
 𩓥	ŋˠ ʌ k̚
 𩔁	h u ʌ i H
 𩕳	n e ŋ X
+𩖊	l e ŋ
 𩖼	p ɨ u t̚
 𩙽	ɦˠ u a n
 𩜁	l ɨ ŋ
@@ -19926,6 +20247,7 @@
 𩟗	t͡s i ᴇ m X
 𩡧	ɦˠ u a n
 𩡩	pˠ ɛ t̚
+𩢷	mˠ æ k̚
 𩥆	l ɨ ʌ H
 𩥈	ʔ u ə n
 𩥉	kˠ i ɪ H
@@ -19954,6 +20276,9 @@
 𪋐	n u ɑ n H
 𪍑	t͡ɕʰ i ᴇ u X
 𪏆	tʰ u ə n
+𪒴	d ʌ i
+𪓹	mˠ a
+𪔳	l ɨ u ŋ
 𪗋	t͡s i ɪ
 𪗭	ʈˠ a
 𪗻	ʈˠ i ɪ t̚
@@ -19963,6 +20288,9 @@
 𪘨	ʈˠ ɛ i
 𪘲	ŋˠ ɛ
 𪙊	ŋˠ i ᴇ m
+𪙌	t͡sʰ e t̚
 𪙍	p w ɑ k̚
 𪙤	ŋ i ɪ n X
 𪚮	n ʌ m
+𬎩	ɦˠ ʌ ŋ
+𰀧	kʰ ɨ u

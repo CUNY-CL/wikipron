@@ -742,7 +742,8 @@
             "hani": "Han",
             "hira": "Hiragana",
             "latn": "Latin",
-            "zyyy": "Common"
+            "zyyy": "Common",
+            "zzzz": "Unknown"
         },
         "skip_spaces_pron": false,
         "wiktionary_code": "csp",

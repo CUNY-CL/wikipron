@@ -5,7 +5,7 @@
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,688,979
+* Pronunciations: 6,813,422
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -93,12 +93,12 @@
 | [TSV](tsv/bua_cyrl_narrow.tsv) | bua | Buriat | Buryat | Cyrillic |  | False | Narrow | 196 |
 | [TSV](tsv/bul_cyrl_narrow.tsv) | bul | Bulgarian | Bulgarian | Cyrillic |  | False | Narrow | 51,138 |
 | [TSV](tsv/car_latn_narrow.tsv) | car | Galibi Carib | Kari'na | Latin |  | False | Narrow | 448 |
-| [TSV](tsv/cat_latn_broad.tsv) | cat | Catalan | Catalan | Latin |  | False | Broad | 176 |
-| [TSV](tsv/cat_latn_narrow.tsv) | cat | Catalan | Catalan | Latin |  | False | Narrow | 98,709 |
+| [TSV](tsv/cat_latn_broad.tsv) | cat | Catalan | Catalan | Latin |  | False | Broad | 169 |
+| [TSV](tsv/cat_latn_narrow.tsv) | cat | Catalan | Catalan | Latin |  | False | Narrow | 131,688 |
 | [TSV](tsv/cbk_latn_broad.tsv) | cbk | Chavacano | Chavacano | Latin |  | False | Broad | 879 |
 | [TSV](tsv/cbk_latn_narrow.tsv) | cbk | Chavacano | Chavacano | Latin |  | False | Narrow | 879 |
 | [TSV](tsv/cbn_thai_broad.tsv) | cbn | Nyahkur | Nyah Kur | Thai |  | False | Broad | 151 |
-| [TSV](tsv/cdo_hani_fuzhou_broad.tsv) | cdo | Min Dong Chinese | Eastern Min | Han | Fuzhou | False | Broad | 9,099 |
+| [TSV](tsv/cdo_hani_fuzhou_broad.tsv) | cdo | Min Dong Chinese | Eastern Min | Han | Fuzhou | False | Broad | 9,564 |
 | [TSV](tsv/ceb_latn_broad.tsv) | ceb | Cebuano | Cebuano | Latin |  | False | Broad | 4,690 |
 | [TSV](tsv/ceb_latn_narrow.tsv) | ceb | Cebuano | Cebuano | Latin |  | False | Narrow | 4,645 |
 | [TSV](tsv/ces_latn_narrow.tsv) | ces | Czech | Czech | Latin |  | False | Narrow | 66,680 |
@@ -108,21 +108,21 @@
 | [TSV](tsv/chr_cher_broad.tsv) | chr | Cherokee | Cherokee | Cherokee |  | False | Broad | 238 |
 | [TSV](tsv/chv_cyrl_narrow.tsv) | chv | Chuvash | Chuvash | Cyrillic |  | False | Narrow | 308 |
 | [TSV](tsv/cic_latn_broad.tsv) | cic | Chickasaw | Chickasaw | Latin |  | False | Broad | 427 |
-| [TSV](tsv/cjy_hani_taiyuan_broad.tsv) | cjy | Jinyu Chinese | Jin | Han | Taiyuan | False | Broad | 4,524 |
+| [TSV](tsv/cjy_hani_taiyuan_broad.tsv) | cjy | Jinyu Chinese | Jin | Han | Taiyuan | False | Broad | 4,891 |
 | [TSV](tsv/ckb_arab_broad.tsv) | ckb | Central Kurdish | Central Kurdish | Arabic |  | False | Broad | 1,151 |
-| [TSV](tsv/cmn_hani_standard_broad.tsv) | cmn | Mandarin Chinese | Mandarin | Han | Standard | False | Broad | 168,655 |
-| [TSV](tsv/cmn_latn_standard_broad.tsv) | cmn | Mandarin Chinese | Mandarin | Latin | Standard | False | Broad | 228 |
+| [TSV](tsv/cmn_hani_standard_broad.tsv) | cmn | Mandarin Chinese | Mandarin | Han | Standard | False | Broad | 172,072 |
+| [TSV](tsv/cmn_latn_standard_broad.tsv) | cmn | Mandarin Chinese | Mandarin | Latin | Standard | False | Broad | 245 |
 | [TSV](tsv/cnk_latn_broad.tsv) | cnk | Khumi Chin | Khumi Chin | Latin |  | False | Broad | 350 |
 | [TSV](tsv/cop_copt_broad.tsv) | cop | Coptic | Coptic | Coptic |  | False | Broad | 881 |
 | [TSV](tsv/cor_latn_broad.tsv) | cor | Cornish | Cornish | Latin |  | False | Broad | 730 |
 | [TSV](tsv/cor_latn_narrow.tsv) | cor | Cornish | Cornish | Latin |  | False | Narrow | 819 |
 | [TSV](tsv/cos_latn_broad.tsv) | cos | Corsican | Corsican | Latin |  | False | Broad | 804 |
 | [TSV](tsv/cos_latn_narrow.tsv) | cos | Corsican | Corsican | Latin |  | False | Narrow | 915 |
-| [TSV](tsv/cpx_hani_putian_broad.tsv) | cpx | Pu-Xian Chinese | Puxian Min | Han | Putian | False | Broad | 8,762 |
+| [TSV](tsv/cpx_hani_putian_broad.tsv) | cpx | Pu-Xian Chinese | Puxian Min | Han | Putian | False | Broad | 9,105 |
 | [TSV](tsv/crk_latn_narrow.tsv) | crk | Plains Cree | Plains Cree | Latin |  | False | Narrow | 522 |
 | [TSV](tsv/crx_cans_broad.tsv) | crx | Carrier | Carrier | Canadian Aboriginal |  | False | Broad | 192 |
 | [TSV](tsv/csb_latn_broad.tsv) | csb | Kashubian | Kashubian | Latin |  | False | Broad | 2,845 |
-| [TSV](tsv/csp_hani_nanning_broad.tsv) | csp | Southern Pinghua | Southern Pinghua | Han | Nanning | False | Broad | 1,289 |
+| [TSV](tsv/csp_hani_nanning_broad.tsv) | csp | Southern Pinghua | Southern Pinghua | Han | Nanning | False | Broad | 1,610 |
 | [TSV](tsv/cub_latn_broad.tsv) | cub | Cubeo | Cubeo | Latin |  | False | Broad | 656 |
 | [TSV](tsv/cym_latn_nw_broad.tsv) | cym | Welsh | Welsh | Latin | North Wales | False | Broad | 18,009 |
 | [TSV](tsv/cym_latn_nw_broad_filtered.tsv) | cym | Welsh | Welsh | Latin | North Wales | True | Broad | 17,862 |
@@ -149,12 +149,12 @@
 | [TSV](tsv/ell_grek_broad.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | False | Broad | 19,816 |
 | [TSV](tsv/ell_grek_broad_filtered.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | True | Broad | 19,342 |
 | [TSV](tsv/ell_grek_narrow.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | False | Narrow | 324 |
-| [TSV](tsv/eng_latn_uk_broad.tsv) | eng | English | English | Latin | UK, Received Pronunciation | False | Broad | 106,688 |
-| [TSV](tsv/eng_latn_uk_broad_filtered.tsv) | eng | English | English | Latin | UK, Received Pronunciation | True | Broad | 105,201 |
-| [TSV](tsv/eng_latn_uk_narrow.tsv) | eng | English | English | Latin | UK, Received Pronunciation | False | Narrow | 3,716 |
-| [TSV](tsv/eng_latn_us_broad.tsv) | eng | English | English | Latin | US, General American | False | Broad | 106,931 |
-| [TSV](tsv/eng_latn_us_broad_filtered.tsv) | eng | English | English | Latin | US, General American | True | Broad | 105,324 |
-| [TSV](tsv/eng_latn_us_narrow.tsv) | eng | English | English | Latin | US, General American | False | Narrow | 6,138 |
+| [TSV](tsv/eng_latn_uk_broad.tsv) | eng | English | English | Latin | UK, Received Pronunciation | False | Broad | 110,624 |
+| [TSV](tsv/eng_latn_uk_broad_filtered.tsv) | eng | English | English | Latin | UK, Received Pronunciation | True | Broad | 108,797 |
+| [TSV](tsv/eng_latn_uk_narrow.tsv) | eng | English | English | Latin | UK, Received Pronunciation | False | Narrow | 3,717 |
+| [TSV](tsv/eng_latn_us_broad.tsv) | eng | English | English | Latin | US, General American | False | Broad | 110,633 |
+| [TSV](tsv/eng_latn_us_broad_filtered.tsv) | eng | English | English | Latin | US, General American | True | Broad | 109,014 |
+| [TSV](tsv/eng_latn_us_narrow.tsv) | eng | English | English | Latin | US, General American | False | Narrow | 6,335 |
 | [TSV](tsv/enm_latn_broad.tsv) | enm | Middle English (1100-1500) | Middle English | Latin |  | False | Broad | 19,946 |
 | [TSV](tsv/epo_latn_broad.tsv) | epo | Esperanto | Esperanto | Latin |  | False | Broad | 42,460 |
 | [TSV](tsv/est_latn_broad.tsv) | est | Estonian | Estonian | Latin |  | False | Broad | 3,568 |
@@ -173,16 +173,16 @@
 | [TSV](tsv/fin_latn_broad.tsv) | fin | Finnish | Finnish | Latin |  | False | Broad | 173,449 |
 | [TSV](tsv/fin_latn_narrow.tsv) | fin | Finnish | Finnish | Latin |  | False | Narrow | 199,754 |
 | [TSV](tsv/fpe_latn_broad.tsv) | fpe | Fernando Po Creole English | Pichinglis | Latin |  | False | Broad | 264 |
-| [TSV](tsv/fra_latn_broad.tsv) | fra | French | French | Latin |  | False | Broad | 97,652 |
-| [TSV](tsv/fra_latn_broad_filtered.tsv) | fra | French | French | Latin |  | True | Broad | 97,301 |
-| [TSV](tsv/fra_latn_narrow.tsv) | fra | French | French | Latin |  | False | Narrow | 374 |
+| [TSV](tsv/fra_latn_broad.tsv) | fra | French | French | Latin |  | False | Broad | 118,732 |
+| [TSV](tsv/fra_latn_broad_filtered.tsv) | fra | French | French | Latin |  | True | Broad | 118,369 |
+| [TSV](tsv/fra_latn_narrow.tsv) | fra | French | French | Latin |  | False | Narrow | 490 |
 | [TSV](tsv/fro_latn_broad.tsv) | fro | Old French (842-ca. 1400) | Old French | Latin |  | False | Broad | 1,070 |
 | [TSV](tsv/frp_latn_narrow.tsv) | frp | Arpitan | Franco-Provençal | Latin |  | False | Narrow | 236 |
 | [TSV](tsv/frr_latn_narrow.tsv) | frr | Northern Frisian | North Frisian | Latin |  | False | Narrow | 576 |
 | [TSV](tsv/fry_latn_broad.tsv) | fry | Western Frisian | West Frisian | Latin |  | False | Broad | 1,703 |
 | [TSV](tsv/fur_latn_broad.tsv) | fur | Friulian | Friulian | Latin |  | False | Broad | 194 |
 | [TSV](tsv/gag_latn_broad.tsv) | gag | Gagauz | Gagauz | Latin |  | False | Broad | 565 |
-| [TSV](tsv/gan_hani_nanchang_broad.tsv) | gan | Gan Chinese | Gan | Han | Nanchang | False | Broad | 3,623 |
+| [TSV](tsv/gan_hani_nanchang_broad.tsv) | gan | Gan Chinese | Gan | Han | Nanchang | False | Broad | 4,006 |
 | [TSV](tsv/gho_latn_narrow.tsv) | gho | Ghomara | Ghomara | Latin |  | False | Narrow | 1,696 |
 | [TSV](tsv/gla_latn_broad.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Broad | 6,624 |
 | [TSV](tsv/gla_latn_narrow.tsv) | gla | Scottish Gaelic | Scottish Gaelic | Latin |  | False | Narrow | 968 |
@@ -208,7 +208,7 @@
 | [TSV](tsv/gur_latn_broad.tsv) | gur | Farefare | Farefare | Latin |  | False | Broad | 117 |
 | [TSV](tsv/guw_latn_broad.tsv) | guw | Gun | Gun | Latin |  | False | Broad | 682 |
 | [TSV](tsv/gwc_arab_broad.tsv) | gwc | Gawri | Kalami | Arabic |  | False | Broad | 208 |
-| [TSV](tsv/hak_hani_meixian_broad.tsv) | hak | Hakka Chinese | Hakka | Han | Meixian | False | Broad | 6,673 |
+| [TSV](tsv/hak_hani_meixian_broad.tsv) | hak | Hakka Chinese | Hakka | Han | Meixian | False | Broad | 7,140 |
 | [TSV](tsv/hat_latn_broad.tsv) | hat | Haitian | Haitian Creole | Latin |  | False | Broad | 1,708 |
 | [TSV](tsv/hau_latn_broad.tsv) | hau | Hausa | Hausa | Latin |  | False | Broad | 2,185 |
 | [TSV](tsv/hau_latn_narrow.tsv) | hau | Hausa | Hausa | Latin |  | False | Narrow | 1,952 |
@@ -230,7 +230,7 @@
 | [TSV](tsv/hnn_latn_narrow.tsv) | hnn | Hanunoo | Hanunoo | Latin |  | False | Narrow | 368 |
 | [TSV](tsv/hrx_latn_broad.tsv) | hrx | Hunsrik | Hunsrik | Latin |  | False | Broad | 2,116 |
 | [TSV](tsv/hsb_latn_broad.tsv) | hsb | Upper Sorbian | Upper Sorbian | Latin |  | False | Broad | 1,197 |
-| [TSV](tsv/hsn_hani_changsha_broad.tsv) | hsn | Xiang Chinese | Xiang | Han | Changsha | False | Broad | 6,129 |
+| [TSV](tsv/hsn_hani_changsha_broad.tsv) | hsn | Xiang Chinese | Xiang | Han | Changsha | False | Broad | 6,860 |
 | [TSV](tsv/hts_latn_broad.tsv) | hts | Hadza | Hadza | Latin |  | False | Broad | 335 |
 | [TSV](tsv/hun_latn_narrow.tsv) | hun | Hungarian | Hungarian | Latin |  | False | Narrow | 65,461 |
 | [TSV](tsv/hun_latn_narrow_filtered.tsv) | hun | Hungarian | Hungarian | Latin |  | True | Narrow | 65,382 |
@@ -256,8 +256,8 @@
 | [TSV](tsv/ind_latn_narrow.tsv) | ind | Indonesian | Indonesian | Latin |  | False | Narrow | 20,176 |
 | [TSV](tsv/inh_cyrl_broad.tsv) | inh | Ingush | Ingush | Cyrillic |  | False | Broad | 334 |
 | [TSV](tsv/isl_latn_narrow.tsv) | isl | Icelandic | Icelandic | Latin |  | False | Narrow | 17,061 |
-| [TSV](tsv/ita_latn_broad.tsv) | ita | Italian | Italian | Latin |  | False | Broad | 89,608 |
-| [TSV](tsv/ita_latn_broad_filtered.tsv) | ita | Italian | Italian | Latin |  | True | Broad | 89,403 |
+| [TSV](tsv/ita_latn_broad.tsv) | ita | Italian | Italian | Latin |  | False | Broad | 94,316 |
+| [TSV](tsv/ita_latn_broad_filtered.tsv) | ita | Italian | Italian | Latin |  | True | Broad | 94,088 |
 | [TSV](tsv/izh_latn_broad.tsv) | izh | Ingrian | Ingrian | Latin |  | False | Broad | 9,839 |
 | [TSV](tsv/izh_latn_narrow.tsv) | izh | Ingrian | Ingrian | Latin |  | False | Narrow | 15,952 |
 | [TSV](tsv/jam_latn_broad.tsv) | jam | Jamaican Creole English | Jamaican Creole | Latin |  | False | Broad | 418 |
@@ -341,11 +341,11 @@
 | [TSV](tsv/lmy_latn_narrow.tsv) | lmy | Lamboya | Laboya | Latin |  | False | Narrow | 135 |
 | [TSV](tsv/lou_latn_broad.tsv) | lou | Louisiana Creole | Louisiana Creole | Latin |  | False | Broad | 262 |
 | [TSV](tsv/lsi_latn_narrow.tsv) | lsi | Lashi | Lashi | Latin |  | False | Narrow | 143 |
-| [TSV](tsv/ltc_hani_zhengzhang_broad.tsv) | ltc | Late Middle Chinese | Middle Chinese | Han | Zhengzhang | False | Broad | 19,968 |
+| [TSV](tsv/ltc_hani_zhengzhang_broad.tsv) | ltc | Late Middle Chinese | Middle Chinese | Han | Zhengzhang | False | Broad | 20,296 |
 | [TSV](tsv/ltg_latn_narrow.tsv) | ltg | Latgalian | Latgalian | Latin |  | False | Narrow | 500 |
 | [TSV](tsv/ltz_latn_broad.tsv) | ltz | Luxembourgish | Luxembourgish | Latin |  | False | Broad | 4,031 |
 | [TSV](tsv/ltz_latn_narrow.tsv) | ltz | Luxembourgish | Luxembourgish | Latin |  | False | Narrow | 3,264 |
-| [TSV](tsv/luh_hani_leizhou_broad.tsv) | luh | Leizhou Chinese | Leizhou Min | Han | Leizhou | False | Broad | 1,933 |
+| [TSV](tsv/luh_hani_leizhou_broad.tsv) | luh | Leizhou Chinese | Leizhou Min | Han | Leizhou | False | Broad | 2,069 |
 | [TSV](tsv/lut_latn_broad.tsv) | lut | Lushootseed | Lushootseed | Latin |  | False | Broad | 143 |
 | [TSV](tsv/lwl_thai_broad.tsv) | lwl | Eastern Lawa | Eastern Lawa | Thai |  | False | Broad | 253 |
 | [TSV](tsv/lzz_geor_broad.tsv) | lzz | Laz | Laz | Georgian |  | False | Broad | 363 |
@@ -379,7 +379,7 @@
 | [TSV](tsv/mlt_latn_broad_filtered.tsv) | mlt | Maltese | Maltese | Latin |  | True | Broad | 21,209 |
 | [TSV](tsv/mnc_mong_narrow.tsv) | mnc | Manchu | Manchu | Mongolian |  | False | Narrow | 1,618 |
 | [TSV](tsv/mni_mtei_narrow.tsv) | mni | Manipuri | Manipuri | Meetei Mayek |  | False | Narrow | 384 |
-| [TSV](tsv/mnp_hani_jianou_broad.tsv) | mnp | Min Bei Chinese | Northern Min | Han | Jian'ou | False | Broad | 3,685 |
+| [TSV](tsv/mnp_hani_jianou_broad.tsv) | mnp | Min Bei Chinese | Northern Min | Han | Jian'ou | False | Broad | 4,182 |
 | [TSV](tsv/mns_cyrl_narrow.tsv) | mns | Mansi | Northern Mansi | Cyrillic |  | False | Narrow | 1,048 |
 | [TSV](tsv/mnw_mymr_broad.tsv) | mnw | Mon | Mon | Myanmar |  | False | Broad | 1,113 |
 | [TSV](tsv/mon_cyrl_broad.tsv) | mon | Mongolian | Mongolian | Cyrillic |  | False | Broad | 3,627 |
@@ -401,8 +401,8 @@
 | [TSV](tsv/mya_mymr_broad_filtered.tsv) | mya | Burmese | Burmese | Myanmar |  | True | Broad | 8,788 |
 | [TSV](tsv/myv_cyrl_broad.tsv) | myv | Erzya | Erzya | Cyrillic |  | False | Broad | 322 |
 | [TSV](tsv/mzs_latn_broad.tsv) | mzs | Macanese | Macanese | Latin |  | False | Broad | 389 |
-| [TSV](tsv/nan_hani_hokkien_broad.tsv) | nan | Min Nan Chinese | Min Nan | Han | Hokkien | False | Broad | 46,238 |
-| [TSV](tsv/nan_hani_teochew_broad.tsv) | nan | Min Nan Chinese | Min Nan | Han | Teochew | False | Broad | 16,378 |
+| [TSV](tsv/nan_hani_hokkien_broad.tsv) | nan | Min Nan Chinese | Min Nan | Han | Hokkien | False | Broad | 47,667 |
+| [TSV](tsv/nan_hani_teochew_broad.tsv) | nan | Min Nan Chinese | Min Nan | Han | Teochew | False | Broad | 17,148 |
 | [TSV](tsv/nap_latn_broad.tsv) | nap | Neapolitan | Neapolitan | Latin |  | False | Broad | 233 |
 | [TSV](tsv/nap_latn_narrow.tsv) | nap | Neapolitan | Neapolitan | Latin |  | False | Narrow | 511 |
 | [TSV](tsv/nav_latn_broad.tsv) | nav | Navajo | Navajo | Latin |  | False | Broad | 1,000 |
@@ -431,7 +431,7 @@
 | [TSV](tsv/nrf_latn_broad.tsv) | nrf | Jèrriais | Norman | Latin |  | False | Broad | 236 |
 | [TSV](tsv/nup_latn_broad.tsv) | nup | Nupe-Nupe-Tako | Nupe | Latin |  | False | Broad | 457 |
 | [TSV](tsv/nya_latn_broad.tsv) | nya | Chichewa | Chichewa | Latin |  | False | Broad | 1,664 |
-| [TSV](tsv/och_hani_zhengzhang_broad.tsv) | och | Old Chinese | Old Chinese | Han | Zhengzhang | False | Broad | 19,608 |
+| [TSV](tsv/och_hani_zhengzhang_broad.tsv) | och | Old Chinese | Old Chinese | Han | Zhengzhang | False | Broad | 19,789 |
 | [TSV](tsv/oci_latn_broad.tsv) | oci | Occitan (post 1500) | Occitan | Latin |  | False | Broad | 829 |
 | [TSV](tsv/oci_latn_narrow.tsv) | oci | Occitan (post 1500) | Occitan | Latin |  | False | Narrow | 751 |
 | [TSV](tsv/ofs_latn_broad.tsv) | ofs | Old Frisian | Old Frisian | Latin |  | False | Broad | 176 |
@@ -539,12 +539,12 @@
 | [TSV](tsv/snd_deva_broad.tsv) | snd | Sindhi | Sindhi | Devanagari |  | False | Broad | 120 |
 | [TSV](tsv/som_latn_broad.tsv) | som | Somali | Somali | Latin |  | False | Broad | 223 |
 | [TSV](tsv/som_latn_narrow.tsv) | som | Somali | Somali | Latin |  | False | Narrow | 139 |
-| [TSV](tsv/spa_latn_ca_broad.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | False | Broad | 137,542 |
-| [TSV](tsv/spa_latn_ca_broad_filtered.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | True | Broad | 133,127 |
-| [TSV](tsv/spa_latn_ca_narrow.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | False | Narrow | 137,532 |
-| [TSV](tsv/spa_latn_la_broad.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Broad | 133,146 |
-| [TSV](tsv/spa_latn_la_broad_filtered.tsv) | spa | Spanish | Spanish | Latin | Latin America | True | Broad | 133,085 |
-| [TSV](tsv/spa_latn_la_narrow.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Narrow | 133,137 |
+| [TSV](tsv/spa_latn_ca_broad.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | False | Broad | 148,131 |
+| [TSV](tsv/spa_latn_ca_broad_filtered.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | True | Broad | 143,397 |
+| [TSV](tsv/spa_latn_ca_narrow.tsv) | spa | Spanish | Spanish | Latin | Castilian, Spain | False | Narrow | 148,140 |
+| [TSV](tsv/spa_latn_la_broad.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Broad | 143,406 |
+| [TSV](tsv/spa_latn_la_broad_filtered.tsv) | spa | Spanish | Spanish | Latin | Latin America | True | Broad | 143,350 |
+| [TSV](tsv/spa_latn_la_narrow.tsv) | spa | Spanish | Spanish | Latin | Latin America | False | Narrow | 143,415 |
 | [TSV](tsv/sqi_latn_broad.tsv) | sqi | Albanian | Albanian | Latin |  | False | Broad | 6,208 |
 | [TSV](tsv/sqi_latn_narrow.tsv) | sqi | Albanian | Albanian | Latin |  | False | Narrow | 1,645 |
 | [TSV](tsv/srd_latn_broad.tsv) | srd | Sardinian | Sardinian | Latin |  | False | Broad | 724 |
@@ -632,7 +632,7 @@
 | [TSV](tsv/wiy_latn_broad.tsv) | wiy | Wiyot | Wiyot | Latin |  | False | Broad | 151 |
 | [TSV](tsv/wlm_latn_broad.tsv) | wlm | Middle Welsh | Middle Welsh | Latin |  | False | Broad | 993 |
 | [TSV](tsv/wln_latn_broad.tsv) | wln | Walloon | Walloon | Latin |  | False | Broad | 2,483 |
-| [TSV](tsv/wuu_hani_shanghai_broad.tsv) | wuu | Wu Chinese | Wu | Han | Shanghai | False | Broad | 14,143 |
+| [TSV](tsv/wuu_hani_shanghai_broad.tsv) | wuu | Wu Chinese | Wu | Han | Shanghai | False | Broad | 15,195 |
 | [TSV](tsv/xal_cyrl_broad.tsv) | xal | Kalmyk | Kalmyk | Cyrillic |  | False | Broad | 340 |
 | [TSV](tsv/xbc_grek_broad.tsv) | xbc | Bactrian | Bactrian | Greek |  | False | Broad | 106 |
 | [TSV](tsv/xho_latn_narrow.tsv) | xho | Xhosa | Xhosa | Latin |  | False | Narrow | 881 |
@@ -649,8 +649,8 @@
 | [TSV](tsv/yrk_cyrl_narrow.tsv) | yrk | Nenets | Tundra Nenets | Cyrillic |  | False | Narrow | 522 |
 | [TSV](tsv/yrl_latn_narrow.tsv) | yrl | Nhengatu | Nheengatu | Latin |  | False | Narrow | 222 |
 | [TSV](tsv/yua_latn_broad.tsv) | yua | Yucateco | Yucatec Maya | Latin |  | False | Broad | 122 |
-| [TSV](tsv/yue_hani_standard_broad.tsv) | yue | Yue Chinese | Cantonese | Han | Standard | False | Broad | 116,020 |
-| [TSV](tsv/yue_latn_standard_broad.tsv) | yue | Yue Chinese | Cantonese | Latin | Standard | False | Broad | 547 |
+| [TSV](tsv/yue_hani_standard_broad.tsv) | yue | Yue Chinese | Cantonese | Han | Standard | False | Broad | 121,095 |
+| [TSV](tsv/yue_latn_standard_broad.tsv) | yue | Yue Chinese | Cantonese | Latin | Standard | False | Broad | 564 |
 | [TSV](tsv/yur_latn_broad.tsv) | yur | Yurok | Yurok | Latin |  | False | Broad | 515 |
 | [TSV](tsv/yux_cyrl_narrow.tsv) | yux | Southern Yukaghir | Southern Yukaghir | Cyrillic |  | False | Narrow | 259 |
 | [TSV](tsv/zha_latn_broad.tsv) | zha | Zhuang | Zhuang | Latin |  | False | Broad | 2,140 |
