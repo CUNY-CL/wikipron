@@ -77,6 +77,18 @@ Unreleased
    "some accents": `horror`, `jaunty`, `launder`, `me`, `paunch`, `raunch`,
    and `scythe` (which keeps `s a ɪ ð`, before the label, and drops
    `s a ɪ θ`). Scrapes without a dialect are unchanged.
+-  Fixes the dialect selector so that an accent label counts only if it is
+   on the pronunciation line itself or on an enclosing `<li>`'s own line,
+   never in a nested sub-list. Previously a label anywhere in an enclosing
+   line's subtree counted, sibling sub-lists included. So when one general
+   line nests several accent groups, every line under it matched every
+   dialect: `horror` got Wales and Scotland prons in the US file and
+   New York City ones in the UK file. The same search also broke the
+   "no accent" fallback: a "(US)" audio line under `conscript`'s verb group
+   kept the general verb pron `k ə n s k ɹ ɪ p t` out of the UK file. Under
+   1% of English pages change (3 of 500 sampled: `bakfiets`, `conscript`,
+   `shear`). No sampled page changes for Armenian, Bengali, Latin,
+   Portuguese, Spanish, Vietnamese, or Welsh.
 -  Adds a Polish extractor that skips pronunciation lines labelled
    "Middle Polish" (16th-18th c.), which were previously scraped as ordinary
    Polish pronunciations (e.g., `który` got `k t o r ɨ` next to modern

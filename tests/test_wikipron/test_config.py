@@ -159,13 +159,12 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
                 "  and\n"
-                '  (.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]\n'  # noqa: E501
-                '   or .//span[contains(@class, "ib-content") and (contains(text(), "US"))]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content")]//a[contains(text(), "US")]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content") and (contains(text(), "US"))]\n'  # noqa: E501
-                '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'  # noqa: E501
-                '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'  # noqa: E501
-                '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))\n'  # noqa: E501
+                '  (count(.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "US")])\n'  # noqa: E501
+                '   or count(.//span[contains(@class, "ib-content") and (contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "US"))])\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "US")])]\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content") and (contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "US"))])]\n'  # noqa: E501
+                '   or (not(count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a]))\n'  # noqa: E501
+                '       and not(ancestor::li[count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a])])))\n'  # noqa: E501
                 "]\n"
             ),
         ),
@@ -183,13 +182,12 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
                 "  and\n"
-                '  (.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]\n'  # noqa: E501
-                '   or .//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]\n'  # noqa: E501
-                '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'  # noqa: E501
-                '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'  # noqa: E501
-                '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))\n'  # noqa: E501
+                '  (count(.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")])\n'  # noqa: E501
+                '   or count(.//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))])\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")])]\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))])]\n'  # noqa: E501
+                '   or (not(count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a]))\n'  # noqa: E501
+                '       and not(ancestor::li[count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a])])))\n'  # noqa: E501
                 "]\n"
             ),
         ),
@@ -371,6 +369,105 @@ def test_general_outer_dialect_selection():
     assert "/bʌs/" in us_nodes[0].text
 
 
+def _accent_label(text: str) -> str:
+    return (
+        '<span class="ib-content"><span class="usage-label-accent">'
+        f'<a title="w:{text}">{text}</a></span></span>'
+    )
+
+
+def _plain_qualifier(text: str) -> str:
+    return f'<span class="ib-content">{text}</span>'
+
+
+_KEY = '<sup><a title="Appendix:English pronunciation">key</a></sup>'
+
+
+def _texts(tree: HTMLTree, config) -> list[str]:
+    """The IPA text of each pronunciation line the config selects."""
+    return [
+        ipa.text
+        for node in tree.xpath(config.pron_xpath_selector)
+        for ipa in node.xpath('span[contains(@class, "IPA")]')
+    ]
+
+
+# Modeled on "horror" (2026-12-14): accent headers "(UK)" and "(US)" nested
+# under one general line, each with regional lines below. The "(US)" header
+# is in the general line's subtree but not on its own line, so it says
+# nothing about the "(Wales)" line under "(UK)". The headers are linked on
+# the live page; plain-text headers exercise the text-label check.
+def _sibling_accent_headers_html(header) -> str:
+    return f"""
+<ul>
+<li>enPR: hŏr-ər
+<ul>
+<li>{header("UK")}
+<ul>
+<li>{_accent_label("Received Pronunciation")}{_KEY}
+<span class="IPA">/ˈhɒɹə/</span></li>
+<li>{_accent_label("Wales")}{_KEY}<span class="IPA">/ˈhɒɾə/</span></li>
+</ul>
+</li>
+<li>{header("US")}
+<ul>
+<li>{_accent_label("New York City")}{_KEY}<span class="IPA">/ˈhɑɹɚ/</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>enPR: hôr-ər
+<ul>
+<li>{_accent_label("General American")}{_KEY}
+<span class="IPA">/ˈhoɹɚ/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+@pytest.mark.parametrize(
+    "header", [_accent_label, _plain_qualifier], ids=["linked", "plain"]
+)
+def test_sibling_accent_headers_dialect_selection(header):
+    tree = HTMLTree(lxml_html.fromstring(_sibling_accent_headers_html(header)))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == ["/ˈhɑɹɚ/", "/ˈhoɹɚ/"]
+    assert _texts(tree, config_uk) == ["/ˈhɒɹə/", "/ˈhɒɾə/"]
+
+
+# Modeled on "conscript" (2026-12-14): a noun group with RP and US lines, and
+# a verb group with a general line and a "(US)" audio line. The audio label
+# is a sibling of the general verb line, so it neither makes that line US nor
+# keeps it out of the UK file through the "no accent" fallback.
+_SIBLING_AUDIO_LABEL_HTML = f"""
+<ul>
+<li>{_plain_qualifier("noun")}:
+<ul>
+<li>{_accent_label("Received Pronunciation")}{_KEY}
+<span class="IPA">/ˈkɒnskɹɪpt/</span></li>
+<li>{_accent_label("US")}{_KEY}<span class="IPA">/ˈkɑnskɹɪpt/</span></li>
+</ul>
+</li>
+<li>{_plain_qualifier("verb")}:
+<ul>
+<li>{_KEY}<span class="IPA">/kənˈskɹɪpt/</span></li>
+<li>Audio ({_accent_label("US")})</li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_sibling_audio_label_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_SIBLING_AUDIO_LABEL_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == ["/ˈkɑnskɹɪpt/", "/kənˈskɹɪpt/"]
+    assert _texts(tree, config_uk) == ["/ˈkɒnskɹɪpt/", "/kənˈskɹɪpt/"]
+
+
 @pytest.mark.skipif(not can_connect_to_wiktionary(), reason="need Internet")
 def test_american_english_dialect_selection():
     # Pick a word for which Wiktionary has dialect-specified pronunciations
@@ -477,3 +574,24 @@ def test_language(expected_language, keys):
     for key in keys:
         config = config_factory(key=key)
         assert config.language == expected_language, f"key = {key}"
+
+
+# A UK line with a US variant nested under it. The variant's "(US)" label is
+# not on the UK line's own line, so the UK pron stays out of the US file.
+# (The nested line itself is matched for both dialects: its own "(US)" label,
+# and the "(UK)" label it inherits from the line it is nested under.)
+_NESTED_VARIANT_LABEL_HTML = f"""
+<ul>
+<li>{_accent_label("UK")}{_KEY}<span class="IPA">/ˈtɒmɑːtəʊ/</span>
+<ul>
+<li>{_accent_label("US")}{_KEY}<span class="IPA">/təˈmeɪtoʊ/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_nested_variant_label_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_NESTED_VARIANT_LABEL_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    assert _texts(tree, config_us) == ["/təˈmeɪtoʊ/"]
