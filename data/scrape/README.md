@@ -5,7 +5,7 @@
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,813,422
+* Pronunciations: 6,813,232
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -170,8 +170,8 @@
 | [TSV](tsv/fas_arab_broad.tsv) | fas | Persian | Persian | Arabic |  | False | Broad | 10,992 |
 | [TSV](tsv/fas_arab_narrow.tsv) | fas | Persian | Persian | Arabic |  | False | Narrow | 43,043 |
 | [TSV](tsv/fax_latn_broad.tsv) | fax | Fala | Fala | Latin |  | False | Broad | 674 |
-| [TSV](tsv/fin_latn_broad.tsv) | fin | Finnish | Finnish | Latin |  | False | Broad | 173,449 |
-| [TSV](tsv/fin_latn_narrow.tsv) | fin | Finnish | Finnish | Latin |  | False | Narrow | 199,754 |
+| [TSV](tsv/fin_latn_broad.tsv) | fin | Finnish | Finnish | Latin |  | False | Broad | 197,846 |
+| [TSV](tsv/fin_latn_narrow.tsv) | fin | Finnish | Finnish | Latin |  | False | Narrow | 227,919 |
 | [TSV](tsv/fpe_latn_broad.tsv) | fpe | Fernando Po Creole English | Pichinglis | Latin |  | False | Broad | 264 |
 | [TSV](tsv/fra_latn_broad.tsv) | fra | French | French | Latin |  | False | Broad | 118,732 |
 | [TSV](tsv/fra_latn_broad_filtered.tsv) | fra | French | French | Latin |  | True | Broad | 118,369 |
@@ -198,7 +198,7 @@
 | [TSV](tsv/goh_latn_broad.tsv) | goh | Old High German (ca. 750-1050) | Old High German | Latin |  | False | Broad | 292 |
 | [TSV](tsv/got_goth_broad.tsv) | got | Gothic | Gothic | Gothic |  | False | Broad | 1,851 |
 | [TSV](tsv/got_goth_narrow.tsv) | got | Gothic | Gothic | Gothic |  | False | Narrow | 398 |
-| [TSV](tsv/grc_grek_broad.tsv) | grc | Ancient Greek (to 1453) | Ancient Greek | Greek |  | False | Broad | 198,102 |
+| [TSV](tsv/grc_grek_broad.tsv) | grc | Ancient Greek (to 1453) | Ancient Greek | Greek |  | False | Broad | 214,801 |
 | [TSV](tsv/gsw_latn_broad.tsv) | gsw | Swiss German | Alemannic German | Latin |  | False | Broad | 600 |
 | [TSV](tsv/gug_latn_broad.tsv) | gug | Paraguayan Guaraní | Paraguayan Guarani | Latin |  | False | Broad | 382 |
 | [TSV](tsv/gug_latn_narrow.tsv) | gug | Paraguayan Guaraní | Paraguayan Guarani | Latin |  | False | Narrow | 266 |
@@ -468,12 +468,12 @@
 | [TSV](tsv/pol_latn_broad.tsv) | pol | Polish | Polish | Latin |  | False | Broad | 1,354,710 |
 | [TSV](tsv/pol_latn_narrow.tsv) | pol | Polish | Polish | Latin |  | False | Narrow | 17,885 |
 | [TSV](tsv/pon_latn_broad.tsv) | pon | Pohnpeian | Pohnpeian | Latin |  | False | Broad | 204 |
-| [TSV](tsv/por_latn_bz_broad.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Broad | 188,055 |
-| [TSV](tsv/por_latn_bz_broad_filtered.tsv) | por | Portuguese | Portuguese | Latin | Brazil | True | Broad | 187,755 |
-| [TSV](tsv/por_latn_bz_narrow.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Narrow | 107,965 |
-| [TSV](tsv/por_latn_po_broad.tsv) | por | Portuguese | Portuguese | Latin | Portugal | False | Broad | 87,240 |
-| [TSV](tsv/por_latn_po_broad_filtered.tsv) | por | Portuguese | Portuguese | Latin | Portugal | True | Broad | 59,043 |
-| [TSV](tsv/por_latn_po_narrow.tsv) | por | Portuguese | Portuguese | Latin | Portugal | False | Narrow | 33,280 |
+| [TSV](tsv/por_latn_bz_broad.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Broad | 140,436 |
+| [TSV](tsv/por_latn_bz_broad_filtered.tsv) | por | Portuguese | Portuguese | Latin | Brazil | True | Broad | 140,138 |
+| [TSV](tsv/por_latn_bz_narrow.tsv) | por | Portuguese | Portuguese | Latin | Brazil | False | Narrow | 80,887 |
+| [TSV](tsv/por_latn_po_broad.tsv) | por | Portuguese | Portuguese | Latin | Portugal | False | Broad | 90,062 |
+| [TSV](tsv/por_latn_po_broad_filtered.tsv) | por | Portuguese | Portuguese | Latin | Portugal | True | Broad | 61,088 |
+| [TSV](tsv/por_latn_po_narrow.tsv) | por | Portuguese | Portuguese | Latin | Portugal | False | Narrow | 32,064 |
 | [TSV](tsv/pot_latn_broad.tsv) | pot | Potawatomi | Potawatomi | Latin |  | False | Broad | 1,080 |
 | [TSV](tsv/pot_latn_narrow.tsv) | pot | Potawatomi | Potawatomi | Latin |  | False | Narrow | 900 |
 | [TSV](tsv/pox_latn_broad.tsv) | pox | Polabian | Polabian | Latin |  | False | Broad | 322 |
@@ -498,7 +498,7 @@
 | [TSV](tsv/rsk_cyrl_narrow.tsv) | rsk | Ruthenian | Pannonian Rusyn | Cyrillic |  | False | Narrow | 16,843 |
 | [TSV](tsv/rue_cyrl_narrow.tsv) | rue | Rusyn | Carpathian Rusyn | Cyrillic |  | False | Narrow | 121 |
 | [TSV](tsv/rup_latn_narrow.tsv) | rup | Macedo-Romanian | Aromanian | Latin |  | False | Narrow | 203 |
-| [TSV](tsv/rus_cyrl_narrow.tsv) | rus | Russian | Russian | Cyrillic |  | False | Narrow | 466,668 |
+| [TSV](tsv/rus_cyrl_narrow.tsv) | rus | Russian | Russian | Cyrillic |  | False | Narrow | 470,308 |
 | [TSV](tsv/ryu_hani_broad.tsv) | ryu | Central Okinawan | Okinawan | Han |  | False | Broad | 116 |
 | [TSV](tsv/ryu_hani_narrow.tsv) | ryu | Central Okinawan | Okinawan | Han |  | False | Narrow | 140 |
 | [TSV](tsv/sah_cyrl_broad.tsv) | sah | Yakut | Yakut | Cyrillic |  | False | Broad | 242 |

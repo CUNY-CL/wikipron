@@ -158,8 +158,8 @@ fao_latn_narrow.tsv	fao	Faroese	Faroese	Latin		False	Narrow	1266
 fas_arab_broad.tsv	fas	Persian	Persian	Arabic		False	Broad	10992
 fas_arab_narrow.tsv	fas	Persian	Persian	Arabic		False	Narrow	43043
 fax_latn_broad.tsv	fax	Fala	Fala	Latin		False	Broad	674
-fin_latn_broad.tsv	fin	Finnish	Finnish	Latin		False	Broad	173449
-fin_latn_narrow.tsv	fin	Finnish	Finnish	Latin		False	Narrow	199754
+fin_latn_broad.tsv	fin	Finnish	Finnish	Latin		False	Broad	197846
+fin_latn_narrow.tsv	fin	Finnish	Finnish	Latin		False	Narrow	227919
 fpe_latn_broad.tsv	fpe	Fernando Po Creole English	Pichinglis	Latin		False	Broad	264
 fra_latn_broad.tsv	fra	French	French	Latin		False	Broad	118732
 fra_latn_broad_filtered.tsv	fra	French	French	Latin		True	Broad	118369
@@ -186,7 +186,7 @@ gml_latn_broad.tsv	gml	Middle Low German	Middle Low German	Latin		False	Broad	17
 goh_latn_broad.tsv	goh	Old High German (ca. 750-1050)	Old High German	Latin		False	Broad	292
 got_goth_broad.tsv	got	Gothic	Gothic	Gothic		False	Broad	1851
 got_goth_narrow.tsv	got	Gothic	Gothic	Gothic		False	Narrow	398
-grc_grek_broad.tsv	grc	Ancient Greek (to 1453)	Ancient Greek	Greek		False	Broad	198102
+grc_grek_broad.tsv	grc	Ancient Greek (to 1453)	Ancient Greek	Greek		False	Broad	214801
 gsw_latn_broad.tsv	gsw	Swiss German	Alemannic German	Latin		False	Broad	600
 gug_latn_broad.tsv	gug	Paraguayan Guaraní	Paraguayan Guarani	Latin		False	Broad	382
 gug_latn_narrow.tsv	gug	Paraguayan Guaraní	Paraguayan Guarani	Latin		False	Narrow	266
@@ -456,12 +456,12 @@ pms_latn_broad.tsv	pms	Piemontese	Piedmontese	Latin		False	Broad	923
 pol_latn_broad.tsv	pol	Polish	Polish	Latin		False	Broad	1354710
 pol_latn_narrow.tsv	pol	Polish	Polish	Latin		False	Narrow	17885
 pon_latn_broad.tsv	pon	Pohnpeian	Pohnpeian	Latin		False	Broad	204
-por_latn_bz_broad.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Broad	188055
-por_latn_bz_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Brazil	True	Broad	187755
-por_latn_bz_narrow.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Narrow	107965
-por_latn_po_broad.tsv	por	Portuguese	Portuguese	Latin	Portugal	False	Broad	87240
-por_latn_po_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Portugal	True	Broad	59043
-por_latn_po_narrow.tsv	por	Portuguese	Portuguese	Latin	Portugal	False	Narrow	33280
+por_latn_bz_broad.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Broad	140436
+por_latn_bz_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Brazil	True	Broad	140138
+por_latn_bz_narrow.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Narrow	80887
+por_latn_po_broad.tsv	por	Portuguese	Portuguese	Latin	Portugal	False	Broad	90062
+por_latn_po_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Portugal	True	Broad	61088
+por_latn_po_narrow.tsv	por	Portuguese	Portuguese	Latin	Portugal	False	Narrow	32064
 pot_latn_broad.tsv	pot	Potawatomi	Potawatomi	Latin		False	Broad	1080
 pot_latn_narrow.tsv	pot	Potawatomi	Potawatomi	Latin		False	Narrow	900
 pox_latn_broad.tsv	pox	Polabian	Polabian	Latin		False	Broad	322
@@ -486,7 +486,7 @@ ron_latn_narrow_filtered.tsv	ron	Romanian	Romanian	Latin		True	Narrow	5767
 rsk_cyrl_narrow.tsv	rsk	Ruthenian	Pannonian Rusyn	Cyrillic		False	Narrow	16843
 rue_cyrl_narrow.tsv	rue	Rusyn	Carpathian Rusyn	Cyrillic		False	Narrow	121
 rup_latn_narrow.tsv	rup	Macedo-Romanian	Aromanian	Latin		False	Narrow	203
-rus_cyrl_narrow.tsv	rus	Russian	Russian	Cyrillic		False	Narrow	466668
+rus_cyrl_narrow.tsv	rus	Russian	Russian	Cyrillic		False	Narrow	470308
 ryu_hani_broad.tsv	ryu	Central Okinawan	Okinawan	Han		False	Broad	116
 ryu_hani_narrow.tsv	ryu	Central Okinawan	Okinawan	Han		False	Narrow	140
 sah_cyrl_broad.tsv	sah	Yakut	Yakut	Cyrillic		False	Broad	242
