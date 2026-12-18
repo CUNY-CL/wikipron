@@ -4,8 +4,9 @@ English uses the default selection of pronunciation lines, with two English-
 only rewrites of the prons (``r`` -> ``ɹ``, final ``əɹ`` -> ``ɚ``) and one
 filter for dialect scrapes: prons labelled "some accents" are skipped.
 Wiktionary renders that label as plain text, with no link. The dialect
-selector's "no accent" fallback (see ``config.py``) keeps any line without a
-linked label, so it would put these prons in every dialect's file. For
+selector's "no accent" fallback (see ``config.py``) keeps any line without an
+accent link (see ``NON_ACCENT_LINKS``), so it would put these prons in every
+dialect's file. For
 ``me``, for example:
 
     <li>
@@ -25,7 +26,7 @@ template, e.g. ``scythe``: "/ˈsaɪð/, (some accents) /ˈsaɪθ/". Then the pro
 before it are kept. A label on an enclosing ``<li>`` covers the whole line.
 One on a nested sub-``<li>`` does not cover the outer line.
 
-A line that also has a linked label (e.g., "US") or a plain-text label naming
+A line that also has an accent link (e.g., "US") or a plain-text label naming
 the dialect, or sits under one, was kept because of that label, so all of it
 is kept. Scrapes without a dialect keep every pron.
 """
@@ -37,6 +38,7 @@ import typing
 
 from wikipron.html_utils import Element, HTMLResponse
 
+from wikipron.extract.core import linked_label
 from wikipron.extract.default import IPA_XPATH_SELECTOR, yield_pron
 
 if typing.TYPE_CHECKING:
@@ -51,10 +53,31 @@ _SOME_ACCENTS_LABEL = (
     'span[contains(@class, "ib-content")]'
     '[normalize-space() = "some accents"]'
 )
+# Substrings of the link texts of English labels that name a variant found in
+# both UK and US English rather than an accent: a stressed/unstressed or
+# strong/weak form, or the weak vowel merger/distinction. Wiktionary links
+# these to Wikipedia just as it links accent names ("US" -> American
+# English), with the same classes, so only the text tells them apart. A line
+# whose only linked labels are these has no accent, so config.py's "no
+# accent" fallback keeps it for every dialect: e.g. "be" has a "(stressed
+# form) /ˈbiː/" line. A label that also links an accent ("Received
+# Pronunciation, stressed form") still counts as an accent label.
+#
+# Other variant labels are left out on purpose, because they imply a region:
+# a line labelled only "(cot–caught merger)", "(/æ/ raising)" or
+# "(t-flapping)" is North American, so it must not go in the UK file. Such
+# lines are skipped for both dialects.
+NON_ACCENT_LINKS = (
+    "weak vowel",
+    "stressed form",
+    "strong form",
+    "weak form",
+)
 # What keeps a line in a dialect scrape other than the "no accent" fallback,
-# as in config.py: a linked label, or a label whose own text names the
-# dialect. A "some accents" line with either was kept for that, so it stays.
-_LINKED_LABEL = 'span[contains(@class, "ib-content")][.//a]'
+# as in config.py: a label with an accent link (one not in NON_ACCENT_LINKS),
+# or a label whose own text names the dialect. A "some accents" line with
+# either was kept for that, so it stays.
+_LINKED_LABEL = linked_label(NON_ACCENT_LINKS)
 
 
 def _on_line(label: str) -> str:

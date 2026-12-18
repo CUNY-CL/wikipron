@@ -31,6 +31,10 @@ Unreleased
    instead of going to `unmatched_languages.json`. It also skips a list of
    excluded languages (currently the constructed languages Klingon, Lingua
    Franca Nova, Lojban, Quenya, and Toki Pona) and logs every entry it drops.
+-  Adds "Standard Southern British", Wiktionary's label for the modern
+   standard accent of England, to the English `uk` dialect in
+   `languages.json`. Lines labelled only "Standard Southern British" (e.g.,
+   `Cyprus`, `Eritrea`) now go in the UK file.
 
 ### Under `src/` and elsewhere
 
@@ -85,10 +89,21 @@ Unreleased
    dialect: `horror` got Wales and Scotland prons in the US file and
    New York City ones in the UK file. The same search also broke the
    "no accent" fallback: a "(US)" audio line under `conscript`'s verb group
-   kept the general verb pron `k ə n s k ɹ ɪ p t` out of the UK file. Under
-   1% of English pages change (3 of 500 sampled: `bakfiets`, `conscript`,
-   `shear`). No sampled page changes for Armenian, Bengali, Latin,
-   Portuguese, Spanish, Vietnamese, or Welsh.
+   kept the general verb pron `k ə n s k ɹ ɪ p t` out of the UK file. In a
+   full English re-scrape, about 1,100 of 84,000 words change, mostly by
+   losing other accents' prons (e.g., General American in the UK file, RP
+   in the US file, and Australian, New Zealand, and Scottish in both). No
+   sampled page changes for Armenian, Bengali, Latin, Portuguese, Spanish,
+   Vietnamese, or Welsh.
+-  Makes the dialect selector's "no accent" fallback ignore labels that
+   Wiktionary links like accents but that name variants found in both UK
+   and US English: stressed/unstressed and strong/weak forms, and the weak
+   vowel merger/distinction (`NON_ACCENT_LINKS` in `extract/eng.py`).
+   Previously, with the fix above, such a line counted as accent-specific
+   and went in neither dialect's file: `be` lost `b iː`, and `an` lost
+   `æ n` and `ə n`. Lines labelled only with a variant that implies a
+   region (e.g., "cot–caught merger", "/æ/ raising") are still skipped
+   for both dialects.
 -  Adds a Polish extractor that skips pronunciation lines labelled
    "Middle Polish" (16th-18th c.), which were previously scraped as ordinary
    Polish pronunciations (e.g., `który` got `k t o r ɨ` next to modern

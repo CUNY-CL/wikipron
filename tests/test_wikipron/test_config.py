@@ -133,11 +133,11 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
@@ -150,11 +150,11 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
@@ -173,11 +173,11 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
@@ -194,7 +194,9 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
     ],
 )
 def test_pron_xpath_selector(dialect, expected_pron_xpath_selector):
-    config = config_factory(key="en", dialect=dialect)
+    # French has no NON_ACCENT_LINKS, so the fallback's linked-label test is
+    # the bare one; English's is covered by the HTML-based tests below.
+    config = config_factory(key="fr", dialect=dialect)
     assert config.pron_xpath_selector == expected_pron_xpath_selector
 
 
@@ -595,3 +597,82 @@ def test_nested_variant_label_dialect_selection():
     tree = HTMLTree(lxml_html.fromstring(_NESTED_VARIANT_LABEL_HTML))
     config_us = config_factory(key="en", dialect="US | General American")
     assert _texts(tree, config_us) == ["/təˈmeɪtoʊ/"]
+
+
+# Modeled on "be" (2026-12-18): a general "(stressed form)" line whose label is
+# linked like an accent label, with RP and GA audio lines nested below. The
+# label names a form found in every accent, so the line falls under the "no
+# accent" fallback for both dialects.
+_LINKED_NON_ACCENT_QUALIFIER_HTML = f"""
+<ul>
+<li>{_accent_label("stressed form")}{_KEY}<span class="IPA">/ˈbiː/</span>
+<ul>
+<li>Audio ({_accent_label("Received Pronunciation")})</li>
+<li>Audio ({_accent_label("General American")})</li>
+</ul>
+</li>
+<li>{_plain_qualifier("unstressed form")}
+<ul>
+<li>{_accent_label("weak vowel distinction")}{_KEY}
+<span class="IPA">/ˈbɪ/</span></li>
+<li>{_accent_label("weak vowel merger")}{_KEY}
+<span class="IPA">/ˈbə/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_linked_non_accent_qualifier_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_LINKED_NON_ACCENT_QUALIFIER_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    expected = ["/ˈbiː/", "/ˈbɪ/", "/ˈbə/"]
+    assert _texts(tree, config_us) == expected
+    assert _texts(tree, config_uk) == expected
+
+
+# A label that links an accent as well as a non-accent qualifier is an accent
+# label; a label that links only a regional variant ("cot–caught merger", North
+# American) is one too, so neither line reaches the other dialect's file.
+_MIXED_AND_REGIONAL_QUALIFIER_HTML = f"""
+<ul>
+<li><span class="ib-content"><span class="usage-label-accent">
+<a title="w:Received Pronunciation">Received Pronunciation</a>,
+<a title="w:Stress and vowel reduction in English">stressed form</a>
+</span></span>{_KEY}<span class="IPA">/ˈæn/</span></li>
+<li>{_accent_label("cot–caught merger")}{_KEY}
+<span class="IPA">/ˈbɑstən/</span></li>
+</ul>
+"""
+
+
+def test_mixed_and_regional_qualifier_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_MIXED_AND_REGIONAL_QUALIFIER_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == []
+    assert _texts(tree, config_uk) == ["/ˈæn/"]
+
+
+# A label with text of its own next to a linked "weak form" still counts as an
+# accent label: "some accents" is not a general pron, and an unlinked
+# "Scotland" is an accent. So neither line reaches the UK or US file.
+_OWN_TEXT_WITH_NON_ACCENT_LINK_HTML = f"""
+<ul>
+<li><span class="ib-content"><span class="usage-label-accent">some accents,
+<a title="w:Stress and vowel reduction in English">weak form</a>
+</span></span>{_KEY}<span class="IPA">/x/</span></li>
+<li><span class="ib-content"><span class="usage-label-accent">Scotland,
+<a title="w:Stress and vowel reduction in English">weak form</a>
+</span></span>{_KEY}<span class="IPA">/y/</span></li>
+</ul>
+"""
+
+
+def test_own_text_with_non_accent_link_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_OWN_TEXT_WITH_NON_ACCENT_LINK_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == []
+    assert _texts(tree, config_uk) == []

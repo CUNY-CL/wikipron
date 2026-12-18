@@ -8,7 +8,8 @@ from collections.abc import Callable
 import iso639
 import segments  # type: ignore[import-untyped]
 
-from wikipron.extract import EXTRACTION_FUNCTIONS
+from wikipron.extract import EXTRACTION_FUNCTIONS, NON_ACCENT_LINKS
+from wikipron.extract.core import linked_label
 from wikipron.extract.default import extract_word_pron_default
 from wikipron.languagecodes import LANGUAGE_CODES
 from wikipron.typing import ExtractFunc
@@ -36,8 +37,13 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 # accent-specific prons under an accent header), or -- the "no accent"
 # fallback -- if neither the line nor any enclosing <li> carries a linked
 # label. That fallback keeps general prons whose only labels are non-accent
-# qualifiers ("strong form", "weak form", "colloquial"), which are plain text
-# rather than links. See GH-591 for the descendant-axis (.//) requirement.
+# qualifiers. Most are plain text ("colloquial"), but some languages link
+# them just like accents: English links "stressed form" and "weak vowel
+# merger" to Wikipedia. A language's NON_ACCENT_LINKS (see
+# extract/__init__.py) lists them, and a label whose only links are among
+# them, with no text of its own, does not count as linked (see
+# extract/core.py's linked_label). See GH-591 for the descendant-axis (.//)
+# requirement.
 #
 # Every check counts only labels on a line's own line, never those in its
 # nested sub-<li>s. A sub-<li> is a variant, audio line or accent group of its
@@ -50,7 +56,7 @@ _LINKED_DIALECT_LABEL = _IB_CONTENT + "//a[{dialects_text}]"
 _TEXT_DIALECT_LABEL = (
     'span[contains(@class, "ib-content") and ({dialects_text})]'
 )
-_LINKED_LABEL = _IB_CONTENT + "[.//a]"
+_LINKED_LABEL = "{linked_label}"
 
 
 def _on_own_line(label: str) -> str:
@@ -220,7 +226,8 @@ class Config:
                 dialects_text=" or ".join(
                     f'contains(text(), "{d.strip()}")'
                     for d in dialect.split("|")
-                )
+                ),
+                linked_label=linked_label(NON_ACCENT_LINKS.get(language, ())),
             )
             logging.info("Dialect(s): %r", dialect)
 
