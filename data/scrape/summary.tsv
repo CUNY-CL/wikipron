@@ -137,12 +137,12 @@ egy_latn_broad.tsv	egy	Egyptian (Ancient)	Egyptian	Latin		False	Broad	4189
 ell_grek_broad.tsv	ell	Modern Greek (1453-)	Greek	Greek		False	Broad	19816
 ell_grek_broad_filtered.tsv	ell	Modern Greek (1453-)	Greek	Greek		True	Broad	19342
 ell_grek_narrow.tsv	ell	Modern Greek (1453-)	Greek	Greek		False	Narrow	324
-eng_latn_uk_broad.tsv	eng	English	English	Latin	UK, Received Pronunciation	False	Broad	110624
-eng_latn_uk_broad_filtered.tsv	eng	English	English	Latin	UK, Received Pronunciation	True	Broad	108797
-eng_latn_uk_narrow.tsv	eng	English	English	Latin	UK, Received Pronunciation	False	Narrow	3717
-eng_latn_us_broad.tsv	eng	English	English	Latin	US, General American	False	Broad	110633
-eng_latn_us_broad_filtered.tsv	eng	English	English	Latin	US, General American	True	Broad	109014
-eng_latn_us_narrow.tsv	eng	English	English	Latin	US, General American	False	Narrow	6335
+eng_latn_uk_broad.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	False	Broad	110991
+eng_latn_uk_broad_filtered.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	True	Broad	109168
+eng_latn_uk_narrow.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	False	Narrow	3323
+eng_latn_us_broad.tsv	eng	English	English	Latin	US, General American	False	Broad	109451
+eng_latn_us_broad_filtered.tsv	eng	English	English	Latin	US, General American	True	Broad	108147
+eng_latn_us_narrow.tsv	eng	English	English	Latin	US, General American	False	Narrow	5742
 enm_latn_broad.tsv	enm	Middle English (1100-1500)	Middle English	Latin		False	Broad	19946
 epo_latn_broad.tsv	epo	Esperanto	Esperanto	Latin		False	Broad	42460
 est_latn_broad.tsv	est	Estonian	Estonian	Latin		False	Broad	3568
