@@ -60,6 +60,12 @@ def test_skips_small_and_excluded_languages():
     assert unmatched == {}
 
 
+def test_drops_existing_excluded_language():
+    prev = {"epo": _entry("Esperanto", "eo"), "udm": _entry("Udmurt", "udm")}
+    new, _ = codes._merge_languages(prev, {"Esperanto": 42460, "Udmurt": 1263})
+    assert set(new) == {"udm"}
+
+
 def test_keeps_varieties_sharing_a_category():
     prev = {
         "cmn": _entry("Mandarin", "cmn", dialect={"standard": "Standard"}),

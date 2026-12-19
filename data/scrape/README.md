@@ -1,11 +1,11 @@
-* Languages: 433
-  * Broad transcription files: 408
-  * Narrow transcription files: 241
+* Languages: 429
+  * Broad transcription files: 404
+  * Narrow transcription files: 240
 * Dialects: 31
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,811,430
+* Pronunciations: 6,759,006
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -156,7 +156,6 @@
 | [TSV](tsv/eng_latn_us_broad_filtered.tsv) | eng | English | English | Latin | US, General American | True | Broad | 108,147 |
 | [TSV](tsv/eng_latn_us_narrow.tsv) | eng | English | English | Latin | US, General American | False | Narrow | 5,742 |
 | [TSV](tsv/enm_latn_broad.tsv) | enm | Middle English (1100-1500) | Middle English | Latin |  | False | Broad | 19,946 |
-| [TSV](tsv/epo_latn_broad.tsv) | epo | Esperanto | Esperanto | Latin |  | False | Broad | 42,460 |
 | [TSV](tsv/est_latn_broad.tsv) | est | Estonian | Estonian | Latin |  | False | Broad | 3,568 |
 | [TSV](tsv/est_latn_narrow.tsv) | est | Estonian | Estonian | Latin |  | False | Narrow | 3,116 |
 | [TSV](tsv/ett_ital_broad.tsv) | ett | Etruscan | Etruscan | Old Italic |  | False | Broad | 220 |
@@ -246,12 +245,10 @@
 | [TSV](tsv/ibl_latn_broad.tsv) | ibl | Ibaloi | Ibaloi | Latin |  | False | Broad | 256 |
 | [TSV](tsv/ibl_latn_narrow.tsv) | ibl | Ibaloi | Ibaloi | Latin |  | False | Narrow | 153 |
 | [TSV](tsv/ibo_latn_broad.tsv) | ibo | Igbo | Igbo | Latin |  | False | Broad | 118 |
-| [TSV](tsv/ido_latn_broad.tsv) | ido | Ido | Ido | Latin |  | False | Broad | 8,396 |
 | [TSV](tsv/igl_latn_broad.tsv) | igl | Igala | Igala | Latin |  | False | Broad | 118 |
 | [TSV](tsv/iii_yiii_broad.tsv) | iii | Sichuan Yi | Nuosu | Yi |  | False | Broad | 105 |
 | [TSV](tsv/ilo_latn_broad.tsv) | ilo | Iloko | Ilocano | Latin |  | False | Broad | 1,079 |
 | [TSV](tsv/ilo_latn_narrow.tsv) | ilo | Iloko | Ilocano | Latin |  | False | Narrow | 1,040 |
-| [TSV](tsv/ina_latn_broad.tsv) | ina | Interlingua (International Auxiliary Language Association) | Interlingua | Latin |  | False | Broad | 536 |
 | [TSV](tsv/ind_latn_broad.tsv) | ind | Indonesian | Indonesian | Latin |  | False | Broad | 21,159 |
 | [TSV](tsv/ind_latn_narrow.tsv) | ind | Indonesian | Indonesian | Latin |  | False | Narrow | 20,176 |
 | [TSV](tsv/inh_cyrl_broad.tsv) | inh | Ingush | Ingush | Cyrillic |  | False | Broad | 334 |
@@ -621,8 +618,6 @@
 | [TSV](tsv/vie_latn_hue_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Huế | True | Narrow | 30,947 |
 | [TSV](tsv/vie_latn_saigon_narrow.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | False | Narrow | 33,336 |
 | [TSV](tsv/vie_latn_saigon_narrow_filtered.tsv) | vie | Vietnamese | Vietnamese | Latin | Saigon | True | Narrow | 33,325 |
-| [TSV](tsv/vol_latn_broad.tsv) | vol | Volapük | Volapük | Latin |  | False | Broad | 458 |
-| [TSV](tsv/vol_latn_narrow.tsv) | vol | Volapük | Volapük | Latin |  | False | Narrow | 574 |
 | [TSV](tsv/vot_latn_broad.tsv) | vot | Votic | Votic | Latin |  | False | Broad | 3,436 |
 | [TSV](tsv/vot_latn_narrow.tsv) | vot | Votic | Votic | Latin |  | False | Narrow | 5,034 |
 | [TSV](tsv/war_latn_broad.tsv) | war | Waray (Philippines) | Waray-Waray | Latin |  | False | Broad | 387 |

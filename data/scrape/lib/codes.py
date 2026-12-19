@@ -56,11 +56,16 @@ URL = "https://en.wiktionary.org/w/api.php"
 _EXCLUDED_LANGUAGES = frozenset(
     {
         "Translingual",
+        # Constructed languages.
+        "Esperanto",
+        "Ido",
+        "Interlingua",
         "Klingon",
         "Lingua Franca Nova",
         "Lojban",
         "Quenya",
         "Toki Pona",
+        "Volapük",
     }
 )
 

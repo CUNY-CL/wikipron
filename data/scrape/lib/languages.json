@@ -901,14 +901,6 @@
         "wiktionary_code": "enm",
         "wiktionary_name": "Middle English"
     },
-    "epo": {
-        "iso639_name": "Esperanto",
-        "script": {
-            "latn": "Latin"
-        },
-        "wiktionary_code": "eo",
-        "wiktionary_name": "Esperanto"
-    },
     "est": {
         "iso639_name": "Estonian",
         "script": {
@@ -1402,14 +1394,6 @@
         "wiktionary_code": "ig",
         "wiktionary_name": "Igbo"
     },
-    "ido": {
-        "iso639_name": "Ido",
-        "script": {
-            "latn": "Latin"
-        },
-        "wiktionary_code": "io",
-        "wiktionary_name": "Ido"
-    },
     "igl": {
         "iso639_name": "Igala",
         "script": {
@@ -1433,14 +1417,6 @@
         },
         "wiktionary_code": "ilo",
         "wiktionary_name": "Ilocano"
-    },
-    "ina": {
-        "iso639_name": "Interlingua (International Auxiliary Language Association)",
-        "script": {
-            "latn": "Latin"
-        },
-        "wiktionary_code": "ia",
-        "wiktionary_name": "Interlingua"
     },
     "ind": {
         "iso639_name": "Indonesian",
@@ -3668,14 +3644,6 @@
         "skip_spaces_word": false,
         "wiktionary_code": "vi",
         "wiktionary_name": "Vietnamese"
-    },
-    "vol": {
-        "iso639_name": "Volapük",
-        "script": {
-            "latn": "Latin"
-        },
-        "wiktionary_code": "vo",
-        "wiktionary_name": "Volapük"
     },
     "vot": {
         "iso639_name": "Votic",

@@ -29,8 +29,13 @@ Unreleased
    `zho` entry, and languages whose Wiktionary code has no ISO 639 match
    (e.g., `yrk-tun` for Tundra Nenets) are kept under their ISO 639 code
    instead of going to `unmatched_languages.json`. It also skips a list of
-   excluded languages (currently the constructed languages Klingon, Lingua
-   Franca Nova, Lojban, Quenya, and Toki Pona) and logs every entry it drops.
+   excluded languages (currently the constructed languages Esperanto, Ido,
+   Interlingua, Klingon, Lingua Franca Nova, Lojban, Quenya, Toki Pona, and
+   Volapük) and logs every entry it drops.
+-  Drops the constructed languages Esperanto (`epo`), Ido (`ido`),
+   Interlingua (`ina`), and Volapük (`vol`): their entries in
+   `languages.json`, their TSV files, and the Esperanto and Ido frequency
+   sources in `data/frequencies/wortschatz_languages.json`.
 -  Adds "Standard Southern British", Wiktionary's label for the modern
    standard accent of England, to the English `uk` dialect in
    `languages.json`. Lines labelled only "Standard Southern British" (e.g.,
