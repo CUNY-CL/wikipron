@@ -3,12 +3,17 @@ Changelog
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
-and this project adheres to [Semantic
+The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
+
+Starting from 2026.12.22, the version number is based on [calendar
+versioning](https://calver.org/). The specific format is `YYYY.(M)M.(D)D`,
+where the month and day may be single-digit because Python doesn't allow
+zero-padded major/minor/micro version numbers like `05` (it'd have to be
+just `5`). Versions up to and including 2.2.0 followed [Semantic
 Versioning](http://semver.org/spec/v2.0.0.html).
 
-Unreleased
-----------
+[2026.12.22] - 2026-12-22
+-------------------------
 
 ### Under `data/`
 
