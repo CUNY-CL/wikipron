@@ -160,8 +160,8 @@ yourself, you may obtain the latest source code through GitHub and `git`:
 3.  Set up a Python virtual environment. We recommend using [uv](https://docs.astral.sh/uv/):
 
     ```bash
-    uv python install 3.14
-    uv venv --python 3.14
+    uv python install 3.15
+    uv venv --python 3.15
     source .venv/bin/activate
     ```
 

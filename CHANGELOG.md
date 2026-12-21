@@ -48,6 +48,7 @@ Versioning](http://semver.org/spec/v2.0.0.html).
 
 ### Under `src/` and elsewhere
 
+-  Adds Python 3.15 support. (\#597)
 -  Adds `languagecodes.py` entries for new languages whose Wiktionary names
    differ from ISO 639-3: Blin (`byn`), Dena'ina (`tfn`), Hamar (`amf`),
    Lapuyan Subanun (`laa`), Nuxalk (`blc`), and Yazghulami (`yah`). (\#597)
