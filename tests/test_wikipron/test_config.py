@@ -195,7 +195,7 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
 )
 def test_pron_xpath_selector(dialect, expected_pron_xpath_selector):
     # French has no NON_ACCENT_LINKS, so the fallback's linked-label test is
-    # the bare one; English's is covered by the HTML-based tests below.
+    # the bare one. English's is covered by the HTML-based tests below.
     config = config_factory(key="fr", dialect=dialect)
     assert config.pron_xpath_selector == expected_pron_xpath_selector
 
@@ -633,7 +633,7 @@ def test_linked_non_accent_qualifier_dialect_selection():
 
 
 # A label that links an accent as well as a non-accent qualifier is an accent
-# label; a label that links only a regional variant ("cot–caught merger", North
+# label. A label that links only a regional variant ("cot–caught merger", North
 # American) is one too, so neither line reaches the other dialect's file.
 _MIXED_AND_REGIONAL_QUALIFIER_HTML = f"""
 <ul>

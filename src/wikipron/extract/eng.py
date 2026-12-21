@@ -2,7 +2,7 @@
 
 English uses the default selection of pronunciation lines, with two English-
 only rewrites of the prons (``r`` -> ``ɹ``, final ``əɹ`` -> ``ɚ``) and one
-filter for dialect scrapes: prons labelled "some accents" are skipped.
+filter for dialect scrapes: prons labeled "some accents" are skipped.
 Wiktionary renders that label as plain text, with no link. The dialect
 selector's "no accent" fallback (see ``config.py``) keeps any line without an
 accent link (see ``NON_ACCENT_LINKS``), so it would put these prons in every
@@ -64,7 +64,7 @@ _SOME_ACCENTS_LABEL = (
 # Pronunciation, stressed form") still counts as an accent label.
 #
 # Other variant labels are left out on purpose, because they imply a region:
-# a line labelled only "(cot–caught merger)", "(/æ/ raising)" or
+# a line labeled only "(cot–caught merger)", "(/æ/ raising)" or
 # "(t-flapping)" is North American, so it must not go in the UK file. Such
 # lines are skipped for both dialects.
 NON_ACCENT_LINKS = (

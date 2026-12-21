@@ -72,8 +72,8 @@ def test_keeps_varieties_sharing_a_category():
         "nan": _entry("Min Nan", "nan", dialect={"hokkien": "Hokkien"}),
         "yue": _entry("Cantonese", "yue", dialect={"standard": "Standard"}),
     }
-    # The per-variety categories are tiny or missing on Wiktionary; the
-    # varieties are all scraped from "Chinese".
+    # The per-variety categories are tiny or missing on Wiktionary
+    # The varieties are all scraped from "Chinese".
     sizes = {"Chinese": 183546, "Cantonese": 1515, "Mandarin": 32}
     new, unmatched = codes._merge_languages(prev, sizes)
     assert set(new) == {"cmn", "nan", "yue"}

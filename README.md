@@ -14,7 +14,7 @@ dictionaries mined using this tool.
 
 -   [Command-line tool](#command-line-tool)
 -   [Python API](#python-api)
--   [Data](#data) of over 5 million word pronunciation pairs from 348 languages
+-   [Data](#data) of over 6.8 million word pronunciation pairs from 429 languages
 -   [Models](#models)
 -   [Development](#development)
 

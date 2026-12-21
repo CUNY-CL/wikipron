@@ -22,23 +22,21 @@ Unreleased
    1,354,710 entries). (\#596)
 -  Adds to `data/scrape/lib/languages.json` the 83 Wiktionary languages
    that now have at least 100 entries with IPA pronunciations.
--  Drops Guaraní (`grn`) from `languages.json`: Wiktionary no longer has a
+-  Drops Guaraní (`grn`) from `languages.json`. Wiktionary no longer has a
    "Guaraní" category, and Paraguayan Guarani (`gug`) is scraped separately.
 -  Makes `codes.py` keep hand-maintained entries in `languages.json` when it
-   regenerates it: the Chinese varieties no longer get replaced by a single
+   regenerates it. The Chinese varieties no longer get replaced by a single
    `zho` entry, and languages whose Wiktionary code has no ISO 639 match
    (e.g., `yrk-tun` for Tundra Nenets) are kept under their ISO 639 code
    instead of going to `unmatched_languages.json`. It also skips a list of
-   excluded languages (currently the constructed languages Esperanto, Ido,
-   Interlingua, Klingon, Lingua Franca Nova, Lojban, Quenya, Toki Pona, and
-   Volapük) and logs every entry it drops.
+   excluded languages (the constructed languages) and logs every entry it drops.
 -  Drops the constructed languages Esperanto (`epo`), Ido (`ido`),
-   Interlingua (`ina`), and Volapük (`vol`): their entries in
+   Interlingua (`ina`), and Volapük (`vol`). Their entries in
    `languages.json`, their TSV files, and the Esperanto and Ido frequency
    sources in `data/frequencies/wortschatz_languages.json`.
 -  Adds "Standard Southern British", Wiktionary's label for the modern
    standard accent of England, to the English `uk` dialect in
-   `languages.json`. Lines labelled only "Standard Southern British" (e.g.,
+   `languages.json`. Lines labeled only "Standard Southern British" (e.g.,
    `Cyprus`, `Eritrea`) now go in the UK file.
 
 ### Under `src/` and elsewhere
@@ -48,7 +46,7 @@ Unreleased
    Lapuyan Subanun (`laa`), Nuxalk (`blc`), and Yazghulami (`yah`).
 -  Resolves `ori` to "Odia", which Wiktionary renamed from "Oriya". The
    Oriya scrape had been returning nothing since the rename.
--  Resolves `mns` to "Northern Mansi": Wiktionary split "Mansi" into
+-  Resolves `mns` to "Northern Mansi". Wiktionary split "Mansi" into
    Northern, Central, and Southern Mansi, and only Northern Mansi has
    enough entries.
 -  Resolves `grn` to "Paraguayan Guarani", since Wiktionary no longer has a
@@ -65,16 +63,6 @@ Unreleased
    `python-iso639 >= 2026.11.7`. That release renamed `ppl` to
    "Central American Nawat", which has no Wiktionary category, so Pipil
    scraped nothing.
--  Fixes the cut-off date filter, which compared full category-link
-   timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
-   always skipped pages stamped on the cut-off day itself.
-   Now only the date part is compared. (\#596)
--  Scrapes split pages: Wiktionary has moved most language sections of very
-   large pages (e.g., "a" and "i") to subpages such as
-   "a/languages A to L" and "a/languages M to Z", which the language
-   categories list instead of the main page. These subpages are now fetched
-   and their pronunciations attributed to the word ("a"); previously they
-   were skipped as multiword titles. (\#596)
 -  Makes the English extractor skip, in dialect scrapes, prons labeled
    "some accents". The prons after the label on its line (usually the whole
    line), or the whole line if an enclosing line has the label. Lines that
@@ -109,6 +97,16 @@ Unreleased
    `æ n` and `ə n`. Lines labelled only with a variant that implies a
    region (e.g., "cot–caught merger", "/æ/ raising") are still skipped
    for both dialects.
+-  Fixes the cut-off date filter, which compared full category-link
+   timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
+   always skipped pages stamped on the cut-off day itself.
+   Now only the date part is compared. (\#596)
+-  Scrapes split pages: Wiktionary has moved most language sections of very
+   large pages (e.g., "a" and "i") to subpages such as
+   "a/languages A to L" and "a/languages M to Z", which the language
+   categories list instead of the main page. These subpages are now fetched
+   and their pronunciations attributed to the word ("a"); previously they
+   were skipped as multiword titles. (\#596)
 -  Adds a Polish extractor that skips pronunciation lines labelled
    "Middle Polish" (16th-18th c.), which were previously scraped as ordinary
    Polish pronunciations (e.g., `który` got `k t o r ɨ` next to modern

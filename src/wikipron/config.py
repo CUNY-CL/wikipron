@@ -42,8 +42,9 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 # merger" to Wikipedia. A language's NON_ACCENT_LINKS (see
 # extract/__init__.py) lists them, and a label whose only links are among
 # them, with no text of its own, does not count as linked (see
-# extract/core.py's linked_label). See GH-591 for the descendant-axis (.//)
-# requirement.
+# extract/core.py's linked_label).
+# See https://github.com/CUNY-CL/wikipron/issues/591
+# for the descendant-axis (.//) requirement.
 #
 # Every check counts only labels on a line's own line, never those in its
 # nested sub-<li>s. A sub-<li> is a variant, audio line or accent group of its
