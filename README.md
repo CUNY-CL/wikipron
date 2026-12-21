@@ -169,8 +169,20 @@ yourself, you may obtain the latest source code through GitHub and `git`:
     core and dev dependencies:
 
     ```bash
-    uv pip install -e ".[dev]"
+    uv pip install -e . --group dev
     ```
+
+5.  (Optional) A few scripts under [`data/`](data/) need packages that
+    WikiPron itself doesn't use: ipapy (`data/phones/`), and PrettyTable
+    and Pynini (`data/covering_grammar/`). To install them as well:
+
+    ```bash
+    uv pip install --group extras
+    ```
+
+    This installs Pynini only on Linux, and PyPI doesn't have Pynini wheels
+    for every Python version and architecture. Where PyPI has none, install
+    Pynini with conda instead: `conda install -c conda-forge pynini`.
 
 We keep track of notable changes in
 [`CHANGELOG.md`](https://github.com/CUNY-CL/wikipron/blob/master/CHANGELOG.md).
