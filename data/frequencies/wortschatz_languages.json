@@ -79,12 +79,6 @@
         ],
         "data_url": "http://pcai056.informatik.uni-leipzig.de/downloads/corpora/eng_news_2016_1M.tar.gz"
     },
-    "epo_mixed_2012_1M": {
-        "file_prefixes": [
-            "epo"
-        ],
-        "data_url": "http://pcai056.informatik.uni-leipzig.de/downloads/corpora/epo_mixed_2012_1M.tar.gz"
-    },
     "fao-fo_web_2015_1M": {
         "file_prefixes": [
             "fao"
@@ -151,12 +145,6 @@
             "ice"
         ],
         "data_url": "http://pcai056.informatik.uni-leipzig.de/downloads/corpora/isl-is_web_2017_1M.tar.gz"
-    },
-    "ido_wikipedia_2016_100K": {
-        "file_prefixes": [
-            "ido"
-        ],
-        "data_url": "http://pcai056.informatik.uni-leipzig.de/downloads/corpora/ido_wikipedia_2016_100K.tar.gz"
     },
     "ind_mixed_2012_1M": {
         "file_prefixes": [

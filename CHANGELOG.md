@@ -3,12 +3,17 @@ Changelog
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
-and this project adheres to [Semantic
+The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
+
+Starting from 2027.1.1, the version number is based on [calendar
+versioning](https://calver.org/). The specific format is `YYYY.(M)M.(D)D`,
+where the month and day may be single-digit because Python doesn't allow
+zero-padded major/minor/micro version numbers like `05` (it'd have to be
+just `5`). Versions up to and including 2.2.0 followed [Semantic
 Versioning](http://semver.org/spec/v2.0.0.html).
 
-Unreleased
-----------
+[2027.1.1] - 2027-01-01
+-----------------------
 
 ### Under `data/`
 
@@ -20,9 +25,97 @@ Unreleased
    Middle Polish pronunciations (e.g., `ja` no longer has `j ɒ`), and adds
    the inflected forms Wiktionary has since added (broad: 157,042 ->
    1,354,710 entries). (\#596)
+-  Adds to `data/scrape/lib/languages.json` the 83 Wiktionary languages
+   that now have at least 100 entries with IPA pronunciations. (\#597)
+-  Drops Guaraní (`grn`) from `languages.json`. Wiktionary no longer has a
+   "Guaraní" category, and Paraguayan Guarani (`gug`) is scraped
+   separately. (\#597)
+-  Makes `codes.py` keep hand-maintained entries in `languages.json` when it
+   regenerates it. The Chinese varieties no longer get replaced by a single
+   `zho` entry, and languages whose Wiktionary code has no ISO 639 match
+   (e.g., `yrk-tun` for Tundra Nenets) are kept under their ISO 639 code
+   instead of going to `unmatched_languages.json`. It also skips a list of
+   excluded languages (the constructed languages) and logs every entry it
+   drops. (\#597)
+-  Drops the constructed languages Esperanto (`epo`), Ido (`ido`),
+   Interlingua (`ina`), and Volapük (`vol`). Their entries in
+   `languages.json`, their TSV files, and the Esperanto and Ido frequency
+   sources in `data/frequencies/wortschatz_languages.json`. (\#597)
+-  Adds "Standard Southern British", Wiktionary's label for the modern
+   standard accent of England, to the English `uk` dialect in
+   `languages.json`. Lines labeled only "Standard Southern British" (e.g.,
+   `Cyprus`, `Eritrea`) now go in the UK file. (\#597)
+-  Adds `big_scrape.py`, which runs the big scrape with a new Python process
+   for each language, so that code changes pulled during the run apply from
+   the next language on. It can be resumed, uses one cut-off date throughout,
+   and logs the commit each language ran on. `data/scrape/lib/README.md`
+   describes how to use it, including on a remote server. (\#597)
+-  Adds the `--cut-off-date` flag to `scrape.py`. (\#597)
+-  Makes `languages_update.py` keep the newline at the end of
+   `languages.json`. (\#597)
 
 ### Under `src/` and elsewhere
 
+-  Adds Python 3.15 support. (\#597)
+-  Moves ipapy, PrettyTable, and Pynini out of the package dependencies and
+   into a new `extras` dependency group, since only a few scripts under
+   `data/` use them. (\#597)
+-  Adds `languagecodes.py` entries for new languages whose Wiktionary names
+   differ from ISO 639-3: Blin (`byn`), Dena'ina (`tfn`), Hamar (`amf`),
+   Lapuyan Subanun (`laa`), Nuxalk (`blc`), and Yazghulami (`yah`). (\#597)
+-  Resolves `ori` to "Odia", which Wiktionary renamed from "Oriya". The
+   Oriya scrape had been returning nothing since the rename. (\#597)
+-  Resolves `mns` to "Northern Mansi". Wiktionary split "Mansi" into
+   Northern, Central, and Southern Mansi, and only Northern Mansi has
+   enough entries. (\#597)
+-  Resolves `grn` to "Paraguayan Guarani", since Wiktionary no longer has a
+   separate "Guaraní" category. (\#597)
+-  Fixes a regression from \#593, which restricted pron extraction to IPA
+   spans that are direct children of a pronunciation line. That dropped
+   prons nested in a qualifier span on the line (e.g., Egyptian "/ʕaʔ/,
+   later dialectally /ʕoʔ/") and prons in nested sub-lines that have no
+   "key" link or accent label of their own (e.g., the Old Irish narrow
+   variants, which went from 3,430 entries to 0). Both are extracted again.
+   IPA inside labels and qualifiers (e.g., English "without /æ/ raising")
+   is still skipped. English now shares the default selector. (\#597)
+-  Resolves `ppl` to "Pipil" explicitly and requires
+   `python-iso639 >= 2026.11.7`. That release renamed `ppl` to
+   "Central American Nawat", which has no Wiktionary category, so Pipil
+   scraped nothing. (\#597)
+-  Makes the English extractor skip, in dialect scrapes, prons labeled
+   "some accents". The prons after the label on its line (usually the whole
+   line), or the whole line if an enclosing line has the label. Lines that
+   also have a linked label or a label naming the dialect are kept.
+   Wiktionary renders "some accents" as plain text, so the dialect
+   selector's "no accent" fallback put these prons in both the US and the
+   UK files (e.g., `me` got `m e ɪ` next to `m i`). On the live pages
+   (2026-12-09) this changes 7 of the 118 English pages that contain
+   "some accents": `horror`, `jaunty`, `launder`, `me`, `paunch`, `raunch`,
+   and `scythe` (which keeps `s a ɪ ð`, before the label, and drops
+   `s a ɪ θ`). Scrapes without a dialect are unchanged. (\#597)
+-  Fixes the dialect selector so that an accent label counts only if it is
+   on the pronunciation line itself or on an enclosing `<li>`'s own line,
+   never in a nested sub-list. Previously a label anywhere in an enclosing
+   line's subtree counted, sibling sub-lists included. So when one general
+   line nests several accent groups, every line under it matched every
+   dialect: `horror` got Wales and Scotland prons in the US file and
+   New York City ones in the UK file. The same search also broke the
+   "no accent" fallback: a "(US)" audio line under `conscript`'s verb group
+   kept the general verb pron `k ə n s k ɹ ɪ p t` out of the UK file. In a
+   full English re-scrape, about 1,100 of 84,000 words change, mostly by
+   losing other accents' prons (e.g., General American in the UK file, RP
+   in the US file, and Australian, New Zealand, and Scottish in both). No
+   sampled page changes for Armenian, Bengali, Latin, Portuguese, Spanish,
+   Vietnamese, or Welsh. (\#597)
+-  Makes the dialect selector's "no accent" fallback ignore labels that
+   Wiktionary links like accents but that name variants found in both UK
+   and US English: stressed/unstressed and strong/weak forms, and the weak
+   vowel merger/distinction (`NON_ACCENT_LINKS` in `extract/eng.py`).
+   Previously, with the fix above, such a line counted as accent-specific
+   and went in neither dialect's file: `be` lost `b iː`, and `an` lost
+   `æ n` and `ə n`. Lines labelled only with a variant that implies a
+   region (e.g., "cot–caught merger", "/æ/ raising") are still skipped
+   for both dialects. (\#597)
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.

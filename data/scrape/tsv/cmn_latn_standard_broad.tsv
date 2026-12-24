@@ -4,7 +4,9 @@ A	ˀä ⁵ ⁵
 AA	ˀe ɪ̯ ⁵ ⁵ ˀe ɪ̯ ⁵ ⁵
 ABO	ˀe ɪ̯ ⁵ ⁵ p i ⁵ ¹ ˀo ʊ̯ ⁵ ⁵
 ABO	ˀe ɪ̯ ⁵ ⁵ p i ⁵ ⁵ ˀo ʊ̯ ⁵ ⁵
+AI	ˀe ɪ̯ ⁵ ⁵ ˀa ɪ̯ ⁵ ⁵
 APP	ˀe ɪ̯ ⁵ ⁵ pʰ i ⁵ ⁵ pʰ i ⁵ ⁵
+AUV	ˀe ɪ̯ ⁵ ⁵ j o ʊ̯ ⁵ ⁵ w e ɪ̯ ⁵ ⁵
 AV	ˀe ɪ̯ ⁵ ⁵ w e ɪ̯ ⁵ ⁵
 B	p i ⁵ ¹
 B	p i ⁵ ⁵
@@ -18,8 +20,8 @@ BT	p i ⁵ ¹ ⁻ ⁵ ³ tʰ i ⁵ ¹
 BY	p a ɪ̯ ⁵ ⁵
 BYD	p i ⁵ ⁵ j ɑ ŋ ² ¹ ⁴ d̥ ə ⁴
 C	s e ɪ̯ ⁵ ⁵
-C	t͡sʰ z̩ ⁵ ⁵
 C	t͡sʰ ɛ ⁵ ⁵
+C	t͡sʰ ɹ̩ ⁵ ⁵
 C	ɕ i ⁵ ⁵
 CD	s e ɪ̯ ⁵ ⁵ t i ⁵ ¹
 CD	ɕ i ⁵ ⁵ t i ⁵ ¹
@@ -38,9 +40,12 @@ E	ˀɤ ⁵ ⁵
 ED	i ⁵ ¹ ⁻ ⁵ ³ t i ⁵ ¹
 F	f u̯ ɔ ⁵ ⁵
 F	ˀa ɪ̯ ³ ⁵ f u ³
+F	ˀɛ ³ ⁵ f u ³
+F	ˀɛ ⁵ ¹ f u ¹
 G	k ɛ ⁵ ⁵
 G	k ɤ ⁵ ⁵
 G	t͡ɕ i ⁵ ¹
+G	t͡ɕ i ⁵ ⁵
 GDP	t͡ɕ i ⁵ ¹ ⁻ ⁵ ³ t i ⁵ ¹ ⁻ ⁵ ³ pʰ i ⁵ ¹
 GDP	t͡ɕ y ⁵ ⁵ t i ⁵ ⁵ pʰ i ⁵ ⁵
 GG	k u ² ¹ ⁴ ⁻ ² ¹ k ɤ ⁵ ⁵
@@ -54,10 +59,11 @@ H	x ɤ ⁵ ⁵
 H	ˀa ɪ̯ ³ ⁵ t͡ɕʰ y ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
 H	ˀa ɪ̯ ³ ⁵ t͡ɕʰ y ³
 H	ˀa ɪ̯ ³ ⁵ ʈ͡ʂʰ ə ³
-H	ˀa ɪ̯ ³ ⁵ ʈ͡ʂʰ ʐ̩ ³
-H	ˀe ɪ̯ ³ ⁵ ʈ͡ʂʰ ʐ̩ ³
+H	ˀa ɪ̯ ³ ⁵ ʈ͡ʂʰ ɻ̩ ³
+H	ˀe ɪ̯ ³ ⁵ ʈ͡ʂʰ ɻ̩ ³
 I	i ⁵ ⁵
 I	ˀa ɪ̯ ⁵ ¹
+I	ˀa ɪ̯ ⁵ ⁵
 IG	ˀa ɪ̯ ⁵ ⁵ t͡ɕ y ⁵ ⁵
 J	k o ʊ̯ ⁵ ⁵
 J	t͡ɕ i ⁵ ⁵
@@ -66,11 +72,13 @@ J	ʈ͡ʂ e ɪ̯ ⁵ ¹
 JB	t͡ɕ i ⁵ ⁵ p ä ⁵ ⁵
 JJ	t͡ɕ i ⁵ ⁵ t͡ɕ i ⁵ ⁵
 JJ	t͡ɕ i̯ ɛ ² ¹ ⁴ d͡ʑ̥ i̯ ɛ ⁴
+Judy	ʈ͡ʂ u ⁵ ⁵ d̥ i ²
 K	kʰ a ɪ̯ ⁵ ⁵
 K	kʰ e ɪ̯ ⁵ ¹
 K	kʰ e ɪ̯ ⁵ ⁵
 K	kʰ ɛ ⁵ ⁵
 K	kʰ ɤ ⁵ ⁵
+KTV	kʰ e ɪ̯ ⁵ ⁵ tʰ i ⁵ ⁵ w e ɪ̯ ⁵ ⁵
 KY	kʰ e ɪ̯ ⁵ ⁵ w a ɪ̯ ⁵ ¹
 L	l ɤ ⁵ ⁵
 L	ˀa ɪ̯ ³ ⁵ l o ʊ̯ ³
@@ -108,7 +116,7 @@ PK	pʰ i ⁵ ⁵ kʰ e ɪ̯ ⁵ ¹
 PO	pʰ o ʊ̯ ⁵ ⁵
 PPT	pʰ i ⁵ ⁵ pʰ i ⁵ ⁵ tʰ i ⁵ ¹
 PPT	pʰ i ⁵ ⁵ pʰ i ⁵ ⁵ tʰ i ⁵ ⁵
-PS	pʰ i ⁵ ¹ ˀa ɪ̯ ³ ⁵ s z̩ ³
+PS	pʰ i ⁵ ¹ ˀa ɪ̯ ³ ⁵ s ɹ̩ ³
 PUA	pʰ i ⁵ ⁵ j o ʊ̯ ⁵ ⁵ ˀe ɪ̯ ⁵ ⁵
 Q	kʰ i̯ o ʊ̯ ⁵ ¹
 Q	kʰ i̯ o ʊ̯ ⁵ ⁵
@@ -118,20 +126,20 @@ Q	t͡ɕʰ i ⁵ ⁵
 Q	t͡ɕʰ i̯ o ʊ̯ ⁵ ⁵
 Q	t͡ɕʰ y̯ ɛ n ⁵ ⁵
 QQ	kʰ i̯ o ʊ̯ ⁵ ⁵ kʰ i̯ o ʊ̯ ⁵ ⁵
-R	ʐ̩ ⁵ ⁵
+R	ɻ̩ ⁵ ⁵
 R	ˀä ⁵ ¹ ˀɤ ɻ ¹
 R	ˀɑ ɻ ⁵ ¹
 R	ˀɑ ɻ ⁵ ⁵
-RBQ	ʐ o ʊ̯ ⁵ ¹ ⁻ ⁵ ³ p i̯ ɛ n ⁵ ¹ ⁻ ⁵ ³ t͡ɕʰ i ⁵ ¹
-RBQ	ʐ ɤ ² ¹ ⁴ ⁻ ² ¹ p u ⁵ ¹ t͡ɕʰ i ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
-RBQ	ʐ ʊ ŋ ³ ⁵ p u ⁵ ¹ t͡ɕʰ i̯ o ʊ̯ ³ ⁵
-RT	ʐ u ³ ⁵ tʰ i ³ ⁵
-S	s z̩ ⁵ ⁵
-S	ˀa ɪ̯ ³ ⁵ s z̩ ³
-S	ˀɛ ³ ⁵ s z̩ ³
-SHI	s z̩ ² ¹ ⁴
-SL	ˀa ɪ̯ ³ ⁵ s z̩ ³ ˀa ɪ̯ ³ ⁵ l o ʊ̯ ³
-SM	ˀa ɪ̯ ³ ⁵ s z̩ ³ ˀa ɪ̯ ³ ⁵ m u ³
+RBQ	ɻ o ʊ̯ ⁵ ¹ ⁻ ⁵ ³ p i̯ ɛ n ⁵ ¹ ⁻ ⁵ ³ t͡ɕʰ i ⁵ ¹
+RBQ	ɻ ɤ ² ¹ ⁴ ⁻ ² ¹ p u ⁵ ¹ t͡ɕʰ i ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
+RBQ	ɻ ʊ ŋ ³ ⁵ p u ⁵ ¹ t͡ɕʰ i̯ o ʊ̯ ³ ⁵
+RT	ɻ u ³ ⁵ tʰ i ³ ⁵
+S	s ɹ̩ ⁵ ⁵
+S	ˀa ɪ̯ ³ ⁵ s ɹ̩ ³
+S	ˀɛ ³ ⁵ s ɹ̩ ³
+SHI	s ɹ̩ ² ¹ ⁴
+SL	ˀa ɪ̯ ³ ⁵ s ɹ̩ ³ ˀa ɪ̯ ³ ⁵ l o ʊ̯ ³
+SM	ˀa ɪ̯ ³ ⁵ s ɹ̩ ³ ˀa ɪ̯ ³ ⁵ m u ³
 T	tʰ i ⁵ ¹
 T	tʰ ɛ ⁵ ⁵
 T	tʰ ɤ ⁵ ⁵
@@ -140,6 +148,7 @@ TB	tʰ i ⁵ ¹ ⁻ ⁵ ³ p i ⁵ ¹
 TM	tʰ ä ⁵ ⁵ m ä ⁵ ⁵
 TMD	tʰ ä ⁵ ⁵ m ä ⁵ ⁵ d̥ ə ²
 TNND	tʰ ä ⁵ ⁵ n a ɪ̯ ² ¹ ⁴ n a ɪ̯ ⁴ d̥ ə ¹
+Token	tʰ o ʊ̯ ⁵ ⁵ kʰ ə n ²
 U	j o ʊ̯ ⁵ ⁵
 U	u ⁵ ⁵
 V	v ɛ ⁵ ⁵
@@ -152,7 +161,7 @@ W	w ä ⁵ ⁵
 WDNMD	w ɔ ² ¹ ⁴ ⁻ ³ ⁵ t i̯ ɑ ʊ̯ ² ¹ ⁴ ⁻ ³ ⁵ n i ² ¹ ⁴ ⁻ ² ¹ m ä ⁵ ⁵ d̥ ə ²
 WiFi	w a ɪ̯ ⁵ ⁵ f a ɪ̯ ⁵ ¹
 X	ɕ i ⁵ ⁵
-X	ˀa ɪ̯ ³ ⁵ kʰ ə ³ s z̩ ¹
+X	ˀa ɪ̯ ³ ⁵ kʰ ə ³ s ɹ̩ ¹
 XP	ʈ͡ʂʰ ä ⁵ ⁵ pʰ i ⁵ ¹
 XXN	ɕ i̯ ɑ ʊ̯ ² ¹ ⁴ ⁻ ² ¹ ɕ i̯ ɛ n ⁵ ⁵ n y ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
 Y	i ⁵ ⁵
@@ -160,15 +169,18 @@ Y	j ä ⁵ ⁵
 Y	w a ɪ̯ ⁵ ¹
 YY	i ⁵ ¹ i n ³ ⁵
 Z	t͡s e ɪ̯ ⁵ ¹
-Z	t͡s z̩ ⁵ ⁵
 Z	t͡s ɛ ⁵ ⁵
-Z	ʈ͡ʂ ʐ̩ ³ ⁵
+Z	t͡s ɹ̩ ⁵ ⁵
+Z	ʈ͡ʂ ɻ̩ ³ ⁵
 biù	p i̯ o ʊ̯ ⁵ ¹
+boss	p o ʊ̯ ⁵ ¹ s ɹ̩ ¹
+boss	p u̯ ɔ ⁵ ¹ s ɹ̩ ¹
 by	p a ɪ̯ ⁵ ⁵
 ccb	t͡sʰ a ɪ̯ ² ¹ ⁴ ⁻ ³ ⁵ t͡sʰ a ɪ̯ ² ¹ ⁴ ⁻ ² ¹ p e ɪ̯ ⁵ ¹
 ciallo	t͡ɕʰ i̯ ä ⁵ ¹ l o ʊ̯ ³ ⁵
-cos	kʰ o ʊ̯ ⁵ ¹ s z̩ ¹
-cos	kʰ ɑ ʊ̯ ⁵ ¹ s z̩ ¹
+cnm	t͡sʰ ɑ ʊ̯ ⁵ ¹ n i ² ¹ ⁴ ⁻ ² ¹ m ä ⁵ ⁵
+cos	kʰ o ʊ̯ ⁵ ¹ s ɹ̩ ¹
+cos	kʰ ɑ ʊ̯ ⁵ ¹ s ɹ̩ ¹
 coser	kʰ ɑ ʊ̯ ⁵ ⁵ s ə ɻ ²
 dalao	t ä ⁵ ¹ l ɑ ʊ̯ ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
 der	d̥ ɤ ɻ
@@ -193,7 +205,9 @@ jb	t͡ɕ i ⁵ ⁵ p ä ⁵ ⁵
 jio	t͡ɕ i̯ ɔ ² ¹ ⁴
 jio	t͡ɕ i̯ ɔ ³ ⁵
 jvbao	t͡ɕ y ² ¹ ⁴ ⁻ ² ¹ p ɑ ʊ̯ ⁵ ¹
+kiger	kʰ i ⁵ ⁵ g̊ ɤ ɻ ²
 kuku	kʰ u ⁵ ⁵ kʰ u ⁵ ⁵
+livehouse	l a ɪ̯ ⁵ ⁵ f u ² x ɑ ʊ̯ ⁵ ¹ s ɹ̩ ¹
 lm	l i̯ o ʊ̯ ³ ⁵ m i ŋ ³ ⁵
 lo	l ɔ ⁵ ⁵
 local	l o ʊ̯ ⁵ ⁵ kʰ o ʊ̯ ² ¹ ⁴ ⁻ ² ¹ ⁽ ⁴ ⁾
@@ -206,11 +220,13 @@ mua	m u̯ ä
 n	ˀə n ⁵ ⁵
 nsdd	n i ² ¹ ⁴ ⁻ ² ¹ ʂ u̯ ɔ ⁵ ⁵ d̥ ə ² t u̯ e ɪ̯ ⁵ ¹
 o	ˀo ʊ̯ ⁵ ⁵
+out	ˀɑ ʊ̯ ⁵ ¹ tʰ ə ¹
 pizza	p i ² ¹ ⁴ ⁻ ² ¹ s ä ⁵ ¹
 po	pʰ o ʊ̯ ⁵ ⁵
 po	pʰ u̯ ɔ ⁵ ⁵
+qjf	t͡ɕʰ i̯ ɑ ŋ ³ ⁵ t͡ɕ i̯ ɛ n ⁵ ⁵ f ä n ⁵ ¹
 qnmd	t͡ɕʰ y ⁵ ¹ n i ² ¹ ⁴ ⁻ ² ¹ m ä ⁵ ⁵ d̥ ə ²
-rt	ʐ u ³ ⁵ tʰ i ³ ⁵
+rt	ɻ u ³ ⁵ tʰ i ³ ⁵
 tm	tʰ ä ⁵ ⁵ m ä ⁵ ⁵
 tmd	tʰ ä ⁵ ⁵ m ä ⁵ ⁵ d̥ ə ²
 tql	tʰ a ɪ̯ ⁵ ¹ t͡ɕʰ i̯ ɑ ŋ ³ ⁵ l ə ³
@@ -218,11 +234,12 @@ up	ˀä ⁵ ¹ pʰ u ¹
 wifi	w a ɪ̯ ⁵ ⁵ f a ɪ̯ ⁵ ¹
 wow	u a u ⁵ ⁵
 www	s ä n ⁵ ⁵ t ä ³ ⁵ b̥ u ³ l i̯ o ʊ̯ ¹
-xmsl	ɕ i̯ ɛ n ⁵ ¹ ⁻ ⁵ ³ m u ⁵ ¹ s z̩ ² ¹ ⁴ l ə ⁴
-xswl	ɕ i̯ ɑ ʊ̯ ⁵ ¹ s z̩ ² ¹ ⁴ ⁻ ³ ⁵ w ɔ ² ¹ ⁴ l ə ⁴
+xmsl	ɕ i̯ ɛ n ⁵ ¹ ⁻ ⁵ ³ m u ⁵ ¹ s ɹ̩ ² ¹ ⁴ l ə ⁴
+xnn	ɕ i̯ ɑ ʊ̯ ² ¹ ⁴ ⁻ ² ¹ n ä n ³ ⁵ n i̯ ɑ ŋ ³ ⁵
+xswl	ɕ i̯ ɑ ʊ̯ ⁵ ¹ s ɹ̩ ² ¹ ⁴ ⁻ ³ ⁵ w ɔ ² ¹ ⁴ l ə ⁴
 xyn	ɕ i̯ ɑ ʊ̯ ² ¹ ⁴ ⁻ ² ¹ j ɑ ʊ̯ ⁵ ¹ n i̯ ɑ ŋ ³ ⁵
 yyds	j ʊ ŋ ² ¹ ⁴ ⁻ ³ ⁵ ɥ ɛ n ² ¹ ⁴ d̥ ə ⁴ ʂ ə n ³ ⁵
 yyds	j ʊ ŋ ² ¹ ⁴ ⁻ ³ ⁵ ɥ ɛ n ² ¹ ⁴ ⁻ ² ¹ t ä n ⁵ ⁵ ʂ ə n ⁵ ⁵
 yygq	i n ⁵ ⁵ j ɑ ŋ ³ ⁵ k u̯ a ɪ̯ ⁵ ¹ ⁻ ⁵ ³ t͡ɕʰ i ⁵ ¹
 yysy	j o ʊ̯ ² ¹ ⁴ ⁻ ² ¹ i ⁵ ⁵ ʂ u̯ ɔ ⁵ ⁵ i ⁵ ⁵
-yysyqs	j o ʊ̯ ² ¹ ⁴ ⁻ ² ¹ i ⁵ ⁵ ʂ u̯ ɔ ⁵ ⁵ i ⁵ ⁵ t͡ɕʰ y̯ ɛ ⁵ ¹ ʂ ʐ̩ ³ ⁵
+yysyqs	j o ʊ̯ ² ¹ ⁴ ⁻ ² ¹ i ⁵ ⁵ ʂ u̯ ɔ ⁵ ⁵ i ⁵ ⁵ t͡ɕʰ y̯ ɛ ⁵ ¹ ʂ ɻ̩ ³ ⁵

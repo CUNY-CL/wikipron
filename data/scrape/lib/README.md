@@ -1,18 +1,22 @@
 # "Big scrape" scripts
 
-[`scrape`](../scrape) calls WikiPron's scraping functions on all Wiktionary
+[`scrape.py`](scrape.py) calls WikiPron's scraping functions on all Wiktionary
 languages with over 100 entries. If a `.phones` file is present for a given
 language, the process will generate an additional filtered file only containing
-the permitted phones/phonemes.
-[`generate_tsv_summary.py`](generate_tsv_summary.py) generates a
-[README](../README.md) and a [TSV](../tsv_summary.tsv) with selected information
+the permitted phones/phonemes. [`big_scrape.py`](big_scrape.py) runs
+[`scrape.py`](scrape.py) on one language after another, for a scrape of all
+languages that takes weeks.
+[`generate_summary.py`](generate_summary.py) generates a
+[README](../README.md) and a [TSV](../summary.tsv) with selected information
 regarding the contents of the TSVs [`scrape.py`](scrape.py) generated and the
 configuration settings that were passed to scrape.
 [`postprocess`](../postprocess) sorts and removes entries in each TSV if they
 have the same graphemic form and narrow/broad form as a previous entry. In
 addition it splits TSVs containing multiple scripts (Arabic, Cyrillic, etc.)
 into constituent TSVs containing a single script.
-[`languages.json`](languages.json) provides [`scrape.py`](../scrape.py) with a
+[`verify_scrape.py`](verify_scrape.py) compares a re-scraped TSV with its
+previous version and flags signs of a partial scrape.
+[`languages.json`](languages.json) provides [`scrape.py`](scrape.py) with a
 dictionary containing the information it needs to call scrape on all Wiktionary
 languages with over 100 entries and is also used to generate the previously
 mentioned [README](../README.md). [`codes.py`](codes.py) is used to generate
@@ -22,41 +26,167 @@ over 100 entries. It also outputs
 Wiktionary that have over 100 entries but that could not be matched with an ISO
 639 language code.
 
+All commands below are run from `data/scrape/`.
+
 ## Steps used to update the dataset
 
-1.  Run [`codes.py`](codes.py) to update [`languages.json`](languages.json).
+1.  Run `uv run ./lib/codes.py` to update [`languages.json`](languages.json).
     -   If there are new Wiktionary languages with over 100 entries, they will
-        be added to [`languages.json`](languages.json).
-    -   To find new languages you can run `git diff languages.json` or search
-        for `null` values within [`languages.json`](languages.json).
-2.  Run [`scrape`](../scrape).
-    -   For the annual big scrape, apply the `--fresh` flag when you run
-        `scrape.py` the first time for the year. If the run dies out in the
-        middle (or if you abort the execution, intentionally or otherwise),
-        `unscraped.json` records which languages have not been scraped, and you
-        can run `scrape.py` again *without* the `--fresh` flag to scrape only
-        the remaining languages.
-    -   By default `cut_off_date` in `main()` is set using
-        `datetime.date.today().isoformat()` but can be set manually using an ISO
-        formatted string (ex. "2019-10-31").
-3.  Run [`postprocess`](../postprocess).
+        be added to [`languages.json`](languages.json). To find them, run
+        `git diff lib/languages.json`.
+    -   Commit the changes before scraping.
+2.  Run `uv run ./lib/big_scrape.py`. As this takes weeks, see [Running the big
+    scrape on a remote server](#running-the-big-scrape-on-a-remote-server).
+3.  For each language that has finished, [bring in its new
+    data](#bringing-in-the-new-data). There is no need to wait for the whole run
+    to finish.
 
-## Running a subset of languages using the big scrape
+## How the big scrape runs
 
-The following steps can be used to run the big scrape procedure for a subset:
+[`big_scrape.py`](big_scrape.py) starts a new Python process for each step. A
+step is one language, except that the Chinese varieties are a single step,
+because they share a Wiktionary category. Smaller languages go first, starting
+with those that have no data yet.
 
-1.  Run [`scrape`](../scrape) with `--restriction` flag, followed by command
-    line arguments for desired languages. Note: languages must be in their ISO
-    designation and argument string must delineate with comma, semicolon, or
-    space. E.g. To target only Lithuanian and Spanish:
-    `./scrape.py --restriction='lit; spa'`. To target all but one or more
-    specific languages, apply the `--exclude` flag, e.g., to exclude Lithuanian
-    and Spanish: `./scrape --exclude='lit; spa'`. Only one, but not both, of
-    `--restriction` and `--exclude` can be applied.
-2.  If `cut_off_date` was set in [`scrape`](../scrape) using
-    `datetime.date.today().isoformat()` and it is important that all the data
-    you scrape is from before the same date, then manually set `cut_off_date` in
-    `main()` (using an ISO formatted string) to the date of the original big
-    scrape run - which can be found in the messages logged to the console or in
-    `scraping.log`.
-3.  Run [`postprocess`](../postprocess).
+```bash
+uv run ./lib/big_scrape.py --dry-run             # Print the steps in order.
+uv run ./lib/big_scrape.py                       # Start or resume a run.
+uv run ./lib/big_scrape.py --exclude='hun; pol'  # Start without some languages.
+```
+
+-   **Cut-off date:** all steps use the date on which the run started, or the
+    one given with `--cut-off-date`.
+-   **Resuming:** if the run stops for any reason, run the script again without
+    options. It skips the steps that are done, starts an interrupted step over,
+    runs the rest, and then retries those that failed. The script stops by
+    itself after three failures in a row.
+-   **Stopping:** use `Ctrl-c`. Killing only the `big_scrape.py` process leaves
+    the current step's `scrape.py` running, and resuming would then have two
+    processes write to the same files.
+-   **State:** `big_scrape_run/plan.json` has the cut-off date and the steps.
+    `big_scrape_run/log.tsv` has the outcome of each step, its start and finish
+    times, and the commit it ran on (with `-dirty` if the code had uncommitted
+    changes). To start a new run, move or delete `big_scrape_run/`.
+
+### Changing the code during a run
+
+Because each step is a new process, a fix for WikiPron or for a language's
+settings in [`languages.json`](languages.json) doesn't have to wait for the run
+to end:
+
+1.  Run `git pull` where the big scrape is running. The current step carries on
+    with the old code, and the next step uses the new code. If the change
+    updates WikiPron's dependencies, run `uv sync` as well.
+2.  Use the commits in `big_scrape_run/log.tsv` to see which languages ran on
+    the old code, and work out which of them the change affects. The step that
+    was running during the pull is one of the old ones.
+3.  Re-scrape the affected languages after the run, with the cut-off date in
+    `big_scrape_run/plan.json`:
+
+    ```bash
+    uv run ./lib/scrape.py --fresh --restriction='eng; swe' --cut-off-date=2026-12-05
+    ```
+
+Changes to [`big_scrape.py`](big_scrape.py) itself only apply after it is
+restarted. The same goes for the list of languages: to add or remove some, stop
+the run, edit the steps in `big_scrape_run/plan.json`, and resume.
+
+## Running the big scrape on a remote server
+
+Any small Linux server will do, since the scraper spends most of its time
+waiting for Wiktionary. The commands below are for Debian or Ubuntu.
+
+1.  Install the tools:
+
+    ```bash
+    apt update && apt install -y git tmux curl ca-certificates
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    source ~/.local/bin/env
+    ```
+
+2.  Get the code. The server only needs to read from the repository, so it
+    needs no GitHub credentials.
+
+    ```bash
+    git clone https://github.com/CUNY-CL/wikipron.git
+    cd wikipron
+    git checkout <branch>  # If the run isn't on the main branch.
+    ```
+
+3.  Start the run inside `tmux`, so that it goes on after you log out. The
+    first `uv run` also creates the virtual environment and installs WikiPron.
+
+    ```bash
+    tmux new -s scrape
+    cd data/scrape
+    uv run ./lib/big_scrape.py
+    ```
+
+    Detach with `Ctrl-b` and then `d`. Re-attach with `tmux attach -t scrape`.
+
+4.  Check on the run from time to time:
+
+    ```bash
+    grep big_scrape.py scraping.log | tail -1       # The current step.
+    grep -c done big_scrape_run/log.tsv             # The number of steps done.
+    grep failed big_scrape_run/log.tsv              # Failures, retried or not.
+    grep -v 'Bad phone' scraping.log | tail         # Recent messages.
+    grep 'HTTP ' scraping.log | tail                # Pages that were skipped.
+    ```
+
+5.  Copy the TSVs of finished languages to your own machine, e.g., with `scp`.
+    Take only steps that `big_scrape_run/log.tsv` lists as `done`. The files of
+    the current step, or of a failed one, are incomplete. A step can be `done`
+    and still have skipped pages, if Wiktionary kept returning errors for them.
+
+## Bringing in the new data
+
+[`scrape.py`](scrape.py) names its files `tsv/<code>_*.tsv`, with no script in
+the name (e.g., `tsv/swe_broad.tsv`). [`postprocess`](../postprocess) turns them
+into the files that we keep (e.g., `tsv/swe_latn_broad.tsv`).
+
+Don't do this in a checkout where a scrape is running, since
+[`postprocess`](../postprocess) would also process and delete the files that are
+still being written.
+
+1.  Delete the language's old files, which have the script in the name (e.g.,
+    `tsv/swe_latn_*.tsv`), so that none stays that the new data no longer has a
+    counterpart for. If the new files are already in `tsv/`, be careful not to
+    delete them as well. If they come from another machine, copy them to `tsv/`
+    now.
+2.  Run `./postprocess`.
+3.  For a language that already had data, check each of its files against the
+    committed version:
+
+    ```bash
+    uv run ./lib/verify_scrape.py tsv/swe_latn_broad.tsv
+    ```
+
+    If it reports a large loss, `--probe 20` checks a sample of the dropped
+    words against the live Wiktionary pages, to tell a scraping problem from a
+    change on Wiktionary.
+4.  Commit the data.
+
+## Scraping a subset of languages
+
+To scrape only some languages, run [`scrape.py`](scrape.py) directly with the
+`--fresh` and `--restriction` flags. Languages must be in their ISO designation,
+delimited with comma, semicolon, or space. E.g., to target only Lithuanian and
+Spanish:
+
+```bash
+uv run ./lib/scrape.py --fresh --restriction='lit; spa'
+```
+
+-   To target all but one or more specific languages, use `--exclude` instead of
+    `--restriction`. Only one of the two can be applied.
+-   The cut-off date is today by default. If the data has to be from before the
+    same date as other data, set it with `--cut-off-date`, e.g.,
+    `--cut-off-date=2019-10-31`.
+-   If the scrape is interrupted, run the same command *without* `--fresh` to
+    scrape only the remaining languages, with the original cut-off date. They
+    are recorded in `unscraped.json` each time a language finishes, so if none
+    has finished yet, or if there has been another scrape since, start over
+    with `--fresh`.
+
+Then [bring in the new data](#bringing-in-the-new-data).

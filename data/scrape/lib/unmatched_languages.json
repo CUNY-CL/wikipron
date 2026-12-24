@@ -2,6 +2,9 @@
     "art-bsp": {
         "wiktionary_name": "Black Speech"
     },
+    "art-vlh": {
+        "wiktionary_name": "High Valyrian"
+    },
     "cel-bry-pro": {
         "wiktionary_name": "Proto-Brythonic"
     },
@@ -29,11 +32,8 @@
     "map-pro": {
         "wiktionary_name": "Proto-Austronesian"
     },
-    "mns-nor": {
-        "wiktionary_name": "Northern Mansi"
-    },
-    "nds-de": {
-        "wiktionary_name": "German Low German"
+    "nan-hbl": {
+        "wiktionary_name": "Hokkien"
     },
     "njo-jgl": {
         "wiktionary_name": "Chungli Ao"
@@ -58,6 +58,9 @@
     },
     "urj-kya": {
         "wiktionary_name": "Komi-Yazva"
+    },
+    "zle-ono": {
+        "wiktionary_name": "Old Novgorodian"
     },
     "zlw-ocs": {
         "wiktionary_name": "Old Czech"

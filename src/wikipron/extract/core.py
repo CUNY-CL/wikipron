@@ -14,6 +14,27 @@ if typing.TYPE_CHECKING:
     from wikipron.typing import Iterator
 
 
+def linked_label(non_accent_links: "tuple[str, ...]" = ()) -> str:
+    """XPath step for a label that counts as linked, i.e., as naming an accent,
+    for the dialect selector's "no accent" fallback (see config.py).
+
+    A label (an ib-content span) counts if it has a link. With
+    ``non_accent_links`` (substrings of the texts of links that name no
+    accent), it counts only if it has some other link, or a link and text of
+    its own besides separators: "some accents, weak form", or an unlinked
+    "Scotland" next to a linked "weak form", still counts.
+    """
+    label = 'span[contains(@class, "ib-content")]'
+    if not non_accent_links:
+        return f"{label}[.//a]"
+    non_accent = " or ".join(f'contains(., "{t}")' for t in non_accent_links)
+    own_text = (
+        ".//text()[not(ancestor::a)]"
+        '[normalize-space(translate(., ",;", ""))]'
+    )
+    return f"{label}[.//a[not({non_accent})] or (.//a and {own_text})]"
+
+
 def _skip_pron(pron: str, skip_spaces: bool) -> bool:
     if "-" in pron:
         return True

@@ -128,6 +128,7 @@ Bek	b ɛ̀ː k
 Belaj	b ɛ l àː j
 Belak	b ɛ l àː k
 Belgija	b èː l ɡ i j a
+Beljak	b ɛ l j àː k
 Belorusija	b ɛ l ɔ r úː s i j a
 Beltram	b ɛ̀ː l t r a m
 Benda	b ɛ̀ː n d a
@@ -233,6 +234,10 @@ Dalibor	d áː l i b ɔ r
 Damask	d a m áː s k
 Damir	d a m i r
 Danec	d áː n ə t͡s
+Danijel	d a n i j ɛ̀ː l
+Danijel	d àː n i j ɛ l
+Danijela	d a n i j ɛ̀ː l a
+Danijela	d àː n i j ɛ l a
 Danilo	d a n íː l ɔ
 Danka	d áː n k a
 Danska	d áː n s k a
@@ -248,6 +253,7 @@ Dejan	d ɛ́ː j a n
 Desanka	d éː s a n k a
 Detela	d èː t ɛ l a
 Dežman	d ɛ̀ː ʒ m a n
+Diana	d i j áː n a
 Dijana	d i j áː n a
 Divjak	d ìː ʋ j a k
 Dobovišek	d ɔ b ɔ ʋ ìː ʃ ɛ k
@@ -328,6 +334,7 @@ Franc	f r á n t͡s
 Francija	f r àː n t͡s i j a
 Francoz	f r a n t͡s óː s
 Francozinja	f r a n t͡s óː z i n j a
+Franjo	f r áː n j ɔ
 Franko	f r àː n k ɔ
 Frida	f r íː d a
 Fujs	f ùː j s
@@ -476,10 +483,14 @@ Iztok	ìː s t ɔ k
 Jaka	j àː k a
 Jakac	j áː k a t͡s
 Jamajka	j a m áː j k a
+Jan	j àː n
+Jana	j àː n a
 Janez	j àː n ɛ s
 Janežič	j àː n ɛ ʒ i t͡ʃ
 Janja	j áː n j a
 Jančar	j àː n t͡ʃ a r
+Janša	j àː n ʃ a
+Janža	j àː n ʒ a
 Japelj	j àː p ɛ l
 Japonska	j a p óː n s k a
 Jasna	j áː s n a
@@ -513,6 +524,7 @@ Justina	j u s t ìː n a
 Juvan	j úː ʋ a n
 Juš	j u ʃ
 Kaja	k a j a
+Kajzer	k àː j z ɛ r
 Kalifornija	k a l i f òː r n i j a
 Kambodža	k a m b ɔ̀ː d͡ʒ a
 Kamerun	k áː m ɛ r u n
@@ -588,6 +600,7 @@ Kredar	k r ɛ̀ː d a r
 Kreta	k r éː t a
 Krečič	k r ɛ t͡ʃ i t͡ʃ
 Kristus	k r íː s t u s
+Kroflič	k r ɔ f l i t͡ʃ
 Krč	k ə̀ r t͡ʃ
 Krčmar	k ə r t͡ʃ m àː r
 Krško	k ə̀ r ʃ k ɔ
@@ -1047,6 +1060,10 @@ Zvonar	z ʋ ɔ n àː r
 Zvone	z ʋ óː n ɛ
 Zvonka	z ʋ óː n k a
 Zvonko	z ʋ óː n k ɔ
+a	a
+a	àː
+a	á
+a	áː
 abak	áː b a k
 abeceden	a b ɛ t͡s éː d ɛ n
 abstrakcija	a p s t r àː k t͡s i j a
@@ -1055,6 +1072,7 @@ absurden	a p s úː r d ə n
 absurdnejši	a p s úː r d n ɛ j ʃ i
 aceton	a t͡s ɛ t óː n
 adaptacija	a d a p t àː t͡s i j a
+adidaska	áː d i d a s k a
 adijo	a d íː j ɔ
 adjektiven	a d j ɛ k t íː ʋ ə n
 adut	a d úː t
@@ -1080,6 +1098,7 @@ akvarij	a k ʋ àː r i j
 albanski	a l b áː n s k i
 albansko	a l b áː n s k ɔ
 albanščina	a l b áː n ʃ t͡ʃ i n a
+alergija	a l ɛ r ɡ ìː j a
 ali	a l i
 ali	á l i
 ali	áː l i
@@ -1129,6 +1148,7 @@ argon	áː r ɡ ɔ n
 arhangel	a r x àː n ɡ ɛ l
 arhitektura	a r x i t ɛ k t úː r a
 arhivar	a r x i ʋ àː r
+arhivarka	a r x i ʋ àː r k a
 aristokracija	a r i s t ɔ k r a t͡s íː j a
 armada	a r m áː d a
 armenski	a r m èː n s k i
@@ -1141,6 +1161,7 @@ aspik	a s p íː k
 astat	a s t áː t
 asteroid	a s t ɛ r ɔ íː t
 astrofizika	áː s t r ɔ f ìː z i k a
+astrolab	a s t r ɔ l áː p
 astrologija	a s t r ɔ l ɔ ɡ íː j a
 astronomija	a s t r ɔ n ɔ m íː j a
 ateizem	a t ɛ ìː z ə m
@@ -1153,6 +1174,8 @@ avgust	a ʋ ɡ úː s t
 avstrijski	a ʋ s t r íː j s k i
 avtizem	a ʋ t ìː z ɛ m
 avto	áː ʋ t ɔ
+avtobiografija	áː ʋ t ɔ b i ɔ ɡ r a f íː j a
+avtobiografski	áː ʋ t ɔ b i ɔ ɡ r áː f s k i
 avtobus	áː ʋ t ɔ b u s
 avtocesta	áː ʋ t ɔ t͡s èː s t a
 avtodrom	a ʋ t ɔ d r ɔ̀ː m
@@ -1181,7 +1204,7 @@ bajta	b áː j t a
 bakala	b a k a l áː
 baker	b àː k ə r
 bakla	b áː k l a
-baklonosec	b a k l ɔ n óː s ɛ t͡s
+baklonosec	b a k l ɔ n óː s ə t͡s
 balet	b a l éː t
 bambus	b áː m b u s
 banja	b àː n j a
@@ -1267,6 +1290,7 @@ blagosloviti	b l a ɡ ɔ s l ɔ ʋ ìː t i
 blagosloviti	b l a ɡ ɔ s l ɔ ʋ íː t i
 blato	b l àː t ɔ
 blazen	b l àː z ə n
+blazina	b l a z ìː n a
 bled	b l éː t
 blesteti	b l ɛ s t èː t i
 blesti	b l ɛ̀ː s t i
@@ -1511,6 +1535,7 @@ dansko	d áː n s k ɔ
 danščina	d áː n ʃ t͡ʃ i n a
 dar	d áː r
 darilo	d a r ìː l ɔ
+darmštatij	d a r m ʃ t a t i j
 darovati	d a r ɔ ʋ àː t i
 datelj	d àː t ə l
 dati	d àː t i
@@ -1611,6 +1636,7 @@ dninar	d n íː n a r
 dno	d n ɔ́
 do	d ɔ
 dob	d óː p
+dob	d ɔ́ː p
 doba	d ɔ̀ː b a
 dober	d òː b ə r
 dobiti	d ɔ b ìː t i
@@ -1757,8 +1783,6 @@ elektromagnetski	ɛ l éː k t r ɔ m a ɡ n éː t s k i
 elektron	ɛ l éː k t r ɔ n
 elektron	ɛ l ɛ k t r òː n
 emigracija	ɛ m i ɡ r àː t͡s i j a
-en	ɛ n
-en	ɛ́ n
 ena	ɛ̀ː n a
 enaindvajset	ɛ̀ː n a i n d ʋ áː j s ɛ t
 enaindvajset	ɛ́ː n a i n d ʋ áː j s ɛ t
@@ -1791,6 +1815,7 @@ eto	éː t ɔ
 eto	ɛ́ t ɔ
 evo	éː ʋ ɔ
 evo	ɛ́ ʋ ɔ
+evolucija	ɛ ʋ ɔ l ùː t͡s i j a
 evro	ɛ ʋ r ɔ
 evropij	ɛ ʋ r òː p i j
 evropski	ɛ ʋ r óː p s k i
@@ -1814,6 +1839,7 @@ fermij	f ɛ̀ː r m i j
 figa	f ìː ɡ a
 file	f i l éː
 filozof	f i l ɔ z óː f
+filozofija	f i l ɔ z ɔ f ìː j a
 fin	f íː n
 finski	f íː n s k i
 finsko	f íː n s k ɔ
@@ -1822,6 +1848,7 @@ fizika	f ìː z i k a
 fižol	f i ʒ ɔ́ ʋ
 flavta	f l áː ʋ t a
 fluor	f l úː ɔ r
+fobija	f ɔ b íː j a
 fonetika	f ɔ n èː t i k a
 fosfor	f óː s f ɔ r
 fotograf	f ɔ t ɔ ɡ r áː f
@@ -1919,6 +1946,7 @@ golob	ɡ ɔ l óː p
 golobica	ɡ ɔ l ɔ b ìː t͡s a
 golobrad	ɡ ɔ l ɔ b r á t
 golobrad	ɡ ɔ l ɔ b r áː t
+golota	ɡ ɔ l ɔ̀ː t a
 golt	ɡ ɔ́ː ʋ t
 gonoreja	ɡ ɔ n ɔ r ɛ́ː j a
 gor	ɡ ɔ̀ː r
@@ -1987,6 +2015,7 @@ grof	ɡ r ɔ́ f
 grofica	ɡ r ɔ f ìː t͡s a
 grofija	ɡ r ɔ f íː j a
 grom	ɡ r ɔ́ m
+gromek	ɡ r ɔ̀ː m ə k
 gros	ɡ r óː
 grozdje	ɡ r òː z d j ɛ
 grozen	ɡ r ɔ́ː z ə n
@@ -2071,6 +2100,7 @@ holm	x òː l m
 holm	x óː l m
 holmij	x òː l m i j
 homeopatija	x ɔ m ɛ ɔ p a t íː j a
+homofobija	x ɔ m ɔ f ɔ b íː j a
 homoseksualec	x ɔ m ɔ s ɛ k s u áː l ə t͡s
 homoseksualen	x ɔ m ɔ s ɛ k s u áː l ə n
 homoseksualnost	x ɔ m ɔ s ɛ k s u áː l n ɔ s t
@@ -2146,6 +2176,7 @@ internacionalizem	i n t ɛ r n a t͡s i ɔ n a l ìː z ə m
 invazija	i n ʋ a z íː j a
 inčun	i n t͡ʃ úː n
 inštitut	i n ʃ t i t úː t
+ion	i óː n
 iridij	i r ìː d i j
 ironija	i r ɔ n íː j a
 irski	íː r s k i
@@ -2212,6 +2243,7 @@ jagnjec	j áː ɡ n j ə t͡s
 jagnjetina	j a ɡ n j ɛ t ìː n a
 jagnjetina	j àː ɡ n j ɛ t i n a
 jagoda	j àː ɡ ɔ d a
+jaguar	j áː ɡ u a r
 jahati	j àː x a t i
 jahati	j áː x a t i
 jajce	j àː j t͡s ɛ
@@ -2257,6 +2289,7 @@ jereb	j ɛ r éː p
 jerebica	j ɛ r ɛ b ìː t͡s a
 jesen	j ɛ s éː n
 jesen	j ɛ̀ː s ɛ n
+jesih	j èː s i x
 jesika	j ɛ s ìː k a
 jesti	j èː s t i
 jeti	j èː t i
@@ -2495,6 +2528,7 @@ končati	k ɔ n t͡ʃ àː t i
 končen	k ɔ̀ː n t͡ʃ ə n
 končno	k ɔ̀ː n t͡ʃ n ɔ
 kop	k óː p
+kopalen	k ɔ p áː ʋ ə n
 kopalnica	k ɔ p áː l n i t͡s a
 kopati	k òː p a t i
 kopati	k ɔ p àː t i
@@ -2637,6 +2671,8 @@ kurba	k úː r b a
 kurdščina	k úː r t ʃ t͡ʃ i n a
 kurec	k úː r ə t͡s
 kurva	k úː r ʋ a
+kutina	k ùː t i n a
+kutina	k úː t i n a
 kuščar	k ùː ʃ t͡ʃ a r
 kuščar	k úː ʃ t͡ʃ a r
 kuža	k úː ʒ a
@@ -2758,8 +2794,10 @@ ljubljenje	l j úː b l j ɛ n j ɛ
 ljubosumen	l j u b ɔ s ùː m ə n
 ljubosumnejši	l j u b ɔ s ùː m n ɛ j ʃ i
 ljubosumnost	l j u b ɔ s ùː m n ɔ s t
+ljudje	l j u d j éː
 ljudski	l j úː t s k i
 lobanja	l ɔ b àː n j a
+loboda	l ɔ b ɔ̀ː d a
 log	l óː k
 lok	l óː k
 lokacija	l ɔ k àː t͡s i j a
@@ -2813,6 +2851,7 @@ luteranec	l u t ɛ r áː n ə t͡s
 lutnja	l úː t n j a
 luč	l ùː t͡ʃ
 luč	l úː t͡ʃ
+lušček	l úː ʃ t͡ʃ ə k
 macesen	m a t͡s ɛ̀ː s ə n
 madžarski	m a d͡ʒ áː r s k i
 madžarsko	m a d͡ʒ áː r s k ɔ
@@ -2868,6 +2907,7 @@ maša	m àː ʃ a
 me	m éː
 med	m éː t
 med	m ɛ t
+medalja	m ɛ d àː l j a
 meden	m ɛ d éː n
 medenica	m ɛ d ɛ n ìː t͡s a
 medica	m ɛ d ìː t͡s a
@@ -3331,6 +3371,7 @@ nosilec	n ɔ s íː l ə t͡s
 nositi	n ɔ s ìː t i
 nositi	n ɔ s íː t i
 nosorog	n ɔ s ɔ r óː k
+nostalgija	n ɔ s t a l ɡ íː j a
 nota	n óː t a
 noter	n òː t ɛ r
 noter	n óː t ɛ r
@@ -3345,6 +3386,7 @@ noč	n óː t͡ʃ
 nož	n ɔ́ ʃ
 nuna	n ùː n a
 o	ɔ
+obala	ɔ b áː l a
 obed	ɔ b ɛ́ t
 obesiti	ɔ b èː s i t i
 obisk	ɔ b i s k
@@ -3357,6 +3399,7 @@ objeti	ɔ b j èː t i
 oblak	ɔ b l áː k
 oblast	ɔ b l áː s t
 obleka	ɔ b l éː k a
+obletnica	ɔ b l éː t n i t͡s a
 oblika	ɔ b l íː k a
 oblikosloven	ɔ b l i k ɔ s l ɔ́ː ʋ ə n
 oblikoslovje	ɔ b l i k ɔ s l ɔ́ː ʋ j ɛ
@@ -3412,6 +3455,7 @@ oglas	ɔ ɡ l á s
 ogledalo	ɔ ɡ l ɛ d àː l ɔ
 oglje	óː ɡ l j ɛ
 ogljik	ɔ ɡ l j íː k
+ognjemet	ɔ ɡ n j ɛ m ɛ́ t
 ognjenik	ɔ ɡ n j ɛ n ìː k
 ogor	óː ɡ ɔ r
 ogor	ɔ ɡ óː r
@@ -3485,6 +3529,7 @@ orodnik	ɔ r óː d n i k
 oronim	ɔ r ɔ n ìː m
 os	óː s
 osa	ɔ̀ː s a
+osciloskop	ɔ s t͡s i l ɔ s k óː p
 oseba	ɔ s éː b a
 oseben	ɔ s éː b ə n
 osebnost	ɔ s éː b n ɔ s t
@@ -3894,6 +3939,7 @@ potrpežljiv	p ɔ t ə r p ɛ ʒ l j íː ʋ
 potrpežljivejši	p ɔ t ə r p ɛ ʒ l j ìː ʋ ɛ j ʃ i
 potrpežljivost	p ɔ t ə r p ɛ ʒ l j ìː ʋ ɔ s t
 poudariti	p ɔ u d àː r i t i
+povedek	p ɔ ʋ éː d ə k
 povednik	p ɔ ʋ éː d n i k
 povest	p ɔ ʋ ɛ̀ː s t
 povratnik	p ɔ ʋ r áː t n i k
@@ -4017,6 +4063,7 @@ preživeti	p r ɛ ʒ i ʋ èː t i
 prga	p ə̀ r ɡ a
 prha	p ə̀ r x a
 pri	p r i
+prid	p r íː t
 priden	p r ìː d ə n
 pridevnik	p r i d éː ʋ n i k
 pridevniški	p r i d éː ʋ n i ʃ k i
@@ -4385,6 +4432,7 @@ sinhrono	s i n x r óː n ɔ
 sinica	s i n ìː t͡s a
 sinonim	s i n ɔ n íː m
 sinoči	s i n óː t͡ʃ i
+sintagma	s i n t àː ɡ m a
 sir	s í r
 sirilo	s i r ìː l ɔ
 siriti	s ìː r i t i
@@ -4489,6 +4537,7 @@ slovo	s l ɔ́ː ʋ ɔ
 sluti	s l ùː t i
 slušati	s l ùː ʃ a t i
 služba	s l úː ʒ b a
+smaragd	s m a r áː k t
 smeh	s m éː x
 smejati	s m ɛ j àː t i
 smel	s m éː ʋ
@@ -4717,6 +4766,7 @@ strupen	s t r úː p ə n
 stvar	s t ʋ áː r
 suh	s úː x
 sum	s úː m
+superga	s u p ɛ́ː r ɡ a
 suspenzorij	s u s p ɛ n z òː r i j
 suti	s ùː t i
 suša	s ùː ʃ a
@@ -4761,6 +4811,7 @@ talij	t àː l i j
 tam	t á m
 tanek	t àː n ə k
 tantal	t áː n t a l
+tapeta	t a p éː t a
 tarča	t áː r t͡ʃ a
 tast	t áː s t
 tat	t á t
@@ -4832,6 +4883,7 @@ tkati	t k àː t i
 tkivo	t k ìː ʋ ɔ
 tla	t l á
 tlak	t l áː k
+tlačenka	t l áː t͡ʃ ɛ n k a
 to	t óː
 tod	t òː t
 tod	t óː t
@@ -4870,6 +4922,7 @@ trajekt	t r a j éː k t
 trakulja	t r a k ùː l j a
 tramvaj	t r a m ʋ áː j
 tramvaj	t r áː m ʋ a j
+transfobija	t r a n s f ɔ b íː j a
 trava	t r àː ʋ a
 traven	t r àː ʋ ə n
 travnik	t r àː ʋ n i k
@@ -5180,6 +5233,7 @@ volk	ʋ ɔ́ː ʋ k
 volkodlak	ʋ ɔ ʋ k ɔ d l áː k
 volna	ʋ ɔ̀ː ʋ n a
 voluhar	ʋ ɔ l úː x a r
+vonj	ʋ óː n
 vos	ʋ óː s
 vosek	ʋ óː s ə k
 votor	ʋ ɔ t ɔ́ r
@@ -5394,6 +5448,8 @@ zlonameren	z l ɔ n a m èː r ə n
 zločin	z l ɔ t͡ʃ íː n
 zločinec	z l ɔ t͡ʃ íː n ə t͡s
 zmaga	z m áː ɡ a
+zmagal	z m áː ɡ a ʋ
+zmagati	z m áː ɡ a t i
 zmagovalec	z m a ɡ ɔ ʋ áː l ə t͡s
 zmaj	z m àː j
 zmaj	z m á j
@@ -5405,7 +5461,7 @@ znanstven	z n áː n s t ʋ ɛ n
 znati	z n àː t i
 značilen	z n a t͡ʃ íː l ə n
 značilnejši	z n a t͡ʃ íː l n ɛ j ʃ i
-znesek	z n éː s ɛ k
+znesek	z n éː s ə k
 znoj	z n óː j
 znoj	z n ɔ́ j
 znotraj	z n òː t r a j
@@ -5651,6 +5707,7 @@ zvoniti	z ʋ ɔ n íː t i
 šiti	ʃ ìː t i
 škarje	ʃ k áː r j ɛ
 škatla	ʃ k áː t l a
+škoda	ʃ k òː d a
 škof	ʃ k ɔ́ f
 škofija	ʃ k ɔ f íː j a
 škorec	ʃ k ɔ̀ː r ə t͡s
@@ -5662,7 +5719,7 @@ zvoniti	z ʋ ɔ n íː t i
 škripec	ʃ k r íː p ə t͡s
 škrjanec	ʃ k ə r j àː n ə t͡s
 škrjanka	ʃ k ə r j àː n k a
-škrjanček	ʃ k ə r j àː n t͡ʃ ɛ k
+škrjanček	ʃ k ə r j àː n t͡ʃ ə k
 škrlec	ʃ k ə́ r l ə t͡s
 škržat	ʃ k ə r ʒ áː t
 škvorjanec	ʃ k ʋ ɔ r j àː n ə t͡s
@@ -5707,6 +5764,7 @@ zvoniti	z ʋ ɔ n íː t i
 Ž	ʒ
 Žagar	ʒ áː ɡ a r
 Žak	ʒ a k
+Žan	ʒ àː n
 Žana	ʒ áː n a
 Žarko	ʒ áː r k ɔ
 Železnik	ʒ ɛ l éː z n i k
@@ -5722,6 +5780,7 @@ zvoniti	z ʋ ɔ n íː t i
 Žigon	ʒ i ɡ óː n
 Živa	ʒ ìː ʋ a
 Živko	ʒ íː ʋ k ɔ
+Žižek	ʒ íː ʒ ɛ k
 Žnidaršič	ʒ n ìː d a r ʃ i t͡ʃ
 Župan	ʒ u p á n
 Žurman	ʒ ùː r m a n
@@ -5731,6 +5790,7 @@ zvoniti	z ʋ ɔ n íː t i
 žagati	ʒ áː ɡ a t i
 žal	ʒ àː l
 žalost	ʒ àː l ɔ s t
+žaluzija	ʒ a l u z íː j a
 žamet	ʒ àː m ɛ t
 žara	ʒ àː r a
 žarek	ʒ àː r ə k
@@ -5758,6 +5818,8 @@ zvoniti	z ʋ ɔ n íː t i
 ženski	ʒ èː n s k i
 žep	ʒ ɛ́ p
 žepar	ʒ ɛ́ː p a r
+žepnina	ʒ ɛ p n ìː n a
+žepnina	ʒ ɛ p n íː n a
 žerjav	ʒ ɛ r j á ʋ
 žetev	ʒ éː t ə ʋ
 žeti	ʒ èː t i
@@ -5774,7 +5836,9 @@ zvoniti	z ʋ ɔ n íː t i
 žival	ʒ i ʋ áː ʋ
 živeti	ʒ i ʋ èː t i
 živinorejec	ʒ i ʋ i n ɔ r ɛ́ː j ə t͡s
+živjo	ʒ i ʋ j ɔ
 življenje	ʒ i ʋ l j ɛ̀ː n j ɛ
+žižek	ʒ íː ʒ ɛ k
 žleza	ʒ l èː z a
 žlica	ʒ l ìː t͡s a
 žoga	ʒ òː ɡ a
@@ -5784,6 +5848,7 @@ zvoniti	z ʋ ɔ n íː t i
 žolč	ʒ ɔ́ː ʋ t͡ʃ
 žolčevod	ʒ ɔ́ l t͡ʃ ɛ ʋ òː t
 žolčnik	ʒ ɔ́ː ʋ t͡ʃ n i k
+žrebati	ʒ r ɛ̀ː b a t i
 žrebe	ʒ r ɛ b ɛ́
 žrebec	ʒ r èː b ə t͡s
 žrebica	ʒ r ɛ b ìː t͡s a
@@ -5793,8 +5858,11 @@ zvoniti	z ʋ ɔ n íː t i
 žulj	ʒ úː l
 župan	ʒ u p àː n
 župan	ʒ u p á n
+žužek	ʒ ùː ʒ ɛ k
+žužek	ʒ úː ʒ ɛ k
 žuželka	ʒ u ʒ éː l k a
 žveplo	ʒ ʋ ɛ̀ː p l ɔ
+žvečilka	ʒ ʋ ɛ t͡ʃ íː l k a
 žvečiti	ʒ ʋ èː t͡ʃ i t i
 ȁ	á
 ȃ	áː

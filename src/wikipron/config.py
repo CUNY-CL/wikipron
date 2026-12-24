@@ -8,7 +8,8 @@ from collections.abc import Callable
 import iso639
 import segments  # type: ignore[import-untyped]
 
-from wikipron.extract import EXTRACTION_FUNCTIONS
+from wikipron.extract import EXTRACTION_FUNCTIONS, NON_ACCENT_LINKS
+from wikipron.extract.core import linked_label
 from wikipron.extract.default import extract_word_pron_default
 from wikipron.languagecodes import LANGUAGE_CODES
 from wikipron.typing import ExtractFunc
@@ -31,23 +32,52 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 ]
 """
 # A pronunciation <li>/<p> is kept for a dialect if a matching accent label
-# (an <a> link, e.g. "US" -> American English) sits on the line itself or on an
-# enclosing <li> (Wiktionary nests accent-specific prons under an accent
-# header), or -- the "no accent" fallback -- if the line carries no linked
-# accent label of its own (ignoring labels inside nested <li> sub-variants) and
-# none on any ancestor <li>. That fallback keeps general prons whose only
-# labels are non-accent qualifiers ("strong form", "weak form", "colloquial"),
-# which are plain text rather than links. See GH-591 for the descendant-axis
-# (.//) requirement.
+# (an <a> link, e.g. "US" -> American English, or plain text naming the
+# dialect) sits on the line itself or on an enclosing <li> (Wiktionary nests
+# accent-specific prons under an accent header), or -- the "no accent"
+# fallback -- if neither the line nor any enclosing <li> carries a linked
+# label. That fallback keeps general prons whose only labels are non-accent
+# qualifiers. Most are plain text ("colloquial"), but some languages link
+# them just like accents: English links "stressed form" and "weak vowel
+# merger" to Wikipedia. A language's NON_ACCENT_LINKS (see
+# extract/__init__.py) lists them, and a label whose only links are among
+# them, with no text of its own, does not count as linked (see
+# extract/core.py's linked_label).
+# See https://github.com/CUNY-CL/wikipron/issues/591
+# for the descendant-axis (.//) requirement.
+#
+# Every check counts only labels on a line's own line, never those in its
+# nested sub-<li>s. A sub-<li> is a variant, audio line or accent group of its
+# own, so its label says nothing about the line it is nested in. For example,
+# "horror" nests "(UK)" and "(US, Canada)" headers, each with regional lines,
+# under one "enPR: hŏr-ər" line: a search of that line's whole subtree would
+# find "US" for the "(Wales)" line under "(UK)".
+_IB_CONTENT = 'span[contains(@class, "ib-content")]'
+_LINKED_DIALECT_LABEL = _IB_CONTENT + "//a[{dialects_text}]"
+_TEXT_DIALECT_LABEL = (
+    'span[contains(@class, "ib-content") and ({dialects_text})]'
+)
+_LINKED_LABEL = "{linked_label}"
+
+
+def _on_own_line(label: str) -> str:
+    """XPath test, on an <li>/<p>, for ``label`` on its own line."""
+    return f"count(.//{label}) > count(.//li//{label})"
+
+
+def _on_enclosing_li(label: str) -> str:
+    """XPath for an enclosing <li> that has ``label`` on its own line."""
+    return f"ancestor::li[{_on_own_line(label)}]"
+
+
 _DIALECT_XPATH_SELECTOR_TEMPLATE = (
     "and\n"
-    '  (.//span[contains(@class, "ib-content")]//a[{dialects_text}]\n'
-    '   or .//span[contains(@class, "ib-content") and ({dialects_text})]\n'
-    '   or ancestor::li//span[contains(@class, "ib-content")]//a[{dialects_text}]\n'  # noqa: E501
-    '   or ancestor::li//span[contains(@class, "ib-content") and ({dialects_text})]\n'  # noqa: E501
-    '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'
-    '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'
-    '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))'  # noqa: E501
+    f"  ({_on_own_line(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {_on_own_line(_TEXT_DIALECT_LABEL)}\n"
+    f"   or {_on_enclosing_li(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {_on_enclosing_li(_TEXT_DIALECT_LABEL)}\n"
+    f"   or (not({_on_own_line(_LINKED_LABEL)})\n"
+    f"       and not({_on_enclosing_li(_LINKED_LABEL)})))"
 )
 _PHONEMES_REGEX = r"/(.+?)/"
 _PHONES_REGEX = r"\[(.+?)\]"
@@ -197,7 +227,8 @@ class Config:
                 dialects_text=" or ".join(
                     f'contains(text(), "{d.strip()}")'
                     for d in dialect.split("|")
-                )
+                ),
+                linked_label=linked_label(NON_ACCENT_LINKS.get(language, ())),
             )
             logging.info("Dialect(s): %r", dialect)
 

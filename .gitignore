@@ -17,3 +17,4 @@ data/frequencies/tsv/*
 data/frequencies/tgz/*
 data/morphology/tsv/*
 data/scrape/lib/unscraped.json
+data/scrape/big_scrape_run/

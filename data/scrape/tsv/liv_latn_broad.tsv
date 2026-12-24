@@ -92,6 +92,7 @@ Vāldakrīevmō	v ɑː l d ɑ k r iːˀ e v m ɒː
 Vāldamer	v ɑː l d ɑ m eˀ r
 Vēna	v eː n ɑ
 Vǟnta	v æː n t ɑ
+a	ɑ
 ab	ɑˀ b
 abbõnd	ɑˀ bː ə n d
 abbõnz	ɑˀ bː ə n z
@@ -264,6 +265,8 @@ eļ	e ʎ
 eļkõ	e ʎ k ə
 eļm	e ʎ m
 eļļõ	e ʎː ə
+eņtš	e ɲ t͡ʃ
+eņtšõn	e ɲ t͡ʃ ə n
 ežmi	eˀ ʒ m i
 ežmõks	eˀ ʒ m ə k s
 ežōrõn	eˀ ʒ ɒːˀ r ə n
@@ -404,6 +407,7 @@ joud	j o u d
 joudzi	j o u d z i
 joudõ	j o u d ə
 joug	j oˀ u ɡ
+jougnaigā	j oˀ u ɡ n ɑ i ɡ ɑː
 jougūzõ	j o u ɡ uː z ə
 joutõm	j o u t ə m
 joutõmläpš	j o u t ə m l æ p ʃ
@@ -432,6 +436,7 @@ jērnaz	j eː r n ɑ z
 jōdõ	j ɒːˀ d ə
 jōlõks	j ɒː l ə k s
 jōra	j ɒː r ɑ
+jōranaigā	j ɒː r ɑ n ɑ i ɡ ɑː
 jōsõ	j ɒː s ə
 jōtaz	j oː t ɑ z
 jōḑ	j ɒː ɟ
@@ -518,6 +523,7 @@ kaš	k ɑ ʃ
 kažži	k ɑˀ ʒː i
 kațki	k ɑ c k i
 kațļā	k ɑ c ʎ ɑː
+keg	k eˀ ɡ
 keijõ	k e i j ə
 kejā	k e j ɑː
 kem	k e m
@@ -526,6 +532,7 @@ kengmõd	k e n ɡ m ə d
 kengõ	k e n ɡ ə
 kengšepā	k e n ɡ ʃ e p ɑː
 kerk	k e r k
+kertõ	k e r t ə
 kerīkšõ	k e r iː k ʃ ə
 keržõ	k eˀ r ʒ ə
 kež	k eˀ ʒ
@@ -581,6 +588,7 @@ kitsāstiz	k i t s ɑː s t i z
 kitsāz	k i t s ɑː z
 kittõ	k i tː ə
 kittõb	k i tː ə b
+kiuņõ	k iˀ u ɲ ə
 kiužõ	k i u ʒ ə
 kiv	k iˀ v
 kizlõ	k iˀ z l ə
@@ -616,6 +624,7 @@ kramā	k r ɑ m ɑː
 krupā	k r u p ɑː
 kruțk	k r u c k
 krämp	k r æ m p
+krõbīž	k r ɯ b iː ʒ
 krīzdag	k r iː z d ɑ ɡ
 krōipa	k r ɒː i p ɑ
 krūogõ	k r uː o ɡ ə
@@ -626,6 +635,7 @@ kubbõ	k uˀ bː ə
 kubs	k uˀ b s
 kud	k uˀ d
 kuddõ	k uˀ dː ə
+kudām	k u d ɑː m
 kui	k u i
 kuigid	k u i ɡ i d
 kuijõ	k u i j ə
@@ -878,6 +888,7 @@ laggõd	l ɑˀ ɡː ə d
 lagtõ	l ɑˀ ɡ t ə
 laid	l ɑ i d
 laidõr	l ɑ i d ə r
+laigit	l ɑˀ i ɡ i t
 laigā	l ɑ i ɡ ɑː
 laint	l ɑ i n t
 laitõ	l ɑ i t ə
@@ -906,6 +917,7 @@ lešk	l e ʃ k
 lešknai	l e ʃ k n ɑ i
 ležgli	l eˀ ʒ ɡ l i
 ležgõl	l eˀ ʒ ɡ ə l
+lețkēļ	l e c k eː ʎ
 libḑi	l iˀ b ɟ i
 lid	l iˀ d
 liegā	l i e ɡ ɑː
@@ -955,10 +967,12 @@ läbḑi	l æˀ b ɟ i
 läpš	l æ p ʃ
 läul	l æ u l
 lõks	l ɯ k s
+lõpsnā	l ɯ p s n ɑː
 lõuglõ	l ɯ u ɡ l ə
 lõvvõ	l ɯˀ vː ə
 lāipa	l ɑː i p ɑ
 lāiska	l ɑː i s k ɑ
+lāista	l ɑː i s t ɑ
 lāmbaz	l ɑː m b ɑ z
 lānga	l ɑː n ɡ ɑ
 lēba	l eː b ɑ
@@ -1030,12 +1044,14 @@ madāltõ	m ɑ d ɑː l t ə
 mag	m ɑˀ ɡ
 maggõ	m ɑˀ ɡː ə
 magḑi	m ɑˀ ɡ ɟ i
+magḑit	m ɑˀ ɡ ɟ i t
 magḑõ	m ɑˀ ɡ ɟ ə
 maigāz	m ɑ i ɡ ɑː z
 maij	m ɑ i j
 maits	m ɑ i t s
 maitsõ	m ɑ i t s ə
 maks	m ɑ k s
+makstõd	m ɑ k s t ə d
 maksõ	m ɑ k s ə
 maksā	m ɑ k s ɑː
 mantõl	m ɑ n t ə l
@@ -1134,6 +1150,7 @@ mūlda	m uː l d ɑ
 mūliņ	m uː l i ɲ
 mūnda	m uː n d ɑ
 mūndakõrd	m uː n d ɑ k ɯ r d
+mūnāigast	m uː n ɑː i ɡ ɑ s t
 mūoštõks	m uː o ʃ t ə k s
 mūpõ	m uː p ə
 mūtõ	m uː t ə
@@ -1281,12 +1298,16 @@ ouk	o u k
 ouki	o u k i
 ounõmōŗa	oˀ u n ə m ɒː rʲ ɑ
 ounõz	oˀ u n ə z
+our	o u r
 outõ	o u t ə
 outō	o u t oː
 outōbus	o u t oː b u s
+ouŗ	o u rʲ
 ouŗõ	o u rʲ ə
 ov	oˀ v
 ovpū	oˀ v p uː
+ovstõ	oˀ v s t ə
+ovstõd	oˀ v s t ə d
 ovār	o v ɑː r
 ovāri	o v ɑː r i
 ovāt	o v ɑː t
@@ -1309,6 +1330,7 @@ pakkõ	p ɑ kː ə
 pakānd	p ɑ k ɑː n d
 paldīņ	p ɑ l d iː ɲ
 palg	p ɑ l ɡ
+palkõ	p ɑ l k ə
 pallõ	p ɑ lː ə
 pallõ	p ɑˀ lː ə
 palā	p ɑ l ɑː
@@ -1442,6 +1464,7 @@ pāvest	p ɑː v e s t
 pēgal	p eː ɡ ɑ l
 pēgõz	p eːˀ ɡ ə z
 pēļ	p eː ʎ
+pēļi	p eː ʎ i
 pīedrõb	p iː e d r ə b
 pīemdõ	p iːˀ e m d ə
 pīendrõks	p iː e n d r ə k s
@@ -1638,6 +1661,7 @@ rōgõz	r ɒː ɡ ə z
 rōgõz	r ɒːˀ ɡ ə z
 rōibõ	r ɒː i b ə
 rōntõz	r ɒː n t ə z
+rōnõz	r ɒːˀ n ə z
 rōstõ	r ɒː s t ə
 rōviņtõ	r ɒː v i ɲ t ə
 rōz	r ɒː z
@@ -1775,6 +1799,7 @@ sulā	s u l ɑː
 sulātõ	s u l ɑː t ə
 sumār	s u m ɑː r
 suodā	s u o d ɑː
+suodāmīez	s u o d ɑː m iː e z
 suoimõ	s u o i m ə
 suotkõ	s u o t k ə
 suoļg	s u o ʎ ɡ
@@ -1783,6 +1808,8 @@ suoŗm	s u o rʲ m
 sušā	s u ʃ ɑː
 suž	s uˀ ʒ
 svarrõ	s v ɑˀ rː ə
+svarā	s v ɑ r ɑː
+svinā	s v i n ɑː
 sä	s æ
 sädgõz	s æˀ d ɡ ə z
 sältõ	s æˀ l t ə
@@ -1956,6 +1983,7 @@ tukkõ	t u kː ə
 tulbi	t uˀ l b i
 tulk	t u l k
 tulkõ	t u l k ə
+tulnaigā	t uˀ l n ɑ i ɡ ɑː
 tulūks	t u l uː k s
 tundtõb	t u n d t ə b
 tundõ	t u n d ə
@@ -2025,6 +2053,7 @@ tōla	t ɒː l ɑ
 tōmi	t ɒːˀ m i
 tōvaz	t oː v ɑ z
 tōvaz	t ɒː v ɑ z
+tōți	t ɒː c i
 tšoļk	t͡ʃ o ʎ k
 tšūrtša	t͡ʃ uː r t͡ʃ ɑ
 tūgõ	t uːˀ ɡ ə
@@ -2032,6 +2061,7 @@ tūgõpǟva	t uːˀ ɡ ə p æː v ɑ
 tūima	t uː i m ɑ
 tūlda	t uː l d ɑ
 tūldõ	t uː l d ə
+tūo	t uː o
 tūodõ	t uː o d ə
 tūoigõz	t uːˀ o i ɡ ə z
 tūoimki	t uː o i m k i
@@ -2061,6 +2091,7 @@ ud	uˀ d
 uddi	uˀ dː i
 udār	u d ɑː r
 uid	u i d
+uigõ	u i ɡ ə
 uikõ	u i k ə
 uim	u i m
 ukkõ	u kː ə
@@ -2103,11 +2134,13 @@ vadā	v ɑ d ɑː
 vag	v ɑˀ ɡ
 vagtõ	v ɑˀ ɡ t ə
 vagā	v ɑ ɡ ɑː
+vagāŗ	v ɑ ɡ ɑː rʲ
 vaidlõ	v ɑ iˀ d l ə
 vaidõ	v ɑˀ i d ə
 vaigā	v ɑ i ɡ ɑː
 vail	v ɑˀ i l
 vaild	v ɑˀ i l d
+vaili	v ɑˀ i l i
 vailõ	v ɑˀ i l ə
 vaim	v ɑ i m
 vaimi	v ɑˀ i m i
@@ -2202,6 +2235,7 @@ virgõ	v i r ɡ ə
 virpõļ	v i r p ə ʎ
 viskõ	v i s k ə
 vitsā	v i t s ɑː
+vizzit	v iˀ zː i t
 vizzõ	v iˀ zː ə
 vizā	v i z ɑː
 vizākuodā	v i z ɑː k u o d ɑː
@@ -2314,6 +2348,7 @@ ykš	y k ʃ
 z	z
 zilb	z i l b
 zirmi	z i r m i
+zort	z o r t
 zup	z u p
 zäp	z æ p
 zēp	z eː p
@@ -2346,6 +2381,7 @@ zōigõ	z ɒː i ɡ ə
 äp	æ p
 ärb	æ r b
 ät	æ t
+ätsmingi	æ t s m i n ɡ i
 õ	ə
 õ	ɯ
 õbbi	ɯˀ bː i
@@ -2366,6 +2402,9 @@ zōigõ	z ɒː i ɡ ə
 āigal	ɑː i ɡ ɑ l
 āigarōntõz	ɑː i ɡ ɑ r ɒː n t ə z
 āigast	ɑː i ɡ ɑ s t
+āigastkim	ɑː i ɡ ɑ s t k i m
+āigastsadā	ɑː i ɡ ɑ s t s ɑ d ɑː
+āigasttūontõ	ɑː i ɡ ɑ s t t uːˀ o n t ə
 āigiņ	ɑː i ɡ i ɲ
 āina	ɑː i n ɑ
 āinagi	ɑː i n ɑ ɡ i
@@ -2394,6 +2433,7 @@ zōigõ	z ɒː i ɡ ə
 ēviļ	eː v i ʎ
 ēviļtõ	eː v i ʎ t ə
 ēļ	eː ʎ
+ēņtšta	eː ɲ t͡ʃ t ɑ
 ēņõz	eːˀ ɲ ə z
 ēḑtõ	eːˀ ɟ t ə
 ēḑõ	eːˀ ɟ ə
@@ -2405,6 +2445,7 @@ zōigõ	z ɒː i ɡ ə
 īdlimi	iːˀ d l i m i
 īdskubs	iːˀ d s k uˀ b s
 īdtuoistõnz	iːˀ d t u o i s t ə n z
+īdtuoiz	iːˀ d t u o i z
 īdtõluggõ	iːˀ d t ə l uˀ ɡː ə
 īdõks	iːˀ d ə k s
 īdõkskimdõ	iːˀ d ə k s k i m d ə
@@ -2430,6 +2471,7 @@ zōigõ	z ɒː i ɡ ə
 īrgandõks	iː r ɡ ɑ n d ə k s
 īt	iːˀ t
 īti	iːˀ t i
+ītõ	iːˀ t ə
 īņõkst	iː ɲ ə k s t
 īņõz	iː ɲ ə z
 īņõzkilliji	iː ɲ ə z k iˀ lː i j i

@@ -133,11 +133,11 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
@@ -150,22 +150,21 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
                 "  and\n"
-                '  (.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]\n'  # noqa: E501
-                '   or .//span[contains(@class, "ib-content") and (contains(text(), "US"))]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content")]//a[contains(text(), "US")]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content") and (contains(text(), "US"))]\n'  # noqa: E501
-                '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'  # noqa: E501
-                '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'  # noqa: E501
-                '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))\n'  # noqa: E501
+                '  (count(.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "US")])\n'  # noqa: E501
+                '   or count(.//span[contains(@class, "ib-content") and (contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "US"))])\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content")]//a[contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "US")])]\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content") and (contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "US"))])]\n'  # noqa: E501
+                '   or (not(count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a]))\n'  # noqa: E501
+                '       and not(ancestor::li[count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a])])))\n'  # noqa: E501
                 "]\n"
             ),
         ),
@@ -174,29 +173,30 @@ def test_ipa_regex(narrow, ipa_regex, word_in_ipa):
             (
                 "\n(//li|//p)[\n"
                 "  (.|span)[sup[a[\n"
-                '    @title = "Appendix:English pronunciation"\n'
+                '    @title = "Appendix:French pronunciation"\n'
                 "    or\n"
-                '    @title = "wikipedia:English phonology"\n'
+                '    @title = "wikipedia:French phonology"\n'
                 "    or\n"
-                '    @title = "w:English language"\n'
+                '    @title = "w:French language"\n'
                 "  ]]]\n"
                 "  and\n"
                 '  span[contains(@class, "IPA")]\n'
                 "  and\n"
-                '  (.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]\n'  # noqa: E501
-                '   or .//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]\n'  # noqa: E501
-                '   or ancestor::li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]\n'  # noqa: E501
-                '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'  # noqa: E501
-                '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'  # noqa: E501
-                '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))\n'  # noqa: E501
+                '  (count(.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")])\n'  # noqa: E501
+                '   or count(.//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))])\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")]) > count(.//li//span[contains(@class, "ib-content")]//a[contains(text(), "General American") or contains(text(), "US")])]\n'  # noqa: E501
+                '   or ancestor::li[count(.//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))]) > count(.//li//span[contains(@class, "ib-content") and (contains(text(), "General American") or contains(text(), "US"))])]\n'  # noqa: E501
+                '   or (not(count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a]))\n'  # noqa: E501
+                '       and not(ancestor::li[count(.//span[contains(@class, "ib-content")][.//a]) > count(.//li//span[contains(@class, "ib-content")][.//a])])))\n'  # noqa: E501
                 "]\n"
             ),
         ),
     ],
 )
 def test_pron_xpath_selector(dialect, expected_pron_xpath_selector):
-    config = config_factory(key="en", dialect=dialect)
+    # French has no NON_ACCENT_LINKS, so the fallback's linked-label test is
+    # the bare one. English's is covered by the HTML-based tests below.
+    config = config_factory(key="fr", dialect=dialect)
     assert config.pron_xpath_selector == expected_pron_xpath_selector
 
 
@@ -371,6 +371,105 @@ def test_general_outer_dialect_selection():
     assert "/bʌs/" in us_nodes[0].text
 
 
+def _accent_label(text: str) -> str:
+    return (
+        '<span class="ib-content"><span class="usage-label-accent">'
+        f'<a title="w:{text}">{text}</a></span></span>'
+    )
+
+
+def _plain_qualifier(text: str) -> str:
+    return f'<span class="ib-content">{text}</span>'
+
+
+_KEY = '<sup><a title="Appendix:English pronunciation">key</a></sup>'
+
+
+def _texts(tree: HTMLTree, config) -> list[str]:
+    """The IPA text of each pronunciation line the config selects."""
+    return [
+        ipa.text
+        for node in tree.xpath(config.pron_xpath_selector)
+        for ipa in node.xpath('span[contains(@class, "IPA")]')
+    ]
+
+
+# Modeled on "horror" (2026-12-14): accent headers "(UK)" and "(US)" nested
+# under one general line, each with regional lines below. The "(US)" header
+# is in the general line's subtree but not on its own line, so it says
+# nothing about the "(Wales)" line under "(UK)". The headers are linked on
+# the live page; plain-text headers exercise the text-label check.
+def _sibling_accent_headers_html(header) -> str:
+    return f"""
+<ul>
+<li>enPR: hŏr-ər
+<ul>
+<li>{header("UK")}
+<ul>
+<li>{_accent_label("Received Pronunciation")}{_KEY}
+<span class="IPA">/ˈhɒɹə/</span></li>
+<li>{_accent_label("Wales")}{_KEY}<span class="IPA">/ˈhɒɾə/</span></li>
+</ul>
+</li>
+<li>{header("US")}
+<ul>
+<li>{_accent_label("New York City")}{_KEY}<span class="IPA">/ˈhɑɹɚ/</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>enPR: hôr-ər
+<ul>
+<li>{_accent_label("General American")}{_KEY}
+<span class="IPA">/ˈhoɹɚ/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+@pytest.mark.parametrize(
+    "header", [_accent_label, _plain_qualifier], ids=["linked", "plain"]
+)
+def test_sibling_accent_headers_dialect_selection(header):
+    tree = HTMLTree(lxml_html.fromstring(_sibling_accent_headers_html(header)))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == ["/ˈhɑɹɚ/", "/ˈhoɹɚ/"]
+    assert _texts(tree, config_uk) == ["/ˈhɒɹə/", "/ˈhɒɾə/"]
+
+
+# Modeled on "conscript" (2026-12-14): a noun group with RP and US lines, and
+# a verb group with a general line and a "(US)" audio line. The audio label
+# is a sibling of the general verb line, so it neither makes that line US nor
+# keeps it out of the UK file through the "no accent" fallback.
+_SIBLING_AUDIO_LABEL_HTML = f"""
+<ul>
+<li>{_plain_qualifier("noun")}:
+<ul>
+<li>{_accent_label("Received Pronunciation")}{_KEY}
+<span class="IPA">/ˈkɒnskɹɪpt/</span></li>
+<li>{_accent_label("US")}{_KEY}<span class="IPA">/ˈkɑnskɹɪpt/</span></li>
+</ul>
+</li>
+<li>{_plain_qualifier("verb")}:
+<ul>
+<li>{_KEY}<span class="IPA">/kənˈskɹɪpt/</span></li>
+<li>Audio ({_accent_label("US")})</li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_sibling_audio_label_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_SIBLING_AUDIO_LABEL_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == ["/ˈkɑnskɹɪpt/", "/kənˈskɹɪpt/"]
+    assert _texts(tree, config_uk) == ["/ˈkɒnskɹɪpt/", "/kənˈskɹɪpt/"]
+
+
 @pytest.mark.skipif(not can_connect_to_wiktionary(), reason="need Internet")
 def test_american_english_dialect_selection():
     # Pick a word for which Wiktionary has dialect-specified pronunciations
@@ -477,3 +576,103 @@ def test_language(expected_language, keys):
     for key in keys:
         config = config_factory(key=key)
         assert config.language == expected_language, f"key = {key}"
+
+
+# A UK line with a US variant nested under it. The variant's "(US)" label is
+# not on the UK line's own line, so the UK pron stays out of the US file.
+# (The nested line itself is matched for both dialects: its own "(US)" label,
+# and the "(UK)" label it inherits from the line it is nested under.)
+_NESTED_VARIANT_LABEL_HTML = f"""
+<ul>
+<li>{_accent_label("UK")}{_KEY}<span class="IPA">/ˈtɒmɑːtəʊ/</span>
+<ul>
+<li>{_accent_label("US")}{_KEY}<span class="IPA">/təˈmeɪtoʊ/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_nested_variant_label_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_NESTED_VARIANT_LABEL_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    assert _texts(tree, config_us) == ["/təˈmeɪtoʊ/"]
+
+
+# Modeled on "be" (2026-12-18): a general "(stressed form)" line whose label is
+# linked like an accent label, with RP and GA audio lines nested below. The
+# label names a form found in every accent, so the line falls under the "no
+# accent" fallback for both dialects.
+_LINKED_NON_ACCENT_QUALIFIER_HTML = f"""
+<ul>
+<li>{_accent_label("stressed form")}{_KEY}<span class="IPA">/ˈbiː/</span>
+<ul>
+<li>Audio ({_accent_label("Received Pronunciation")})</li>
+<li>Audio ({_accent_label("General American")})</li>
+</ul>
+</li>
+<li>{_plain_qualifier("unstressed form")}
+<ul>
+<li>{_accent_label("weak vowel distinction")}{_KEY}
+<span class="IPA">/ˈbɪ/</span></li>
+<li>{_accent_label("weak vowel merger")}{_KEY}
+<span class="IPA">/ˈbə/</span></li>
+</ul>
+</li>
+</ul>
+"""
+
+
+def test_linked_non_accent_qualifier_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_LINKED_NON_ACCENT_QUALIFIER_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    expected = ["/ˈbiː/", "/ˈbɪ/", "/ˈbə/"]
+    assert _texts(tree, config_us) == expected
+    assert _texts(tree, config_uk) == expected
+
+
+# A label that links an accent as well as a non-accent qualifier is an accent
+# label. A label that links only a regional variant ("cot–caught merger", North
+# American) is one too, so neither line reaches the other dialect's file.
+_MIXED_AND_REGIONAL_QUALIFIER_HTML = f"""
+<ul>
+<li><span class="ib-content"><span class="usage-label-accent">
+<a title="w:Received Pronunciation">Received Pronunciation</a>,
+<a title="w:Stress and vowel reduction in English">stressed form</a>
+</span></span>{_KEY}<span class="IPA">/ˈæn/</span></li>
+<li>{_accent_label("cot–caught merger")}{_KEY}
+<span class="IPA">/ˈbɑstən/</span></li>
+</ul>
+"""
+
+
+def test_mixed_and_regional_qualifier_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_MIXED_AND_REGIONAL_QUALIFIER_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == []
+    assert _texts(tree, config_uk) == ["/ˈæn/"]
+
+
+# A label with text of its own next to a linked "weak form" still counts as an
+# accent label: "some accents" is not a general pron, and an unlinked
+# "Scotland" is an accent. So neither line reaches the UK or US file.
+_OWN_TEXT_WITH_NON_ACCENT_LINK_HTML = f"""
+<ul>
+<li><span class="ib-content"><span class="usage-label-accent">some accents,
+<a title="w:Stress and vowel reduction in English">weak form</a>
+</span></span>{_KEY}<span class="IPA">/x/</span></li>
+<li><span class="ib-content"><span class="usage-label-accent">Scotland,
+<a title="w:Stress and vowel reduction in English">weak form</a>
+</span></span>{_KEY}<span class="IPA">/y/</span></li>
+</ul>
+"""
+
+
+def test_own_text_with_non_accent_link_dialect_selection():
+    tree = HTMLTree(lxml_html.fromstring(_OWN_TEXT_WITH_NON_ACCENT_LINK_HTML))
+    config_us = config_factory(key="en", dialect="US | General American")
+    config_uk = config_factory(key="en", dialect="UK | Received Pronunciation")
+    assert _texts(tree, config_us) == []
+    assert _texts(tree, config_uk) == []

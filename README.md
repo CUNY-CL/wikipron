@@ -14,7 +14,7 @@ dictionaries mined using this tool.
 
 -   [Command-line tool](#command-line-tool)
 -   [Python API](#python-api)
--   [Data](#data) of over 5 million word pronunciation pairs from 348 languages
+-   [Data](#data) of over 6.8 million word pronunciation pairs from 429 languages
 -   [Models](#models)
 -   [Development](#development)
 
@@ -160,8 +160,8 @@ yourself, you may obtain the latest source code through GitHub and `git`:
 3.  Set up a Python virtual environment. We recommend using [uv](https://docs.astral.sh/uv/):
 
     ```bash
-    uv python install 3.14
-    uv venv --python 3.14
+    uv python install 3.15
+    uv venv --python 3.15
     source .venv/bin/activate
     ```
 
@@ -169,8 +169,20 @@ yourself, you may obtain the latest source code through GitHub and `git`:
     core and dev dependencies:
 
     ```bash
-    uv pip install -e ".[dev]"
+    uv pip install -e . --group dev
     ```
+
+5.  (Optional) A few scripts under [`data/`](data/) need packages that
+    WikiPron itself doesn't use: ipapy (`data/phones/`), and PrettyTable
+    and Pynini (`data/covering_grammar/`). To install them as well:
+
+    ```bash
+    uv pip install --group extras
+    ```
+
+    This installs Pynini only on Linux, and PyPI doesn't have Pynini wheels
+    for every Python version and architecture. Where PyPI has none, install
+    Pynini with conda instead: `conda install -c conda-forge pynini`.
 
 We keep track of notable changes in
 [`CHANGELOG.md`](https://github.com/CUNY-CL/wikipron/blob/master/CHANGELOG.md).

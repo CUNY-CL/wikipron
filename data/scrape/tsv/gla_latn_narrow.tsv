@@ -1,6 +1,5 @@
 Alasdair	e æ̞ l̪ˠ ə s̪ t̪ æ ɾʲ ~ e æ̞ l̪ˠ ə s̪ t̪ æ ʒ
 Alasdair	ɑˀ l̪ˠ ə s̪ t̪ ə ɾ
-Alasdair	ɛ l̪ˠ ɪ s̪ t̪ ɪ ç
 Bealltainn	b̥ ɛ ʊ l̪̊ˠ d̪̊ ɪ ɲ̊
 Bealltainn	b̥ʲ e̯ æ u l̪̊ˠ t̪ ɪ ɲ
 Beurla	b̥ eː r̥ˠ l̪ˠ ʌ
@@ -17,11 +16,12 @@ Dùghall	d̪̊ uˑ ə l̪ˠ
 Dùghlas	t̪ uː l̪ˠ ə s̪
 Ealasaid	e æ̞ l̪ˠ ə s̪ æ tʲ
 Iain	i̯ ɑː ɲ
-Leòdhas	ʎ ɵ ʉ ə s̪ ˥˧
-Leòdhas	ʎ ɵ ʉ ə s̪ ˦˥˨
+Leòdhas	ʎ ɵ ʉ ˥˧ ə s̪
+Leòdhas	ʎ ɵ ʉ ˦˥˨ ə s̪
 Màthair	m ãː h ɪ ɾʲ
-Mòr	m oː r
 Niall	ɲ ĩ ʊ̃ l̪ˠ
+Ratharsaigh	rˠ a ɑ ʂ e
+Ratharsair	rˠ a ɑ ʂ ɪ ɾʲ
 Ruairidh	rˠ ʊ ɔ̝̈ ð i
 Ruairidh	ɾ ʉ ɤ ð i
 Ungair	u ŋ ɡ ɪ ɾʲ
@@ -41,20 +41,19 @@ adhbart	ɤː b̥ ə ʈ
 agaibh	a ɡ̊ ʊ
 agairt	a k ə ʈ
 aghaidh	ɤ ʔ ɤ ç
-aghaidh	ʏ ʔ ʏ ç
+aghaidh	ʏ ʔ ÿ ç
 aibhnichean	oˑ ɲ dʲ ʑ ə n
 aibhnichean	ɤ i ɲ ə n
-aig	æ kʲ
 aimhreit	a i ɲ dʲ ʒ e tʲ
 aimhreit	ã ĩ dʲ ʒ e tʲ
 aimsir	æ m æ ʃ ɪ ɾʲ
 ainneamh	ã ɲ ʉ v
 ainneamh	æ̃ ɲ ʉ
-aire	a ð ə
+ainneamh	ɛˀ ɲ ə v
 airson	e ʂˠ ɔ n
 airson	ɔ ɽ ʂ ɔ n
-airson	ə ɾʲ s̪ ɔ̝ n
-aithneachadh	ɛ ɲ ʌ x ə ɣ
+airson	ɛ ʂ ɔ n
+aithne	ɛˀ ɲ ə
 amh	ã v̥
 amh	ɛ̃ v̥
 amharc	ɛˀ r ʌ x ɡ̥
@@ -76,10 +75,18 @@ aran	a ˧˥ ɾ a n ˥˩
 aran	ɑˀ ɾ ɑ n
 ars	ɔ s̪ˠ
 arsa	ɔ s̪ˠ ə
+arspag	ɑ ʂˠ p a k
+athair	a h a ð̥ʲ
+athair	a h ə ð̥ʲ
+athair	ɑ ʔ ɑ ɾ
 baile	b̥ aˀ l̠ʲ ɪ
 bailtean	b̥ a l̥ tʲ ə n
-bainne	b̥ aˀ ɲ ɪ̈
+bainne	b̥ ɔ̃ ɲʲ ə
+balach	b̥ ɑ lˠ ə x
 balach	b̥ ɑ l̪ˠ ə x
+balach	b̥ ɑˀ l̪ˠ ə x
+balaich	b̥ aˀ l̪ˠ ɪ ç
+balaich	b̥ ɑˀ l̪ˠ i
 bambù	p a m b uː
 banabaidh	b̥ ɑ̃ n̪ˠ ɑ̃ b̥ i
 banntrach	b̥ ã ũ n̪ˠ d̪ ɾ ʌ x
@@ -100,6 +107,8 @@ beinn	b̥ ẽ̠ ĩ ɲ
 beò	b̥ i̯ ɔː
 beò	b̥ ɪ̯ ɔˑ
 bheil	v e l̥
+bheir	f e ʔ i ɾ
+bheir	v e ð̥ʲ
 bhite	v i ç t ç ə
 bhite	v i ç t ə
 bhuaibh	f ɞ i v
@@ -121,14 +130,13 @@ bodha	b̥ oː ˥˧
 bodha	b̥ oː ˦˥˨
 bonn	p ɔ̃ ʊ̃ n̪ˠ
 breabadair	b̥ ð æ b̥ ə t̪ a ð
-breac	b̥ ð e̞ h k
-breac	b̥ ɾʲ ɛ x k ~ b̥ ʒ ɛ x k
 breug	b̥ ʒ i a k
 breug	p ð̥ i a k
 briogais	pʰ ð̥ i k ɪ ʃ
 briogais	pʰ ð̥ ɨ k ɪ ʃ
 bruich	b̥ ɾ ʉ ç
 bruich	pʰ ɾ ʉ ç
+bràthair	b̥ ɾ aː h ə ð̥ʲ
 bròn	b̊ ɾ ɔː n
 brùchd	p ð̥ ʉː x k
 buain	b̥ ũ ɘ̃ ɲ
@@ -140,9 +148,9 @@ buntàta	b̥ ə n̪̊ˠʰ aːʰ t̪ ə
 bòrd	b̥ ɔː rˠ ʂ t̪
 bòrd	b̥ ɔː r̥ˠ t̪
 bòrd	b̥ ɔː ɹ t̪
-bòrd	b̥ ɔː ɻ ʈ
+bòrd	b̥ ɔː ɻ ʈˠ
 bòrd	b̥ ɔː ʂ t̪
-bòrd	b̥ ɔː ʈ
+bòrd	b̥ ɔː ʈˠ
 bòrd	b̥ ɔˑ r̥ˠ ʃ d̪̊
 bùird	b̥ uː rˠ ʂ tʲ
 bùird	b̥ uː r̥ˠ tʲ
@@ -150,44 +158,51 @@ bùird	b̥ uː ɹ tʲ
 bùird	b̥ uː ɻ ʈ
 bùird	b̥ uː ʂ tʲ
 bùird	b̥ uː ʈ
-bùithtean	p ʉː h tʲ ə n
+bùithtean	b̥ ʉː h tʲ ə n
 bùth	p ʉː
 bùth	p ʉːᵊ
 caile	kʰ aˀ l̠ʲ ɪ
 cailleach	kʰ a ʎʲ ə x
 cait	k y̜ ɸ tʲ ʃ
+caitheamh	kʰ ɑ ʔ j ə ɣ
 cam	kʰ ã ũ m ~ kʰ æ̃ ũ m
 carson	kʰ a s̪ˠ ɔ̝ n
-carson	kʰ ɔ ɽ ʂ ɔ n
+carson	kʰ ɔ ʂ ɔ n
+carson	ɡ̊ ɔ ʂ ɔ n
 cat	k ʏ̞ ɸ d̪̊
 cead	kʲʰ æ t̪
+ceangail	kʲʰ ĩ ˧˥ a l ˥˩
+ceangail	kʲʰ ɛ ʔ ɛ l
 ceangal	kʲʰ ĩ ˧˥ a l̪ˠ ˥˩
-ceangal	kʲʰ ɛ̃ˑ ə l̪ˠ
+ceangal	kʲʰ ɛ ʔ ɛ l̪ˠ
 ceannach	kʲʰ ɑ̃ n̪ˠ ə x
 ceannruisgte	kʲʰ æ̃ ũ ɾ i ʃ kʲ
 cearc	kʲʰ æ ɾ̥ k
 cearc	kʲʰ æ ɾ̥ x k
-ceart	kʲʰ ä ɻ ʂ ʈ
-ceart	kʲʰ ä ʂ ʈ
+ceart	kʲʰ ä ɻ ʂ t̪
+ceart	kʲʰ ä ʂ t̪
+ceart	kʲʰ ä ʂˠ ʈˠ
 ceart	kʲʰ æ s̪ˠ t̪
 ceart	kʲʰ æ ɻ ʂ t̪
 ceart	kʲʰ æ ʂ t̪
 ceathramh	kʲʰ ɛ ɾ̥ h u
+ceathramh	kʲʰ ɛˀ ɾ ɑ
 ceathrar	kʲʰ æ ɾ ə ð̥ʲ
 ceathrar	kʲʰ æ ɾ̥ h ə ð̥ʲ
 ceathrar	kʲʰ ɛ ɾ̥ h ə ɹ̝ʲ ~ kʲʰ ɛ ɾ̥ h ə j
-ceithir	kʲʰ ɛ h ə ð̥ʲ
+ceithir	kʲʰ e h ə ð̥ʲ
 ceàrr	kʲʰ æː rˠ
 ceòthadh	kʲʰ ɔ̝ ə ɣ
 chaidh	x a ʔ ɪ ç
+cheangail	ç ĩ ˧˥ a l ˥˩
+cheangail	ç ɛ ʔ ɛ l
 cheist	ç e ʃ tʲ
 chreid	ɾ ɤ tʲ
-chuala	x u ə l̪ˠ
-chuala	x u ə l̪ˠ ʌ
 chumainn	x ʉ̃ m ɪ ɲ
+chunnaic	h ɛˀ n̪ˠ ɪ ɡ̊ʲ
 chunnaic	x ʊ̃ n̪ˠ i ɡ̊ʲ
 chòta	x ɔːʰ t̪ ə
-chùm	x ə̃ ʉ̃ m
+chùm	x ɞ̃ ʉ̃ m
 cinn	kʲʰ ẽ̠ ĩ ɲ
 cinnteach	kʲʰ j̯̊ ɪ̃ ĩ ɲ d̥ʲ ə x
 cinnteach	kʲʰ ĩː ɲ dʲ ʒ ʌ x
@@ -207,6 +222,7 @@ cloiche	kʰ l̪ˠ ɑ ç
 cloiche	kʰ l̪ˠ ɑ ç ə
 cnoc	kʰ ɾ ɔ̝̃ x k
 cnàimh	k ɾ ɛ̠ i v̥
+cnàimh	kʰ ðʲ ẽː v
 cnàimh	kʰ θʲ ɛ̃ː v
 cnò	k r u ʔ u
 cobhair	kʰ o ə rʲ
@@ -218,8 +234,9 @@ coimhead	kʰ ɑ ʔ i t̪
 coimhead	kʰ ɔ ʔ i t̪
 coimhead	kʰ ɔ̝̃ ĩ a t̪
 coimhead	kʰ ʉ̃ ˧˥ a t̪ ˥˩
-coimhearsnach	kʰ ɔ ʔ i rˠ t̪ n ɑ x
-coimhearsnach	kʰ ɔ ʔ ɪ ʂ n ʌ x
+coimhearsnach	k ɔ ʔ i rˠ t̪ n ɑ x
+coimhearsnach	k ɔ ʔ ɪ ʂ n ʌ x
+coimhearsnach	kʰ ɛ̃ ə ʂ n ə x
 coingeis	kʰ ɔ̝ ŋʲ ɡ̊ʲ e ʃ
 coinneal	kʰ ɵˀ ɲ ɑ l̪̊ˠ
 coinneamh	kʰ ɤ ɲ ʉ
@@ -227,10 +244,11 @@ coirce	k ɔ ç ɡ̊ʲ ɪ̈
 coire	kʰ oˀ ɾ ɪ
 coire	kʰ ʏˀ ɾ ɪ
 coitheanal	kʰ ɔ̃ h i n ɑ l̪ˠ
-comhairle	kʰ ɔ̃ˑ ə rˠ ʎ ə
-comhairle	kʰ ɔ̝̃ˑ ə r̥ˠ ʎ ʌ
+comhairle	kʰ ɔ̝̃ ə r̥ˠ ʎ ʌ
 comharra	k ɔ ʔ ɔ rˠ ə
 comharra	kʰ ɔ̝̃ h ɔ̝̃ rˠ ʌ
+comhartaich	kʰ ɔ̃ h ə ɻ ʈˠ i ç
+comhartaich	kʰ ɔ̃ h ə ʈˠ i ç
 conntraigh	kʰ õ ʊ̃ n̪ˠ t̪ ɾ a j
 conntraigh	kʰ ʊ̃ː n̪ˠ d̪̊ ɾ a j
 craobh	k ɾ ʏ̠ˑ v̥
@@ -256,15 +274,19 @@ cuimhne	kʰ ʉ i ɲ ʌ
 cumhachd	kʰ ũ h ʌ x k
 cumhang	kʰ ʉ̃ ə k
 curran	kʰ ʊ rˠ a n
+càirdean	kʰ aː ʈ ə n
+càirdeil	kʰ ɑː ʈ ɔ l
 còig	kʰ oːʲ ɡ̊ʲ
-còmhnard	kʰ õː ɳ ə ʈ
-còmhnard	kʰ õː ɳ̊ ʈ
+còmhnard	kʰ õː ɳ ə t̪
+còmhnard	kʰ õː ɳ̊ ʈˠ
 còrd	k ɔː ɹ d̪̊
 còta	kʰ ɔːʰ t̪ ə
 cùis	kʰ uː ʃ
 cùm	kʰ ə̃ ʉ̃ m
 daimh	d̪̊ ɛ̃ v̥
 dall	d̪̊ a lʷː
+dam	d̪̊ ã ũ m
+dam	d̪̊ æ̃ ũ m
 damh	d̪̊ ã v̥
 damh	d̪̊ ɛ̃ v̥
 daoine	d̪̊ ɘ̃ː ɲ ə
@@ -278,6 +300,8 @@ dheigheadh	j e ˧˥ ə ɣ ˥˩
 dhuibh	ɣ ʉ i v
 dhuinn	ɣ ʉ̃ ĩ ɲ
 dhòmhsa	ɣ ɔ̝̃ː s̪ ʌ
+diombuan	d̥ʲ ʒ ʉ m ɔ ɲ
+diorta	d̥ʲ ɤ r̪ˠ ʂ t̪
 dithis	d̥ʲ ʒ iˑ ɪ ʃ tʲ
 diùlt	d̥ʲ ʊ u l̪̊ˠ t̪
 diùltadh	d̥ʲ ɔ̃ ʊ̃ l̪̊ˠ t̪ ə ɣ
@@ -302,16 +326,16 @@ duirgh	d̪̊ ʉ ɾ ʉ j
 dèanadh	d̥ ʒ ɛˑ n ə ɣ
 dìomoladh	d̥ʲ ʒ ʉ m ɔ l̪ˠ ə ɣ
 dòrn	d̪̊ ɔː r̥ˠ n̪̊ˠ
-dòrn	d̪̊ ɔː ɳ
-dòrn	d̪̊ ɔː ɻ ɳ
+dòrn	d̪̊ ɔː ɳˠ
+dòrn	d̪̊ ɔː ɻ ɳˠ
 dùil	d̪̊ uː l
 dùmhail	t̪ ũ ə l
 dùsgadh	d̥ ʉː s̪ k ə ɣ
 dùthcha	t̪ ʉː x
-each	æ x
-each	ɛ ə x
+each	ᵋa x
 eagal	ë k ə l̪ˠ
-eaglais	ë k l̪ˠ ɪ ʃ
+eaglais	ë k l̪ˠ i ʃ
+eaglais	ë k ə l̪ˠ i ʃ
 eala	e æ̞ l̪ˠ ʌ
 eala	e̯ a l̪ˠ ə
 eala	i̯ a l̪ˠ ə
@@ -322,11 +346,17 @@ earball	ɤ ɾ ɤ b̥ ə l̪ˠ
 earball	ɪ ɾ ɪ p ə l̪ˠ
 earball	ʉ ɾ ʉ p ə l̪ˠ
 earrach	e̯ æ rˠ ə x
+earrach	i̯ ä ɽ͡rˠ ə x
+earrach	i̯ ɑ ɽ͡rˠ ɔ x
 earrach	æ rˠ ʌ x
+eatarra	aʰ t̪ ə ɽ͡rˠ
 eigheanntach	e ʔ ə n̪ˠ d̪ ʌ x
 eil	e l̥
 eòin	e̯ õːʲ ɲʲ
 eòlas	e̯ ɔː l̪ˠ ə s̪
+eòrna	e ɔː r̥ˠ n̪ˠ ʌ
+eòrna	e ɔː ɳˠ ə
+eòrna	i̯ ɔː ɳˠ ə
 faigheadh	f e ʔ j ə ɣ
 faigheadh	f e ʔ ə ɣ
 faighinn	f ã ə n ˥˧
@@ -338,21 +368,23 @@ faireachdainn	f a ðʲ ɔ x k i ɲ
 falamh	f a ˧˥ l̪ˠ u ˥˩
 falbh	f a l̪ˠ a ˦˥
 falbhaidh	f ɑ l̪ˠ ɑ i
-fallain	f a l̪ˠ ɛ ɲ
 fallas	f ɑ l̪ˠ ə s̪
 falt	f o̞ l̪̊ˠ t̪
 falt	f ä l̪̊ˠ t̪
-farsaing	f a s̪ˠ u ɲ
+farsaing	f a s̪ˠ i ɲ
 farsaing	f a ʂ i kʲ
 farsaing	f a ʂ i ɲ
+farsaing	f ɑ ʂ i kʲ
 feadhainn	f j ʏ ʔ ʏ ɲ
+feadhainn	f ʏ ɲ
+feadhainn	f ʏ ʔ ʏ ɲ
 feamainn	f æ̃ m i ɲ
 feannadh	fʲ e̯ a n̪ˠ ə ɣ
 feannag	f e̯ æ n̪ˠ a k
 fhaide	æ tʲ ʌ
 fhreagair	ɾ ɤ ɡ̊ ə ð̥ʲ
-fiacail	f i ə h k ə̯ ɪ ʎ
-fiacail	f i əʰ k ə̯ ɪ ʎ
+fiacail	f i ə h k ə̯ i ʎ
+fiacail	f i əʰ k ə̯ i ʎ
 fiach	f i ʊ x ˧
 fiach	f i ʊ x ˧˥
 fiodh	f ɪ ɣ
@@ -384,19 +416,30 @@ foighidinn	f ɤː ˥˧ d̥ʲ ə n
 foighidinn	f ɤː ˦˥˨ d̥ʲ ə n
 fosgladh	f ʌ s k l̪ˠ ə ɣ
 fradharc	f ɾ ɤ ɾ ʌ x k
+fraineach	f ɾ ɔ ɲ̊ ʌ̝ x
+fraineach	f ɾ ɔˀ ɲ ɑ x
 freagairt	f ɾ e̠ k ə ɕ tʲ
 freagairt	f ɾ ɤ ɡ̊ ə ʈˠ
+freagairt	f ɾʲ e k ə ɻ ʈˠ
+freagairt	f ɾʲ e k ə ʈˠ
+freagairt	f ɾʲ e̠ k ə ʂ tʲ
 fuachd	f ʉ ø x k
 fuaigheal	f u ɑ l̪ˠ
 fuaighlidh	f u a l i
 fuaim	f u ɘ m
 fuineadair	f ʉ̃ ɲ ə t̪ a ð
+fuireach	f u ɾʲ ʌ x
+fuireach	f ʉ ðʲ ə x
+fuirich	f ʉ ðʲ i ç
 func	f ũ ŋ̊ k
 furasta	f æ ɾ ə s̪ t̪
 furasta	f ʉ ɾ ə s̪ t̪
 fèileadh	f eːⁱ l ə ɣ
 fèileadh	f j ɤ ʉ l ə ɣ
 fèileadh	f j ɵ ʊ l ə ɣ
+féileadh	f eːⁱ l ə ɣ
+féileadh	f j ɤ ʉ l ə ɣ
+féileadh	f j ɵ ʊ l ə ɣ
 fìon	f ĩ ũ n
 fòdhpa	f oˑ ə x ʌ
 fòdhpa	f ɔ̝ː h ə
@@ -414,9 +457,9 @@ gaoitheadh	ɡ̥ ʉ i h ə ɣ
 gaoitheadh	ɡ̥ ʉ i j ə ɣ
 gaol	k ɯ̽ː l̪ˠ
 geal	kʲ j ɑ l̪ˠ
-geamhradh	ɡ̊ʲ ɛ v ɪ̈ ɾ ɪ̈ ɣ
-geòidh	kʲ oː j
-geòidh	kʲ ɔː j
+geamhradh	ɡ̊ʲ e v ɪ̽ ɾ ɪ̈ ɣ
+geamhradh	ɡ̊ʲ ɛ v ɪ̽ ɾ ɪ̈ ɣ
+geòidh	ɡ̊ʲ ɔː i̯
 ghabhas	ɣ aˑ ə s
 gheibheadh	i̯ o ʔ ə ɣ
 glaodh	k l̪ˠ ɤː
@@ -435,13 +478,16 @@ gruag	ɡ̥ ɾ ʉ ɤ k
 grunnd	ɡ̊ ɾ ɔ̃ ʊ̃ n̪ˠ
 grànda	ɡ̊ ɾ aː n̪ˠ ʌ
 guaillean	ɡ̊ ʉ ø ʎ ə n
+guailnean	ɡ̊ ʉ ə ʎ ə n
 gual	k ʊ ɔ̝̈ l̪ˠ
 gualainn	ɡ̊ ʊ ɔ̝̈ l̪ˠ i ɲ
 gualann	ɡ̊ ʊ ɔ̝̈ l̪ˠ i ɲ
 guidhe	k ɨ j ə
-gunna	k ʊ̃ n̪ˠ ə
+gunna	ɡ̊ ʊ̃ n̪ˠ ə
+gàirdean	ɡ̊ ɑː ʈˠ a n
+gàirdean	ɡ̊ ɯː ɻ ʈˠ a n
+gàirdean	ɡ̊ ɯː ʈˠ a n
 gèinn	ɡ̥ʲ ẽ̠ ĩ ɲ
-iad	ɪ a t̪
 iarann	i ə rˠ ʊ n̪ˠ
 idir	i tʲ ɪ ʂ
 idir	i tʲ ɪ ʃ
@@ -451,31 +497,41 @@ innte	ɪ̃ ĩ ɲ tʲ
 innte	ɪ̃ ĩ ɲ tʲ ə
 innte	ẽ̠ ĩ ɲ dʲ
 innte	ẽ̠ ĩ ɲ dʲ ə
-iodhlann	i u l̪ˠ ə n
+iodhlann	i̯ u l̪ˠ i ɲ
+iodhlann	i̯ u l̪ˠ ə n
 iodhlann	j ʊ l̪ˠ ɪ ɲ
 iodhlann	ɨ l̪ˠ ə n̪ˠ
 iolair	i̯ ʊ l̪ˠ ə ð
+iolair	j uˀ l̪ˠ i ɾ
+iolair	j uˀ l̪ˠ u i ɾ
 iolair	ɨ l̪ˠ i ɾʲ ə
-iolair	ɨ l̪ˠ ɪ ɾʲ ʌ ~ ɨ l̪ˠ ɪ ʒ ʌ
+iolair	ɨ l̪ˠ i ɾʲ ʌ ~ ɨ l̪ˠ i ʒ ʌ
 iomradh	ɨ m ɨ ɾ a ɣ
+ionann	i ɯ n̪ˠ ə n̪ˠ
+ionann	i̯ u n̪ˠ ə n̪ˠ
+ionann	i̯ ʊ n̪ˠ ə n̪ˠ
+ionann	i̯ ʏˀ n̪ˠ ə n̪ˠ
+ionann	ɨ n̪ˠ ə n̪ˠ
 iongantach	i ŋ ɡ ə t̪ ʌ x
-iongantach	i ɯː n̪ˠ d̪ ʌ x
 iongantach	i ʔ ɤ̝ ˗ n̪ˠ d̪ ə x
-iongantach	j ɯ ʔ ɯ n̪ˠ d̪ ɑ x
-iongantach	ĩ ə n̪ˠ d̪ ʌ x
+iongantach	j ʏ ʔ ʏ n̪ˠ d̪ ɑ x
 iongantach	ɪ̃ ɣ ə n̪ˠ d̪ ʌ x
 ionndrainn	j ə̃ ʉ̃ d̪ ɾ a ɲ
 ionnsachadh	i ʉ̃ː s̪ ə x ə ɣ
+ionnsachadh	i̯ o̝ ʉ̃ s̪ ə x ə ɣ
+ionnsachadh	i̯ ʉ̃ː s̪ ə x ə ɣ
 ionnsaich	i ʉ̃ː s̪ ɪ ç
 ionnsaich	ẽ̯ ʊ̃ ũ s̪ ɪ ç
 ionnsaigh	i ʉ̃ː s̪ i
 iormadh	ɨ ɾ ɨ m ə ɣ
+iormadh	ɪ ɾ ɪ m ə ɣ
 iormall	ɨ ɾ ɨ m ə l̪ˠ
+iormall	ɪ ɾ ɪ m ə l̪ˠ
 ise	i ʃ ʌ
 ite	i ç tʲ ç
 ite	i ç tʲ ç ə
-iuchair	i u x ɪ ɾʲ
-iuchair	j ʊ x ə ð
+iuchair	i̯ u x i ɾʲ
+iuchair	i̯ ʊ x ə ð̥ʲ
 iutharn	j ʊ h ʊ ɳ
 labhairt	d̪̊ˠ ɑˀ v ə rˠ ʃ tʲ ʃ
 labhairt	l̪ˠ a u ə ɕ tʲ
@@ -490,14 +546,19 @@ lanntair	l̪ˠ ã ũ n̪ˠ t̪ a ð
 laogh	d̪̊ˠ ɵː ɣ
 laogh	l̪ˠ ə ɨ ɣ
 laogh	l̪ˠ ɯː ɣ
-latha	l̪ˠ ɑ ʔ ɑ
+laogh	l̪ˠ ʏ̜ˑ ɣ̥
 latha	t̪ˠ ɑ ʔ ɑ
-leabhar	ʎ ɔ̝ ə ɾ
+leabhar	j o ʔ u ɾ
+leabhar	ʎ o ʔ u ɾ
+leabhar	ʎ ɔ̝ ə ɾ ˥˧
+leabhar	ʎ ɔ̝ ə ɾ ˥˨
 leam	l ɵ̃ ʉ̃ m
 leamh	ʎ æ̃ f
 leapa	ʎ æ h p
 leat	l e̞ʰ t̪
 leatha	l æˑ ʌ
+leathann	j e ʔ e n
+leathann	ʎ e ʔ e n
 leigheas	ʎ ɤ ə s̪ ˥˧
 leigheas	ʎ ɤ ə s̪ ˦˥˨
 leinn	l e̠ i ɲ
@@ -521,20 +582,25 @@ luibh	l̪ˠ ʊ j
 luideag	l̪ˠ ʊ tʲ a k
 luime	l̪ˠ ɨ m ə
 luingeas	l̪ˠ ʉ ŋʲ ə s̪
+lunn	l̪ˠ ʊ̃ ũ n̪ˠ
+lunnan	l̪ˠ ʊ̃ n̪ˠ ə n
 là	l̪ˠ ɑː
-làidir	l̪ˠ aː d̥ ʒ i ç
-làithean	l̪ˠ ɑˑ i ç ə n
+làidir	l̪ˠ aː d̥ʲ i ð̥ʲ
+làidir	l̪ˠ ɑː d̥ʲ ə ðʲ
+làithean	l̪ˠ ɑ i ç ə n
 làmhadh	l̪ˠ ɑ̃ː v̥ h ə ɣ
 làn	l̪ˠ ɑ̃ː n
 làraidh	t̪ˠ ɑˀ ɾ i
 lìon	ʎ ĩ ũ n
 maigheach	m ɔˀ j ɑ x
+mairtfheòil	m a ʂ ʈˠ ɔ l
 mala	m ɑ̃ l̪ˠ ə
 mall	m ã ʊ̃ l̪ˠ
-marbhadh	m a ɾ aˑ ə ɣ
-marbhaidh	m a ɾ aˑ i
+mart	m a s̪ˠ t̪
+mart	m a ʂ t̪
+mart	m a ʂˠ ʈˠ
 meadhan	m e ʔ ɑ n
-meadhan	m i̯ aːˀ n
+meadhan	m i aːˀ n
 meadhan	m i̯ ɑː n
 meadhan	m ĩ ˧˥ a n ˥˩
 meadhan	m ɛ ʔ ɑ n
@@ -554,10 +620,12 @@ miùg	m ɘ uː k
 mnaoi	m ɾ ʉ̃ ĩ
 moiteil	m ɔ̃ ç tʲ ç a l
 muilchdinn	m ũ l ʊ h kʲ i ɲ
+muileann	m uˀ ʎ ə n
 muime	m uʲ mʲ ə
 muir	m ʉ ð
 màthair	m ãː h ə ð̥ʲ
-mèirleach	m j aː l ə x
+màthair	m ɛː ɾ̥
+mèirleach	m i̯ æː l ə x
 mèirleach	m j ɑ̃ː ɭˠ ə x
 mòinteach	m õːʰ tʲ ç ə x
 mòinteach	m õːʰ tʲ ə x
@@ -575,13 +643,14 @@ neart	ɲ a ʂ ʈ
 neart	ɲ æ s̪ˠ t̪
 neart	ɲ æ ɻ ʂ t̪
 neart	ɲ æ ʂ t̪
-not	n̪ˠ õ h t̪
+nighean	n i ʔ i̞ n̥
+nighean	ɲ ĩ ʔ ĩ̞ n̥
 not	n̪ˠ ʊ̃ h t̪
-nàmhaid	n̪ˠ ãˑ æ tʲ
 obair	u p ə j
 obair	u p ə ɹ̝ʲ
 ochd	o x k ~ ʊ x k
 ochdnar	ʊ x k ə ɾ
+oidhche	y i ç ɪ̈
 oidhche	ʉ̃ ĩ ç ə
 oidhche	ʉ̃ ĩ ç ʌ
 oidhcheadh	ʉ i ç ə ɣ
@@ -600,6 +669,7 @@ pathadh	pʰ aˑ ə ɣ
 peacadh	pʰ æ x k ə ɣ
 peacadh	pʰ æʰ k ə ɣ
 pinnt	pʰ ẽ̠ ĩ ɲ d̥ʲ
+poileasman	pʰ o ʔ l i s̪ m ɑ n
 puing	pʰ ə i ɲ kʲ
 punnd	pʰ ɔ̃ ʊ̃ n̪̊ˠ t̪
 pàipear	pʰ ã iːʰ p ə ɾ
@@ -629,26 +699,33 @@ riutha	ɾʲ ʉ ə
 ro	ɾ ɑˀ
 ro	ɾ ɔˀ
 ro	ɾ ɔ̝
+roghainn	rˠ ʏ ʔ ʏ
 roimhe	ɾ ɔ ʔ i
-roimhe	ɾ ɛ̃ˑ ʌ
+roimhpe	r ɔ i b̥ ə
+roimhpe	r ɔ i ç b̥ ə
+roimhpe	ɾ ɔ ç ɪ̈
 roimhpe	ɾ ẽ̞ʰ p
-romhad	ɾ ɔ ʔ ɔ t̪
+romhad	ɾ ɔ ʔ ɔ d̪̊
 romhad	ɾ ɔ̝̃ˑ ə t̪
 romhaibh	ɾ õ ə v̥
-romhaibh	ɾ ɔ ʔ i v
+romhaibh	ɾ ɔ ʔ ɪ v
 romhaibh	ɾ ɔ̝̃ˑ ə v
 romhainn	ɾ ɔ ʔ i ɲ
 romhainn	ɾ ɔ̝̃ˑ i ɲ
 romham	ɾ ɔ ʔ ɔ m
 romham	ɾ ɔ̝̃ˑ ə m
+romhpa	ɾ ɔ h b̥ ə
 romhpa	ɾ ɔ̝̃ h p ʌ
 ruadh	rˠ ʊ ɔ̝̈ ɣ
 rud	rˠ ʊ t̪
+rud	ɹ ɯ̈ d̪̊
+rudeigin	rˠ ʏ d̪̊ˀ ɪ ɡ̊ʲ i ɲ
 ruig	rˠ i kʲ
 ruig	rˠ ɯ kʲ
 ruith	rʷ ɯ̹̈ ç
 ruith	ɹ u i ç
 ruith	ɾ ɨ h
+ràmh	rˠ ɑː v
 rèidh	ɽ͡rˠ ɛː
 rìgh	ɽ͡rˠ iː
 rìoghachd	rˠ u i j ʌ x k
@@ -658,14 +735,14 @@ sabhal	s̪ aˀ v ə l̪̊ˠ
 sagart	s̪ a k ə s̺ t
 sagart	s̪ a k ə ɹ t̪
 sagart	s̪ a ɡ̊ ə ʈ
-samhradh	s̪ ɛ v ɪ̈ ɾ ɪ̈ ɣ
+samhradh	s̪ ɛ v ɪ̽ ɾ ɪ̈ ɣ
+saoghal	s ø̠ː l̪ˠ
 saoghal	s̪ ɯː ˧˥ v ə l̪ˠ ˥˩
 seachd	ʃ æ x k
 seachdain	ʃ æ x k ɔ ɲ
 seachdain	ʃ æ x k ɛ ɲ
 seagal	ʃ ë k ə l̪ˠ
 seagal	ʃ ʉ k ə l̪ˠ
-seall	ʃ æ u l̪ˠ
 seang	ʃ a ŋ ɡ̥
 seang	ʃ ɛ ŋ ɡ̥
 searbhadair	ʃ æ ɾ a ə t̪ æ ɾʲ
@@ -675,18 +752,18 @@ sgamhan	s̪ k ã v̥ a n
 sgine	s̪ kʲ ɪ̃ n ə
 sgiobair	s kʲ i p a ð
 sgithinn	s̪ kʲ ĩˑ i ɲ
-sgoltadh	s̪ k o l̪ˠ t̪ ə ɣ
+sgrìobhadh	s̪ k ɾʲ i ɤ ʊ k
 sguir	s̪ k ʉ ð
-sibhse	ʃ iː ʃ ʌ
+sheall	h i̯ æ ʊ l̪ˠ
+sibh	ʃ ʉ
 sinne	ʃ ĩ ɲ ʌ
 sitrich	ʃ i ç t ɹ̠̊ ˔ i ç
 slaod	s̪ l̪ˠ ɯ̞ː t̪
-slater	s l e t ə r
-sloinneadh	s̪ l̪ˠ ɯ̃ ɲ ə ɣ
 sluagh	s̪ l̪ˠ ʊ ɤ̞ ɣ̥
 sluagh	s̪ t̪ˠ u ɑ ɣ̥
 slànaighear	s ɫ̪ aː n ɪ j ɛ ɾ
 smiogaid	s̪ m æ ɡ̥ ə t̪
+smuaineachdainn	s̪ m ũ̞ ã n ɔ̆ x k ɪ ɲ
 snaidhm	s̪ n̪ˠ ø̞ː m̥
 sneachda	s ɲ ɛ x ɡ̥
 sneachda	ʂ ɲ ɛ x k ə
@@ -696,6 +773,7 @@ soitheach	s̪ ɛ ɛ x
 soitheach	s̪ ʏ ʔ ɵ x
 sona	s ɔ n ə
 speal	s pʲ e̯ a l̪ˠ
+spirisean	s̪ p i ʂˠ ə n
 sreang	s̪ t̪ ɾ ɛ ŋ ɡ̥
 sreang	s̪ ɾ ɛ ŋ ɡ̥
 sreothartaich	s̪ t̪ ɾ a h ə ʂ t̪ ɪ ç
@@ -723,13 +801,19 @@ suidhe	s̪ y̜ ʔ i
 suidhe	s̪ ʉ i ʌ
 suidheachadh	s i ə x ʊ
 suidheachdainn	s u i ɔ x k ɪ ɲ
-suipeir	s̪ i h p a ð
-suipeir	s̪ i p a ɾ
-suipeir	s̪ i p a ɾʲ
+suipear	s i ç b̥ a ɾ̥
+suipear	s̪ iʰ p æ ðʲ
+suipear	s̪ ɯ j̊ p æ ɾʲ
+suipear	s̪ ʉ ç p æ ɾʲ
 sunnd	s̪ ɔ̃ ʊ̃ n t̪
 sunndach	s̪ ɔ̃ ʊ̃ n̪ˠ t̪ ɔ x
 sàiste	s aː ʃ dʲ ə
-sè	ʃ ɛˑ
+tabhair	d̪̊ ɔ ə ð̥ʲ ˥˧
+tabhair	d̪̊ ɔ ə ð̥ʲ ˦˥˨
+tabhairt	t̪ʰ o ə ɕ tʲ
+tabhairt	t̪ʰ ɔ ə ʂ tʲ
+tabhairt	t̪ʰ ɔ ə ʈˠ ˥˧
+tabhairt	t̪ʰ ɔ ə ʈˠ ˦˥˨
 tachairt	t̪ʰ a x ə ɕ tʲ
 tachairt	t̪ʰ a x ə ʈ
 tagairt	t̪ʰ a k e ʈ
@@ -737,37 +821,40 @@ taighe	t̪ʰ ɑ ʔ i
 taighean	t̪ʰ ɑ ʔ i n
 talamh	t̪ʰ ɑ l̪ˠ u
 talamh	t̪ʰ ɑ l̪ˠ ʊ
-tarsainn	t̪ʰ a s̪ˠ ɪ ɲ
-tarsainn	t̪ʰ a ɽ ʂ ɪ ɲ
-tarsainn	t̪ʰ a ʂ ɪ ɲ
+tarraing	t̪ʰ a ɽ͡rˠ ɪ kʲ
+tarsainn	t̪ʰ a s̪ˠ i ɲ
+tarsainn	t̪ʰ a ʂ i ɲ
+teadhair	tʲʰ ʏ ʔ i ɾ
 teagamh	t ʃʰ ë k ə v
-teanga	t ʃʰ æ̃ˑ ɣ ə
-teanga	tʲʰ ɤ̃ ɣ ə
+teanga	t ʃʰ ɪ̃ ɣ ə
+teanga	tʲʰ æ̃ˑ ɣ ə
+tearra	tʲʰ a̟ ɽ͡rˠ ə
 teine	t ʃʰ eˀ ɲ ə
 teotha	t͡ʃʰ e̯ ɔˑ ʌ
+teàrr	tʲʰ a̟ː ɽ͡rˠ
+thairis	h ɑˀ ɾ i ʃ
 thalamh	h ɑ l̪ˠ u
 thalamh	h ɑ l̪ˠ ʊ
-their	v e ɾʲ
+theine	h æ̃ n ə
+theine	h æ̯ ã n ə
 thill	h e̠ i ʎ
+thill	h ɤ i ʎ
+thill	h ɪ i ʎ
 thubhairt	h u ə ɕ tʲ
 thubhairt	h u ə ʂ tʲ
-thubhairt	h u ʔ ʊ ʂʲ t ʂʲ
-thubhairt	h u ˧˥ ə ɻ ʈ ˥˩
-thubhairt	h u ˧˥ ə ʈ ˥˩
-thubhairt	h uː ɻ ʈ
-thubhairt	h uː ʈ
-thug	h u k
+thubhairt	h u ʔ ʊ rᶴ t ʃ
+thubhairt	h u ˧˥ ə ɻ ʈˠ ˥˩
+thubhairt	h u ˧˥ ə ʈˠ ˥˩
 thugainn	h u ɡ̥ ə̯ ɪ ɲ
 thuig	h ɨ kʲ
 thuirt	h u ɕ tʲ
 thuirt	h u ʂ tʲ
-thuirt	h ʊ ʈ
+thuirt	h ʊ ʈˠ
 thuit	h ɨʰ tʲ
 thusa	u s̪ ʌ
 tidsear	tʲʰ i tʲ ə ɾ
 tidsear	tʲʰ i tʲ ʃ ə ɾ
 tighinn	tʲʰ i ˦˥ ə n ˥˩
-till	t͡ʃʰ ə i ʎ
 tinn	tʲʰ ẽ̠ ĩ ɲ
 tiomnadh	tʲ ɯ m ɯ n ə ɣ
 tionndadh	t ʃʰ õ ũ n̪ˠ t̪ a ɣ
@@ -777,9 +864,10 @@ tiugh	tʲʰ ʉ h
 todhar	t̪ oˑ ə ɾ
 todhar	t̪ ɔ ˧˥ ə ɾ ˥˩
 toirsgian	t̪ʰ ɔː ʂ kʲ i ɲ
-toirt	t̪ʰ ɔ ɽ ʈ
+toirt	t̪ʰ o ɕ tʲ
+toirt	t̪ʰ ɔ ɖ̥ˠ
+toirt	t̪ʰ ɔ ʂ tʲ
 toll	t o l̥ʷˑ
-tombaca	t̪ʰ ə b̥ aː x k ʌ
 tomhas	t̪ʰ ɔ̃ˑ ə s̪
 tosd	t̪ʰ ɔ s̪ t̪
 tost	t̪ʰ ɔ s̪ t̪
@@ -787,21 +875,27 @@ treabhadh	t̪ʰ ɾ e̯ ɔˑ ə ɣ
 treasa	t̪ʰ ɾʲ e s̪ ʌ
 triùir	t̪ʰ ɾ ʉː ð̥ʲ
 tro	ɾ ɔ̝
+troighean	t̪ʰ ɾ ɑ ʔ ɪ n
 troimhe	ɾ ɔ ʔ i
+troimhpe	r ɔ i b̥ ə
+troimhpe	r ɔ i ç b̥ ə
 troimhpe	t̪ʰ ɾ ẽ̞ h p
+troimhpe	ɾ ɔ ç ɪ̈
 trom	t̪ʰ ɾ ɔ̝ u m
 tromhad	ɾ ɔ ʔ ɔ t̪
 tromhad	ɾ ɔ̝̃ˑ ə t̪
 tromhaibh	t̪ʰ ɾ õ ə v̥
-tromhaibh	ɾ ɔ ʔ i v
+tromhaibh	ɾ ɔ ʔ ɪ v
 tromhaibh	ɾ ɔ̝̃ ə v
 tromhainn	ɾ ɔ ʔ i ɲ
 tromhainn	ɾ ɔ̝̃ˑ i ɲ
 tromham	ɾ ɔ ʔ ɔ m
 tromham	ɾ ɔ̝̃ ə m
+tromhpa	ɾ ɔ h b̥ ə
 tromhpa	ɾ ɔ̞̃ h p ʌ
 tuaigheadh	t̪ʰ u æ æ ɣ
 tuath	t̪ʰ ʉ ø
+tuathanach	t u ə h a n ʌ x
 tuathanach	t ʉ a h a n ə x
 tuilleadh	t̪ʰ i ʎ ə ɣ
 tuilleadh	t̪ʰ ɨ ʎ ə ɣ
@@ -825,17 +919,21 @@ uaithe	ɣ u æ ʌ
 uam	ɣ u ə m
 uan	ʊ̃ ɑ̃ n
 uapa	ɣ u ə x ʌ
+uasal	ʉ ə s̪ ə l̪ˠ
 uat	ɣ u ə h t̪
 ubhal	uˑ l̪ˠ
 ubhal	ʊ ə l̪ˠ
+uighean	u ʔ i n
 uighean	ɨ j ə n
 uile	ʉ l ə
+uilnean	ʉ̃ ĩ ʎ ə n
 uime	ɪ m ə
 uinneag	ɨ̃ ɲ a k
 uiseag	ʉ ʃ a k
 uisge	i ʃ kʲ
 uisge	ɨ ʃ kʲ
 uisge	ɯ ʃ kʲ
+ullamh	ʊ l̪ˠ ʊ
 ultach	ʊ l̪ˠ t̪ ə x
 umainn	ũ i ɲ ˥˧
 umainn	ũ i ɲ ˦˥˨
@@ -845,6 +943,9 @@ umpa	ʉː m p
 umpa	ʉː m p ə
 unnsa	ʉ̃ː s̪
 urchair	y̜ ɾ u x ə ð̥ʲ
+ursainn	u s̪ˠ ə n̪ˠ
+ursainn	u ʂ ə n̪ˠ
+ursainn	ʊ ʂ i ɲ
 Òban	ə n̪ˠ d̪ ɔː p a n
 Òban	ə n̪ˠ d̪ʰ ɔː p a n
 àirneis	ɛː a̯ ɻ ɳ a ʃ
@@ -852,13 +953,15 @@ urchair	y̜ ɾ u x ə ð̥ʲ
 àth	aː
 èildearan	e̠ i ʎ tʲ a ð ə n
 èildearan	ɤ i ʎ tʲ a ð ə n
-ìm	iː m
+èiridh	eː ðʲ i
+èirigh	eː ðʲ i
 ìobairt	iː p ə ɻ ʈ
 òigridh	ɔː kʲ ɹ̠̊ ˔ ə
 òirleach	ɔː l ə x
 òirleach	ɔː rˠ ʎ ʌ x
 òirleach	ɔː r̥ˠ ʎ ʌ x
 òirleach	ɔː ʎ ʌ x
+òl	ɔː ɫ̪
 ùbhlan	ʊː l̪ˠ ə n
 ùine	ũːʲ ɲʲ ə
 ùr	uː ɾ
