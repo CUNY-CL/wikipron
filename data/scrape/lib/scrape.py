@@ -217,6 +217,12 @@ def main(args: argparse.Namespace) -> None:
         # - "2020-01-15"
         # - "2022-01-24"
         cut_off_date = datetime.date.today().isoformat()
+    if args.cut_off_date:
+        # Page dates are compared as text, so this has to be "YYYY-MM-DD",
+        # not another ISO format such as "YYYYMMDD".
+        cut_off_date = datetime.date.fromisoformat(
+            args.cut_off_date
+        ).isoformat()
     codes_sorted = sorted((restriction_set - exclude_set) & unscraped_codes)
     remaining = codes_sorted.copy()
     # Group codes by their Wiktionary scraping category so that
@@ -321,5 +327,11 @@ if __name__ == "__main__":
         "--fresh",
         action="store_true",
         help="forces a fresh scrape for all languages",
+    )
+    parser.add_argument(
+        "--cut-off-date",
+        type=str,
+        help="cut-off date in ISO format, e.g., 2019-10-31 (default: today, "
+        "or the date in unscraped.json if that is used)",
     )
     main(parser.parse_args())

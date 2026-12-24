@@ -45,6 +45,14 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    standard accent of England, to the English `uk` dialect in
    `languages.json`. Lines labeled only "Standard Southern British" (e.g.,
    `Cyprus`, `Eritrea`) now go in the UK file. (\#597)
+-  Adds `big_scrape.py`, which runs the big scrape with a new Python process
+   for each language, so that code changes pulled during the run apply from
+   the next language on. It can be resumed, uses one cut-off date throughout,
+   and logs the commit each language ran on. `data/scrape/lib/README.md`
+   describes how to use it, including on a remote server. (\#597)
+-  Adds the `--cut-off-date` flag to `scrape.py`. (\#597)
+-  Makes `languages_update.py` keep the newline at the end of
+   `languages.json`. (\#597)
 
 ### Under `src/` and elsewhere
 
