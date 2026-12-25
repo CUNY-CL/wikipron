@@ -47,15 +47,25 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    `Cyprus`, `Eritrea`) now go in the UK file. (\#597)
 -  Adds `big_scrape.py`, which runs the big scrape with a new Python process
    for each language, so that code changes pulled during the run apply from
-   the next language on. It can be resumed, uses one cut-off date throughout,
-   and logs the commit each language ran on. `data/scrape/lib/README.md`
-   describes how to use it, including on a remote server. (\#597)
--  Adds the `--cut-off-date` flag to `scrape.py`. (\#597)
+   the next language on. It can be resumed, and logs the commit each language
+   ran on. `data/scrape/lib/README.md` describes how to use it, including on a
+   remote server. (\#597)
+-  Makes `scrape.py` scrape without a cut-off date, so that it no longer
+   drops words whose category link Wiktionary has renewed (see below).
+   `unscraped.json` no longer has a `cut_off_date`. (\#597)
 -  Makes `languages_update.py` keep the newline at the end of
    `languages.json`. (\#597)
 
 ### Under `src/` and elsewhere
 
+-  Changes the default of `cut_off_date` in `Config` (and of `--cut-off-date`)
+   from today to no cut-off date, which means no filtering by date. The
+   filter tests the date of a page's category link, not of the page or its
+   pronunciation, and Wiktionary can renew that date at any time. So a
+   cut-off date dropped old and very common words with large pages (e.g.,
+   Spanish `de`, `en`, `me`, `o`), and even today's date could drop a word
+   whose link was renewed during the scrape. A cut-off date can still be
+   given. (\#597)
 -  Adds Python 3.15 support. (\#597)
 -  Moves ipapy, PrettyTable, and Pynini out of the package dependencies and
    into a new `extras` dependency group, since only a few scripts under

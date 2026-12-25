@@ -53,7 +53,12 @@ def _get_cli_args(args: list[str]) -> argparse.Namespace:
     )
     parser.add_argument(
         "--cut-off-date",
-        help="restricts to entries added on or before an (ISO 8601) date",
+        help=(
+            "restricts to entries whose link in Wiktionary's category is "
+            "dated on or before an (ISO 8601) date. Wiktionary can renew "
+            "this date at any time, so old entries may be dropped "
+            "(default: no restriction)"
+        ),
     )
     parser.add_argument(
         "--segment",

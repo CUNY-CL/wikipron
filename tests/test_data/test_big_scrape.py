@@ -34,11 +34,9 @@ def test_plan_steps():
 
 def test_resumed_run_keeps_its_plan(tmp_path):
     run_directory = str(tmp_path / "run")
-    plan = big_scrape._start_or_resume(run_directory, ["aaa"], "2026-12-05")
-    assert plan == {"cut_off_date": "2026-12-05", "steps": ["aaa"]}
-    resumed = big_scrape._start_or_resume(
-        run_directory, ["bbb", "aaa"], "2026-12-20"
-    )
+    plan = big_scrape._start_or_resume(run_directory, ["aaa"])
+    assert plan == {"steps": ["aaa"]}
+    resumed = big_scrape._start_or_resume(run_directory, ["bbb", "aaa"])
     assert resumed == plan
 
 
@@ -48,8 +46,8 @@ def fake_steps(monkeypatch):
     calls = []
     failing = set()
 
-    def run_step(step, cut_off_date):
-        calls.append((step, cut_off_date))
+    def run_step(step):
+        calls.append(step)
         return step not in failing
 
     monkeypatch.setattr(big_scrape, "_run_step", run_step)
@@ -63,15 +61,15 @@ def fake_steps(monkeypatch):
 def test_run_retries_only_failed_steps(tmp_path, fake_steps):
     calls, failing = fake_steps
     log_path = str(tmp_path / "log.tsv")
-    plan = {"cut_off_date": "2026-12-05", "steps": ["aaa", "bbb,ccc", "ddd"]}
+    plan = {"steps": ["aaa", "bbb,ccc", "ddd"]}
 
     failing.add("bbb,ccc")
     assert not big_scrape._run(plan, log_path)
-    assert calls == [(step, "2026-12-05") for step in plan["steps"]]
+    assert calls == plan["steps"]
 
     failing.clear()
     assert big_scrape._run(plan, log_path)
-    assert calls[3:] == [("bbb,ccc", "2026-12-05")]
+    assert calls[3:] == ["bbb,ccc"]
 
     with open(log_path, encoding="utf-8") as source:
         header, *rows = [line.rstrip("\n").split("\t") for line in source]
@@ -88,45 +86,52 @@ def test_run_stops_after_failures_in_a_row(tmp_path, fake_steps):
     calls, failing = fake_steps
     failing.update(["aaa", "ccc", "ddd", "eee"])
     steps = ["aaa", "bbb", "ccc", "ddd", "eee", "fff"]
-    plan = {"cut_off_date": "2026-12-05", "steps": steps}
+    plan = {"steps": steps}
     log_path = str(tmp_path / "log.tsv")
     assert not big_scrape._run(plan, log_path)
-    assert [step for step, _ in calls] == steps[:-1]
+    assert calls == steps[:-1]
 
     # When resumed, the step not tried yet goes before the retries.
     calls.clear()
     assert not big_scrape._run(plan, log_path)
-    assert [step for step, _ in calls] == ["fff", "aaa", "ccc", "ddd"]
+    assert calls == ["fff", "aaa", "ccc", "ddd"]
 
 
-@pytest.mark.parametrize(
-    "cut_off_date, expected",
-    [
-        ("2026-12-05", "2026-12-05"),
-        ("20261205", "2026-12-05"),
-        (None, "2026-06-30"),
-    ],
-)
-def test_scrape_cut_off_date(tmp_path, monkeypatch, cut_off_date, expected):
+def test_resume_plan_with_cut_off_date(tmp_path, fake_steps):
+    """A plan.json from when runs had a cut-off date still works."""
+    calls, _ = fake_steps
+    run_directory = tmp_path / "run"
+    run_directory.mkdir()
+    (run_directory / "plan.json").write_text(
+        json.dumps({"cut_off_date": "2026-12-05", "steps": ["aaa"]}),
+        encoding="utf-8",
+    )
+    plan = big_scrape._start_or_resume(str(run_directory), ["bbb"])
+    assert big_scrape._run(plan, str(run_directory / "log.tsv"))
+    assert calls == ["aaa"]
+
+
+def test_scrape_resumes_unscraped_with_cut_off_date(tmp_path, monkeypatch):
+    """An unscraped.json from when it had a cut-off date still works."""
     unscraped = tmp_path / "unscraped.json"
     unscraped.write_text(
         json.dumps({"cut_off_date": "2026-06-30", "unscraped": ["swe"]}),
         encoding="utf-8",
     )
     monkeypatch.setattr(scrape, "UNSCRAPED_JSON_FILENAME", str(unscraped))
-    seen = []
+    scraped = []
     monkeypatch.setattr(
         scrape,
-        "_build_configs_for_code",
-        lambda code, _, date: seen.append((code, date)) or ([], []),
+        "_call_scrape_multi",
+        lambda configs, _: scraped.extend(configs),
     )
-    monkeypatch.setattr(scrape, "_call_scrape_multi", lambda *_: None)
     scrape.main(
-        argparse.Namespace(
-            restriction="swe",
-            exclude=None,
-            fresh=False,
-            cut_off_date=cut_off_date,
-        )
+        argparse.Namespace(restriction="swe; tur", exclude=None, fresh=False)
     )
-    assert seen == [("swe", expected)]
+    # Only Swedish is left to scrape, broad and narrow, with no date filter.
+    assert [(c.language, c.cut_off_date) for c in scraped] == [
+        ("Swedish", None)
+    ] * 2
+    assert json.loads(unscraped.read_text(encoding="utf-8")) == {
+        "unscraped": []
+    }

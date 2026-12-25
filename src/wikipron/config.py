@@ -121,7 +121,7 @@ class Config:
         self.process_pron: Callable[[str], str] = self._get_process_pron(
             stress, syllable_boundaries, segment, tone
         )
-        self.cut_off_date: str = self._get_cut_off_date(cut_off_date)
+        self.cut_off_date: str | None = self._get_cut_off_date(cut_off_date)
         self.narrow: bool = narrow
         self.ipa_regex: str = _PHONES_REGEX if narrow else _PHONEMES_REGEX
         self.pron_xpath_selector: str = self._get_pron_xpath_selector(
@@ -156,11 +156,11 @@ class Config:
         logging.info("Language: %r", language)
         return language
 
-    def _get_cut_off_date(self, cut_off_date_str: str | None) -> str:
-        today = datetime.date.today()
+    def _get_cut_off_date(self, cut_off_date_str: str | None) -> str | None:
         if not cut_off_date_str:
             logging.info("No cut-off date specified")
-            return today.isoformat()
+            return None
+        today = datetime.date.today()
         try:
             cut_off_date = datetime.date.fromisoformat(cut_off_date_str)
         except ValueError as e:

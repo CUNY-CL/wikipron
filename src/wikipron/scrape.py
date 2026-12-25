@@ -101,9 +101,14 @@ def _skip_word(word: str, skip_spaces: bool) -> bool:
     return False
 
 
-def _skip_date(date_from_word: str, cut_off_date: str) -> bool:
-    # Wiktionary's category-link timestamps carry a time,
-    # but we only care about the date from YYYY-MM-DD (first 10 characters).
+def _skip_date(date_from_word: str, cut_off_date: str | None) -> bool:
+    # The timestamp is of the category link, not of the page or its
+    # pronunciation. Wiktionary can renew it at any time, and often does so
+    # for very large pages (e.g., "de"), so there is no filter by default.
+    if cut_off_date is None:
+        return False
+    # The timestamp carries a time, but we only care about the date from
+    # YYYY-MM-DD (first 10 characters).
     return date_from_word[:10] > cut_off_date
 
 

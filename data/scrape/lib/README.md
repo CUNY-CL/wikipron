@@ -54,8 +54,6 @@ uv run ./lib/big_scrape.py                       # Start or resume a run.
 uv run ./lib/big_scrape.py --exclude='hun; pol'  # Start without some languages.
 ```
 
--   **Cut-off date:** all steps use the date on which the run started, or the
-    one given with `--cut-off-date`.
 -   **Resuming:** if the run stops for any reason, run the script again without
     options. It skips the steps that are done, starts an interrupted step over,
     runs the rest, and then retries those that failed. The script stops by
@@ -63,7 +61,7 @@ uv run ./lib/big_scrape.py --exclude='hun; pol'  # Start without some languages.
 -   **Stopping:** use `Ctrl-c`. Killing only the `big_scrape.py` process leaves
     the current step's `scrape.py` running, and resuming would then have two
     processes write to the same files.
--   **State:** `big_scrape_run/plan.json` has the cut-off date and the steps.
+-   **State:** `big_scrape_run/plan.json` has the steps in order.
     `big_scrape_run/log.tsv` has the outcome of each step, its start and finish
     times, and the commit it ran on (with `-dirty` if the code had uncommitted
     changes). To start a new run, move or delete `big_scrape_run/`.
@@ -80,11 +78,10 @@ to end:
 2.  Use the commits in `big_scrape_run/log.tsv` to see which languages ran on
     the old code, and work out which of them the change affects. The step that
     was running during the pull is one of the old ones.
-3.  Re-scrape the affected languages after the run, with the cut-off date in
-    `big_scrape_run/plan.json`:
+3.  Re-scrape the affected languages after the run:
 
     ```bash
-    uv run ./lib/scrape.py --fresh --restriction='eng; swe' --cut-off-date=2026-12-05
+    uv run ./lib/scrape.py --fresh --restriction='eng; swe'
     ```
 
 Changes to [`big_scrape.py`](big_scrape.py) itself only apply after it is
@@ -180,13 +177,9 @@ uv run ./lib/scrape.py --fresh --restriction='lit; spa'
 
 -   To target all but one or more specific languages, use `--exclude` instead of
     `--restriction`. Only one of the two can be applied.
--   The cut-off date is today by default. If the data has to be from before the
-    same date as other data, set it with `--cut-off-date`, e.g.,
-    `--cut-off-date=2019-10-31`.
 -   If the scrape is interrupted, run the same command *without* `--fresh` to
-    scrape only the remaining languages, with the original cut-off date. They
-    are recorded in `unscraped.json` each time a language finishes, so if none
-    has finished yet, or if there has been another scrape since, start over
-    with `--fresh`.
+    scrape only the remaining languages. They are recorded in `unscraped.json`
+    each time a language finishes, so if none has finished yet, or if there has
+    been another scrape since, start over with `--fresh`.
 
 Then [bring in the new data](#bringing-in-the-new-data).

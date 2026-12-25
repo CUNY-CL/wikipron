@@ -211,6 +211,8 @@ def test__skip_word(word, skip_spaces, expected):
         ("2019-10-15T11:22:33Z", "2019-10-20", False),
         ("2019-10-20T11:22:33Z", "2019-10-20", False),
         ("2019-10-25T11:22:33Z", "2019-10-20", True),
+        # No cut-off date, no filter.
+        ("2019-10-25T11:22:33Z", None, False),
     ],
 )
 def test__skip_date(date_from_word, cut_off_date, expected):
@@ -280,6 +282,34 @@ def test__iter_page_responses_once_split_pages():
         _PAGE_TEMPLATE.format(word=title)
         for title in ("a/languages A to L", "a/languages M to Z", "kot")
     ]
+
+
+@pytest.mark.parametrize(
+    "cut_off_date, expected", [(None, ["kot"]), ("2019-10-20", [])]
+)
+def test__iter_page_responses_once_future_timestamp(cut_off_date, expected):
+    """Without a cut-off date, no timestamp makes a word drop out.
+
+    A category link can be renewed after the scrape starts, and its timestamp
+    is in UTC, so it can be later than the local date.
+    """
+    data = {
+        "query": {
+            "categorymembers": [
+                {
+                    "title": "kot",
+                    "timestamp": "2999-12-31T11:22:33Z",
+                    "sortkey": "0",
+                }
+            ]
+        }
+    }
+    config = config_factory(key="pol", cut_off_date=cut_off_date)
+    words = [
+        word
+        for word, _ in _iter_page_responses_once(data, _StubSession(), config)
+    ]
+    assert words == expected
 
 
 def test__iter_page_responses_once_logs_error_status(caplog):

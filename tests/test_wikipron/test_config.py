@@ -97,7 +97,7 @@ def test_tone(tone, input_pron, expected_pron):
         (True, _DATE_FUTURE, None, None),
         (True, "not-a-valid_date", None, None),
         # Input cut_off_date is valid.
-        (False, None, _DATE_RECENT_PAST, _DATE_TODAY),
+        (False, None, _DATE_RECENT_PAST, None),
         (False, _DATE_TODAY, _DATE_TODAY, _DATE_TODAY),
         (False, _DATE_TODAY, _DATE_RECENT_PAST, _DATE_TODAY),
         (False, _DATE_RECENT_PAST, _DATE_DISTANT_PAST, _DATE_RECENT_PAST),

@@ -4,7 +4,7 @@
 A step is one language, or several that share a Wiktionary category (the
 Chinese varieties). Since each step starts ``scrape.py`` afresh, code changes
 pulled in the middle of a run that takes weeks apply from the next step on.
-All steps use the same cut-off date, and smaller languages go first.
+Smaller languages go first.
 
 To start a run (from ``data/scrape/``):
 
@@ -13,9 +13,8 @@ To start a run (from ``data/scrape/``):
 Run the same command without options to resume after an interruption. It skips
 the steps that are done, runs the rest, and then retries those that failed.
 The state of a run is in `data/scrape/big_scrape_run/`: `plan.json` has the
-cut-off date and the order of the steps, and ``log.tsv`` has each finished
-step's outcome and the commit it ran on. Move or delete this directory to start
-a new run.
+order of the steps, and ``log.tsv`` has each finished step's outcome and the
+commit it ran on. Move or delete this directory to start a new run.
 """
 
 import argparse
@@ -84,15 +83,13 @@ def _plan_steps(
     ]
 
 
-def _start_or_resume(
-    run_directory: str, steps: list[str], cut_off_date: str
-) -> dict[str, Any]:
+def _start_or_resume(run_directory: str, steps: list[str]) -> dict[str, Any]:
     """Returns the plan of the run in progress, or else saves a new one."""
     plan_path = os.path.join(run_directory, "plan.json")
     if os.path.exists(run_directory):
         with open(plan_path, "r", encoding="utf-8") as source:
             return json.load(source)
-    plan = {"cut_off_date": cut_off_date, "steps": steps}
+    plan = {"steps": steps}
     os.mkdir(run_directory)
     with open(plan_path, "w", encoding="utf-8") as sink:
         json.dump(plan, sink, indent=4)
@@ -138,7 +135,7 @@ def _current_commit() -> str:
     return f"{commit}-dirty" if diff.returncode else commit
 
 
-def _run_step(step: str, cut_off_date: str) -> bool:
+def _run_step(step: str) -> bool:
     """Scrapes a step in a new Python process. Returns whether it worked."""
     process = subprocess.run(
         [
@@ -147,7 +144,6 @@ def _run_step(step: str, cut_off_date: str) -> bool:
             # Ignores unscraped.json, which is for scrape.py's own runs.
             "--fresh",
             f"--restriction={step}",
-            f"--cut-off-date={cut_off_date}",
         ],
         stdin=subprocess.DEVNULL,
     )
@@ -174,7 +170,7 @@ def _run(plan: dict[str, Any], log_path: str) -> bool:
         commit = _current_commit()
         started = _now()
         logging.info("Step %d/%d: %s (%s)", i, len(steps), step, commit)
-        success = _run_step(step, plan["cut_off_date"])
+        success = _run_step(step)
         _append_to_log(
             log_path,
             {
@@ -211,33 +207,17 @@ def main() -> None:
         help="language(s) to leave out of a new run, e.g., 'hun; pol'",
     )
     parser.add_argument(
-        "--cut-off-date",
-        help="cut-off date of a new run, in ISO format (default: today)",
-    )
-    parser.add_argument(
         "--dry-run",
         action="store_true",
         help="print the steps of a new run in order, without starting it",
     )
     args = parser.parse_args()
-    is_new_option_used = args.exclude or args.cut_off_date or args.dry_run
+    is_new_option_used = args.exclude or args.dry_run
     if os.path.exists(RUN_DIRECTORY) and is_new_option_used:
         parser.error(
             f"options are only for a new run, but {RUN_DIRECTORY} exists; "
             "run without options to resume it, or move it away"
         )
-
-    today = datetime.date.today()
-    try:
-        cut_off_date = (
-            datetime.date.fromisoformat(args.cut_off_date)
-            if args.cut_off_date
-            else today
-        )
-    except ValueError as e:
-        parser.error(f"invalid cut-off date: {e}")
-    if cut_off_date > today:
-        parser.error(f"cut-off date is in the future: {cut_off_date}")
 
     with open(LANGUAGES_PATH, "r", encoding="utf-8") as source:
         languages = json.load(source)
@@ -249,8 +229,7 @@ def main() -> None:
         print("\n".join(steps))
         return
 
-    plan = _start_or_resume(RUN_DIRECTORY, steps, cut_off_date.isoformat())
-    logging.info("Cut-off date: %s", plan["cut_off_date"])
+    plan = _start_or_resume(RUN_DIRECTORY, steps)
     if not _run(plan, os.path.join(RUN_DIRECTORY, "log.tsv")):
         sys.exit(1)
 
