@@ -8,8 +8,12 @@ from collections.abc import Callable
 import iso639
 import segments  # type: ignore[import-untyped]
 
-from wikipron.extract import EXTRACTION_FUNCTIONS, NON_ACCENT_LINKS
-from wikipron.extract.core import linked_label
+from wikipron.extract import (
+    EXTRACTION_FUNCTIONS,
+    NON_ACCENT_LINKS,
+    SOUND_CHANGE_LINKS,
+)
+from wikipron.extract.core import linked_label, sound_change_links
 from wikipron.extract.default import extract_word_pron_default
 from wikipron.languagecodes import LANGUAGE_CODES
 from wikipron.typing import ExtractFunc
@@ -42,7 +46,9 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 # merger" to Wikipedia. A language's NON_ACCENT_LINKS (see
 # extract/__init__.py) lists them, and a label whose only links are among
 # them, with no text of its own, does not count as linked (see
-# extract/core.py's linked_label).
+# extract/core.py's linked_label). The same goes for labels that name a sound
+# change of the dialect, in SOUND_CHANGE_LINKS: English "when" has its standard
+# US and UK pron on a line labeled only "wine–whine merger".
 # See https://github.com/CUNY-CL/wikipron/issues/591
 # for the descendant-axis (.//) requirement.
 #
@@ -228,7 +234,12 @@ class Config:
                     f'contains(text(), "{d.strip()}")'
                     for d in dialect.split("|")
                 ),
-                linked_label=linked_label(NON_ACCENT_LINKS.get(language, ())),
+                linked_label=linked_label(
+                    NON_ACCENT_LINKS.get(language, ()),
+                    sound_change_links(
+                        SOUND_CHANGE_LINKS.get(language, {}), dialect
+                    ),
+                ),
             )
             logging.info("Dialect(s): %r", dialect)
 

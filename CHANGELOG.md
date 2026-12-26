@@ -123,9 +123,17 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    vowel merger/distinction (`NON_ACCENT_LINKS` in `extract/eng.py`).
    Previously, with the fix above, such a line counted as accent-specific
    and went in neither dialect's file: `be` lost `b iː`, and `an` lost
-   `æ n` and `ə n`. Lines labelled only with a variant that implies a
-   region (e.g., "cot–caught merger", "/æ/ raising") are still skipped
-   for both dialects. (\#597)
+   `æ n` and `ə n`. (\#597)
+-  Makes the dialect selector keep English lines labeled only with a sound
+   change that is standard in the dialect (`SOUND_CHANGE_LINKS` in
+   `extract/eng.py`). Wiktionary links such labels like accents, so these
+   lines counted as belonging to some other accent, and common words were
+   missing from both the US and the UK files: `when` ("wine–whine merger"),
+   `easy` ("happy-tensing"), `cattle` ("without t-flapping"), and `better`
+   and `path` ("rhotic" and "without the trap–bath split" for the US,
+   "non-rhotic" and "trap–bath split" for the UK). Lines labeled only with
+   other sound changes (e.g., "cot–caught merger", "/æ/ raising") are still
+   skipped for both dialects. (\#597)
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.

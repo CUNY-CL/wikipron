@@ -14,20 +14,47 @@ if typing.TYPE_CHECKING:
     from wikipron.typing import Iterator
 
 
-def linked_label(non_accent_links: "tuple[str, ...]" = ()) -> str:
+def sound_change_links(
+    links_by_dialect: "dict[str, tuple[str, ...]]", dialect: str
+) -> "tuple[str, ...]":
+    """The links for all names in ``dialect`` (e.g., "US | General American"),
+    from a language's SOUND_CHANGE_LINKS (see extract/__init__.py)."""
+    links = [
+        link
+        for name in dialect.split("|")
+        for link in links_by_dialect.get(name.strip(), ())
+    ]
+    return tuple(dict.fromkeys(links))
+
+
+def linked_label(
+    non_accent_links: "tuple[str, ...]" = (),
+    sound_changes: "tuple[str, ...]" = (),
+) -> str:
     """XPath step for a label that counts as linked, i.e., as naming an accent,
     for the dialect selector's "no accent" fallback (see config.py).
 
     A label (an ib-content span) counts if it has a link. With
     ``non_accent_links`` (substrings of the texts of links that name no
-    accent), it counts only if it has some other link, or a link and text of
-    its own besides separators: "some accents, weak form", or an unlinked
-    "Scotland" next to a linked "weak form", still counts.
+    accent) or ``sound_changes`` (whole texts of links that name a sound
+    change of the dialect), it counts only if it has some other link, or a
+    link and text of its own besides separators: "some accents, weak form", or
+    an unlinked "Scotland" next to a linked "weak form", still counts.
+
+    Sound changes are matched whole because one is often part of another that
+    means the opposite ("rhotic", "non-rhotic"). A link's text can be split by
+    tags ("<i>wine</i>–<i>whine</i> merger") and has an en dash or a hyphen.
     """
     label = 'span[contains(@class, "ib-content")]'
-    if not non_accent_links:
+    non_accent = " or ".join(
+        [f'contains(., "{t}")' for t in non_accent_links]
+        + [
+            f'translate(normalize-space(.), "–", "-") = "{t}"'
+            for t in (link.replace("–", "-") for link in sound_changes)
+        ]
+    )
+    if not non_accent:
         return f"{label}[.//a]"
-    non_accent = " or ".join(f'contains(., "{t}")' for t in non_accent_links)
     own_text = (
         ".//text()[not(ancestor::a)]"
         '[normalize-space(translate(., ",;", ""))]'

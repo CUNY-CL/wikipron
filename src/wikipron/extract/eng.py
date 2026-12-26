@@ -5,9 +5,8 @@ only rewrites of the prons (``r`` -> ``ɹ``, final ``əɹ`` -> ``ɚ``) and one
 filter for dialect scrapes: prons labeled "some accents" are skipped.
 Wiktionary renders that label as plain text, with no link. The dialect
 selector's "no accent" fallback (see ``config.py``) keeps any line without an
-accent link (see ``NON_ACCENT_LINKS``), so it would put these prons in every
-dialect's file. For
-``me``, for example:
+accent link (see ``NON_ACCENT_LINKS`` and ``SOUND_CHANGE_LINKS``), so it would
+put these prons in every dialect's file. For ``me``, for example:
 
     <li>
         (<span class="ib-content qualifier-content">
@@ -38,7 +37,7 @@ import typing
 
 from wikipron.html_utils import Element, HTMLResponse
 
-from wikipron.extract.core import linked_label
+from wikipron.extract.core import linked_label, sound_change_links
 from wikipron.extract.default import IPA_XPATH_SELECTOR, yield_pron
 
 if typing.TYPE_CHECKING:
@@ -63,21 +62,51 @@ _SOME_ACCENTS_LABEL = (
 # form) /ˈbiː/" line. A label that also links an accent ("Received
 # Pronunciation, stressed form") still counts as an accent label.
 #
-# Other variant labels are left out on purpose, because they imply a region:
-# a line labeled only "(cot–caught merger)", "(/æ/ raising)" or
-# "(t-flapping)" is North American, so it must not go in the UK file. Such
-# lines are skipped for both dialects.
+# Labels that name a sound change are not neutral like these, because some
+# imply a region. They are in SOUND_CHANGE_LINKS instead.
 NON_ACCENT_LINKS = (
     "weak vowel",
     "stressed form",
     "strong form",
     "weak form",
 )
-# What keeps a line in a dialect scrape other than the "no accent" fallback,
-# as in config.py: a label with an accent link (one not in NON_ACCENT_LINKS),
-# or a label whose own text names the dialect. A "some accents" line with
-# either was kept for that, so it stays.
-_LINKED_LABEL = linked_label(NON_ACCENT_LINKS)
+# Whole link texts of labels that name a sound change, by the dialects whose
+# standard form has it. Wiktionary often labels a line only with a sound
+# change, and links it just like an accent: "when" has "(wine–whine merger)
+# /wɛn/" and "(without the wine–whine merger) /hwɛn/", and no line for the US
+# or the UK. A line is kept for a dialect if all its linked labels, and those
+# of its enclosing <li>s, are listed here for the dialect or are in
+# NON_ACCENT_LINKS. Any other one (e.g., "Scotland") still rules the line out.
+#
+# Left out on purpose, so that lines with only these labels are skipped:
+# - "t-flapping" and "/æ/ raising": predictable variants of the phonemic form.
+# - The opposites of the first group ("without the wine–whine merger").
+# - Mergers that separate the dialects or are local ("cot–caught merger",
+#   "pin–pen merger"). Such words usually have a US or UK line as well.
+_US_UK_SOUND_CHANGES = (
+    "wine–whine merger",
+    "happy-tensing",
+    "ng-coalescence",
+    "foot–strut split",
+    "horse–hoarse merger",
+    "without t-flapping",
+    "without /æ/ raising",
+)
+_US_SOUND_CHANGES = _US_UK_SOUND_CHANGES + (
+    "rhotic",
+    "without the trap–bath split",
+)
+_UK_SOUND_CHANGES = _US_UK_SOUND_CHANGES + (
+    "non-rhotic",
+    "trap–bath split",
+)
+SOUND_CHANGE_LINKS: dict[str, tuple[str, ...]] = {
+    "US": _US_SOUND_CHANGES,
+    "General American": _US_SOUND_CHANGES,
+    "UK": _UK_SOUND_CHANGES,
+    "Received Pronunciation": _UK_SOUND_CHANGES,
+    "Standard Southern British": _UK_SOUND_CHANGES,
+}
 
 
 def _on_line(label: str) -> str:
@@ -91,14 +120,22 @@ def _selectors(dialect: str) -> tuple[str, str]:
     a line with no linked label and no label naming the dialect, on itself
     or an enclosing <li>. The first selects the line if an enclosing <li>
     has a "some accents" label (skip it all), the second if the line itself
-    has one (skip the prons after it)."""
+    has one (skip the prons after it).
+
+    What counts as linked is as in config.py: a link in NON_ACCENT_LINKS, or
+    in SOUND_CHANGE_LINKS for the dialect, does not. A "some accents" line
+    with a linked label or one naming the dialect was kept for that label, not
+    by the "no accent" fallback, so it stays."""
+    linked = linked_label(
+        NON_ACCENT_LINKS, sound_change_links(SOUND_CHANGE_LINKS, dialect)
+    )
     dialects_text = " or ".join(
         f'contains(text(), "{d.strip()}")' for d in dialect.split("|")
     )
     kept = " or ".join(
         f"{_on_line(label)} or ancestor::li[{_on_line(label)}]"
         for label in (
-            _LINKED_LABEL,
+            linked,
             f'span[contains(@class, "ib-content") and ({dialects_text})]',
         )
     )
