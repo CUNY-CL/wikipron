@@ -45,6 +45,9 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    standard accent of England, to the English `uk` dialect in
    `languages.json`. Lines labeled only "Standard Southern British" (e.g.,
    `Cyprus`, `Eritrea`) now go in the UK file. (\#597)
+-  Adds "Southern England" to the English `uk` dialect in `languages.json`.
+   The standard British pron of `yellow` (`j ɛ l ə ʊ`) has only this label,
+   so the UK file had no entry for the word. (\#597)
 -  Adds `big_scrape.py`, which runs the big scrape with a new Python process
    for each language, so that code changes pulled during the run apply from
    the next language on. It can be resumed, and logs the commit each language
