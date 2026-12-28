@@ -62,6 +62,18 @@ def linked_label(
     return f"{label}[.//a[not({non_accent})] or (.//a and {own_text})]"
 
 
+def on_own_line(label: str) -> str:
+    """XPath test, on a line, for ``label`` on the line itself, i.e., not in
+    a sub-<li> or <dd> nested in it. Wiktionary indents a line in either way:
+    "**" gives a sub-<li>, "*:" a <dd> (see config.py)."""
+    return f"count(.//{label}) > count((.//li|.//dd)//{label})"
+
+
+def on_enclosing_line(label: str) -> str:
+    """XPath for an enclosing <li> or <dd> with ``label`` on its own line."""
+    return f"ancestor::*[self::li or self::dd][{on_own_line(label)}]"
+
+
 def _skip_pron(pron: str, skip_spaces: bool) -> bool:
     if "-" in pron:
         return True

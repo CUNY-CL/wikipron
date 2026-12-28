@@ -134,6 +134,15 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    "non-rhotic" and "trap–bath split" for the UK). Lines labeled only with
    other sound changes (e.g., "cot–caught merger", "/æ/ raising") are still
    skipped for both dialects. (\#597)
+-  Makes the dialect selector ignore accent labels in a `<dd>` under a
+   pronunciation line, as it does those in a nested sub-list. Wiktionary puts
+   some English audio clips there, and the clip's label counted as the line's
+   own. So an "Audio (Southern England)" clip kept the general pron of
+   `stint` and `fulsome` out of both the US and the UK files, and an
+   "Audio (US)" clip kept that of `prestige` and `tram` out of the UK file.
+   It also put a few prons in the US file whose own label is not a US one
+   (e.g., "cot–caught merger" `ɑ l t ɚ` for `altar`). No sampled page changes
+   for Armenian, Bengali, Portuguese, Spanish, Vietnamese, or Welsh. (\#597)
 -  Fixes the cut-off date filter, which compared full category-link
    timestamps (e.g., `2026-11-24T11:22:33Z`) against a date string and so
    always skipped pages stamped on the cut-off day itself.

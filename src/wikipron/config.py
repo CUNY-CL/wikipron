@@ -13,7 +13,12 @@ from wikipron.extract import (
     NON_ACCENT_LINKS,
     SOUND_CHANGE_LINKS,
 )
-from wikipron.extract.core import linked_label, sound_change_links
+from wikipron.extract.core import (
+    linked_label,
+    on_enclosing_line,
+    on_own_line,
+    sound_change_links,
+)
 from wikipron.extract.default import extract_word_pron_default
 from wikipron.languagecodes import LANGUAGE_CODES
 from wikipron.typing import ExtractFunc
@@ -36,10 +41,10 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 ]
 """
 # A pronunciation <li>/<p> is kept for a dialect if a matching accent label
-# (an <a> link, e.g. "US" -> American English, or plain text naming the
-# dialect) sits on the line itself or on an enclosing <li> (Wiktionary nests
+# (an <a> link, e.g., "US" -> American English, or plain text naming the
+# dialect) sits on the line itself or on an enclosing line (Wiktionary nests
 # accent-specific prons under an accent header), or -- the "no accent"
-# fallback -- if neither the line nor any enclosing <li> carries a linked
+# fallback -- if neither the line nor any enclosing line carries a linked
 # label. That fallback keeps general prons whose only labels are non-accent
 # qualifiers. Most are plain text ("colloquial"), but some languages link
 # them just like accents: English links "stressed form" and "weak vowel
@@ -53,37 +58,27 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 # for the descendant-axis (.//) requirement.
 #
 # Every check counts only labels on a line's own line, never those in its
-# nested sub-<li>s. A sub-<li> is a variant, audio line or accent group of its
-# own, so its label says nothing about the line it is nested in. For example,
-# "horror" nests "(UK)" and "(US, Canada)" headers, each with regional lines,
-# under one "enPR: hŏr-ər" line: a search of that line's whole subtree would
-# find "US" for the "(Wales)" line under "(UK)".
+# nested sub-<li>s and <dd>s (see extract/core.py's on_own_line). Those are a
+# variant, audio line or accent group of their own, so their label says nothing
+# about the line they are nested in. For example, "horror" nests "(UK)" and
+# "(US, Canada)" headers, each with regional lines, under one "enPR: hŏr-ər"
+# line: a search of that line's whole subtree would find "US" for the "(Wales)"
+# line under "(UK)". And "stint" has an "Audio (Southern England)" <dd> under
+# its only general line, which would rule the line out for every dialect.
 _IB_CONTENT = 'span[contains(@class, "ib-content")]'
 _LINKED_DIALECT_LABEL = _IB_CONTENT + "//a[{dialects_text}]"
 _TEXT_DIALECT_LABEL = (
     'span[contains(@class, "ib-content") and ({dialects_text})]'
 )
 _LINKED_LABEL = "{linked_label}"
-
-
-def _on_own_line(label: str) -> str:
-    """XPath test, on an <li>/<p>, for ``label`` on its own line."""
-    return f"count(.//{label}) > count(.//li//{label})"
-
-
-def _on_enclosing_li(label: str) -> str:
-    """XPath for an enclosing <li> that has ``label`` on its own line."""
-    return f"ancestor::li[{_on_own_line(label)}]"
-
-
 _DIALECT_XPATH_SELECTOR_TEMPLATE = (
     "and\n"
-    f"  ({_on_own_line(_LINKED_DIALECT_LABEL)}\n"
-    f"   or {_on_own_line(_TEXT_DIALECT_LABEL)}\n"
-    f"   or {_on_enclosing_li(_LINKED_DIALECT_LABEL)}\n"
-    f"   or {_on_enclosing_li(_TEXT_DIALECT_LABEL)}\n"
-    f"   or (not({_on_own_line(_LINKED_LABEL)})\n"
-    f"       and not({_on_enclosing_li(_LINKED_LABEL)})))"
+    f"  ({on_own_line(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {on_own_line(_TEXT_DIALECT_LABEL)}\n"
+    f"   or {on_enclosing_line(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {on_enclosing_line(_TEXT_DIALECT_LABEL)}\n"
+    f"   or (not({on_own_line(_LINKED_LABEL)})\n"
+    f"       and not({on_enclosing_line(_LINKED_LABEL)})))"
 )
 _PHONEMES_REGEX = r"/(.+?)/"
 _PHONES_REGEX = r"\[(.+?)\]"

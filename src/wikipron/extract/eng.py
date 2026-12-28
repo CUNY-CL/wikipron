@@ -22,8 +22,8 @@ label means the pron is not the dialect's general one.
 The label covers the prons after it on its line. It usually starts the line
 (``me``), so the whole line goes. It can also sit mid-line, before a second
 template, e.g. ``scythe``: "/ˈsaɪð/, (some accents) /ˈsaɪθ/". Then the prons
-before it are kept. A label on an enclosing ``<li>`` covers the whole line.
-One on a nested sub-``<li>`` does not cover the outer line.
+before it are kept. A label on an enclosing line covers the whole line.
+One on a nested sub-``<li>`` or ``<dd>`` does not cover the outer line.
 
 A line that also has an accent link (e.g., "US") or a plain-text label naming
 the dialect, or sits under one, was kept because of that label, so all of it
@@ -37,7 +37,12 @@ import typing
 
 from wikipron.html_utils import Element, HTMLResponse
 
-from wikipron.extract.core import linked_label, sound_change_links
+from wikipron.extract.core import (
+    linked_label,
+    on_enclosing_line,
+    on_own_line,
+    sound_change_links,
+)
 from wikipron.extract.default import IPA_XPATH_SELECTOR, yield_pron
 
 if typing.TYPE_CHECKING:
@@ -75,7 +80,7 @@ NON_ACCENT_LINKS = (
 # change, and links it just like an accent: "when" has "(wine–whine merger)
 # /wɛn/" and "(without the wine–whine merger) /hwɛn/", and no line for the US
 # or the UK. A line is kept for a dialect if all its linked labels, and those
-# of its enclosing <li>s, are listed here for the dialect or are in
+# of its enclosing lines, are listed here for the dialect or are in
 # NON_ACCENT_LINKS. Any other one (e.g., "Scotland") still rules the line out.
 #
 # Left out on purpose, so that lines with only these labels are skipped:
@@ -109,16 +114,11 @@ SOUND_CHANGE_LINKS: dict[str, tuple[str, ...]] = {
 }
 
 
-def _on_line(label: str) -> str:
-    """True of a <li>/<p> that has ``label`` outside its nested sub-<li>s."""
-    return f"count(.//{label}) - count(.//li//{label}) > 0"
-
-
 @functools.cache
 def _selectors(dialect: str) -> tuple[str, str]:
     """XPath selectors, evaluated on a pronunciation <li>/<p> element, for
     a line with no linked label and no label naming the dialect, on itself
-    or an enclosing <li>. The first selects the line if an enclosing <li>
+    or an enclosing line. The first selects the line if an enclosing line
     has a "some accents" label (skip it all), the second if the line itself
     has one (skip the prons after it).
 
@@ -133,31 +133,32 @@ def _selectors(dialect: str) -> tuple[str, str]:
         f'contains(text(), "{d.strip()}")' for d in dialect.split("|")
     )
     kept = " or ".join(
-        f"{_on_line(label)} or ancestor::li[{_on_line(label)}]"
+        f"{on_own_line(label)} or {on_enclosing_line(label)}"
         for label in (
             linked,
             f'span[contains(@class, "ib-content") and ({dialects_text})]',
         )
     )
-    under = f"ancestor::li[{_on_line(_SOME_ACCENTS_LABEL)}]"
+    under = on_enclosing_line(_SOME_ACCENTS_LABEL)
     return (
         f"self::*[{under} and not({kept})]",
-        f"self::*[{_on_line(_SOME_ACCENTS_LABEL)} and not({kept})]",
+        f"self::*[{on_own_line(_SOME_ACCENTS_LABEL)} and not({kept})]",
     )
 
 
 def _ipa_before_label(line: Element) -> "Iterator[Element]":
     """The line's IPA spans that come before its first "some accents" label,
-    in document order. Labels in nested sub-<li>s do not count."""
+    in document order. Labels in nested sub-<li>s and <dd>s do not count."""
     root = line._element
     order = {el: i for i, el in enumerate(root.iter())}
 
     def on_line(el) -> bool:
-        # The line itself comes before any nested <li> going up.
+        # As in core.py's on_own_line. Going up from a label on the line
+        # itself, the line comes before any other <li> or <dd>.
         for ancestor in el.iterancestors():
             if ancestor is root:
                 return True
-            if ancestor.tag == "li":
+            if ancestor.tag in ("li", "dd"):
                 return False
         return False
 

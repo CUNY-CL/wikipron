@@ -247,3 +247,24 @@ def test_some_accents_with_sound_change_label():
     )
     assert _prons(html, "x", _US) == {"y"}
     assert _prons(html, "x", _UK) == set()
+
+
+def test_labels_nested_in_dd():
+    """A "some accents" label in a <dd> under a line does not cover the line,
+    and an accent label there (e.g., of an audio clip) does not exempt the
+    line from the "some accents" filter."""
+    some_accents = '<span class="ib-content">some accents</span> '
+
+    def dd(label):
+        return f"<dl><dd>{label}Audio</dd></dl>"
+
+    html = (
+        "<ul>"
+        + _li(_ipa("/x/") + dd(some_accents))
+        + _li(
+            _ipa("/y/") + f", {some_accents}" + _ipa("/z/") + dd(_label("US"))
+        )
+        + "</ul>"
+    )
+    for dialect in (_US, _UK):
+        assert _prons(html, "x", dialect) == {"x", "y"}
