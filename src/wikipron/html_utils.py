@@ -72,6 +72,13 @@ class HTMLResponse:
         self._response: requests.Response = response
         self._html: HTMLTree | None = None
 
+    @classmethod
+    def from_text(cls, text: str) -> HTMLResponse:
+        """Wraps HTML that did not come as a page (e.g., from the API)."""
+        response = cls(requests.Response())
+        response._html = HTMLTree(lxml_html.fromstring(text))
+        return response
+
     @property
     def html(self) -> HTMLTree:
         if self._html is None:

@@ -69,6 +69,13 @@ Versioning](http://semver.org/spec/v2.0.0.html).
    Spanish `de`, `en`, `me`, `o`), and even today's date could drop a word
    whose link was renewed during the scrape. A cut-off date can still be
    given. (\#597)
+-  Scrapes words whose page is too large for Wiktionary to render in full.
+   When a page's scripts run out of time, the sections after that point have
+   no pronunciations, and the page drops out of their languages' categories
+   until a later rendering succeeds. So `de` was missing for Spanish,
+   Swedish, Turkish, Welsh, and others, and `o` and `si` at times. The
+   language's section of such a page is now fetched alone, also if the page is
+   not in the category. (\#597)
 -  Adds Python 3.15 support. (\#597)
 -  Moves ipapy, PrettyTable, and Pynini out of the package dependencies and
    into a new `extras` dependency group, since only a few scripts under

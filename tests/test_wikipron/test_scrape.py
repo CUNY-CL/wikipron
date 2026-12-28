@@ -1,7 +1,9 @@
 import collections
 import http.server
+import json
 import logging
 import queue
+import sys
 import threading
 import time
 
@@ -10,6 +12,7 @@ import requests
 
 from wikipron import Config
 from wikipron.scrape import (
+    _API_ERROR_DELAYS,
     _BACKOFF_MAX,
     _PAGE_TEMPLATE,
     _make_session,
@@ -17,6 +20,7 @@ from wikipron.scrape import (
     _skip_date,
     _skip_word,
     _word_from_title,
+    iter_page_responses,
     scrape,
 )
 from wikipron.extract import EXTRACTION_FUNCTIONS
@@ -342,6 +346,191 @@ def test__iter_page_responses_once_logs_error_status(caplog):
         ]
     assert words == ["kot"]
     assert f"HTTP 404 for {_PAGE_TEMPLATE.format(word='kot')}" in caplog.text
+
+
+_KEY = (
+    '<sup><a title="Appendix:Turkish pronunciation" '
+    'href="/wiki/Appendix:Turkish_pronunciation">key</a></sup>'
+)
+_SECTION_HTML = (
+    '<div class="mw-parser-output"><h2 id="Turkish">Turkish</h2><ul><li>'
+    f'{_KEY}<span class="IPA">/ˈde/</span></li></ul></div>'
+)
+_ERROR_HTML = (
+    "<html><body><h2>Turkish</h2><ul><li>"
+    '<strong class="error"><span class="scribunto-error">The time allocated '
+    "for running Lua modules has expired.</span></strong>"
+    "</li></ul></body></html>"
+)
+_OK_HTML = (
+    f'<html><body><ul><li>{_KEY}<span class="IPA">/x/</span></li></ul>'
+    "</body></html>"
+)
+
+
+class _FakeWiktionary:
+    """A session that answers from memory, for Turkish.
+
+    batches: the titles in each batch of the language's category.
+    errors: the titles in the error category, at the time of each batch.
+    sections: for the API, the languages of each page's sections. Every
+        section has a pronunciation, except in ``no_ipa`` pages.
+    """
+
+    def __init__(
+        self, batches, errors, sections, no_ipa=(), fail=(), api_error=()
+    ):
+        self.batches = batches
+        self.errors = errors
+        self.sections = sections
+        self.no_ipa = no_ipa
+        self.fail = fail
+        self.api_error = set(api_error)
+        self.batch = -1
+        self.section_requests = []
+
+    def get(self, url, params=None, timeout=None):
+        response = requests.Response()
+        response.status_code = 200
+        if params is None:
+            title = url.removeprefix(_PAGE_TEMPLATE.format(word=""))
+            has_error = title in self.sections
+            html = _ERROR_HTML if has_error else _OK_HTML
+            response._content = html.encode()
+        else:
+            response._content = json.dumps(self._api(params)).encode()
+        return response
+
+    def _api(self, params):
+        if params["action"] == "parse":
+            title = params["page"]
+            if title in self.fail:
+                raise requests.exceptions.ConnectionError("no")
+            if title in self.api_error:
+                return {"error": {"code": "ratelimited"}}
+            if "section" not in params:
+                return {
+                    "parse": {
+                        "sections": [
+                            {"index": str(i), "level": "2", "line": line}
+                            for i, line in enumerate(self.sections[title], 1)
+                        ]
+                    }
+                }
+            self.section_requests.append((title, params["section"]))
+            categories = (
+                []
+                if title in self.no_ipa
+                else [{"category": "Turkish_terms_with_IPA_pronunciation"}]
+            )
+            return {"parse": {"text": _SECTION_HTML, "categories": categories}}
+        if params["cmtitle"] == "Category:Pages with module errors":
+            titles = self.errors[self.batch]
+            if "category" in self.api_error:
+                # Only the first time.
+                self.api_error.remove("category")
+                return {"error": {"code": "ratelimited"}}
+            return {
+                "query": {"categorymembers": [{"title": t} for t in titles]}
+            }
+        self.batch += 1
+        data = {
+            "query": {
+                "categorymembers": [
+                    {
+                        "title": title,
+                        "timestamp": "2026-12-15T11:22:33Z",
+                        "sortkey": title,
+                    }
+                    for title in self.batches[self.batch]
+                ]
+            }
+        }
+        if self.batch < len(self.batches) - 1:
+            data["continue"] = {"cmcontinue": "next"}
+        return data
+
+
+def _scrape_fake(monkeypatch, wiktionary, **kwargs):
+    monkeypatch.setattr(
+        sys.modules["wikipron.scrape"], "_make_session", lambda: wiktionary
+    )
+    config = config_factory(key="tur", stress=False, **kwargs)
+    return [
+        pair
+        for word, response in iter_page_responses(config)
+        for pair in config.extract_word_pron(word, response, config)
+    ]
+
+
+def test_error_page_in_category(monkeypatch):
+    """A page with script errors is read by the language's section."""
+    wiktionary = _FakeWiktionary(
+        [["at", "o", "su"]], [["o"]], {"o": ["English", "Turkish"]}
+    )
+    pairs = _scrape_fake(monkeypatch, wiktionary)
+    # Only once, although it is in the error category too.
+    assert pairs == [("at", "x"), ("o", "d e"), ("su", "x")]
+    assert wiktionary.section_requests == [("o", "2")]
+
+
+def test_error_page_missing_from_category(monkeypatch):
+    """Errors can drop a page from the category, at any time in a scrape."""
+    wiktionary = _FakeWiktionary(
+        [["at"], ["su"]],
+        # "de" is out of the category only when the first batch is listed.
+        [["de", "e", "si", "-a", "a phrase"], ["e"]],
+        {
+            "de": ["Turkish"],
+            # No section for the language, not even a similar name.
+            "e": ["English", "Ottoman Turkish"],
+            # A section with no pronunciation.
+            "si": ["Turkish"],
+        },
+        no_ipa=("si",),
+    )
+    pairs = _scrape_fake(monkeypatch, wiktionary)
+    assert pairs == [("at", "x"), ("su", "x"), ("de", "d e")]
+
+
+def test_error_page_with_cut_off_date(monkeypatch):
+    """A page out of the category has no date to compare."""
+    wiktionary = _FakeWiktionary([["at"]], [["de"]], {"de": ["Turkish"]})
+    pairs = _scrape_fake(monkeypatch, wiktionary, cut_off_date="2026-12-20")
+    assert pairs == [("at", "x")]
+
+
+def test_error_category_api_error(monkeypatch):
+    """The scrape waits and asks again, rather than assume no error pages."""
+    sleeps = _record_sleeps(monkeypatch)
+    wiktionary = _FakeWiktionary(
+        [["at"]], [["de"]], {"de": ["Turkish"]}, api_error=("category",)
+    )
+    pairs = _scrape_fake(monkeypatch, wiktionary)
+    assert pairs == [("at", "x"), ("de", "d e")]
+    assert sleeps == [5]
+
+
+def test_error_page_failed_request(monkeypatch, caplog):
+    """A section that cannot be fetched is logged and does not stop the
+    scrape, whether the page is in the category or not."""
+    sleeps = _record_sleeps(monkeypatch)
+    wiktionary = _FakeWiktionary(
+        [["o", "su"]],
+        [["de", "o", "si"]],
+        {"de": ["Turkish"], "o": ["Turkish"], "si": ["Turkish"]},
+        fail=("de", "o"),
+        # An API error comes with the status 200.
+        api_error=("si",),
+    )
+    with caplog.at_level(logging.WARNING):
+        pairs = _scrape_fake(monkeypatch, wiktionary)
+    assert pairs == [("su", "x")]
+    assert "No Turkish section for o" in caplog.text
+    assert "No Turkish section for de" in caplog.text
+    assert "No Turkish section for si" in caplog.text
+    # The API error is retried first.
+    assert sleeps == list(_API_ERROR_DELAYS)
 
 
 def _record_sleeps(monkeypatch):

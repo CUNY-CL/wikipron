@@ -22,6 +22,16 @@ from wikipron.typing import Iterator, WordPronPair
 _CATEGORY_TEMPLATE = "Category:{language} terms with IPA pronunciation"
 # Selects the content on the page.
 _PAGE_TEMPLATE = "https://en.wiktionary.org/wiki/{word}"
+_API_URL = "https://en.wiktionary.org/w/api.php"
+# Wiktionary gives a page 10 seconds to run its scripts. On a very large page
+# (e.g., "de", "o"), that can run out partway. The sections after that point
+# then have error messages instead of pronunciations, and the page drops out
+# of their categories until a later rendering succeeds. Wiktionary lists such
+# pages in _ERROR_CATEGORY. The sections are fine when rendered one by one
+# (see _fetch_section).
+_ERROR_CATEGORY = "Category:Pages with module errors"
+# The class of the error messages in the page's HTML.
+_ERROR_MARKER = b"scribunto-error"
 # Titles of per-language subpages of a split page, e.g.,
 # "a/languages A to L" (see _word_from_title).
 _SPLIT_PAGE_REGEX = re.compile(r"(?P<word>.+)/languages [A-Z] to [A-Z]")
@@ -40,6 +50,8 @@ HTTP_HEADERS = {
 # the per-request retries, see _RETRY.
 _BACKOFF_BASE = 5  # seconds
 _BACKOFF_MAX = 300  # seconds
+# Waits after an API error (see _query_api).
+_API_ERROR_DELAYS = (5, 30, 120)  # seconds
 
 
 class _Retry(Retry):
@@ -125,6 +137,114 @@ def _word_from_title(title: str) -> str:
     return match.group("word") if match else title
 
 
+class _APIError(requests.exceptions.RequestException):
+    """An error that the API reports in the body of a 200 response."""
+
+
+def _query_api(
+    params: dict[str, str], session: requests.Session
+) -> dict[str, Any]:
+    # The session retries on an error status, but not on an API error (e.g.,
+    # "ratelimited"), so this does.
+    for delay in (*_API_ERROR_DELAYS, None):
+        data = session.get(_API_URL, params=params, timeout=60).json()
+        if "error" not in data:
+            return data
+        # The page is gone.
+        if delay is None or data["error"].get("code") == "missingtitle":
+            break
+        time.sleep(delay)
+    raise _APIError(data["error"])
+
+
+def _error_page_titles(session: requests.Session) -> set[str]:
+    """Titles of the entries that Wiktionary lists as having script errors."""
+    data = _query_api(
+        {
+            "action": "query",
+            "format": "json",
+            "list": "categorymembers",
+            "cmtitle": _ERROR_CATEGORY,
+            "cmnamespace": "0",
+            "cmlimit": "500",
+        },
+        session,
+    )
+    if "continue" in data:
+        # Usually about ten pages. Far more means that a script used all over
+        # Wiktionary is broken.
+        logging.warning("Over 500 pages in %r", _ERROR_CATEGORY)
+    return {member["title"] for member in data["query"]["categorymembers"]}
+
+
+def _fetch_section(
+    title: str, language: str, session: requests.Session
+) -> HTMLResponse | None:
+    """Fetches only the language's section of a page.
+
+    Returns None if the page has no section for the language, or if the
+    section has no IPA pronunciation, i.e., would not put the page in the
+    language's category.
+    """
+    params = {
+        "action": "parse",
+        "format": "json",
+        "formatversion": "2",
+        "page": title,
+    }
+    data = _query_api({**params, "prop": "sections"}, session)
+    indexes = [
+        section["index"]
+        for section in data["parse"]["sections"]
+        if section["level"] == "2" and section["line"] == language
+    ]
+    if not indexes:
+        return None
+    data = _query_api(
+        {**params, "prop": "text|categories", "section": indexes[0]}, session
+    )
+    section = data["parse"]
+    category = _CATEGORY_TEMPLATE.format(language=language)
+    if not any(
+        f"Category:{c['category']}".replace("_", " ") == category
+        for c in section["categories"]
+    ):
+        return None
+    return HTMLResponse.from_text(section["text"])
+
+
+def _section_of_error_page(
+    title: str, session: requests.Session, config: Config
+) -> HTMLResponse | None:
+    """The config's language section of a page with script errors, or None.
+
+    A failed request does not raise, because it has already been retried. It
+    is logged, so that the possible drop of the word is visible.
+    """
+    language = _language_name_for_scraping(config.language)
+    try:
+        section = _fetch_section(title, language, session)
+    except requests.exceptions.RequestException as e:
+        logging.warning("No %s section for %s: %s", language, title, e)
+        return None
+    if section:
+        logging.info("Page with script errors, by section: %s", title)
+    return section
+
+
+def _iter_missing_error_pages(
+    titles: list[str], session: requests.Session, config: Config
+) -> "Iterator[tuple[str, HTMLResponse]]":
+    """Yields the entries that script errors keep out of the category."""
+    for title in titles:
+        word = _word_from_title(title)
+        if _skip_word(word, config.skip_spaces_word):
+            continue
+        section = _section_of_error_page(title, session, config)
+        if section:
+            yield word, section
+
+
 def _iter_page_responses_once(
     data, session: requests.Session, config: Config
 ) -> "Iterator[tuple[str, HTMLResponse]]":
@@ -145,6 +265,11 @@ def _iter_page_responses_once(
         # visible.
         if response.status_code >= 400:
             logging.warning("HTTP %d for %s", response.status_code, url)
+        elif _ERROR_MARKER in (response.content or b""):
+            section = _section_of_error_page(title, session, config)
+            if section:
+                yield word, section
+                continue
         yield word, HTMLResponse(response)
 
 
@@ -195,6 +320,11 @@ def iter_page_responses(
     split page (e.g., "a/languages A to L"), it is the entry word ("a"),
     while the response is the subpage's.
 
+    For a page with script errors, the response is of the language's section
+    alone. If the errors keep the page out of the language's category, it
+    comes after all the others (see _ERROR_CATEGORY). With a cut-off date, such
+    a page is left out, since it has no category link to tell the date from.
+
     Handles MediaWiki category pagination, exponential backoff on
     transient errors, per-word skip filters, and ``restart_key``
     bookkeeping. Does NOT run any extractor — callers convert each
@@ -218,13 +348,21 @@ def iter_page_responses(
     }
     session = _make_session()
     retries = 0
+    seen: set[str] = set()
+    error_titles: set[str] = set()
     while True:
         try:
             data = session.get(
-                "https://en.wiktionary.org/w/api.php?",
+                _API_URL,
                 params=requests_params,
                 timeout=30,
             ).json()
+            # A page can drop out of the category, and come back, at any time
+            # during a scrape. So this checks for error pages along with each
+            # batch, not just once.
+            if config.cut_off_date is None:
+                error_titles |= _error_page_titles(session)
+            seen.update(m["title"] for m in data["query"]["categorymembers"])
             yield from _iter_page_responses_once(data, session, config)
             retries = 0
             if "continue" not in data:
@@ -239,6 +377,7 @@ def iter_page_responses(
             requests.exceptions.Timeout,
             requests.exceptions.ConnectionError,
             requests.exceptions.JSONDecodeError,
+            _APIError,
         ):
             requests_params.update({"cmstarthexsortkey": config.restart_key})
             delay = min(
@@ -247,6 +386,9 @@ def iter_page_responses(
             )
             time.sleep(delay)
             retries += 1
+    yield from _iter_missing_error_pages(
+        sorted(error_titles - seen), session, config
+    )
 
 
 def scrape(config: Config) -> Iterator[WordPronPair]:
