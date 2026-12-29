@@ -137,9 +137,9 @@ egy_latn_broad.tsv	egy	Egyptian (Ancient)	Egyptian	Latin		False	Broad	4189
 ell_grek_broad.tsv	ell	Modern Greek (1453-)	Greek	Greek		False	Broad	19816
 ell_grek_broad_filtered.tsv	ell	Modern Greek (1453-)	Greek	Greek		True	Broad	19342
 ell_grek_narrow.tsv	ell	Modern Greek (1453-)	Greek	Greek		False	Narrow	324
-eng_latn_uk_broad.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	False	Broad	110991
-eng_latn_uk_broad_filtered.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	True	Broad	109168
-eng_latn_uk_narrow.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British	False	Narrow	3323
+eng_latn_uk_broad.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British, Southern England	False	Broad	110991
+eng_latn_uk_broad_filtered.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British, Southern England	True	Broad	109168
+eng_latn_uk_narrow.tsv	eng	English	English	Latin	UK, Received Pronunciation, Standard Southern British, Southern England	False	Narrow	3323
 eng_latn_us_broad.tsv	eng	English	English	Latin	US, General American	False	Broad	109451
 eng_latn_us_broad_filtered.tsv	eng	English	English	Latin	US, General American	True	Broad	108147
 eng_latn_us_narrow.tsv	eng	English	English	Latin	US, General American	False	Narrow	5742
@@ -540,7 +540,7 @@ srs_latn_broad.tsv	srs	Sarsi	Tsuut'ina	Latin		False	Broad	137
 stq_latn_broad.tsv	stq	Saterfriesisch	Saterland Frisian	Latin		False	Broad	820
 sun_latn_broad.tsv	sun	Sundanese	Sundanese	Latin		False	Broad	390
 swa_latn_broad.tsv	swa	Swahili (macrolanguage)	Swahili	Latin		False	Broad	1371
-swe_latn_broad.tsv	swe	Swedish	Swedish	Latin		False	Broad	6030
+swe_latn_broad.tsv	swe	Swedish	Swedish	Latin		False	Broad	6055
 swe_latn_narrow.tsv	swe	Swedish	Swedish	Latin		False	Narrow	604
 syc_syrc_broad.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Broad	134
 syc_syrc_narrow.tsv	syc	Classical Syriac	Classical Syriac	Syriac		False	Narrow	8330
@@ -576,9 +576,9 @@ tsn_latn_broad.tsv	tsn	Tswana	Tswana	Latin		False	Broad	107
 ttj_latn_broad.tsv	ttj	Tooro	Tooro	Latin		False	Broad	598
 tuk_latn_broad.tsv	tuk	Turkmen	Turkmen	Latin		False	Broad	504
 tuk_latn_narrow.tsv	tuk	Turkmen	Turkmen	Latin		False	Narrow	461
-tur_latn_broad.tsv	tur	Turkish	Turkish	Latin		False	Broad	14370
-tur_latn_narrow.tsv	tur	Turkish	Turkish	Latin		False	Narrow	2770
-tur_latn_narrow_filtered.tsv	tur	Turkish	Turkish	Latin		True	Narrow	1668
+tur_latn_broad.tsv	tur	Turkish	Turkish	Latin		False	Broad	14512
+tur_latn_narrow.tsv	tur	Turkish	Turkish	Latin		False	Narrow	2791
+tur_latn_narrow_filtered.tsv	tur	Turkish	Turkish	Latin		True	Narrow	1683
 twf_latn_broad.tsv	twf	Northern Tiwa	Taos	Latin		False	Broad	135
 tyv_cyrl_broad.tsv	tyv	Tuvinian	Tuvan	Cyrillic		False	Broad	508
 tyv_cyrl_narrow.tsv	tyv	Tuvinian	Tuvan	Cyrillic		False	Narrow	159

@@ -5,7 +5,7 @@
   * Broad transcription files: 38
   * Narrow transcription files: 22
 * Scripts: 47
-* Pronunciations: 6,759,006
+* Pronunciations: 6,759,194
 
 
 | Link | ISO 639-3 Code | ISO 639 Language Name | Wiktionary Language Name | Script | Dialect | Filtered | Narrow/Broad | # of entries |
@@ -149,9 +149,9 @@
 | [TSV](tsv/ell_grek_broad.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | False | Broad | 19,816 |
 | [TSV](tsv/ell_grek_broad_filtered.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | True | Broad | 19,342 |
 | [TSV](tsv/ell_grek_narrow.tsv) | ell | Modern Greek (1453-) | Greek | Greek |  | False | Narrow | 324 |
-| [TSV](tsv/eng_latn_uk_broad.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British | False | Broad | 110,991 |
-| [TSV](tsv/eng_latn_uk_broad_filtered.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British | True | Broad | 109,168 |
-| [TSV](tsv/eng_latn_uk_narrow.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British | False | Narrow | 3,323 |
+| [TSV](tsv/eng_latn_uk_broad.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British, Southern England | False | Broad | 110,991 |
+| [TSV](tsv/eng_latn_uk_broad_filtered.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British, Southern England | True | Broad | 109,168 |
+| [TSV](tsv/eng_latn_uk_narrow.tsv) | eng | English | English | Latin | UK, Received Pronunciation, Standard Southern British, Southern England | False | Narrow | 3,323 |
 | [TSV](tsv/eng_latn_us_broad.tsv) | eng | English | English | Latin | US, General American | False | Broad | 109,451 |
 | [TSV](tsv/eng_latn_us_broad_filtered.tsv) | eng | English | English | Latin | US, General American | True | Broad | 108,147 |
 | [TSV](tsv/eng_latn_us_narrow.tsv) | eng | English | English | Latin | US, General American | False | Narrow | 5,742 |
@@ -552,7 +552,7 @@
 | [TSV](tsv/stq_latn_broad.tsv) | stq | Saterfriesisch | Saterland Frisian | Latin |  | False | Broad | 820 |
 | [TSV](tsv/sun_latn_broad.tsv) | sun | Sundanese | Sundanese | Latin |  | False | Broad | 390 |
 | [TSV](tsv/swa_latn_broad.tsv) | swa | Swahili (macrolanguage) | Swahili | Latin |  | False | Broad | 1,371 |
-| [TSV](tsv/swe_latn_broad.tsv) | swe | Swedish | Swedish | Latin |  | False | Broad | 6,030 |
+| [TSV](tsv/swe_latn_broad.tsv) | swe | Swedish | Swedish | Latin |  | False | Broad | 6,055 |
 | [TSV](tsv/swe_latn_narrow.tsv) | swe | Swedish | Swedish | Latin |  | False | Narrow | 604 |
 | [TSV](tsv/syc_syrc_broad.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Broad | 134 |
 | [TSV](tsv/syc_syrc_narrow.tsv) | syc | Classical Syriac | Classical Syriac | Syriac |  | False | Narrow | 8,330 |
@@ -588,9 +588,9 @@
 | [TSV](tsv/ttj_latn_broad.tsv) | ttj | Tooro | Tooro | Latin |  | False | Broad | 598 |
 | [TSV](tsv/tuk_latn_broad.tsv) | tuk | Turkmen | Turkmen | Latin |  | False | Broad | 504 |
 | [TSV](tsv/tuk_latn_narrow.tsv) | tuk | Turkmen | Turkmen | Latin |  | False | Narrow | 461 |
-| [TSV](tsv/tur_latn_broad.tsv) | tur | Turkish | Turkish | Latin |  | False | Broad | 14,370 |
-| [TSV](tsv/tur_latn_narrow.tsv) | tur | Turkish | Turkish | Latin |  | False | Narrow | 2,770 |
-| [TSV](tsv/tur_latn_narrow_filtered.tsv) | tur | Turkish | Turkish | Latin |  | True | Narrow | 1,668 |
+| [TSV](tsv/tur_latn_broad.tsv) | tur | Turkish | Turkish | Latin |  | False | Broad | 14,512 |
+| [TSV](tsv/tur_latn_narrow.tsv) | tur | Turkish | Turkish | Latin |  | False | Narrow | 2,791 |
+| [TSV](tsv/tur_latn_narrow_filtered.tsv) | tur | Turkish | Turkish | Latin |  | True | Narrow | 1,683 |
 | [TSV](tsv/twf_latn_broad.tsv) | twf | Northern Tiwa | Taos | Latin |  | False | Broad | 135 |
 | [TSV](tsv/tyv_cyrl_broad.tsv) | tyv | Tuvinian | Tuvan | Cyrillic |  | False | Broad | 508 |
 | [TSV](tsv/tyv_cyrl_narrow.tsv) | tyv | Tuvinian | Tuvan | Cyrillic |  | False | Narrow | 159 |
