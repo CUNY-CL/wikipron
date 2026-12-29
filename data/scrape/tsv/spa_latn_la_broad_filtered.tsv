@@ -1,6 +1,7 @@
 'tamo'	t a m o
 'tamos	t a m o s
 'tas	t a s
+'tás	t a s
 ACIP	a s i p
 ACNUR	a ɡ n u ɾ
 ADIF	a d i f
@@ -24,7 +25,9 @@ ARYM	a ɾ i m
 ASALE	a s a l e
 ATE	a t e
 AVE	a b e
+AVEs	a b e s
 Aarón	a a ɾ o n
+Aarón	a ɾ o n
 Ababa	a b a b a
 Abad	a b a d
 Abadiano	a b a d j a n o
@@ -85,6 +88,7 @@ Acevedo	a s e b e d o
 Aceves	a s e b e s
 Aceñolaza	a s e ɲ o l a s a
 Achachuaga	a t͡ʃ a t͡ʃ w a ɡ a
+Achaondoa	a t͡ʃ a o n d o a
 Achegaray	a t͡ʃ e ɡ a ɾ a i
 Achí	a t͡ʃ i
 Acnur	a ɡ n u ɾ
@@ -179,6 +183,7 @@ Aitor	a i t o ɾ
 Aión	a j o n
 Ajanel	a x a n e l
 Ajijic	a x i x i k
+Ajpuac	a x p w a k
 Akenatón	a k e n a t o n
 Akinetón	a k i n e t o n
 Alabama	a l a b a m a
@@ -220,6 +225,7 @@ Alcazarén	a l k a s a ɾ e n
 Alcira	a l s i ɾ a
 Alcmena	a l ɡ m e n a
 Alcmeón	a l ɡ m e o n
+Alcobendas	a l k o b e n d a s
 Alcocer	a l k o s e ɾ
 Alcorcón	a l k o ɾ k o n
 Alcorán	a l k o ɾ a n
@@ -566,6 +572,7 @@ Ariel	a ɾ i e l
 Ariel	a ɾ j e l
 Aries	a ɾ j e s
 Arisméndez	a ɾ i s m e n d e s
+Arista	a ɾ i s t a
 Aristeo	a ɾ i s t e o
 Aristizábal	a ɾ i s t i s a b a l
 Aristófanes	a ɾ i s t o f a n e s
@@ -720,6 +727,7 @@ Aída	a i d a
 Aínsa	a i n s a
 Aýna	a i n a
 BBC	b e b e s e
+BNG	b e n e ɡ a
 BOPE	b o p e
 BRICS	b ɾ i ɡ s
 Babel	b a b e l
@@ -1429,6 +1437,7 @@ Cebú	s e b u
 Cecilia	s e s i l j a
 Cecilio	s e s i l j o
 Cecot	s e k o t
+Cedeira	s e d e i ɾ a
 Cedeño	s e d e ɲ o
 Cedrún	s e d ɾ u n
 Cefalonia	s e f a l o n j a
@@ -1689,6 +1698,7 @@ Colombo	k o l o m b o
 Colonas	k o l o n a s
 Colonia	k o l o n j a
 Colonna	k o l o n a
+Colop	k o l o p
 Colorado	k o l o ɾ a d o
 Colosenses	k o l o s e n s e s
 Colosó	k o l o s o
@@ -2299,6 +2309,7 @@ Esther	e s t e ɾ
 Estige	e s t i x e
 Estigia	e s t i x j a
 Estiria	e s t i ɾ j a
+Estix	e s t i ɡ s
 Estocolmo	e s t o k o l m o
 Estonia	e s t o n j a
 Estrabón	e s t ɾ a b o n
@@ -2674,6 +2685,9 @@ Gijón	x i x o n
 Gijón	ɡ i x o n
 Gil	x i l
 Gilberto	x i l b e ɾ t o
+Gilgamesh	ɡ i l ɡ a m e ʃ
+Gilgamés	x i l ɡ a m e s
+Gilgamés	ɡ i l ɡ a m e s
 Giménez	x i m e n e s
 Giménez	ʃ i m e n e s
 Ginebra	x i n e b ɾ a
@@ -2813,6 +2827,8 @@ Guisona	ɡ i s o n a
 Guiuan	ɡ i w a n
 Guiza	ɡ i s a
 Guizon	ɡ i s o n
+Gujarat	ɡ u ʝ a ɾ a t
+Gujerat	ɡ u ʝ e ɾ a t
 Gumersindo	ɡ u m e ɾ s i n d o
 Gurulé	ɡ u ɾ u l e
 Gusmán	ɡ u s m a n
@@ -2823,6 +2839,7 @@ Gutierre	ɡ u t j e r e
 Gutierres	ɡ u t j e r e s
 Gutiérrez	ɡ u t j e r e s
 Guyana	ɡ u ʝ a n a
+Guyarat	ɡ u ʝ a ɾ a t
 Guzmán	ɡ u s m a n
 Guáimaro	ɡ w a i m a ɾ o
 Guárico	ɡ w a ɾ i k o
@@ -3131,6 +3148,7 @@ Iturregui	i t u r e ɡ i
 Itzcóatl	i t s k o a t l
 Iván	i b a n
 Ivánovo	i b a n o b o
+Ixcaraguá	i ʃ k a ɾ a ɡ w a
 Ixión	i ɡ s j o n
 Ixmiquilpan	i s m i k i l p a n
 Izabal	i s a b a l
@@ -3723,6 +3741,7 @@ Majagua	m a x a ɡ w a
 Majo	m a x o
 Malabo	m a l a b o
 Malabón	m a l a b o n
+Malagueño	m a l a ɡ e ɲ o
 Malambo	m a l a m b o
 Malaquías	m a l a k i a s
 Malasaña	m a l a s a ɲ a
@@ -3771,6 +3790,7 @@ Manuela	m a n w e l a
 Manuelita	m a n w e l i t a
 Manuelito	m a n w e l i t o
 Manzana	m a n s a n a
+Manzanares	m a n s a n a ɾ e s
 Manzanero	m a n s a n e ɾ o
 Manzanillo	m a n s a n i ʝ o
 Manzano	m a n s a n o
@@ -4106,6 +4126,7 @@ Monterroso	m o n t e r o s o
 Montesino	m o n t e s i n o
 Montesinos	m o n t e s i n o s
 Montevideo	m o n t e b i d e o
+Montezuma	m o n t e s u m a
 Montiel	m o n t j e l
 Montilla	m o n t i ʝ a
 Montjuic	m o n ʝ w i k
@@ -4177,6 +4198,7 @@ Mónica	m o n i k a
 Múnich	m u n i k
 Múnich	m u n i t͡ʃ
 Múnich	m u n i x
+Múrmansk	m u ɾ m a n s k
 Nabajas	n a b a x a s
 Nacho	n a t͡ʃ o
 Nacimiento	n a s i m j e n t o
@@ -4283,6 +4305,7 @@ Nike	n i k e
 Niké	n i k e
 Nilda	n i l d a
 Nilo	n i l o
+Nimatuj	n i m a t u x
 Nintendo	n i n t e n d o
 Nintendos	n i n t e n d o s
 Nito	n i t o
@@ -4908,6 +4931,7 @@ Prípiat	p ɾ i p j a t
 Psamético	s a m e t i k o
 Psófide	s o f i d e
 Ptolomeo	t o l o m e o
+Puac	p w a k
 Pucallpa	p u k a l p a
 Pucela	p u s e l a
 Pudahuel	p u d a w e l
@@ -4994,6 +5018,7 @@ Quirós	k i ɾ o s
 Quispe	k i s p e
 Quiteria	k i t e ɾ j a
 Quito	k i t o
+Quixtán	k i ʃ t a n
 Quiñones	k i ɲ o n e s
 Quiñónez	k i ɲ o n e s
 Quíos	k i o s
@@ -5014,6 +5039,7 @@ Rabanales	r a b a n a l e s
 Rabasa	r a b a s a
 Rabat	r a b a t
 Rabelo	r a b e l o
+Racancoj	r a k a n k o x
 Radillo	r a d i ʝ o
 Radulescu	r a d u l e s k u
 Rafa	r a f a
@@ -5047,6 +5073,7 @@ Rauco	r a u k o
 Rauda	r a u d a
 Ravanal	r a b a n a l
 Rave	r a b e
+Raxcacó	r a ʃ k a k o
 Raya	r a ʝ a
 Rayastán	r a ʝ a s t a n
 Raymundo	r a i m u n d o
@@ -5247,6 +5274,7 @@ Sabrina	s a b ɾ i n a
 Sabugal	s a b u ɡ a l
 Saca	s a k a
 Sacacoyo	s a k a k o ʝ o
+Sacalxot	s a k a l ʃ o t
 Sacatepéquez	s a k a t e p e k e s
 Sacramento	s a k ɾ a m e n t o
 Sadowski	s a d o f s k i
@@ -5265,6 +5293,7 @@ Saigón	s a i ɡ o n
 Sainz	s a i n s
 Sajalín	s a x a l i n
 Sajonia	s a x o n j a
+Sajquim	s a x k i m
 Sakura	s a k u ɾ a
 Saladino	s a l a d i n o
 Salamanca	s a l a m a n k a
@@ -5330,6 +5359,7 @@ Sangley	s a n ɡ l e i
 Sanguineti	s a n ɡ w i n e t i
 Sangüesa	s a n ɡ w e s a
 Sanhattan	s a n x a t a n
+Sanic	s a n i k
 Sanjuniatón	s a n x u n j a t o n
 Sanjurjo	s a n x u ɾ x o
 Sansón	s a n s o n
@@ -5543,10 +5573,12 @@ Suez	s w e s
 Suiza	s w i s a
 Sujumi	s u x u m i
 Sulawesi	s u l a w e s i
+Sulivera	s u l i b e ɾ a
 Sullón	s u ʝ o n
 Sumatra	s u m a t ɾ a
 Sumeria	s u m e ɾ j a
 Sumpul	s u m p u l
+Sunún	s u n u n
 Supervielle	s u p e ɾ b j e ʝ e
 Suramérica	s u ɾ a m e ɾ i k a
 Surigao	s u ɾ i ɡ a o
@@ -5775,6 +5807,7 @@ Titanomaquia	t i t a n o m a k j a
 Titihuapa	t i t i w a p a
 Tito	t i t o
 Titán	t i t a n
+Tivoli	t i b o l i
 Tlacoachistlahuaca	t l a k o a t͡ʃ i s t l a w a k a
 Tlalmanalco	t l a l m a n a l k o
 Tlaxcala	t l a s k a l a
@@ -5873,6 +5906,7 @@ Tulum	t u l u m
 Tulumba	t u l u m b a
 Tumbes	t u m b e s
 Tumbiscatío	t u m b i s k a t i o
+Tunay	t u n a i
 Tungurahua	t u n ɡ u ɾ a w a
 Tunja	t u n x a
 Tupperware	t a p e ɾ w e ɾ
@@ -5893,6 +5927,7 @@ Tuvalu	t u b a l u
 Tuvalú	t u b a l u
 Tuxtepec	t u ʃ t e p e k
 Tuxtla	t u ɡ s t l a
+Tzunún	t s u n u n
 Táchira	t a t͡ʃ i ɾ a
 Tácito	t a s i t o
 Támesis	t a m e s i s
@@ -6222,6 +6257,7 @@ Xochimilco	s o t͡ʃ i m i l k o
 Xochimilco	ʃ o t͡ʃ i m i l k o
 Xóchitl	s o t͡ʃ i t l
 Xóchitl	ʃ o t͡ʃ i t l
+Yac	ʝ a k
 Yacsavilca	ʝ a ɡ s a b i l k a
 Yago	ʝ a ɡ o
 Yagüe	ʝ a ɡ w e
@@ -7355,13 +7391,139 @@ abaleémoste	a b a l e e m o s t e
 abaleés	a b a l e e s
 abaleó	a b a l e o
 abalorio	a b a l o ɾ j o
+abaluarta	a b a l w a ɾ t a
+abaluartaba	a b a l w a ɾ t a b a
+abaluartabais	a b a l w a ɾ t a b a i s
+abaluartaban	a b a l w a ɾ t a b a n
+abaluartabas	a b a l w a ɾ t a b a s
+abaluartad	a b a l w a ɾ t a d
 abaluartada	a b a l w a ɾ t a d a
 abaluartadas	a b a l w a ɾ t a d a s
+abaluartadla	a b a l w a ɾ t a d l a
+abaluartadlas	a b a l w a ɾ t a d l a s
+abaluartadle	a b a l w a ɾ t a d l e
+abaluartadles	a b a l w a ɾ t a d l e s
+abaluartadlo	a b a l w a ɾ t a d l o
+abaluartadlos	a b a l w a ɾ t a d l o s
+abaluartadme	a b a l w a ɾ t a d m e
+abaluartadnos	a b a l w a ɾ t a d n o s
 abaluartado	a b a l w a ɾ t a d o
 abaluartados	a b a l w a ɾ t a d o s
+abaluartala	a b a l w a ɾ t a l a
+abaluartalas	a b a l w a ɾ t a l a s
+abaluartale	a b a l w a ɾ t a l e
+abaluartales	a b a l w a ɾ t a l e s
+abaluartalo	a b a l w a ɾ t a l o
+abaluartalos	a b a l w a ɾ t a l o s
+abaluartame	a b a l w a ɾ t a m e
+abaluartamos	a b a l w a ɾ t a m o s
+abaluartan	a b a l w a ɾ t a n
+abaluartando	a b a l w a ɾ t a n d o
+abaluartanos	a b a l w a ɾ t a n o s
+abaluartaos	a b a l w a ɾ t a o s
 abaluartar	a b a l w a ɾ t a ɾ
 abaluartara	a b a l w a ɾ t a ɾ a
+abaluartarais	a b a l w a ɾ t a ɾ a i s
+abaluartaran	a b a l w a ɾ t a ɾ a n
+abaluartaras	a b a l w a ɾ t a ɾ a s
+abaluartare	a b a l w a ɾ t a ɾ e
+abaluartareis	a b a l w a ɾ t a ɾ e i s
+abaluartaremos	a b a l w a ɾ t a ɾ e m o s
+abaluartaren	a b a l w a ɾ t a ɾ e n
 abaluartares	a b a l w a ɾ t a ɾ e s
+abaluartarla	a b a l w a ɾ t a ɾ l a
+abaluartarlas	a b a l w a ɾ t a ɾ l a s
+abaluartarle	a b a l w a ɾ t a ɾ l e
+abaluartarles	a b a l w a ɾ t a ɾ l e s
+abaluartarlo	a b a l w a ɾ t a ɾ l o
+abaluartarlos	a b a l w a ɾ t a ɾ l o s
+abaluartarme	a b a l w a ɾ t a ɾ m e
+abaluartarnos	a b a l w a ɾ t a ɾ n o s
+abaluartaron	a b a l w a ɾ t a ɾ o n
+abaluartaros	a b a l w a ɾ t a ɾ o s
+abaluartarse	a b a l w a ɾ t a ɾ s e
+abaluartarte	a b a l w a ɾ t a ɾ t e
+abaluartará	a b a l w a ɾ t a ɾ a
+abaluartarán	a b a l w a ɾ t a ɾ a n
+abaluartarás	a b a l w a ɾ t a ɾ a s
+abaluartaré	a b a l w a ɾ t a ɾ e
+abaluartaréis	a b a l w a ɾ t a ɾ e i s
+abaluartaría	a b a l w a ɾ t a ɾ i a
+abaluartaríais	a b a l w a ɾ t a ɾ i a i s
+abaluartaríamos	a b a l w a ɾ t a ɾ i a m o s
+abaluartarían	a b a l w a ɾ t a ɾ i a n
+abaluartarías	a b a l w a ɾ t a ɾ i a s
+abaluartas	a b a l w a ɾ t a s
+abaluartase	a b a l w a ɾ t a s e
+abaluartaseis	a b a l w a ɾ t a s e i s
+abaluartasen	a b a l w a ɾ t a s e n
+abaluartases	a b a l w a ɾ t a s e s
+abaluartaste	a b a l w a ɾ t a s t e
+abaluartasteis	a b a l w a ɾ t a s t e i s
+abaluartate	a b a l w a ɾ t a t e
+abaluarte	a b a l w a ɾ t e
+abaluartemos	a b a l w a ɾ t e m o s
+abaluarten	a b a l w a ɾ t e n
+abaluartes	a b a l w a ɾ t e s
+abaluarto	a b a l w a ɾ t o
+abaluartá	a b a l w a ɾ t a
+abaluartábamos	a b a l w a ɾ t a b a m o s
+abaluartáis	a b a l w a ɾ t a i s
+abaluartándola	a b a l w a ɾ t a n d o l a
+abaluartándolas	a b a l w a ɾ t a n d o l a s
+abaluartándole	a b a l w a ɾ t a n d o l e
+abaluartándoles	a b a l w a ɾ t a n d o l e s
+abaluartándolo	a b a l w a ɾ t a n d o l o
+abaluartándolos	a b a l w a ɾ t a n d o l o s
+abaluartándome	a b a l w a ɾ t a n d o m e
+abaluartándonos	a b a l w a ɾ t a n d o n o s
+abaluartándoos	a b a l w a ɾ t a n d o o s
+abaluartándose	a b a l w a ɾ t a n d o s e
+abaluartándote	a b a l w a ɾ t a n d o t e
+abaluartáramos	a b a l w a ɾ t a ɾ a m o s
+abaluartáremos	a b a l w a ɾ t a ɾ e m o s
+abaluartás	a b a l w a ɾ t a s
+abaluartásemos	a b a l w a ɾ t a s e m o s
+abaluarté	a b a l w a ɾ t e
+abaluartéis	a b a l w a ɾ t e i s
+abaluartémonos	a b a l w a ɾ t e m o n o s
+abaluartémoos	a b a l w a ɾ t e m o o s
+abaluartémosla	a b a l w a ɾ t e m o s l a
+abaluartémoslas	a b a l w a ɾ t e m o s l a s
+abaluartémosle	a b a l w a ɾ t e m o s l e
+abaluartémosles	a b a l w a ɾ t e m o s l e s
+abaluartémoslo	a b a l w a ɾ t e m o s l o
+abaluartémoslos	a b a l w a ɾ t e m o s l o s
+abaluartémoste	a b a l w a ɾ t e m o s t e
+abaluartés	a b a l w a ɾ t e s
+abaluartó	a b a l w a ɾ t o
+abaluártala	a b a l w a ɾ t a l a
+abaluártalas	a b a l w a ɾ t a l a s
+abaluártale	a b a l w a ɾ t a l e
+abaluártales	a b a l w a ɾ t a l e s
+abaluártalo	a b a l w a ɾ t a l o
+abaluártalos	a b a l w a ɾ t a l o s
+abaluártame	a b a l w a ɾ t a m e
+abaluártanos	a b a l w a ɾ t a n o s
+abaluártate	a b a l w a ɾ t a t e
+abaluártela	a b a l w a ɾ t e l a
+abaluártelas	a b a l w a ɾ t e l a s
+abaluártele	a b a l w a ɾ t e l e
+abaluárteles	a b a l w a ɾ t e l e s
+abaluártelo	a b a l w a ɾ t e l o
+abaluártelos	a b a l w a ɾ t e l o s
+abaluárteme	a b a l w a ɾ t e m e
+abaluártenla	a b a l w a ɾ t e n l a
+abaluártenlas	a b a l w a ɾ t e n l a s
+abaluártenle	a b a l w a ɾ t e n l e
+abaluártenles	a b a l w a ɾ t e n l e s
+abaluártenlo	a b a l w a ɾ t e n l o
+abaluártenlos	a b a l w a ɾ t e n l o s
+abaluártenme	a b a l w a ɾ t e m m e
+abaluártennos	a b a l w a ɾ t e n n o s
+abaluártenos	a b a l w a ɾ t e n o s
+abaluártense	a b a l w a ɾ t e n s e
+abaluártese	a b a l w a ɾ t e s e
 abaláncela	a b a l a n s e l a
 abaláncelas	a b a l a n s e l a s
 abaláncele	a b a l a n s e l e
@@ -7668,6 +7830,7 @@ abandonaríamos	a b a n d o n a ɾ i a m o s
 abandonas	a b a n d o n a s
 abandonase	a b a n d o n a s e
 abandonaste	a b a n d o n a s t e
+abandonate	a b a n d o n a t e
 abandone	a b a n d o n e
 abandonemos	a b a n d o n e m o s
 abandonen	a b a n d o n e n
@@ -7734,7 +7897,112 @@ abanémoslos	a b a n e m o s l o s
 abanémoste	a b a n e m o s t e
 abanés	a b a n e s
 abanó	a b a n o
+abaraja	a b a ɾ a x a
+abarajaba	a b a ɾ a x a b a
+abarajabais	a b a ɾ a x a b a i s
+abarajaban	a b a ɾ a x a b a n
+abarajabas	a b a ɾ a x a b a s
+abarajad	a b a ɾ a x a d
+abarajada	a b a ɾ a x a d a
+abarajadas	a b a ɾ a x a d a s
+abarajadla	a b a ɾ a x a d l a
+abarajadlas	a b a ɾ a x a d l a s
+abarajadle	a b a ɾ a x a d l e
+abarajadles	a b a ɾ a x a d l e s
+abarajadlo	a b a ɾ a x a d l o
+abarajadlos	a b a ɾ a x a d l o s
+abarajadme	a b a ɾ a x a d m e
+abarajadnos	a b a ɾ a x a d n o s
+abarajado	a b a ɾ a x a d o
+abarajados	a b a ɾ a x a d o s
+abarajala	a b a ɾ a x a l a
+abarajalas	a b a ɾ a x a l a s
+abarajale	a b a ɾ a x a l e
+abarajales	a b a ɾ a x a l e s
+abarajalo	a b a ɾ a x a l o
+abarajalos	a b a ɾ a x a l o s
+abarajame	a b a ɾ a x a m e
+abarajamos	a b a ɾ a x a m o s
+abarajan	a b a ɾ a x a n
+abarajando	a b a ɾ a x a n d o
+abarajanos	a b a ɾ a x a n o s
+abarajaos	a b a ɾ a x a o s
 abarajar	a b a ɾ a x a ɾ
+abarajara	a b a ɾ a x a ɾ a
+abarajarais	a b a ɾ a x a ɾ a i s
+abarajaran	a b a ɾ a x a ɾ a n
+abarajaras	a b a ɾ a x a ɾ a s
+abarajare	a b a ɾ a x a ɾ e
+abarajareis	a b a ɾ a x a ɾ e i s
+abarajaremos	a b a ɾ a x a ɾ e m o s
+abarajaren	a b a ɾ a x a ɾ e n
+abarajares	a b a ɾ a x a ɾ e s
+abarajarla	a b a ɾ a x a ɾ l a
+abarajarlas	a b a ɾ a x a ɾ l a s
+abarajarle	a b a ɾ a x a ɾ l e
+abarajarles	a b a ɾ a x a ɾ l e s
+abarajarlo	a b a ɾ a x a ɾ l o
+abarajarlos	a b a ɾ a x a ɾ l o s
+abarajarme	a b a ɾ a x a ɾ m e
+abarajarnos	a b a ɾ a x a ɾ n o s
+abarajaron	a b a ɾ a x a ɾ o n
+abarajaros	a b a ɾ a x a ɾ o s
+abarajarse	a b a ɾ a x a ɾ s e
+abarajarte	a b a ɾ a x a ɾ t e
+abarajará	a b a ɾ a x a ɾ a
+abarajarán	a b a ɾ a x a ɾ a n
+abarajarás	a b a ɾ a x a ɾ a s
+abarajaré	a b a ɾ a x a ɾ e
+abarajaréis	a b a ɾ a x a ɾ e i s
+abarajaría	a b a ɾ a x a ɾ i a
+abarajaríais	a b a ɾ a x a ɾ i a i s
+abarajaríamos	a b a ɾ a x a ɾ i a m o s
+abarajarían	a b a ɾ a x a ɾ i a n
+abarajarías	a b a ɾ a x a ɾ i a s
+abarajas	a b a ɾ a x a s
+abarajase	a b a ɾ a x a s e
+abarajaseis	a b a ɾ a x a s e i s
+abarajasen	a b a ɾ a x a s e n
+abarajases	a b a ɾ a x a s e s
+abarajaste	a b a ɾ a x a s t e
+abarajasteis	a b a ɾ a x a s t e i s
+abarajate	a b a ɾ a x a t e
+abaraje	a b a ɾ a x e
+abarajemos	a b a ɾ a x e m o s
+abarajen	a b a ɾ a x e n
+abarajes	a b a ɾ a x e s
+abarajo	a b a ɾ a x o
+abarajá	a b a ɾ a x a
+abarajábamos	a b a ɾ a x a b a m o s
+abarajáis	a b a ɾ a x a i s
+abarajándola	a b a ɾ a x a n d o l a
+abarajándolas	a b a ɾ a x a n d o l a s
+abarajándole	a b a ɾ a x a n d o l e
+abarajándoles	a b a ɾ a x a n d o l e s
+abarajándolo	a b a ɾ a x a n d o l o
+abarajándolos	a b a ɾ a x a n d o l o s
+abarajándome	a b a ɾ a x a n d o m e
+abarajándonos	a b a ɾ a x a n d o n o s
+abarajándoos	a b a ɾ a x a n d o o s
+abarajándose	a b a ɾ a x a n d o s e
+abarajándote	a b a ɾ a x a n d o t e
+abarajáramos	a b a ɾ a x a ɾ a m o s
+abarajáremos	a b a ɾ a x a ɾ e m o s
+abarajás	a b a ɾ a x a s
+abarajásemos	a b a ɾ a x a s e m o s
+abarajé	a b a ɾ a x e
+abarajéis	a b a ɾ a x e i s
+abarajémonos	a b a ɾ a x e m o n o s
+abarajémoos	a b a ɾ a x e m o o s
+abarajémosla	a b a ɾ a x e m o s l a
+abarajémoslas	a b a ɾ a x e m o s l a s
+abarajémosle	a b a ɾ a x e m o s l e
+abarajémosles	a b a ɾ a x e m o s l e s
+abarajémoslo	a b a ɾ a x e m o s l o
+abarajémoslos	a b a ɾ a x e m o s l o s
+abarajémoste	a b a ɾ a x e m o s t e
+abarajés	a b a ɾ a x e s
+abarajó	a b a ɾ a x o
 abaratada	a b a ɾ a t a d a
 abaratadas	a b a ɾ a t a d a s
 abaratado	a b a ɾ a t a d o
@@ -7933,6 +8201,33 @@ abarrote	a b a r o t e
 abarrotera	a b a r o t e ɾ a
 abarrotero	a b a r o t e ɾ o
 abarrotería	a b a r o t e ɾ i a
+abarájala	a b a ɾ a x a l a
+abarájalas	a b a ɾ a x a l a s
+abarájale	a b a ɾ a x a l e
+abarájales	a b a ɾ a x a l e s
+abarájalo	a b a ɾ a x a l o
+abarájalos	a b a ɾ a x a l o s
+abarájame	a b a ɾ a x a m e
+abarájanos	a b a ɾ a x a n o s
+abarájate	a b a ɾ a x a t e
+abarájela	a b a ɾ a x e l a
+abarájelas	a b a ɾ a x e l a s
+abarájele	a b a ɾ a x e l e
+abarájeles	a b a ɾ a x e l e s
+abarájelo	a b a ɾ a x e l o
+abarájelos	a b a ɾ a x e l o s
+abarájeme	a b a ɾ a x e m e
+abarájenla	a b a ɾ a x e n l a
+abarájenlas	a b a ɾ a x e n l a s
+abarájenle	a b a ɾ a x e n l e
+abarájenles	a b a ɾ a x e n l e s
+abarájenlo	a b a ɾ a x e n l o
+abarájenlos	a b a ɾ a x e n l o s
+abarájenme	a b a ɾ a x e m m e
+abarájennos	a b a ɾ a x e n n o s
+abarájenos	a b a ɾ a x e n o s
+abarájense	a b a ɾ a x e n s e
+abarájese	a b a ɾ a x e s e
 abasidas	a b a s i d a s
 abasta	a b a s t a
 abastada	a b a s t a d a
@@ -8007,12 +8302,138 @@ abastecíamos	a b a s t e s i a m o s
 abastemos	a b a s t e m o s
 abastes	a b a s t e s
 abastimiento	a b a s t i m j e n t o
+abastiona	a b a s t j o n a
+abastionaba	a b a s t j o n a b a
+abastionabais	a b a s t j o n a b a i s
+abastionaban	a b a s t j o n a b a n
+abastionabas	a b a s t j o n a b a s
+abastionad	a b a s t j o n a d
 abastionada	a b a s t j o n a d a
 abastionadas	a b a s t j o n a d a s
+abastionadla	a b a s t j o n a d l a
+abastionadlas	a b a s t j o n a d l a s
+abastionadle	a b a s t j o n a d l e
+abastionadles	a b a s t j o n a d l e s
+abastionadlo	a b a s t j o n a d l o
+abastionadlos	a b a s t j o n a d l o s
+abastionadme	a b a s t j o n a d m e
+abastionadnos	a b a s t j o n a d n o s
 abastionado	a b a s t j o n a d o
 abastionados	a b a s t j o n a d o s
+abastionala	a b a s t j o n a l a
+abastionalas	a b a s t j o n a l a s
+abastionale	a b a s t j o n a l e
+abastionales	a b a s t j o n a l e s
+abastionalo	a b a s t j o n a l o
+abastionalos	a b a s t j o n a l o s
+abastioname	a b a s t j o n a m e
+abastionamos	a b a s t j o n a m o s
+abastionan	a b a s t j o n a n
+abastionando	a b a s t j o n a n d o
+abastionanos	a b a s t j o n a n o s
+abastionaos	a b a s t j o n a o s
 abastionar	a b a s t j o n a ɾ
+abastionara	a b a s t j o n a ɾ a
+abastionarais	a b a s t j o n a ɾ a i s
+abastionaran	a b a s t j o n a ɾ a n
+abastionaras	a b a s t j o n a ɾ a s
+abastionare	a b a s t j o n a ɾ e
+abastionareis	a b a s t j o n a ɾ e i s
+abastionaremos	a b a s t j o n a ɾ e m o s
 abastionares	a b a s t j o n a ɾ e s
+abastionarla	a b a s t j o n a ɾ l a
+abastionarlas	a b a s t j o n a ɾ l a s
+abastionarle	a b a s t j o n a ɾ l e
+abastionarles	a b a s t j o n a ɾ l e s
+abastionarlo	a b a s t j o n a ɾ l o
+abastionarlos	a b a s t j o n a ɾ l o s
+abastionarme	a b a s t j o n a ɾ m e
+abastionarnos	a b a s t j o n a ɾ n o s
+abastionaron	a b a s t j o n a ɾ o n
+abastionaros	a b a s t j o n a ɾ o s
+abastionarse	a b a s t j o n a ɾ s e
+abastionarte	a b a s t j o n a ɾ t e
+abastionará	a b a s t j o n a ɾ a
+abastionarán	a b a s t j o n a ɾ a n
+abastionarás	a b a s t j o n a ɾ a s
+abastionaré	a b a s t j o n a ɾ e
+abastionaréis	a b a s t j o n a ɾ e i s
+abastionaría	a b a s t j o n a ɾ i a
+abastionaríais	a b a s t j o n a ɾ i a i s
+abastionaríamos	a b a s t j o n a ɾ i a m o s
+abastionarían	a b a s t j o n a ɾ i a n
+abastionarías	a b a s t j o n a ɾ i a s
+abastionas	a b a s t j o n a s
+abastionase	a b a s t j o n a s e
+abastionaseis	a b a s t j o n a s e i s
+abastionasen	a b a s t j o n a s e n
+abastionases	a b a s t j o n a s e s
+abastionaste	a b a s t j o n a s t e
+abastionasteis	a b a s t j o n a s t e i s
+abastionate	a b a s t j o n a t e
+abastione	a b a s t j o n e
+abastionemos	a b a s t j o n e m o s
+abastionen	a b a s t j o n e n
+abastiones	a b a s t j o n e s
+abastiono	a b a s t j o n o
+abastioná	a b a s t j o n a
+abastionábamos	a b a s t j o n a b a m o s
+abastionáis	a b a s t j o n a i s
+abastionándola	a b a s t j o n a n d o l a
+abastionándolas	a b a s t j o n a n d o l a s
+abastionándole	a b a s t j o n a n d o l e
+abastionándoles	a b a s t j o n a n d o l e s
+abastionándolo	a b a s t j o n a n d o l o
+abastionándolos	a b a s t j o n a n d o l o s
+abastionándome	a b a s t j o n a n d o m e
+abastionándonos	a b a s t j o n a n d o n o s
+abastionándoos	a b a s t j o n a n d o o s
+abastionándose	a b a s t j o n a n d o s e
+abastionándote	a b a s t j o n a n d o t e
+abastionáramos	a b a s t j o n a ɾ a m o s
+abastionáremos	a b a s t j o n a ɾ e m o s
+abastionás	a b a s t j o n a s
+abastionásemos	a b a s t j o n a s e m o s
+abastioné	a b a s t j o n e
+abastionéis	a b a s t j o n e i s
+abastionémonos	a b a s t j o n e m o n o s
+abastionémoos	a b a s t j o n e m o o s
+abastionémosla	a b a s t j o n e m o s l a
+abastionémoslas	a b a s t j o n e m o s l a s
+abastionémosle	a b a s t j o n e m o s l e
+abastionémosles	a b a s t j o n e m o s l e s
+abastionémoslo	a b a s t j o n e m o s l o
+abastionémoslos	a b a s t j o n e m o s l o s
+abastionémoste	a b a s t j o n e m o s t e
+abastionés	a b a s t j o n e s
+abastionó	a b a s t j o n o
+abastiónala	a b a s t j o n a l a
+abastiónalas	a b a s t j o n a l a s
+abastiónale	a b a s t j o n a l e
+abastiónales	a b a s t j o n a l e s
+abastiónalo	a b a s t j o n a l o
+abastiónalos	a b a s t j o n a l o s
+abastióname	a b a s t j o n a m e
+abastiónanos	a b a s t j o n a n o s
+abastiónate	a b a s t j o n a t e
+abastiónela	a b a s t j o n e l a
+abastiónelas	a b a s t j o n e l a s
+abastiónele	a b a s t j o n e l e
+abastióneles	a b a s t j o n e l e s
+abastiónelo	a b a s t j o n e l o
+abastiónelos	a b a s t j o n e l o s
+abastióneme	a b a s t j o n e m e
+abastiónenla	a b a s t j o n e n l a
+abastiónenlas	a b a s t j o n e n l a s
+abastiónenle	a b a s t j o n e n l e
+abastiónenles	a b a s t j o n e n l e s
+abastiónenlo	a b a s t j o n e n l o
+abastiónenlos	a b a s t j o n e n l o s
+abastiónenme	a b a s t j o n e m m e
+abastiónennos	a b a s t j o n e n n o s
+abastiónenos	a b a s t j o n e n o s
+abastiónense	a b a s t j o n e n s e
+abastiónese	a b a s t j o n e s e
 abasto	a b a s t o
 abastos	a b a s t o s
 abastáramos	a b a s t a ɾ a m o s
@@ -8264,6 +8685,8 @@ abañémoste	a b a ɲ e m o s t e
 abañés	a b a ɲ e s
 abañó	a b a ɲ o
 abciximab	a b s i ɡ s i m a b
+abdesto	a b d e s t o
+abdestos	a b d e s t o s
 abdica	a b d i k a
 abdicaciones	a b d i k a s j o n e s
 abdicación	a b d i k a s j o n
@@ -10264,6 +10687,7 @@ acaecidas	a k a e s i d a s
 acaecido	a k a e s i d o
 acaecidos	a k a e s i d o s
 acaeciendo	a k a e s j e n d o
+acaeciera	a k a e s j e ɾ a
 acaecieran	a k a e s j e ɾ a n
 acaeciere	a k a e s j e ɾ e
 acaecieren	a k a e s j e ɾ e n
@@ -11678,7 +12102,139 @@ acontecidas	a k o n t e s i d a s
 acontecido	a k o n t e s i d o
 acontecidos	a k o n t e s i d o s
 acontecimiento	a k o n t e s i m j e n t o
+acontenta	a k o n t e n t a
+acontentaba	a k o n t e n t a b a
+acontentabais	a k o n t e n t a b a i s
+acontentaban	a k o n t e n t a b a n
+acontentabas	a k o n t e n t a b a s
+acontentad	a k o n t e n t a d
+acontentada	a k o n t e n t a d a
+acontentadas	a k o n t e n t a d a s
+acontentadla	a k o n t e n t a d l a
+acontentadlas	a k o n t e n t a d l a s
+acontentadle	a k o n t e n t a d l e
+acontentadles	a k o n t e n t a d l e s
+acontentadlo	a k o n t e n t a d l o
+acontentadlos	a k o n t e n t a d l o s
+acontentadme	a k o n t e n t a d m e
+acontentadnos	a k o n t e n t a d n o s
+acontentado	a k o n t e n t a d o
+acontentados	a k o n t e n t a d o s
+acontentala	a k o n t e n t a l a
+acontentalas	a k o n t e n t a l a s
+acontentale	a k o n t e n t a l e
+acontentales	a k o n t e n t a l e s
+acontentalo	a k o n t e n t a l o
+acontentalos	a k o n t e n t a l o s
+acontentame	a k o n t e n t a m e
+acontentamos	a k o n t e n t a m o s
+acontentan	a k o n t e n t a n
+acontentando	a k o n t e n t a n d o
+acontentanos	a k o n t e n t a n o s
+acontentaos	a k o n t e n t a o s
 acontentar	a k o n t e n t a ɾ
+acontentara	a k o n t e n t a ɾ a
+acontentarais	a k o n t e n t a ɾ a i s
+acontentaran	a k o n t e n t a ɾ a n
+acontentaras	a k o n t e n t a ɾ a s
+acontentare	a k o n t e n t a ɾ e
+acontentareis	a k o n t e n t a ɾ e i s
+acontentaremos	a k o n t e n t a ɾ e m o s
+acontentaren	a k o n t e n t a ɾ e n
+acontentares	a k o n t e n t a ɾ e s
+acontentarla	a k o n t e n t a ɾ l a
+acontentarlas	a k o n t e n t a ɾ l a s
+acontentarle	a k o n t e n t a ɾ l e
+acontentarles	a k o n t e n t a ɾ l e s
+acontentarlo	a k o n t e n t a ɾ l o
+acontentarlos	a k o n t e n t a ɾ l o s
+acontentarme	a k o n t e n t a ɾ m e
+acontentarnos	a k o n t e n t a ɾ n o s
+acontentaron	a k o n t e n t a ɾ o n
+acontentaros	a k o n t e n t a ɾ o s
+acontentarse	a k o n t e n t a ɾ s e
+acontentarte	a k o n t e n t a ɾ t e
+acontentará	a k o n t e n t a ɾ a
+acontentarán	a k o n t e n t a ɾ a n
+acontentarás	a k o n t e n t a ɾ a s
+acontentaré	a k o n t e n t a ɾ e
+acontentaréis	a k o n t e n t a ɾ e i s
+acontentaría	a k o n t e n t a ɾ i a
+acontentaríais	a k o n t e n t a ɾ i a i s
+acontentaríamos	a k o n t e n t a ɾ i a m o s
+acontentarían	a k o n t e n t a ɾ i a n
+acontentarías	a k o n t e n t a ɾ i a s
+acontentas	a k o n t e n t a s
+acontentase	a k o n t e n t a s e
+acontentaseis	a k o n t e n t a s e i s
+acontentasen	a k o n t e n t a s e n
+acontentases	a k o n t e n t a s e s
+acontentaste	a k o n t e n t a s t e
+acontentasteis	a k o n t e n t a s t e i s
+acontentate	a k o n t e n t a t e
+acontente	a k o n t e n t e
+acontentemos	a k o n t e n t e m o s
+acontenten	a k o n t e n t e n
+acontentes	a k o n t e n t e s
+acontento	a k o n t e n t o
+acontentá	a k o n t e n t a
+acontentábamos	a k o n t e n t a b a m o s
+acontentáis	a k o n t e n t a i s
+acontentándola	a k o n t e n t a n d o l a
+acontentándolas	a k o n t e n t a n d o l a s
+acontentándole	a k o n t e n t a n d o l e
+acontentándoles	a k o n t e n t a n d o l e s
+acontentándolo	a k o n t e n t a n d o l o
+acontentándolos	a k o n t e n t a n d o l o s
+acontentándome	a k o n t e n t a n d o m e
+acontentándonos	a k o n t e n t a n d o n o s
+acontentándoos	a k o n t e n t a n d o o s
+acontentándose	a k o n t e n t a n d o s e
+acontentándote	a k o n t e n t a n d o t e
+acontentáramos	a k o n t e n t a ɾ a m o s
+acontentáremos	a k o n t e n t a ɾ e m o s
+acontentás	a k o n t e n t a s
+acontentásemos	a k o n t e n t a s e m o s
+acontenté	a k o n t e n t e
+acontentéis	a k o n t e n t e i s
+acontentémonos	a k o n t e n t e m o n o s
+acontentémoos	a k o n t e n t e m o o s
+acontentémosla	a k o n t e n t e m o s l a
+acontentémoslas	a k o n t e n t e m o s l a s
+acontentémosle	a k o n t e n t e m o s l e
+acontentémosles	a k o n t e n t e m o s l e s
+acontentémoslo	a k o n t e n t e m o s l o
+acontentémoslos	a k o n t e n t e m o s l o s
+acontentémoste	a k o n t e n t e m o s t e
+acontentés	a k o n t e n t e s
+acontentó	a k o n t e n t o
+aconténtala	a k o n t e n t a l a
+aconténtalas	a k o n t e n t a l a s
+aconténtale	a k o n t e n t a l e
+aconténtales	a k o n t e n t a l e s
+aconténtalo	a k o n t e n t a l o
+aconténtalos	a k o n t e n t a l o s
+aconténtame	a k o n t e n t a m e
+aconténtanos	a k o n t e n t a n o s
+aconténtate	a k o n t e n t a t e
+aconténtela	a k o n t e n t e l a
+aconténtelas	a k o n t e n t e l a s
+aconténtele	a k o n t e n t e l e
+aconténteles	a k o n t e n t e l e s
+aconténtelo	a k o n t e n t e l o
+aconténtelos	a k o n t e n t e l o s
+aconténteme	a k o n t e n t e m e
+aconténtenla	a k o n t e n t e n l a
+aconténtenlas	a k o n t e n t e n l a s
+aconténtenle	a k o n t e n t e n l e
+aconténtenles	a k o n t e n t e n l e s
+aconténtenlo	a k o n t e n t e n l o
+aconténtenlos	a k o n t e n t e n l o s
+aconténtenme	a k o n t e n t e m m e
+aconténtennos	a k o n t e n t e n n o s
+aconténtenos	a k o n t e n t e n o s
+aconténtense	a k o n t e n t e n s e
+aconténtese	a k o n t e n t e s e
 acopiada	a k o p j a d a
 acopiadas	a k o p j a d a s
 acopiado	a k o p j a d o
@@ -12593,6 +13149,7 @@ acónito	a k o n i t o
 acúfeno	a k u f e n o
 acúfenos	a k u f e n o s
 acúleo	a k u l e o
+acúmenes	a k u m e n e s
 acúmulo	a k u m u l o
 acústica	a k u s t i k a
 acústicamente	a k u s t i k a m e n t e
@@ -14978,6 +15535,7 @@ ahiladas	a i l a d a s
 ahilado	a i l a d o
 ahilados	a i l a d o s
 ahilar	a i l a ɾ
+ahina	a i n a
 ahincada	a i n k a d a
 ahincadamente	a i n k a d a m e n t e
 ahincadas	a i n k a d a s
@@ -14987,6 +15545,7 @@ ahincamiento	a i n k a m j e n t o
 ahincanza	a i n k a n s a
 ahincar	a i n k a ɾ
 ahinco	a i n k o
+ahincos	a i n k o s
 ahinojada	a i n o x a d a
 ahinojadas	a i n o x a d a s
 ahinojado	a i n o x a d o
@@ -15019,6 +15578,7 @@ ahondados	a o n d a d o s
 ahondamiento	a o n d a m j e n t o
 ahondar	a o n d a ɾ
 ahora	a o ɾ a
+ahorca	a o ɾ k a
 ahorcada	a o ɾ k a d a
 ahorcadas	a o ɾ k a d a s
 ahorcado	a o ɾ k a d o
@@ -15103,6 +15663,7 @@ ahuyentados	a u ʝ e n t a d o s
 ahuyentar	a u ʝ e n t a ɾ
 ahí	a i
 ahínco	a i n k o
+ahíncos	a i n k o s
 ahíta	a i t a
 ahítas	a i t a s
 ahíto	a i t o
@@ -15234,6 +15795,7 @@ ajoporro	a x o p o r o
 ajorar	a x o ɾ a ɾ
 ajorca	a x o ɾ k a
 ajoro	a x o ɾ o
+ajotar	a x o t a ɾ
 ajoya	a x o ʝ a
 ajuar	a x w a ɾ
 ajuarada	a x w a ɾ a d a
@@ -15784,6 +16346,7 @@ alcántara	a l k a n t a ɾ a
 alcázar	a l k a s a ɾ
 alcélafo	a l s e l a f o
 aldaba	a l d a b a
+aldabas	a l d a b a s
 aldabeada	a l d a b e a d a
 aldabeadas	a l d a b e a d a s
 aldabeado	a l d a b e a d o
@@ -15791,6 +16354,7 @@ aldabeados	a l d a b e a d o s
 aldabear	a l d a b e a ɾ
 aldabonazo	a l d a b o n a s o
 aldabonazos	a l d a b o n a s o s
+aldabones	a l d a b o n e s
 aldabón	a l d a b o n
 aldea	a l d e a
 aldeana	a l d e a n a
@@ -16809,6 +17373,7 @@ alsa	a l s a
 alsaciana	a l s a s j a n a
 alsaciano	a l s a s j a n o
 alta	a l t a
+altaico	a l t a i k o
 altamente	a l t a m e n t e
 altamirense	a l t a m i ɾ e n s e
 altana	a l t a n a
@@ -17620,6 +18185,7 @@ amical	a m i k a l
 amicísimo	a m i s i s i m o
 amida	a m i d a
 amidina	a m i d i n a
+amidofosforribosiltransferasa	a m i d o f o s f o r i b o s i l t ɾ a n s f e ɾ a s a
 amiga	a m i ɡ a
 amigabilidad	a m i ɡ a b i l i d a d
 amigabilidades	a m i ɡ a b i l i d a d e s
@@ -17727,6 +18293,7 @@ aminoacídico	a m i n o a s i d i k o
 aminobenceno	a m i n o b e n s e n o
 aminociclopropano	a m i n o s i k l o p ɾ o p a n o
 aminociclopropanos	a m i n o s i k l o p ɾ o p a n o s
+aminometiltransferasa	a m i n o m e t i l t ɾ a n s f e ɾ a s a
 aminopeptidasa	a m i n o p e b t i d a s a
 aminoración	a m i n o ɾ a s j o n
 aminorada	a m i n o ɾ a d a
@@ -19783,6 +20350,7 @@ antinomianista	a n t i n o m j a n i s t a
 antinomiano	a n t i n o m j a n o
 antinomismo	a n t i n o m i s m o
 antinomista	a n t i n o m i s t a
+antinorteamericanismo	a n t i n o ɾ t e a m e ɾ i k a n i s m o
 antinuclear	a n t i n u k l e a ɾ
 antiobrera	a n t i o b ɾ e ɾ a
 antiobreras	a n t i o b ɾ e ɾ a s
@@ -25176,6 +25744,7 @@ autocita	a u t o s i t a
 autoclasificación	a u t o k l a s i f i k a s j o n
 autoclave	a u t o k l a b e
 autocomplacencia	a u t o k o m p l a s e n s j a
+autocomplaciente	a u t o k o m p l a s j e n t e
 autocompletada	a u t o k o m p l e t a d a
 autocompletadas	a u t o k o m p l e t a d a s
 autocompletado	a u t o k o m p l e t a d o
@@ -25337,6 +25906,7 @@ autoengañados	a u t o e n ɡ a ɲ a d o s
 autoengañar	a u t o e n ɡ a ɲ a ɾ
 autoengañarse	a u t o e n ɡ a ɲ a ɾ s e
 autoengaño	a u t o e n ɡ a ɲ o
+autoengrandecimiento	a u t o e n ɡ ɾ a n d e s i m j e n t o
 autoenmienda	a u t o e m m j e n d a
 autoensamblada	a u t o e n s a m b l a d a
 autoensambladas	a u t o e n s a m b l a d a s
@@ -25439,6 +26009,7 @@ autoimpuesta	a u t o i m p w e s t a
 autoimpuestas	a u t o i m p w e s t a s
 autoimpuesto	a u t o i m p w e s t o
 autoimpuestos	a u t o i m p w e s t o s
+autoincompatibilidad	a u t o i n k o m p a t i b i l i d a d
 autoinculpada	a u t o i n k u l p a d a
 autoinculpadas	a u t o i n k u l p a d a s
 autoinculpado	a u t o i n k u l p a d o
@@ -25527,6 +26098,7 @@ automimetismo	a u t o m i m e t i s m o
 automoriciones	a u t o m o ɾ i s j o n e s
 automorición	a u t o m o ɾ i s j o n
 automotor	a u t o m o t o ɾ
+automotora	a u t o m o t o ɾ a
 automotriz	a u t o m o t ɾ i s
 automovilista	a u t o m o b i l i s t a
 automovilística	a u t o m o b i l i s t i k a
@@ -25670,6 +26242,7 @@ autorrealizados	a u t o r e a l i s a d o s
 autorrealizarse	a u t o r e a l i s a ɾ s e
 autorreconocerse	a u t o r e k o n o s e ɾ s e
 autorreferencia	a u t o r e f e ɾ e n s j a
+autorreferencialidad	a u t o r e f e ɾ e n s j a l i d a d
 autorreferente	a u t o r e f e ɾ e n t e
 autorreflexión	a u t o r e f l e ɡ s j o n
 autorregresivo	a u t o r e ɡ ɾ e s i b o
@@ -25683,6 +26256,7 @@ autorrenovación	a u t o r e n o b a s j o n
 autorrenovarse	a u t o r e n o b a ɾ s e
 autorrepresentación	a u t o r e p ɾ e s e n t a s j o n
 autorrepresión	a u t o r e p ɾ e s j o n
+autorresponsabilidad	a u t o r e s p o n s a b i l i d a d
 autorretrato	a u t o r e t ɾ a t o
 autorrevelación	a u t o r e b e l a s j o n
 autoría	a u t o ɾ i a
@@ -26477,6 +27051,7 @@ azuzar	a s u s a ɾ
 azálea	a s a l e a
 azáleas	a s a l e a s
 azófar	a s o f a ɾ
+azófares	a s o f a ɾ e s
 azúcar	a s u k a ɾ
 azúmbar	a s u m b a ɾ
 açul	a s u l
@@ -27350,8 +27925,13 @@ baracaldeses	b a ɾ a k a l d e s e s
 baracaldés	b a ɾ a k a l d e s
 baracoense	b a ɾ a k o e n s e
 baracoeso	b a ɾ a k o e s o
+barahunda	b a ɾ a u n d a
+barahundas	b a ɾ a u n d a s
 barahustar	b a ɾ a u s t a ɾ
 barahúnda	b a ɾ a u n d a
+barahúndas	b a ɾ a u n d a s
+barahúnta	b a ɾ a u n t a
+barahúntas	b a ɾ a u n t a s
 baraja	b a ɾ a x a
 barajada	b a ɾ a x a d a
 barajadas	b a ɾ a x a d a s
@@ -28380,6 +28960,7 @@ benigno	b e n i ɡ n o
 benignos	b e n i ɡ n o s
 benignísimo	b e n i ɡ n i s i m o
 benimerín	b e n i m e ɾ i n
+beninesa	b e n i n e s a
 beninés	b e n i n e s
 benito	b e n i t o
 benjamina	b e n x a m i n a
@@ -28648,6 +29229,7 @@ bicicletazo	b i s i k l e t a s o
 bicicletería	b i s i k l e t e ɾ i a
 biciclo	b i s i k l o
 biciclos	b i s i k l o s
+bicimontaña	b i s i m o n t a ɲ a
 bicis	b i s i s
 bicisenda	b i s i s e n d a
 bicoca	b i k o k a
@@ -29204,6 +29786,7 @@ bivalvo	b i b a l b o
 biventricular	b i b e n t ɾ i k u l a ɾ
 bividí	b i b i d i
 bivio	b i b j o
+biyección	b i ʝ e ɡ s j o n
 biyuyo	b i ʝ u ʝ o
 bizantina	b i s a n t i n a
 bizantinas	b i s a n t i n a s
@@ -30247,6 +30830,7 @@ botiondos	b o t j o n d o s
 botiquita	b o t i k i t a
 botiquín	b o t i k i n
 botita	b o t i t a
+botitas	b o t i t a s
 botnet	b o d n e t
 boto	b o t o
 botocudo	b o t o k u d o
@@ -30754,6 +31338,9 @@ brumario	b ɾ u m a ɾ j o
 brumoso	b ɾ u m o s o
 bruna	b ɾ u n a
 brunch	b ɾ a n t͡ʃ
+bruneana	b ɾ u n e a n a
+bruneano	b ɾ u n e a n o
+brunetense	b ɾ u n e t e n s e
 bruno	b ɾ u n o
 brusca	b ɾ u s k a
 bruscamente	b ɾ u s k a m e n t e
@@ -31256,6 +31843,8 @@ buyei	b u ʝ e i
 buyo	b u ʝ o
 buzamiento	b u s a m j e n t o
 buzar	b u s a ɾ
+buzarda	b u s a ɾ d a
+buzardas	b u s a ɾ d a s
 buzo	b u s o
 buzonear	b u s o n e a ɾ
 buzoneo	b u s o n e o
@@ -31268,6 +31857,7 @@ bypasear	b a i p a s e a ɾ
 bypass	b a i p a s
 byte	b a i t
 báculo	b a k u l o
+bádenes	b a d e n e s
 bádminton	b a d m i n t o n
 báilala	b a i l a l a
 báilale	b a i l a l e
@@ -31725,6 +32315,7 @@ cabíamos	k a b i a m o s
 cabían	k a b i a n
 cabías	k a b i a s
 cabírico	k a b i ɾ i k o
+cabó	k a b o
 cabús	k a b u s
 caca	k a k a
 cacahuacentli	k a k a w a s e n t l i
@@ -31913,6 +32504,7 @@ cacheteado	k a t͡ʃ e t e a d o
 cacheteados	k a t͡ʃ e t e a d o s
 cachetear	k a t͡ʃ e t e a ɾ
 cachetero	k a t͡ʃ e t e ɾ o
+cacheteros	k a t͡ʃ e t e ɾ o s
 cachetudo	k a t͡ʃ e t u d o
 cacheáramos	k a t͡ʃ e a ɾ a m o s
 cachi	k a t͡ʃ i
@@ -32076,6 +32668,7 @@ caducado	k a d u k a d o
 caducados	k a d u k a d o s
 caducar	k a d u k a ɾ
 caducas	k a d u k a s
+caducate	k a d u k a t e
 caduceo	k a d u s e o
 caducidad	k a d u s i d a d
 caducifolio	k a d u s i f o l j o
@@ -32613,6 +33206,9 @@ calentón	k a l e n t o n
 calepino	k a l e p i n o
 calera	k a l e ɾ a
 calerana	k a l e ɾ a n a
+caleranas	k a l e ɾ a n a s
+calerano	k a l e ɾ a n o
+caleranos	k a l e ɾ a n o s
 calero	k a l e ɾ o
 cales	k a l e s
 calesa	k a l e s a
@@ -32767,8 +33363,10 @@ calmadas	k a l m a d a s
 calmado	k a l m a d o
 calmados	k a l m a d o s
 calmamente	k a l m a m e n t e
+calmando	k a l m a n d o
 calmante	k a l m a n t e
 calmar	k a l m a ɾ
+calmate	k a l m a t e
 calme	k a l m e
 calmo	k a l m o
 calmodulina	k a l m o d u l i n a
@@ -33045,6 +33643,7 @@ caminado	k a m i n a d o
 caminador	k a m i n a d o ɾ
 caminadora	k a m i n a d o ɾ a
 caminados	k a m i n a d o s
+caminando	k a m i n a n d o
 caminante	k a m i n a n t e
 caminar	k a m i n a ɾ
 caminata	k a m i n a t a
@@ -34105,6 +34704,7 @@ carba	k a ɾ b a
 carbacol	k a ɾ b a k o l
 carballo	k a ɾ b a ʝ o
 carbamazepina	k a ɾ b a m a s e p i n a
+carbaminohemoglobina	k a ɾ b a m i n o e m o ɡ l o b i n a
 carbamoil	k a ɾ b a m o i l
 carbapenem	k a ɾ b a p e n e m
 carbapenemasa	k a ɾ b a p e n e m a s a
@@ -34888,6 +35488,8 @@ cashé	k a ʃ e
 casi	k a s i
 casia	k a s j a
 casida	k a s i d a
+casildense	k a s i l d e n s e
+casildenses	k a s i l d e n s e s
 casilla	k a s i ʝ a
 casillera	k a s i ʝ e ɾ a
 casillero	k a s i ʝ e ɾ o
@@ -35727,6 +36329,7 @@ cedamos	s e d a m o s
 cedas	s e d a s
 cedazo	s e d a s o
 cede	s e d e
+cedeirés	s e d e i ɾ e s
 cedemos	s e d e m o s
 cedencia	s e d e n s j a
 ceder	s e d e ɾ
@@ -36092,6 +36695,7 @@ centroafricana	s e n t ɾ o a f ɾ i k a n a
 centroafricano	s e n t ɾ o a f ɾ i k a n o
 centroamericana	s e n t ɾ o a m e ɾ i k a n a
 centroamericanas	s e n t ɾ o a m e ɾ i k a n a s
+centroamericanización	s e n t ɾ o a m e ɾ i k a n i s a s j o n
 centroamericano	s e n t ɾ o a m e ɾ i k a n o
 centroamericanos	s e n t ɾ o a m e ɾ i k a n o s
 centrocampismo	s e n t ɾ o k a m p i s m o
@@ -36289,6 +36893,7 @@ cernos	s e ɾ n o s
 cernícalo	s e ɾ n i k a l o
 cernícalos	s e ɾ n i k a l o s
 cero	s e ɾ o
+ceroidolipofuscinosis	s e ɾ o i d o l i p o f u s i n o s i s
 ceromancia	s e ɾ o m a n s j a
 ceromancía	s e ɾ o m a n s i a
 ceroso	s e ɾ o s o
@@ -36358,6 +36963,7 @@ cerruanas	s e r w a n a s
 cerruano	s e r w a n o
 cerruanos	s e r w a n o s
 cerráramos	s e r a ɾ a m o s
+cerré	s e r e
 cerrémosla	s e r e m o s l a
 cerrémoslas	s e r e m o s l a s
 cerrémosle	s e r e m o s l e
@@ -36740,6 +37346,7 @@ champera	t͡ʃ a m p e ɾ a
 champero	t͡ʃ a m p e ɾ o
 champerío	t͡ʃ a m p e ɾ i o
 champes	t͡ʃ a m p e s
+champi	t͡ʃ a m p i
 champigñones	t͡ʃ a m p i ɡ ɲ o n e s
 champigñón	t͡ʃ a m p i ɡ ɲ o n
 champiñones	t͡ʃ a m p i ɲ o n e s
@@ -38270,6 +38877,7 @@ chozpar	t͡ʃ o s p a ɾ
 chozón	t͡ʃ o s o n
 christiana	k ɾ i s t j a n a
 christiano	k ɾ i s t j a n o
+chuana	t͡ʃ w a n a
 chubasco	t͡ʃ u b a s k o
 chubasquero	t͡ʃ u b a s k e ɾ o
 chubutense	t͡ʃ u b u t e n s e
@@ -38367,6 +38975,7 @@ chumas	t͡ʃ u m a s
 chumash	t͡ʃ u m a ʃ
 chumazo	t͡ʃ u m a s o
 chumba	t͡ʃ u m b a
+chumbar	t͡ʃ u m b a ɾ
 chumbeque	t͡ʃ u m b e k e
 chumbeques	t͡ʃ u m b e k e s
 chumbera	t͡ʃ u m b e ɾ a
@@ -38533,6 +39142,7 @@ chuzado	t͡ʃ u s a d o
 chuzados	t͡ʃ u s a d o s
 chuzar	t͡ʃ u s a ɾ
 chuzo	t͡ʃ u s o
+chuán	t͡ʃ w a n
 chuña	t͡ʃ u ɲ a
 chuño	t͡ʃ u ɲ o
 chácara	t͡ʃ a k a ɾ a
@@ -38965,6 +39575,7 @@ cinematografiar	s i n e m a t o ɡ ɾ a f j a ɾ
 cinematografista	s i n e m a t o ɡ ɾ a f i s t a
 cinematografía	s i n e m a t o ɡ ɾ a f i a
 cinematográfica	s i n e m a t o ɡ ɾ a f i k a
+cinematográficamente	s i n e m a t o ɡ ɾ a f i k a m e n t e
 cinematográficas	s i n e m a t o ɡ ɾ a f i k a s
 cinematográfico	s i n e m a t o ɡ ɾ a f i k o
 cinematográficos	s i n e m a t o ɡ ɾ a f i k o s
@@ -39133,6 +39744,7 @@ circunspecto	s i ɾ k u n s p e ɡ t o
 circunspectos	s i ɾ k u n s p e ɡ t o s
 circunstancia	s i ɾ k u n s t a n s j a
 circunstanciada	s i ɾ k u n s t a n s j a d a
+circunstanciadamente	s i ɾ k u n s t a n s j a d a m e n t e
 circunstanciadas	s i ɾ k u n s t a n s j a d a s
 circunstanciado	s i ɾ k u n s t a n s j a d o
 circunstanciados	s i ɾ k u n s t a n s j a d o s
@@ -41321,6 +41933,7 @@ comendatario	k o m e n d a t a ɾ j o
 comendero	k o m e n d e ɾ o
 comenos	k o m e n o s
 comensal	k o m e n s a l
+comensales	k o m e n s a l e s
 comensalismo	k o m e n s a l i s m o
 comenta	k o m e n t a
 comentada	k o m e n t a d a
@@ -41345,6 +41958,7 @@ comentario	k o m e n t a ɾ j o
 comentarios	k o m e n t a ɾ j o s
 comentarismo	k o m e n t a ɾ i s m o
 comentarista	k o m e n t a ɾ i s t a
+comentaristas	k o m e n t a ɾ i s t a s
 comentará	k o m e n t a ɾ a
 comentarás	k o m e n t a ɾ a s
 comentaríamos	k o m e n t a ɾ i a m o s
@@ -41355,6 +41969,7 @@ comentemos	k o m e n t e m o s
 comentes	k o m e n t e s
 comento	k o m e n t o
 comentáramos	k o m e n t a ɾ a m o s
+comentás	k o m e n t a s
 comenzada	k o m e n s a d a
 comenzadas	k o m e n s a d a s
 comenzado	k o m e n s a d o
@@ -41794,6 +42409,7 @@ compartimentadas	k o m p a ɾ t i m e n t a d a s
 compartimentado	k o m p a ɾ t i m e n t a d o
 compartimentados	k o m p a ɾ t i m e n t a d o s
 compartimental	k o m p a ɾ t i m e n t a l
+compartimentalización	k o m p a ɾ t i m e n t a l i s a s j o n
 compartimentalizar	k o m p a ɾ t i m e n t a l i s a ɾ
 compartimentar	k o m p a ɾ t i m e n t a ɾ
 compartimento	k o m p a ɾ t i m e n t o
@@ -43422,6 +44038,7 @@ conjugación	k o n x u ɡ a s j o n
 conjugada	k o n x u ɡ a d a
 conjugadas	k o n x u ɡ a d a s
 conjugado	k o n x u ɡ a d o
+conjugador	k o n x u ɡ a d o ɾ
 conjugados	k o n x u ɡ a d o s
 conjugar	k o n x u ɡ a ɾ
 conjuguemos	k o n x u ɡ e m o s
@@ -44556,6 +45173,10 @@ contrapuestas	k o n t ɾ a p w e s t a s
 contrapuesto	k o n t ɾ a p w e s t o
 contrapuestos	k o n t ɾ a p w e s t o s
 contrapunto	k o n t ɾ a p u n t o
+contrarevolucionaria	k o n t ɾ a r e b o l u s j o n a ɾ j a
+contrarevolucionarias	k o n t ɾ a r e b o l u s j o n a ɾ j a s
+contrarevolucionario	k o n t ɾ a r e b o l u s j o n a ɾ j o
+contrarevolucionarios	k o n t ɾ a r e b o l u s j o n a ɾ j o s
 contraria	k o n t ɾ a ɾ j a
 contrariada	k o n t ɾ a ɾ j a d a
 contrariadas	k o n t ɾ a ɾ j a d a s
@@ -44590,7 +45211,10 @@ contrarrestadas	k o n t ɾ a r e s t a d a s
 contrarrestado	k o n t ɾ a r e s t a d o
 contrarrestados	k o n t ɾ a r e s t a d o s
 contrarrestar	k o n t ɾ a r e s t a ɾ
+contrarrevolucionaria	k o n t ɾ a r e b o l u s j o n a ɾ j a
+contrarrevolucionarias	k o n t ɾ a r e b o l u s j o n a ɾ j a s
 contrarrevolucionario	k o n t ɾ a r e b o l u s j o n a ɾ j o
+contrarrevolucionarios	k o n t ɾ a r e b o l u s j o n a ɾ j o s
 contrarrevolución	k o n t ɾ a r e b o l u s j o n
 contrarrotante	k o n t ɾ a r o t a n t e
 contrarrotativo	k o n t ɾ a r o t a t i b o
@@ -44640,6 +45264,7 @@ contratista	k o n t ɾ a t i s t a
 contrato	k o n t ɾ a t o
 contratorpedero	k o n t ɾ a t o ɾ p e d e ɾ o
 contratransferencia	k o n t ɾ a t ɾ a n s f e ɾ e n s j a
+contratransferenciales	k o n t ɾ a t ɾ a n s f e ɾ e n s j a l e s
 contravariante	k o n t ɾ a b a ɾ j a n t e
 contravención	k o n t ɾ a b e n s j o n
 contravenida	k o n t ɾ a b e n i d a
@@ -45360,6 +45985,7 @@ cordectomía	k o ɾ d e ɡ t o m i a
 cordel	k o ɾ d e l
 cordelera	k o ɾ d e l e ɾ a
 cordelero	k o ɾ d e l e ɾ o
+cordeles	k o ɾ d e l e s
 cordera	k o ɾ d e ɾ a
 corderilla	k o ɾ d e ɾ i ʝ a
 corderillo	k o ɾ d e ɾ i ʝ o
@@ -45430,6 +46056,7 @@ corista	k o ɾ i s t a
 coristodero	k o ɾ i s t o d e ɾ o
 coriza	k o ɾ i s a
 coriáceo	k o ɾ j a s e o
+coriónico	k o ɾ j o n i k o
 corlado	k o ɾ l a d o
 corlar	k o ɾ l a ɾ
 corleado	k o ɾ l e a d o
@@ -45643,6 +46270,7 @@ correspondidas	k o r e s p o n d i d a s
 correspondido	k o r e s p o n d i d o
 correspondidos	k o r e s p o n d i d o s
 correspondiente	k o r e s p o n d j e n t e
+correspondientemente	k o r e s p o n d j e n t e m e n t e
 correspondiésemos	k o r e s p o n d j e s e m o s
 corresponsal	k o r e s p o n s a l
 corretaje	k o r e t a x e
@@ -46921,12 +47549,14 @@ criptógrafa	k ɾ i b t o ɡ ɾ a f a
 criptógrafo	k ɾ i b t o ɡ ɾ a f o
 criptón	k ɾ i b t o n
 crisantemo	k ɾ i s a n t e m o
+criselefantino	k ɾ i s e l e f a n t i n o
 crisis	k ɾ i s i s
 crisma	k ɾ i s m a
 crismal	k ɾ i s m a l
 crismar	k ɾ i s m a ɾ
 crismera	k ɾ i s m e ɾ a
 crismón	k ɾ i s m o n
+crisoelefantino	k ɾ i s o e l e f a n t i n o
 crisol	k ɾ i s o l
 crisopa	k ɾ i s o p a
 crisopas	k ɾ i s o p a s
@@ -47688,6 +48318,8 @@ cubanoamericana	k u b a n o a m e ɾ i k a n a
 cubanoamericanas	k u b a n o a m e ɾ i k a n a s
 cubanoamericano	k u b a n o a m e ɾ i k a n o
 cubanoamericanos	k u b a n o a m e ɾ i k a n o s
+cubanoestadounidense	k u b a n o e s t a d o u n i d e n s e
+cubanoestadounidenses	k u b a n o e s t a d o u n i d e n s e s
 cubanos	k u b a n o s
 cubanísimo	k u b a n i s i m o
 cubanólogo	k u b a n o l o ɡ o
@@ -47770,6 +48402,7 @@ cucha	k u t͡ʃ a
 cuchada	k u t͡ʃ a d a
 cuchadas	k u t͡ʃ a d a s
 cuchado	k u t͡ʃ a d o
+cuchador	k u t͡ʃ a d o ɾ
 cuchados	k u t͡ʃ a d o s
 cuchar	k u t͡ʃ a ɾ
 cuchara	k u t͡ʃ a ɾ a
@@ -47785,6 +48418,7 @@ cucharo	k u t͡ʃ a ɾ o
 cucharones	k u t͡ʃ a ɾ o n e s
 cucharón	k u t͡ʃ a ɾ o n
 cuche	k u t͡ʃ e
+cuchedor	k u t͡ʃ e d o ɾ
 cuchi	k u t͡ʃ i
 cuchicheada	k u t͡ʃ i t͡ʃ e a d a
 cuchicheadas	k u t͡ʃ i t͡ʃ e a d a s
@@ -48860,6 +49494,7 @@ cállenme	k a ʝ e m m e
 cállennos	k a ʝ e n n o s
 cállenos	k a ʝ e n o s
 cállense	k a ʝ e n s e
+cálmate	k a l m a t e
 cámara	k a m a ɾ a
 cámaro	k a m a ɾ o
 cámbaro	k a m b a ɾ o
@@ -49090,6 +49725,7 @@ cólica	k o l i k a
 cólicas	k o l i k a s
 cólico	k o l i k o
 cólicos	k o l i k o s
+cólones	k o l o n e s
 cólquico	k o l k i k o
 cómala	k o m a l a
 cómalas	k o m a l a s
@@ -49391,6 +50027,7 @@ dandis	d a n d i s
 dandismo	d a n d i s m o
 dando	d a n d o
 dandy	d a n d i
+danes	d a n e s
 danesa	d a n e s a
 danos	d a n o s
 danta	d a n t a
@@ -49433,6 +50070,7 @@ dari	d a ɾ i
 dariano	d a ɾ j a n o
 darienita	d a ɾ j e n i t a
 dariista	d a ɾ i i s t a
+daris	d a ɾ i s
 darketa	d a ɾ k e t a
 darketas	d a ɾ k e t a s
 darketo	d a ɾ k e t o
@@ -49615,6 +50253,7 @@ dañinear	d a ɲ i n e a ɾ
 dañino	d a ɲ i n o
 daño	d a ɲ o
 dañoso	d a ɲ o s o
+de	d e
 dea	d e a
 deal	d e a l
 deal	d i l
@@ -50496,6 +51135,7 @@ degustar	d e ɡ u s t a ɾ
 degú	d e ɡ u
 degüello	d e ɡ w e ʝ o
 dehesa	d e e s a
+dehidroepiandrosterona	d e i d ɾ o e p j a n d ɾ o s t e ɾ o n a
 deicida	d e i s i d a
 deicidio	d e i s i d j o
 deidad	d e i d a d
@@ -50512,35 +51152,117 @@ deilamita	d e i l a m i t a
 deimático	d e i m a t i k o
 deis	d e i s
 deja	d e x a
+dejaba	d e x a b a
+dejabais	d e x a b a i s
+dejaban	d e x a b a n
+dejabas	d e x a b a s
 dejación	d e x a s j o n
+dejad	d e x a d
 dejada	d e x a d a
 dejadas	d e x a d a s
 dejadez	d e x a d e s
+dejadla	d e x a d l a
 dejadlas	d e x a d l a s
+dejadle	d e x a d l e
+dejadles	d e x a d l e s
+dejadlo	d e x a d l o
+dejadlos	d e x a d l o s
+dejadme	d e x a d m e
+dejadnos	d e x a d n o s
 dejado	d e x a d o
 dejados	d e x a d o s
+dejala	d e x a l a
+dejalas	d e x a l a s
+dejale	d e x a l e
+dejales	d e x a l e s
+dejalo	d e x a l o
+dejalos	d e x a l o s
+dejame	d e x a m e
 dejamos	d e x a m o s
 dejan	d e x a n
+dejando	d e x a n d o
+dejanos	d e x a n o s
 dejao	d e x a o
+dejaos	d e x a o s
 dejar	d e x a ɾ
 dejara	d e x a ɾ a
+dejarais	d e x a ɾ a i s
+dejaran	d e x a ɾ a n
+dejaras	d e x a ɾ a s
 dejare	d e x a ɾ e
+dejareis	d e x a ɾ e i s
 dejaremos	d e x a ɾ e m o s
+dejaren	d e x a ɾ e n
+dejares	d e x a ɾ e s
+dejarla	d e x a ɾ l a
+dejarlas	d e x a ɾ l a s
+dejarle	d e x a ɾ l e
+dejarles	d e x a ɾ l e s
+dejarlo	d e x a ɾ l o
+dejarlos	d e x a ɾ l o s
+dejarme	d e x a ɾ m e
+dejarnos	d e x a ɾ n o s
+dejaron	d e x a ɾ o n
+dejaros	d e x a ɾ o s
+dejarse	d e x a ɾ s e
+dejarte	d e x a ɾ t e
 dejará	d e x a ɾ a
+dejarán	d e x a ɾ a n
+dejarás	d e x a ɾ a s
 dejaré	d e x a ɾ e
+dejaréis	d e x a ɾ e i s
 dejaría	d e x a ɾ i a
+dejaríais	d e x a ɾ i a i s
+dejaríamos	d e x a ɾ i a m o s
+dejarían	d e x a ɾ i a n
+dejarías	d e x a ɾ i a s
 dejas	d e x a s
+dejase	d e x a s e
+dejaseis	d e x a s e i s
+dejasen	d e x a s e n
+dejases	d e x a s e s
+dejaste	d e x a s t e
+dejasteis	d e x a s t e i s
+dejate	d e x a t e
 dejavú	d e ʝ a b u
 deje	d e x e
+dejemos	d e x e m o s
+dejen	d e x e n
+dejes	d e x e s
 dejo	d e x o
 dejos	d e x o s
 dejuramente	d e x u ɾ a m e n t e
+dejá	d e x a
+dejábamos	d e x a b a m o s
 dejáis	d e x a i s
+dejándola	d e x a n d o l a
+dejándolas	d e x a n d o l a s
+dejándole	d e x a n d o l e
+dejándoles	d e x a n d o l e s
+dejándolo	d e x a n d o l o
+dejándolos	d e x a n d o l o s
+dejándome	d e x a n d o m e
+dejándonos	d e x a n d o n o s
+dejándoos	d e x a n d o o s
+dejándose	d e x a n d o s e
 dejándote	d e x a n d o t e
+dejáramos	d e x a ɾ a m o s
 dejáremos	d e x a ɾ e m o s
+dejás	d e x a s
+dejásemos	d e x a s e m o s
+dejé	d e x e
+dejéis	d e x e i s
+dejémonos	d e x e m o n o s
 dejémoos	d e x e m o o s
+dejémosla	d e x e m o s l a
+dejémoslas	d e x e m o s l a s
+dejémosle	d e x e m o s l e
+dejémosles	d e x e m o s l e s
+dejémoslo	d e x e m o s l o
 dejémoslos	d e x e m o s l o s
 dejémoste	d e x e m o s t e
+dejés	d e x e s
+dejó	d e x o
 del	d e l
 dela	d e l a
 delación	d e l a s j o n
@@ -51229,6 +51951,7 @@ deparados	d e p a ɾ a d o s
 deparar	d e p a ɾ a ɾ
 deparara	d e p a ɾ a ɾ a
 departamental	d e p a ɾ t a m e n t a l
+departamentalización	d e p a ɾ t a m e n t a l i s a s j o n
 departamentización	d e p a ɾ t a m e n t i s a s j o n
 departamento	d e p a ɾ t a m e n t o
 departida	d e p a ɾ t i d a
@@ -52961,6 +53684,7 @@ desconsolado	d e s k o n s o l a d o
 desconsolados	d e s k o n s o l a d o s
 desconsolar	d e s k o n s o l a ɾ
 desconsolidar	d e s k o n s o l i d a ɾ
+desconstitucionalización	d e s k o n s t i t u s j o n a l i s a s j o n
 desconsuelo	d e s k o n s w e l o
 descontada	d e s k o n t a d a
 descontadas	d e s k o n t a d a s
@@ -53026,6 +53750,7 @@ descontextualizaba	d e s k o n t e ɡ s t w a l i s a b a
 descontextualizabais	d e s k o n t e ɡ s t w a l i s a b a i s
 descontextualizaban	d e s k o n t e ɡ s t w a l i s a b a n
 descontextualizabas	d e s k o n t e ɡ s t w a l i s a b a s
+descontextualización	d e s k o n t e ɡ s t w a l i s a s j o n
 descontextualizad	d e s k o n t e ɡ s t w a l i s a d
 descontextualizada	d e s k o n t e ɡ s t w a l i s a d a
 descontextualizadas	d e s k o n t e ɡ s t w a l i s a d a s
@@ -54187,6 +54912,7 @@ desgastantes	d e s ɡ a s t a n t e s
 desgastar	d e s ɡ a s t a ɾ
 desgaste	d e s ɡ a s t e
 desgañitar	d e s ɡ a ɲ i t a ɾ
+desgañitarse	d e s ɡ a ɲ i t a ɾ s e
 desglasar	d e s ɡ l a s a ɾ
 desglobalizar	d e s ɡ l o b a l i s a ɾ
 desglosada	d e s ɡ l o s a d a
@@ -54490,6 +55216,7 @@ desinstalado	d e s i n s t a l a d o
 desinstalador	d e s i n s t a l a d o ɾ
 desinstalados	d e s i n s t a l a d o s
 desinstalar	d e s i n s t a l a ɾ
+desinstitucionalización	d e s i n s t i t u s j o n a l i s a s j o n
 desintegra	d e s i n t e ɡ ɾ a
 desintegración	d e s i n t e ɡ ɾ a s j o n
 desintegrada	d e s i n t e ɡ ɾ a d a
@@ -55027,6 +55754,7 @@ desoxigenado	d e s o ɡ s i x e n a d o
 desoxigenados	d e s o ɡ s i x e n a d o s
 desoxigenar	d e s o ɡ s i x e n a ɾ
 desoxirribonucleico	d e s o ɡ s i r i b o n u k l e i k o
+desoxirribonucleótido	d e s o ɡ s i r i b o n u k l e o t i d o
 desoída	d e s o i d a
 desoídas	d e s o i d a s
 desoído	d e s o i d o
@@ -55070,6 +55798,7 @@ desparecida	d e s p a ɾ e s i d a
 desparecidas	d e s p a ɾ e s i d a s
 desparecido	d e s p a ɾ e s i d o
 desparecidos	d e s p a ɾ e s i d o s
+desparejado	d e s p a ɾ e x a d o
 desparpajada	d e s p a ɾ p a x a d a
 desparpajadas	d e s p a ɾ p a x a d a s
 desparpajado	d e s p a ɾ p a x a d o
@@ -55422,6 +56151,7 @@ desprofesionalizaba	d e s p ɾ o f e s j o n a l i s a b a
 desprofesionalizabais	d e s p ɾ o f e s j o n a l i s a b a i s
 desprofesionalizaban	d e s p ɾ o f e s j o n a l i s a b a n
 desprofesionalizabas	d e s p ɾ o f e s j o n a l i s a b a s
+desprofesionalización	d e s p ɾ o f e s j o n a l i s a s j o n
 desprofesionalizad	d e s p ɾ o f e s j o n a l i s a d
 desprofesionalizada	d e s p ɾ o f e s j o n a l i s a d a
 desprofesionalizadas	d e s p ɾ o f e s j o n a l i s a d a s
@@ -55641,6 +56371,7 @@ desregulados	d e s r e ɡ u l a d o s
 desregular	d e s r e ɡ u l a ɾ
 desregularización	d e s r e ɡ u l a ɾ i s a s j o n
 desregularizar	d e s r e ɡ u l a ɾ i s a ɾ
+desresponsabilización	d e s r e s p o n s a b i l i s a s j o n
 destaca	d e s t a k a
 destacable	d e s t a k a b l e
 destacablemente	d e s t a k a b l e m e n t e
@@ -55700,6 +56431,7 @@ desterradas	d e s t e r a d a s
 desterrado	d e s t e r a d o
 desterrados	d e s t e r a d o s
 desterrar	d e s t e r a ɾ
+desterritorialización	d e s t e r i t o ɾ j a l i s a s j o n
 destetada	d e s t e t a d a
 destetadas	d e s t e t a d a s
 destetado	d e s t e t a d o
@@ -55981,6 +56713,17 @@ desvainadas	d e s b a i n a d a s
 desvainado	d e s b a i n a d o
 desvainados	d e s b a i n a d o s
 desvainar	d e s b a i n a ɾ
+desvairemos	d e s b a i ɾ e m o s
+desvairá	d e s b a i ɾ a
+desvairán	d e s b a i ɾ a n
+desvairás	d e s b a i ɾ a s
+desvairé	d e s b a i ɾ e
+desvairéis	d e s b a i ɾ e i s
+desvairía	d e s b a i ɾ i a
+desvairíais	d e s b a i ɾ i a i s
+desvairíamos	d e s b a i ɾ i a m o s
+desvairían	d e s b a i ɾ i a n
+desvairías	d e s b a i ɾ i a s
 desvalido	d e s b a l i d o
 desvalijada	d e s b a l i x a d a
 desvalijadas	d e s b a l i x a d a s
@@ -56012,13 +56755,92 @@ desvaya	d e s b a ʝ a
 desvayamos	d e s b a ʝ a m o s
 desvayan	d e s b a ʝ a n
 desvayas	d e s b a ʝ a s
+desvayendo	d e s b a ʝ e n d o
+desvayera	d e s b a ʝ e ɾ a
+desvayerais	d e s b a ʝ e ɾ a i s
+desvayeran	d e s b a ʝ e ɾ a n
+desvayeras	d e s b a ʝ e ɾ a s
+desvayere	d e s b a ʝ e ɾ e
+desvayereis	d e s b a ʝ e ɾ e i s
+desvayeren	d e s b a ʝ e ɾ e n
+desvayeres	d e s b a ʝ e ɾ e s
+desvayeron	d e s b a ʝ e ɾ o n
+desvayese	d e s b a ʝ e s e
+desvayeseis	d e s b a ʝ e s e i s
+desvayesen	d e s b a ʝ e s e n
+desvayeses	d e s b a ʝ e s e s
 desvayo	d e s b a ʝ o
 desvayáis	d e s b a ʝ a i s
+desvayámonos	d e s b a ʝ a m o n o s
+desvayámoos	d e s b a ʝ a m o o s
+desvayámosla	d e s b a ʝ a m o s l a
+desvayámoslas	d e s b a ʝ a m o s l a s
+desvayámosle	d e s b a ʝ a m o s l e
+desvayámosles	d e s b a ʝ a m o s l e s
+desvayámoslo	d e s b a ʝ a m o s l o
+desvayámoslos	d e s b a ʝ a m o s l o s
+desvayámoste	d e s b a ʝ a m o s t e
+desvayás	d e s b a ʝ a s
+desvayéndola	d e s b a ʝ e n d o l a
+desvayéndolas	d e s b a ʝ e n d o l a s
+desvayéndole	d e s b a ʝ e n d o l e
+desvayéndoles	d e s b a ʝ e n d o l e s
+desvayéndolo	d e s b a ʝ e n d o l o
+desvayéndolos	d e s b a ʝ e n d o l o s
+desvayéndome	d e s b a ʝ e n d o m e
+desvayéndonos	d e s b a ʝ e n d o n o s
+desvayéndoos	d e s b a ʝ e n d o o s
+desvayéndose	d e s b a ʝ e n d o s e
+desvayéndote	d e s b a ʝ e n d o t e
+desvayéramos	d e s b a ʝ e ɾ a m o s
+desvayéremos	d e s b a ʝ e ɾ e m o s
+desvayésemos	d e s b a ʝ e s e m o s
+desvayó	d e s b a ʝ o
+desvaí	d e s b a i
+desvaía	d e s b a i a
+desvaíais	d e s b a i a i s
+desvaíamos	d e s b a i a m o s
+desvaían	d e s b a i a n
+desvaías	d e s b a i a s
+desvaíd	d e s b a i d
 desvaída	d e s b a i d a
 desvaídas	d e s b a i d a s
+desvaídla	d e s b a i d l a
+desvaídlas	d e s b a i d l a s
+desvaídle	d e s b a i d l e
+desvaídles	d e s b a i d l e s
+desvaídlo	d e s b a i d l o
+desvaídlos	d e s b a i d l o s
+desvaídme	d e s b a i d m e
+desvaídnos	d e s b a i d n o s
 desvaído	d e s b a i d o
 desvaídos	d e s b a i d o s
+desvaíla	d e s b a i l a
+desvaílas	d e s b a i l a s
+desvaíle	d e s b a i l e
+desvaíles	d e s b a i l e s
+desvaílo	d e s b a i l o
+desvaílos	d e s b a i l o s
+desvaíme	d e s b a i m e
+desvaímos	d e s b a i m o s
+desvaínos	d e s b a i n o s
+desvaíos	d e s b a i o s
 desvaír	d e s b a i ɾ
+desvaírla	d e s b a i ɾ l a
+desvaírlas	d e s b a i ɾ l a s
+desvaírle	d e s b a i ɾ l e
+desvaírles	d e s b a i ɾ l e s
+desvaírlo	d e s b a i ɾ l o
+desvaírlos	d e s b a i ɾ l o s
+desvaírme	d e s b a i ɾ m e
+desvaírnos	d e s b a i ɾ n o s
+desvaíros	d e s b a i ɾ o s
+desvaírse	d e s b a i ɾ s e
+desvaírte	d e s b a i ɾ t e
+desvaís	d e s b a i s
+desvaíste	d e s b a i s t e
+desvaísteis	d e s b a i s t e i s
+desvaíte	d e s b a i t e
 desvelada	d e s b e l a d a
 desveladas	d e s b e l a d a s
 desvelado	d e s b e l a d o
@@ -56088,7 +56910,34 @@ desvivido	d e s b i b i d o
 desvividos	d e s b i b i d o s
 desvivir	d e s b i b i ɾ
 desvivirse	d e s b i b i ɾ s e
+desváela	d e s b a e l a
+desváelas	d e s b a e l a s
+desváele	d e s b a e l e
+desváeles	d e s b a e l e s
+desváelo	d e s b a e l o
+desváelos	d e s b a e l o s
+desváeme	d e s b a e m e
+desváenos	d e s b a e n o s
+desváete	d e s b a e t e
 desván	d e s b a n
+desváyala	d e s b a ʝ a l a
+desváyalas	d e s b a ʝ a l a s
+desváyale	d e s b a ʝ a l e
+desváyales	d e s b a ʝ a l e s
+desváyalo	d e s b a ʝ a l o
+desváyalos	d e s b a ʝ a l o s
+desváyame	d e s b a ʝ a m e
+desváyanla	d e s b a ʝ a n l a
+desváyanlas	d e s b a ʝ a n l a s
+desváyanle	d e s b a ʝ a n l e
+desváyanles	d e s b a ʝ a n l e s
+desváyanlo	d e s b a ʝ a n l o
+desváyanlos	d e s b a ʝ a n l o s
+desváyanme	d e s b a ʝ a m m e
+desváyannos	d e s b a ʝ a n n o s
+desváyanos	d e s b a ʝ a n o s
+desváyanse	d e s b a ʝ a n s e
+desváyase	d e s b a ʝ a s e
 desvío	d e s b i o
 desánimo	d e s a n i m o
 desértico	d e s e ɾ t i k o
@@ -56562,6 +57411,8 @@ dianética	d j a n e t i k a
 dianéticas	d j a n e t i k a s
 dianético	d j a n e t i k o
 dianéticos	d j a n e t i k o s
+diapasones	d j a p a s o n e s
+diapasón	d j a p a s o n
 diapiro	d j a p i ɾ o
 diaplejía	d j a p l e x i a
 diapo	d j a p o
@@ -57140,6 +57991,7 @@ dingo	d i n ɡ o
 dingolondango	d i n ɡ o l o n d a n ɡ o
 dingolondangos	d i n ɡ o l o n d a n ɡ o s
 dinitrato	d i n i t ɾ a t o
+dinitrofenilhidrazina	d i n i t ɾ o f e n i l i d ɾ a s i n a
 dino	d i n o
 dinorfina	d i n o ɾ f i n a
 dinos	d i n o s
@@ -58180,6 +59032,7 @@ diíta	d i i t a
 diñar	d i ɲ a ɾ
 diñarla	d i ɲ a ɾ l a
 diñársela	d i ɲ a ɾ s e l a
+dió	d j o
 diócesis	d j o s e s i s
 dióptrico	d j o b t ɾ i k o
 dióxido	d j o ɡ s i d o
@@ -58405,6 +59258,7 @@ domesticarás	d o m e s t i k a ɾ a s
 domesticaríamos	d o m e s t i k a ɾ i a m o s
 domesticas	d o m e s t i k a s
 domesticaste	d o m e s t i k a s t e
+domesticidad	d o m e s t i s i d a d
 domestico	d o m e s t i k o
 domesticá	d o m e s t i k a
 domesticáramos	d o m e s t i k a ɾ a m o s
@@ -59038,6 +59892,7 @@ duodecimal	d w o d e s i m a l
 duodecimano	d w o d e s i m a n o
 duodenal	d w o d e n a l
 duodeno	d w o d e n o
+duodenoduodenostomía	d w o d e n o d w o d e n o s t o m i a
 duodécimo	d w o d e s i m o
 duodécuplo	d w o d e k u p l o
 dupla	d u p l a
@@ -59205,12 +60060,33 @@ décimo	d e s i m o
 décimos	d e s i m o s
 dédalo	d e d a l o
 déficit	d e f i s i t
+déjala	d e x a l a
+déjalas	d e x a l a s
 déjale	d e x a l e
 déjales	d e x a l e s
+déjalo	d e x a l o
+déjalos	d e x a l o s
+déjame	d e x a m e
+déjanos	d e x a n o s
 déjate	d e x a t e
+déjela	d e x e l a
+déjelas	d e x e l a s
+déjele	d e x e l e
 déjeles	d e x e l e s
+déjelo	d e x e l o
+déjelos	d e x e l o s
+déjeme	d e x e m e
+déjenla	d e x e n l a
 déjenlas	d e x e n l a s
+déjenle	d e x e n l e
 déjenles	d e x e n l e s
+déjenlo	d e x e n l o
+déjenlos	d e x e n l o s
+déjenme	d e x e m m e
+déjennos	d e x e n n o s
+déjenos	d e x e n o s
+déjense	d e x e n s e
+déjese	d e x e s e
 délfico	d e l f i k o
 démonos	d e m o n o s
 démoos	d e m o o s
@@ -59876,6 +60752,10 @@ electrizante	e l e ɡ t ɾ i s a n t e
 electrizar	e l e ɡ t ɾ i s a ɾ
 electro	e l e ɡ t ɾ o
 electrocardiografía	e l e ɡ t ɾ o k a ɾ d j o ɡ ɾ a f i a
+electrocardiográfica	e l e ɡ t ɾ o k a ɾ d j o ɡ ɾ a f i k a
+electrocardiográficas	e l e ɡ t ɾ o k a ɾ d j o ɡ ɾ a f i k a s
+electrocardiográfico	e l e ɡ t ɾ o k a ɾ d j o ɡ ɾ a f i k o
+electrocardiográficos	e l e ɡ t ɾ o k a ɾ d j o ɡ ɾ a f i k o s
 electrochoque	e l e ɡ t ɾ o t͡ʃ o k e
 electroconductividad	e l e ɡ t ɾ o k o n d u ɡ t i b i d a d
 electroconvulsivo	e l e ɡ t ɾ o k o m b u l s i b o
@@ -59899,6 +60779,11 @@ electroencefalografista	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i s t a
 electroencefalografistas	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i s t a s
 electroencefalografía	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i a
 electroencefalografías	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i a s
+electroencefalograma	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a m a
+electroencefalográfica	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i k a
+electroencefalográficas	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i k a s
+electroencefalográfico	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i k o
+electroencefalográficos	e l e ɡ t ɾ o e n s e f a l o ɡ ɾ a f i k o s
 electrofisiológico	e l e ɡ t ɾ o f i s j o l o x i k o
 electroforesis	e l e ɡ t ɾ o f o ɾ e s i s
 electroforético	e l e ɡ t ɾ o f o ɾ e t i k o
@@ -60880,7 +61765,6 @@ emocionante	e m o s j o n a n t e
 emocionantemente	e m o s j o n a n t e m e n t e
 emocionar	e m o s j o n a ɾ
 emoción	e m o s j o n
-emoji	e m o x i
 emoji	e m o ʝ i
 emoliente	e m o l j e n t e
 emolientera	e m o l j e n t e ɾ a
@@ -61448,6 +62332,8 @@ emunger	e m u n x e ɾ
 emérito	e m e ɾ i t o
 emético	e m e t i k o
 emú	e m u
+en	e m
+en	e n
 enagua	e n a ɡ w a
 enaguas	e n a ɡ w a s
 enajenables	e n a x e n a b l e s
@@ -63206,6 +64092,7 @@ enhornadas	e n o ɾ n a d a s
 enhornado	e n o ɾ n a d o
 enhornados	e n o ɾ n a d o s
 enhornar	e n o ɾ n a ɾ
+enhotar	e n o t a ɾ
 enigma	e n i ɡ m a
 enigmáticamente	e n i ɡ m a t i k a m e n t e
 enigmático	e n i ɡ m a t i k o
@@ -64761,6 +65648,8 @@ epifanía	e p i f a n i a
 epifaringe	e p i f a ɾ i n x e
 epifenómeno	e p i f e n o m e n o
 epifisiolisis	e p i f i s j o l i s i s
+epifonema	e p i f o n e m a
+epifonemas	e p i f o n e m a s
 epifrénico	e p i f ɾ e n i k o
 epifítico	e p i f i t i k o
 epigastralgia	e p i ɡ a s t ɾ a l x j a
@@ -64798,6 +65687,7 @@ episcopado	e p i s k o p a d o
 episcopal	e p i s k o p a l
 episcopaliano	e p i s k o p a l j a n o
 episodio	e p i s o d j o
+epispadia	e p i s p a d j a
 epispadias	e p i s p a d j a s
 epistaxis	e p i s t a ɡ s i s
 episteme	e p i s t e m e
@@ -64825,6 +65715,7 @@ epitelio	e p i t e l j o
 epitelioide	e p i t e l j o i d e
 epitelios	e p i t e l j o s
 epitermal	e p i t e ɾ m a l
+epitexto	e p i t e ɡ s t o
 epitomar	e p i t o m a ɾ
 epitomo	e p i t o m o
 epitoquia	e p i t o k j a
@@ -65720,6 +66611,7 @@ escorpiones	e s k o ɾ p j o n e s
 escorpión	e s k o ɾ p j o n
 escorzo	e s k o ɾ s o
 escorzonera	e s k o ɾ s o n e ɾ a
+escota	e s k o t a
 escotada	e s k o t a d a
 escotadas	e s k o t a d a s
 escotado	e s k o t a d o
@@ -66850,6 +67742,8 @@ esquemáticamente	e s k e m a t i k a m e n t e
 esquemáticas	e s k e m a t i k a s
 esquemático	e s k e m a t i k o
 esquemáticos	e s k e m a t i k o s
+esquena	e s k e n a
+esquenas	e s k e n a s
 esquiada	e s k j a d a
 esquiadas	e s k j a d a s
 esquiado	e s k j a d o
@@ -67240,6 +68134,7 @@ esteatita	e s t e a t i t a
 esteatohepatitis	e s t e a t o e p a t i t i s
 esteatosis	e s t e a t o s i s
 estefanita	e s t e f a n i t a
+esteganografía	e s t e ɡ a n o ɡ ɾ a f i a
 estegodonte	e s t e ɡ o d o n t e
 estegosauriano	e s t e ɡ o s a u ɾ j a n o
 estegosaurio	e s t e ɡ o s a u ɾ j o
@@ -67311,6 +68206,7 @@ esteral	e s t e ɾ a l
 esterar	e s t e ɾ a ɾ
 estercolar	e s t e ɾ k o l a ɾ
 estercolero	e s t e ɾ k o l e ɾ o
+estereoespecificidad	e s t e ɾ e o e s p e s i f i s i d a d
 estereofonía	e s t e ɾ e o f o n i a
 estereofón	e s t e ɾ e o f o n
 estereofónica	e s t e ɾ e o f o n i k a
@@ -67360,7 +68256,11 @@ esterlina	e s t e ɾ l i n a
 esterlinas	e s t e ɾ l i n a s
 esternal	e s t e ɾ n a l
 esternales	e s t e ɾ n a l e s
+esternocleidohioideo	e s t e ɾ n o k l e i d o j o i d e o
+esternocleidomastoidea	e s t e ɾ n o k l e i d o m a s t o i d e a
+esternocleidomastoideas	e s t e ɾ n o k l e i d o m a s t o i d e a s
 esternocleidomastoideo	e s t e ɾ n o k l e i d o m a s t o i d e o
+esternocleidomastoideos	e s t e ɾ n o k l e i d o m a s t o i d e o s
 esternocleidooccipitomastoideo	e s t e ɾ n o k l e i d o o ɡ s i p i t o m a s t o i d e o
 esternocleidooccipitomastoideos	e s t e ɾ n o k l e i d o o ɡ s i p i t o m a s t o i d e o s
 esternotomía	e s t e ɾ n o t o m i a
@@ -68765,10 +69665,10 @@ execradas	e ɡ s e k ɾ a d a s
 execrado	e ɡ s e k ɾ a d o
 execrados	e ɡ s e k ɾ a d o s
 execrar	e ɡ s e k ɾ a ɾ
-executada	e ɡ s e k u t a d a
-executadas	e ɡ s e k u t a d a s
-executado	e ɡ s e k u t a d o
-executados	e ɡ s e k u t a d o s
+executada	e x e k u t a d a
+executadas	e x e k u t a d a s
+executado	e x e k u t a d o
+executados	e x e k u t a d o s
 executar	e x e k u t a ɾ
 executares	e x e k u t a ɾ e s
 execuátur	e k s e k w a t u r
@@ -68910,6 +69810,7 @@ exina	e ɡ s i n a
 exingeniero	e ɡ s i n x e n j e ɾ o
 exinstructor	e ɡ s i n s t ɾ u ɡ t o ɾ
 exir	e x i ɾ
+exista	e ɡ s i s t a
 existe	e ɡ s i s t e
 existencia	e ɡ s i s t e n s j a
 existencial	e ɡ s i s t e n s j a l
@@ -69683,6 +70584,7 @@ extrasolares	e ɡ s t ɾ a s o l a ɾ e s
 extrasístole	e ɡ s t ɾ a s i s t o l e
 extraterrestre	e ɡ s t ɾ a t e r e s t ɾ e
 extraterritorial	e ɡ s t ɾ a t e r i t o ɾ j a l
+extraterritorialidad	e ɡ s t ɾ a t e r i t o ɾ j a l i d a d
 extravagancia	e ɡ s t ɾ a b a ɡ a n s j a
 extravagante	e ɡ s t ɾ a b a ɡ a n t e
 extravagantemente	e ɡ s t ɾ a b a ɡ a n t e m e n t e
@@ -70896,6 +71798,7 @@ federalizante	f e d e ɾ a l i s a n t e
 federalizar	f e d e ɾ a l i s a ɾ
 federar	f e d e ɾ a ɾ
 federas	f e d e ɾ a s
+federe	f e d e ɾ e
 federemos	f e d e ɾ e m o s
 federes	f e d e ɾ e s
 federá	f e d e ɾ a
@@ -72527,6 +73430,7 @@ fonológicas	f o n o l o x i k a s
 fonológico	f o n o l o x i k o
 fonológicos	f o n o l o x i k o s
 fonos	f o n o s
+fonotraumas	f o n o t ɾ a u m a s
 fonsadera	f o n s a d e ɾ a
 fontal	f o n t a l
 fontana	f o n t a n a
@@ -72796,6 +73700,7 @@ fosfina	f o s f i n a
 fosfito	f o s f i t o
 fosfocreatina	f o s f o k ɾ e a t i n a
 fosfodiéster	f o s f o d j e s t e ɾ
+fosfogluconolactonasa	f o s f o ɡ l u k o n o l a ɡ t o n a s a
 fosfolípido	f o s f o l i p i d o
 fosfomicina	f o s f o m i s i n a
 fosfonio	f o s f o n j o
@@ -73049,6 +73954,8 @@ francmasónico	f ɾ a n ɡ m a s o n i k o
 francmasónicos	f ɾ a n ɡ m a s o n i k o s
 franco	f ɾ a n k o
 francoespañol	f ɾ a n k o e s p a ɲ o l
+francoestadounidense	f ɾ a n k o e s t a d o u n i d e n s e
+francoestadounidenses	f ɾ a n k o e s t a d o u n i d e n s e s
 francofobia	f ɾ a n k o f o b j a
 francoholandés	f ɾ a n k o o l a n d e s
 francoincienso	f ɾ a n k o i n s j e n s o
@@ -73833,6 +74740,7 @@ fundíbalo	f u n d i b a l o
 fundíbalos	f u n d i b a l o s
 fundíbulo	f u n d i b u l o
 funebrera	f u n e b ɾ e ɾ a
+funebrero	f u n e b ɾ e ɾ o
 funeral	f u n e ɾ a l
 funerales	f u n e ɾ a l e s
 funeraria	f u n e ɾ a ɾ j a
@@ -74238,6 +75146,7 @@ gajudos	ɡ a x u d o s
 gala	ɡ a l a
 galacho	ɡ a l a t͡ʃ o
 galactofuranosa	ɡ a l a ɡ t o f u ɾ a n o s a
+galactosiltransferasa	ɡ a l a ɡ t o s i l t ɾ a n s f e ɾ a s a
 galactómetro	ɡ a l a ɡ t o m e t ɾ o
 galactómetros	ɡ a l a ɡ t o m e t ɾ o s
 galanamente	ɡ a l a n a m e n t e
@@ -74929,6 +75838,8 @@ gastritis	ɡ a s t ɾ i t i s
 gastrobar	ɡ a s t ɾ o b a ɾ
 gastroduodenal	ɡ a s t ɾ o d w o d e n a l
 gastroenteritis	ɡ a s t ɾ o e n t e ɾ i t i s
+gastroenterología	ɡ a s t ɾ o e n t e ɾ o l o x i a
+gastroenteróloga	ɡ a s t ɾ o e n t e ɾ o l o ɡ a
 gastroenterólogo	ɡ a s t ɾ o e n t e ɾ o l o ɡ o
 gastroesofágico	ɡ a s t ɾ o e s o f a x i k o
 gastrofrénica	ɡ a s t ɾ o f ɾ e n i k a
@@ -75140,6 +76051,7 @@ generadoras	x e n e ɾ a d o ɾ a s
 generadores	x e n e ɾ a d o ɾ e s
 generados	x e n e ɾ a d o s
 general	x e n e ɾ a l
+generala	x e n e ɾ a l a
 generaleña	x e n e ɾ a l e ɲ a
 generaleñas	x e n e ɾ a l e ɲ a s
 generaleño	x e n e ɾ a l e ɲ o
@@ -75666,6 +76578,9 @@ glaucio	ɡ l a u s j o
 glauco	ɡ l a u k o
 glaucoma	ɡ l a u k o m a
 glaxo	ɡ l a ɡ s o
+glazeada	ɡ l a s e a d a
+glazeado	ɡ l a s e a d o
+glazeando	ɡ l a s e a n d o
 gleba	ɡ l e b a
 glena	ɡ l e n a
 glenas	ɡ l e n a s
@@ -75858,6 +76773,7 @@ glucoproteína	ɡ l u k o p ɾ o t e i n a
 glucosa	ɡ l u k o s a
 glucosilación	ɡ l u k o s i l a s j o n
 glucosinolato	ɡ l u k o s i n o l a t o
+glucosídico	ɡ l u k o s i d i k o
 glucémica	ɡ l u s e m i k a
 glucémicas	ɡ l u s e m i k a s
 glucémico	ɡ l u s e m i k o
@@ -75922,6 +76838,7 @@ gobernar	ɡ o b e ɾ n a ɾ
 gobernatura	ɡ o b e ɾ n a t u ɾ a
 gobernárselas	ɡ o b e ɾ n a ɾ s e l a s
 gobiernero	ɡ o b j e ɾ n e ɾ o
+gobierninos	ɡ o b j e ɾ n i n o s
 gobiernito	ɡ o b j e ɾ n i t o
 gobierno	ɡ o b j e ɾ n o
 gobiernos	ɡ o b j e ɾ n o s
@@ -76249,6 +77166,7 @@ gotemburgueses	ɡ o t e m b u ɾ ɡ e s e s
 gotemburgués	ɡ o t e m b u ɾ ɡ e s
 goteo	ɡ o t e o
 gotera	ɡ o t e ɾ a
+gotero	ɡ o t e ɾ o
 goterones	ɡ o t e ɾ o n e s
 goterón	ɡ o t e ɾ o n
 goticismo	ɡ o t i s i s m o
@@ -76642,6 +77560,7 @@ grecobactriano	ɡ ɾ e k o b a ɡ t ɾ j a n o
 grecorromano	ɡ ɾ e k o r o m a n o
 greda	ɡ ɾ e d a
 green	ɡ ɾ i n
+greenes	ɡ ɾ i n e s
 grega	ɡ ɾ e ɡ a
 gregaria	ɡ ɾ e ɡ a ɾ j a
 gregarias	ɡ ɾ e ɡ a ɾ j a s
@@ -77043,6 +77962,7 @@ guachisnai	ɡ w a t͡ʃ i s n a i
 guacho	ɡ w a t͡ʃ o
 guaco	ɡ w a k o
 guacos	ɡ w a k o s
+guadalupeña	ɡ w a d a l u p e ɲ a
 guadalupeño	ɡ w a d a l u p e ɲ o
 guadaña	ɡ w a d a ɲ a
 guadañar	ɡ w a d a ɲ a ɾ
@@ -77329,6 +78249,7 @@ guatusos	ɡ w a t u s o s
 guatín	ɡ w a t i n
 guatón	ɡ w a t o n
 guau	ɡ w a u
+guauguáu	ɡ w a u ɡ w a u
 guay	ɡ w a i
 guaya	ɡ w a ʝ a
 guayaba	ɡ w a ʝ a b a
@@ -77368,6 +78289,7 @@ guazuncho	ɡ w a s u n t͡ʃ o
 guazunchos	ɡ w a s u n t͡ʃ o s
 guañusa	ɡ w a ɲ u s a
 gubernamental	ɡ u b e ɾ n a m e n t a l
+gubernamentalización	ɡ u b e ɾ n a m e n t a l i s a s j o n
 gubernar	ɡ u b e ɾ n a ɾ
 gudugudu	ɡ u d u ɡ u d u
 guedeja	ɡ e d e x a
@@ -77618,9 +78540,13 @@ guna	ɡ u n a
 gunfia	ɡ u n f j a
 gupta	ɡ u b t a
 guraberos	ɡ u ɾ a b e ɾ o s
+gurisa	ɡ u ɾ i s a
+gurisas	ɡ u ɾ i s a s
+gurises	ɡ u ɾ i s e s
 gurja	ɡ u ɾ x a
 gurmé	ɡ u ɾ m e
 gurumelo	ɡ u ɾ u m e l o
+gurí	ɡ u ɾ i
 gurú	ɡ u ɾ u
 gusa	ɡ u s a
 gusanería	ɡ u s a n e ɾ i a
@@ -77820,6 +78746,7 @@ güisqui	ɡ w i s k i
 güisquil	ɡ w i s k i l
 güisquiles	ɡ w i s k i l e s
 güiste	ɡ w i s t e
+güita	ɡ w i t a
 güiya	ɡ w i ʝ a
 güiyas	ɡ w i ʝ a s
 güiyo	ɡ w i ʝ o
@@ -78115,6 +79042,7 @@ hachís	x a t͡ʃ i s
 hachís	x a ʃ i ʃ
 hachón	a t͡ʃ o n
 hacia	a s j a
+hacible	a s i b l e
 hacienda	a s j e n d a
 haciendas	a s j e n d a s
 haciendero	a s j e n d e ɾ o
@@ -78326,6 +79254,7 @@ hanseático	a n s e a t i k o
 hanta	a n t a
 hanzi	x a n d s i
 hanzi	x a n s i
+hanzis	a n s i s
 hao	a o
 haplogrupo	a p l o ɡ ɾ u p o
 haploide	a p l o i d e
@@ -79022,6 +79951,7 @@ hexafluorofosfato	e ɡ s a f l w o ɾ o f o s f a t o
 hexafluorosilícico	e ɡ s a f l w o ɾ o s i l i s i k o
 hexagonal	e ɡ s a ɡ o n a l
 hexametafosfato	e ɡ s a m e t a f o s f a t o
+hexametilentetramina	e ɡ s a m e t i l e n t e t ɾ a m i n a
 hexano	e ɡ s a n o
 hexanos	e ɡ s a n o s
 hexecontaedro	e ɡ s e k o n t a e d ɾ o
@@ -79236,6 +80166,8 @@ hierbahuerto	ʝ e ɾ b a w e ɾ t o
 hierbajo	ʝ e ɾ b a x o
 hierbaluisa	ʝ e ɾ b a l w i s a
 hierbamora	ʝ e ɾ b a m o ɾ a
+hierbatera	ʝ e ɾ b a t e ɾ a
+hierbatero	ʝ e ɾ b a t e ɾ o
 hierbero	ʝ e ɾ b e ɾ o
 hierofanta	ʝ e ɾ o f a n t a
 hierofante	ʝ e ɾ o f a n t e
@@ -79488,6 +80420,7 @@ hiperclorémico	i p e ɾ k l o ɾ e m i k o
 hipercomplejo	i p e ɾ k o m p l e x o
 hiperdenso	i p e ɾ d e n s o
 hiperespacial	i p e ɾ e s p a s j a l
+hiperespecialización	i p e ɾ e s p e s j a l i s a s j o n
 hiperespecificidad	i p e ɾ e s p e s i f i s i d a d
 hiperespecífico	i p e ɾ e s p e s i f i k o
 hiperestimulado	i p e ɾ e s t i m u l a d o
@@ -79554,6 +80487,7 @@ hipertensivo	i p e ɾ t e n s i b o
 hipertensión	i p e ɾ t e n s j o n
 hipertermia	i p e ɾ t e ɾ m j a
 hipertexto	i p e ɾ t e ɡ s t o
+hipertimesia	i p e ɾ t i m e s j a
 hipertiroidismo	i p e ɾ t i ɾ o i d i s m o
 hipertonía	i p e ɾ t o n i a
 hipertrigliceridemia	i p e ɾ t ɾ i ɡ l i s e ɾ i d e m j a
@@ -79627,6 +80561,7 @@ hipofrigios	i p o f ɾ i x j o s
 hipofrontalidad	i p o f ɾ o n t a l i d a d
 hipogastrio	i p o ɡ a s t ɾ j o
 hipogeo	i p o x e o
+hipoglicemia	i p o ɡ l i s e m j a
 hipoglosa	i p o ɡ l o s a
 hipoglosas	i p o ɡ l o s a s
 hipogloso	i p o ɡ l o s o
@@ -79759,6 +80694,7 @@ histamina	i s t a m i n a
 histerectomía	i s t e ɾ e ɡ t o m i a
 histeria	i s t e ɾ j a
 histerismo	i s t e ɾ i s m o
+histerosalpingografía	i s t e ɾ o s a l p i n ɡ o ɡ ɾ a f i a
 histiocito	i s t j o s i t o
 histocompatibilidad	i s t o k o m p a t i b i l i d a d
 histología	i s t o l o x i a
@@ -79791,6 +80727,7 @@ historificado	i s t o ɾ i f i k a d o
 historificados	i s t o ɾ i f i k a d o s
 historificar	i s t o ɾ i f i k a ɾ
 historiografía	i s t o ɾ j o ɡ ɾ a f i a
+historiográficamente	i s t o ɾ j o ɡ ɾ a f i k a m e n t e
 historizada	i s t o ɾ i s a d a
 historizadas	i s t o ɾ i s a d a s
 historizado	i s t o ɾ i s a d o
@@ -82543,6 +83480,7 @@ incongruentemente	i n k o n ɡ ɾ w e n t e m e n t e
 incongruentes	i n k o n ɡ ɾ w e n t e s
 inconmensurabilidad	i n k o m m e n s u ɾ a b i l i d a d
 inconmensurable	i n k o m m e n s u ɾ a b l e
+inconmensurablemente	i n k o m m e n s u ɾ a b l e m e n t e
 inconmovible	i n k o m m o b i b l e
 inconquistable	i n k o n k i s t a b l e
 inconsciente	i n k o n s j e n t e
@@ -82559,6 +83497,7 @@ inconstancia	i n k o n s t a n s j a
 inconstante	i n k o n s t a n t e
 inconstitucional	i n k o n s t i t u s j o n a l
 inconstitucionalidad	i n k o n s t i t u s j o n a l i d a d
+inconstitucionalmente	i n k o n s t i t u s j o n a l m e n t e
 inconsulto	i n k o n s u l t o
 incontestable	i n k o n t e s t a b l e
 incontestables	i n k o n t e s t a b l e s
@@ -82571,6 +83510,7 @@ incontroladas	i n k o n t ɾ o l a d a s
 incontrolado	i n k o n t ɾ o l a d o
 incontrolados	i n k o n t ɾ o l a d o s
 incontrovertible	i n k o n t ɾ o b e ɾ t i b l e
+incontrovertiblemente	i n k o n t ɾ o b e ɾ t i b l e m e n t e
 incontrovertibles	i n k o n t ɾ o b e ɾ t i b l e s
 inconvenibles	i n k o m b e n i b l e s
 inconveniencia	i n k o m b e n j e n s j a
@@ -82873,6 +83813,7 @@ indicativo	i n d i k a t i b o
 indicativos	i n d i k a t i b o s
 indicator	i n d i k a t o ɾ
 indicatriz	i n d i k a t ɾ i s
+indiceta	i n d i s e t a
 indiciada	i n d i s j a d a
 indiciadas	i n d i s j a d a s
 indiciado	i n d i s j a d o
@@ -82901,6 +83842,7 @@ indigestes	i n d i x e s t e s
 indigestibles	i n d i x e s t i b l e s
 indigestión	i n d i x e s t j o n
 indigesto	i n d i x e s t o
+indigeta	i n d i x e t a
 indignación	i n d i ɡ n a s j o n
 indignada	i n d i ɡ n a d a
 indignadas	i n d i ɡ n a d a s
@@ -82916,6 +83858,7 @@ indios	i n d j o s
 indique	i n d i k e
 indiquemos	i n d i k e m o s
 indiques	i n d i k e s
+indiqueta	i n d i k e t a
 indirecta	i n d i ɾ e ɡ t a
 indirectamente	i n d i ɾ e ɡ t a m e n t e
 indirecte	i n d i ɾ e ɡ t e
@@ -83123,6 +84066,7 @@ inexplicado	i n e ɡ s p l i k a d o
 inexplorado	i n e ɡ s p l o ɾ a d o
 inexportable	i n e ɡ s p o ɾ t a b l e
 inexpresable	i n e ɡ s p ɾ e s a b l e
+inexpresivo	i n e ɡ s p ɾ e s i b o
 inexpugnabilidad	i n e ɡ s p u ɡ n a b i l i d a d
 inexpulsable	i n e ɡ s p u l s a b l e
 inextenso	i n e ɡ s t e n s o
@@ -83578,6 +84522,7 @@ inhaladas	i n a l a d a s
 inhalado	i n a l a d o
 inhalador	i n a l a d o ɾ
 inhalados	i n a l a d o s
+inhalante	i n a l a n t e
 inhalar	i n a l a ɾ
 inherente	i n e ɾ e n t e
 inherentemente	i n e ɾ e n t e m e n t e
@@ -83837,6 +84782,8 @@ inmunodeficiencia	i m m u n o d e f i s j e n s j a
 inmunodepresión	i m m u n o d e p ɾ e s j o n
 inmunodeprimido	i m m u n o d e p ɾ i m i d o
 inmunoensayo	i m m u n o e n s a ʝ o
+inmunofenotipificaciones	i m m u n o f e n o t i p i f i k a s j o n e s
+inmunofenotipificación	i m m u n o f e n o t i p i f i k a s j o n
 inmunofenotípica	i m m u n o f e n o t i p i k a
 inmunofenotípicas	i m m u n o f e n o t i p i k a s
 inmunofenotípicos	i m m u n o f e n o t i p i k o s
@@ -84628,6 +85575,8 @@ interdisciplinar	i n t e ɾ d i s i p l i n a ɾ
 interdisciplinares	i n t e ɾ d i s i p l i n a ɾ e s
 interdisciplinaria	i n t e ɾ d i s i p l i n a ɾ j a
 interdisciplinarias	i n t e ɾ d i s i p l i n a ɾ j a s
+interdisciplinaridad	i n t e ɾ d i s i p l i n a ɾ i d a d
+interdisciplinariedad	i n t e ɾ d i s i p l i n a ɾ j e d a d
 interdisciplinario	i n t e ɾ d i s i p l i n a ɾ j o
 interdisciplinarios	i n t e ɾ d i s i p l i n a ɾ j o s
 interesadamente	i n t e ɾ e s a d a m e n t e
@@ -85332,6 +86281,7 @@ invictos	i m b i ɡ t o s
 invictísimo	i m b i ɡ t i s i m o
 invidente	i m b i d e n t e
 invidia	i m b i d j a
+invidias	i m b i d j a s
 inviernito	i m b j e ɾ n i t o
 invierno	i m b j e ɾ n o
 inviolabilidad	i m b j o l a b i l i d a d
@@ -85735,6 +86685,7 @@ islándico	i s l a n d i k o
 ismaelita	i s m a e l i t a
 ismailismo	i s m a i l i s m o
 ismailí	i s m a i l i
+ismo	i s m o
 isobara	i s o b a ɾ a
 isobata	i s o b a t a
 isobutil	i s o b u t i l
@@ -86775,6 +87726,7 @@ jumo	x u m o
 jumpscare	ʝ o m b s k e ɾ
 jumpscare	ʝ u m b s k e ɾ
 juncal	x u n k a l
+juncariense	x u n k a ɾ j e n s e
 juncia	x u n s j a
 juncir	x u n s i ɾ
 junco	x u n k o
@@ -86787,6 +87739,7 @@ juniapa	x u n j a p a
 junio	x u n j o
 junquera	x u n k e ɾ a
 junqueras	x u n k e ɾ a s
+junquerense	x u n k e ɾ e n s e
 junquillo	x u n k i ʝ o
 junquillos	x u n k i ʝ o s
 junta	x u n t a
@@ -86860,6 +87813,7 @@ jurisperito	x u ɾ i s p e ɾ i t o
 jurisprudencia	x u ɾ i s p ɾ u d e n s j a
 jurisprudencial	x u ɾ i s p ɾ u d e n s j a l
 jurista	x u ɾ i s t a
+juristas	x u ɾ i s t a s
 juro	x u ɾ o
 jurársela	x u ɾ a ɾ s e l a
 jurásico	x u ɾ a s i k o
@@ -87129,6 +88083,7 @@ kilogramos	k i l o ɡ ɾ a m o s
 kilográmetro	k i l o ɡ ɾ a m e t ɾ o
 kilohercio	k i l o e ɾ s j o
 kilohercios	k i l o e ɾ s j o s
+kilojulio	k i l o x u l j o
 kilometraba	k i l o m e t ɾ a b a
 kilometrabais	k i l o m e t ɾ a b a i s
 kilometraban	k i l o m e t ɾ a b a n
@@ -87257,6 +88212,7 @@ kurda	k u ɾ d a
 kurdo	k u ɾ d o
 kuwaití	k u w a i t i
 kuwaití	k u w̝ a j t i
+kuzu	k u s u
 kvas	ɡ b a s
 kwacha	k w a t͡ʃ a
 káiser	k a i s e ɾ
@@ -88611,6 +89567,7 @@ lenitivo	l e n i t i b o
 lenocinio	l e n o s i n j o
 lenta	l e n t a
 lentamente	l e n t a m e n t e
+lentas	l e n t a s
 lente	l e n t e
 lentear	l e n t e a ɾ
 lenteja	l e n t e x a
@@ -88632,6 +89589,7 @@ lentillo	l e n t i ʝ o
 lentisco	l e n t i s k o
 lentitud	l e n t i t u d
 lento	l e n t o
+lentos	l e n t o s
 lentísimo	l e n t i s i m o
 lenzuelo	l e n s w e l o
 lenón	l e n o n
@@ -89191,6 +90149,7 @@ limado	l i m a d o
 limados	l i m a d o s
 limadura	l i m a d u ɾ a
 limamos	l i m a m o s
+liman	l i m a n
 limanda	l i m a n d a
 limando	l i m a n d o
 limar	l i m a ɾ
@@ -89282,6 +90241,7 @@ limpito	l i m p i t o
 limpiás	l i m p j a s
 limpísimo	l i m p i s i m o
 limusina	l i m u s i n a
+limáis	l i m a i s
 limán	l i m a n
 limé	l i m e
 limítrofe	l i m i t ɾ o f e
@@ -89872,6 +90832,8 @@ lleísmo	ʝ e i s m o
 lliclla	ʝ i ɡ ʝ a
 llijlla	ʝ i x ʝ a
 llobaca	ʝ o b a k a
+llodiano	ʝ o d j a n o
+llodiense	ʝ o d j e n s e
 lloque	ʝ o k e
 llorabais	ʝ o ɾ a b a i s
 llorada	ʝ o ɾ a d a
@@ -90454,6 +91416,7 @@ lucrar	l u k ɾ a ɾ
 lucrativo	l u k ɾ a t i b o
 lucro	l u k ɾ o
 lucroniense	l u k ɾ o n j e n s e
+luctuoso	l u ɡ t w o s o
 lucubración	l u k u b ɾ a s j o n
 lucubrada	l u k u b ɾ a d a
 lucubradas	l u k u b ɾ a d a s
@@ -91021,6 +91984,7 @@ macroeconomía	m a k ɾ o e k o n o m i a
 macroecónomico	m a k ɾ o e k o n o m i k o
 macroencuesta	m a k ɾ o e n k w e s t a
 macroencuestas	m a k ɾ o e n k w e s t a s
+macroestablecimiento	m a k ɾ o e s t a b l e s i m j e n t o
 macroestado	m a k ɾ o e s t a d o
 macroestructura	m a k ɾ o e s t ɾ u ɡ t u ɾ a
 macroestróbilo	m a k ɾ o e s t ɾ o b i l o
@@ -91200,6 +92164,7 @@ magma	m a ɡ m a
 magmatismo	m a ɡ m a t i s m o
 magmática	m a ɡ m a t i k a
 magmático	m a ɡ m a t i k o
+magna	m a ɡ n a
 magnanimidad	m a ɡ n a n i m i d a d
 magnate	m a ɡ n a t e
 magnesera	m a ɡ n e s e ɾ a
@@ -91219,6 +92184,14 @@ magnetoeléctrica	m a ɡ n e t o e l e ɡ t ɾ i k a
 magnetoeléctricas	m a ɡ n e t o e l e ɡ t ɾ i k a s
 magnetoeléctrico	m a ɡ n e t o e l e ɡ t ɾ i k o
 magnetoeléctricos	m a ɡ n e t o e l e ɡ t ɾ i k o s
+magnetoestratigráfica	m a ɡ n e t o e s t ɾ a t i ɡ ɾ a f i k a
+magnetoestratigráficas	m a ɡ n e t o e s t ɾ a t i ɡ ɾ a f i k a s
+magnetoestratigráfico	m a ɡ n e t o e s t ɾ a t i ɡ ɾ a f i k o
+magnetoestratigráficos	m a ɡ n e t o e s t ɾ a t i ɡ ɾ a f i k o s
+magnetohidrodinámica	m a ɡ n e t o i d ɾ o d i n a m i k a
+magnetohidrodinámicas	m a ɡ n e t o i d ɾ o d i n a m i k a s
+magnetohidrodinámico	m a ɡ n e t o i d ɾ o d i n a m i k o
+magnetohidrodinámicos	m a ɡ n e t o i d ɾ o d i n a m i k o s
 magnetomotriz	m a ɡ n e t o m o t ɾ i s
 magnetómetro	m a ɡ n e t o m e t ɾ o
 magnetómetros	m a ɡ n e t o m e t ɾ o s
@@ -91249,6 +92222,7 @@ magnéticas	m a ɡ n e t i k a s
 magnético	m a ɡ n e t i k o
 magnéticos	m a ɡ n e t i k o s
 magnífica	m a ɡ n i f i k a
+magníficamente	m a ɡ n i f i k a m e n t e
 magnífico	m a ɡ n i f i k o
 mago	m a ɡ o
 magra	m a ɡ ɾ a
@@ -91414,6 +92388,7 @@ malabsorción	m a l a b s o ɾ s j o n
 malacara	m a l a k a ɾ a
 malacate	m a l a k a t e
 malacitano	m a l a s i t a n o
+malacología	m a l a k o l o x i a
 malacológica	m a l a k o l o x i k a
 malacológicas	m a l a k o l o x i k a s
 malacológico	m a l a k o l o x i k o
@@ -91448,6 +92423,7 @@ malandro	m a l a n d ɾ o
 malandrín	m a l a n d ɾ i n
 malanga	m a l a n ɡ a
 malapaga	m a l a p a ɡ a
+malapropismo	m a l a p ɾ o p i s m o
 malaquita	m a l a k i t a
 malar	m a l a ɾ
 malaria	m a l a ɾ j a
@@ -91620,6 +92596,7 @@ malinformada	m a l i n f o ɾ m a d a
 malinformadas	m a l i n f o ɾ m a d a s
 malinformado	m a l i n f o ɾ m a d o
 malinformados	m a l i n f o ɾ m a d o s
+malintencionadamente	m a l i n t e n s j o n a d a m e n t e
 malintencionado	m a l i n t e n s j o n a d o
 malinterpretación	m a l i n t e ɾ p ɾ e t a s j o n
 malinterpretada	m a l i n t e ɾ p ɾ e t a d a
@@ -91876,6 +92853,7 @@ mamoncillo	m a m o n s i ʝ o
 mamoneo	m a m o n e o
 mamones	m a m o n e s
 mamoneá	m a m o n e a
+mamoplastia	m a m o p l a s t j a
 mamotreto	m a m o t ɾ e t o
 mampara	m a m p a ɾ a
 mamparo	m a m p a ɾ o
@@ -92065,6 +93043,7 @@ manejo	m a n e x o
 manejos	m a n e x o s
 manera	m a n e ɾ a
 manes	m a n e s
+manesa	m a n e s a
 manflora	m a n f l o ɾ a
 manga	m a n ɡ a
 mangabeira	m a n ɡ a b e i ɾ a
@@ -92564,6 +93543,7 @@ maquis	m a k i s
 mar	m a ɾ
 mara	m a ɾ a
 marabunta	m a ɾ a b u n t a
+marabuntas	m a ɾ a b u n t a s
 marabú	m a ɾ a b u
 maraca	m a ɾ a k a
 maracaibera	m a ɾ a k a i b e ɾ a
@@ -92983,6 +93963,10 @@ mascando	m a s k a n d o
 mascar	m a s k a ɾ
 mascarada	m a s k a ɾ a d a
 mascaradas	m a s k a ɾ a d a s
+mascarera	m a s k a ɾ e ɾ a
+mascareras	m a s k a ɾ e ɾ a s
+mascarero	m a s k a ɾ e ɾ o
+mascareros	m a s k a ɾ e ɾ o s
 mascarilla	m a s k a ɾ i ʝ a
 mascarita	m a s k a ɾ i t a
 mascaron	m a s k a ɾ o n
@@ -93423,6 +94407,7 @@ maños	m a ɲ o s
 mañoso	m a ɲ o s o
 mbaguarí	m b a ɡ w a ɾ i
 mbyá	m b ʝ a
+me	m e
 meada	m e a d a
 meadas	m e a d a s
 meadero	m e a d e ɾ o
@@ -93933,6 +94918,7 @@ meme	m e m e
 memeable	m e m e a b l e
 memela	m e m e l a
 memento	m e m e n t o
+memeo	m e m e o
 memez	m e m e s
 memfisiense	m e m f i s j e n s e
 memo	m e m o
@@ -94545,6 +95531,7 @@ metanol	m e t a n o l
 metanálisis	m e t a n a l i s i s
 metanógena	m e t a n o x e n a
 metanógenas	m e t a n o x e n a s
+metanógeno	m e t a n o x e n o
 metanógenos	m e t a n o x e n o s
 metanólico	m e t a n o l i k o
 metaplasia	m e t a p l a s j a
@@ -94718,6 +95705,8 @@ mexicano	m e x i k a n o
 mexicano	m e ʃ i k a n o
 mexicanos	m e x i k a n o s
 mexichango	m e x i t͡ʃ a n ɡ o
+mexicoestadounidense	m e x i k o e s t a d o u n i d e n s e
+mexicoestadounidenses	m e x i k o e s t a d o u n i d e n s e s
 meximono	m e x i m o n o
 mexiquense	m e x i k e n s e
 mexiquense	m e ɡ s i k e n s e
@@ -94858,6 +95847,7 @@ microcitos	m i k ɾ o s i t o s
 microclima	m i k ɾ o k l i m a
 microclimas	m i k ɾ o k l i m a s
 micrococinar	m i k ɾ o k o s i n a ɾ
+microcomercializador	m i k ɾ o k o m e ɾ s j a l i s a d o ɾ
 microcomputador	m i k ɾ o k o m p u t a d o ɾ
 microcuenca	m i k ɾ o k w e n k a
 microcuento	m i k ɾ o k w e n t o
@@ -94869,6 +95859,7 @@ microdato	m i k ɾ o d a t o
 microdistrito	m i k ɾ o d i s t ɾ i t o
 microdominio	m i k ɾ o d o m i n j o
 microdosis	m i k ɾ o d o s i s
+microelectromecánico	m i k ɾ o e l e ɡ t ɾ o m e k a n i k o
 microemprendimiento	m i k ɾ o e m p ɾ e n d i m j e n t o
 microempresaria	m i k ɾ o e m p ɾ e s a ɾ j a
 microempresarias	m i k ɾ o e m p ɾ e s a ɾ j a s
@@ -95996,6 +96987,7 @@ mojón	m o x o n
 moka	m o k a
 moksha	m o ɡ ʃ a
 mol	m o l
+mola	m o l a
 molada	m o l a d a
 moladas	m o l a d a s
 molado	m o l a d o
@@ -96509,6 +97501,7 @@ monótona	m o n o t o n a
 monótonas	m o n o t o n a s
 monótono	m o n o t o n o
 monótonos	m o n o t o n o s
+mopa	m o p a
 mopeada	m o p e a d a
 mopeadas	m o p e a d a s
 mopeado	m o p e a d o
@@ -96582,6 +97575,7 @@ morbilidad	m o ɾ b i l i d a d
 morbimortalidad	m o ɾ b i m o ɾ t a l i d a d
 morbo	m o ɾ b o
 morbosamente	m o ɾ b o s a m e n t e
+morbosear	m o ɾ b o s e a ɾ
 morbosidad	m o ɾ b o s i d a d
 morboso	m o ɾ b o s o
 morcella	m o ɾ s e ʝ a
@@ -97341,6 +98335,8 @@ multicéntricos	m u l t i s e n t ɾ i k o s
 multidifusión	m u l t i d i f u s j o n
 multidimensional	m u l t i d i m e n s j o n a l
 multidimensionales	m u l t i d i m e n s j o n a l e s
+multidimensionalidad	m u l t i d i m e n s j o n a l i d a d
+multidisciplinariedad	m u l t i d i s i p l i n a ɾ j e d a d
 multidispositivo	m u l t i d i s p o s i t i b o
 multieje	m u l t j e x e
 multiempleo	m u l t j e m p l e o
@@ -97356,6 +98352,8 @@ multifuncional	m u l t i f u n s j o n a l
 multifuncionalidad	m u l t i f u n s j o n a l i d a d
 multigeneracional	m u l t i x e n e ɾ a s j o n a l
 multihomicida	m u l t j o m i s i d a
+multiinstrumentalista	m u l t i i n s t ɾ u m e n t a l i s t a
+multiinstrumentalistas	m u l t i i n s t ɾ u m e n t a l i s t a s
 multijugador	m u l t i x u ɡ a d o ɾ
 multijugadora	m u l t i x u ɡ a d o ɾ a
 multijugadoras	m u l t i x u ɡ a d o ɾ a s
@@ -97589,6 +98587,7 @@ museógrafo	m u s e o ɡ ɾ a f o
 museóloga	m u s e o l o ɡ a
 musgaño	m u s ɡ a ɲ o
 musgo	m u s ɡ o
+musgoso	m u s ɡ o s o
 musical	m u s i k a l
 musicalidad	m u s i k a l i d a d
 musicalización	m u s i k a l i s a s j o n
@@ -97880,6 +98879,7 @@ mórbidas	m o ɾ b i d a s
 mórbido	m o ɾ b i d o
 mórbidos	m o ɾ b i d o s
 mórfico	m o ɾ f i k o
+mórula	m o ɾ u l a
 móvil	m o b i l
 múcaro	m u k a ɾ o
 múgil	m u x i l
@@ -97925,6 +98925,8 @@ naciente	n a s j e n t e
 nacimiento	n a s i m j e n t o
 nacimientos	n a s i m j e n t o s
 nacional	n a s j o n a l
+nacionalcatolicismo	n a s j o n a l k a t o l i s i s m o
+nacionalcatólico	n a s j o n a l k a t o l i k o
 nacionales	n a s j o n a l e s
 nacionalicéis	n a s j o n a l i s e i s
 nacionalidad	n a s j o n a l i d a d
@@ -97957,6 +98959,9 @@ nacionalizaste	n a s j o n a l i s a s t e
 nacionalizo	n a s j o n a l i s o
 nacionalizáramos	n a s j o n a l i s a ɾ a m o s
 nacionalmente	n a s j o n a l m e n t e
+nacionalsindicalismo	n a s j o n a l s i n d i k a l i s m o
+nacionalsindicalista	n a s j o n a l s i n d i k a l i s t a
+nacionalsindicalistas	n a s j o n a l s i n d i k a l i s t a s
 nacionalsocialismo	n a s j o n a l s o s j a l i s m o
 nacismo	n a s i s m o
 nacista	n a s i s t a
@@ -98359,7 +99364,6 @@ nazareno	n a s a ɾ e n o
 nazarí	n a s a ɾ i
 nazco	n a s k o
 nazi	n a s i
-nazi	n a t s i
 nazificación	n a s i f i k a s j o n
 nazionalistas	n a s j o n a l i s t a s
 nazismo	n a s i s m o
@@ -98406,6 +99410,7 @@ necesitados	n e s e s i t a d o s
 necesitando	n e s e s i t a n d o
 necesitantes	n e s e s i t a n t e s
 necesitar	n e s e s i t a ɾ
+necesitarías	n e s e s i t a ɾ i a s
 necessario	n e s e s a ɾ j o
 necessidad	n e s e s i d a d
 necessidades	n e s e s i d a d e s
@@ -98599,6 +99604,9 @@ neocolonizador	n e o k o l o n i s a d o ɾ
 neocolonizar	n e o k o l o n i s a ɾ
 neocon	n e o k o n
 neoconfuciano	n e o k o n f u s j a n o
+neoconstitucionalismo	n e o k o n s t i t u s j o n a l i s m o
+neoconstitucionalista	n e o k o n s t i t u s j o n a l i s t a
+neoconstitucionalistas	n e o k o n s t i t u s j o n a l i s t a s
 neocón	n e o k o n
 neodarwinismo	n e o d a ɾ w i n i s m o
 neodelhiense	n e o d e l ʝ e n s e
@@ -99471,6 +100479,7 @@ nubecita	n u b e s i t a
 nuberu	n u b e ɾ u
 nubes	n u b e s
 nubia	n u b j a
+nubio	n u b j o
 nubla	n u b l a
 nublada	n u b l a d a
 nubladas	n u b l a d a s
@@ -99504,6 +100513,10 @@ nucleica	n u k l e i k a
 nucleicas	n u k l e i k a s
 nucleico	n u k l e i k o
 nucleicos	n u k l e i k o s
+nucleocitoplasmática	n u k l e o s i t o p l a s m a t i k a
+nucleocitoplasmáticas	n u k l e o s i t o p l a s m a t i k a s
+nucleocitoplasmático	n u k l e o s i t o p l a s m a t i k o
+nucleocitoplasmáticos	n u k l e o s i t o p l a s m a t i k o s
 nucleoeléctrico	n u k l e o e l e ɡ t ɾ i k o
 nucleolar	n u k l e o l a ɾ
 nucleosídico	n u k l e o s i d i k o
@@ -99690,6 +100703,7 @@ núclido	n u k l i d o
 núcula	n u k u l a
 número	n u m e ɾ o
 números	n u m e ɾ o s
+o	o
 oasis	o a s i s
 oaxaqueña	w̝ a x a k e ɲ a
 oaxaqueño	w̝ a x a k e ɲ o
@@ -100846,6 +101860,7 @@ ondulantes	o n d u l a n t e s
 ondular	o n d u l a ɾ
 ondulatorio	o n d u l a t o ɾ j o
 oneroso	o n e ɾ o s o
+onetá	o n e t a
 onfalocele	o n f a l o s e l e
 onfaloceles	o n f a l o s e l e s
 onfalomesentérica	o n f a l o m e s e n t e ɾ i k a
@@ -101305,6 +102320,7 @@ organofosforado	o ɾ ɡ a n o f o s f o ɾ a d o
 organografía	o ɾ ɡ a n o ɡ ɾ a f i a
 organología	o ɾ ɡ a n o l o x i a
 organoléptico	o ɾ ɡ a n o l e b t i k o
+organometálico	o ɾ ɡ a n o m e t a l i k o
 organza	o ɾ ɡ a n s a
 organístico	o ɾ ɡ a n i s t i k o
 organógena	o ɾ ɡ a n o x e n a
@@ -102008,6 +103024,7 @@ oxidemos	o ɡ s i d e m o s
 oxides	o ɡ s i d e s
 oxido	o ɡ s i d o
 oxidáramos	o ɡ s i d a ɾ a m o s
+oxigenación	o ɡ s i x e n a s j o n
 oxigenada	o ɡ s i x e n a d a
 oxigenadas	o ɡ s i x e n a d a s
 oxigenado	o ɡ s i x e n a d o
@@ -102628,6 +103645,7 @@ palmireno	p a l m i ɾ e n o
 palmirenos	p a l m i ɾ e n o s
 palmita	p a l m i t a
 palmito	p a l m i t o
+palmitoiltransferasa	p a l m i t o i l t ɾ a n s f e ɾ a s a
 palmo	p a l m o
 palmoteada	p a l m o t e a d a
 palmoteadas	p a l m o t e a d a s
@@ -104124,6 +105142,7 @@ patinillo	p a t i n i ʝ o
 patintero	p a t i n t e ɾ o
 patinódromo	p a t i n o d ɾ o m o
 patio	p a t j o
+patiperro	p a t i p e r o
 patita	p a t i t a
 patito	p a t i t o
 patizambo	p a t i s a m b o
@@ -104761,6 +105780,7 @@ pelada	p e l a d a
 peladas	p e l a d a s
 peladera	p e l a d e ɾ a
 peladero	p e l a d e ɾ o
+peladilla	p e l a d i ʝ a
 pelado	p e l a d o
 pelador	p e l a d o ɾ
 pelados	p e l a d o s
@@ -105664,6 +106684,7 @@ perinatal	p e ɾ i n a t a l
 perinatóloga	p e ɾ i n a t o l o ɡ a
 perineal	p e ɾ i n e a l
 perineo	p e ɾ i n e o
+perineumonía	p e ɾ i n e u m o n i a
 perinola	p e ɾ i n o l a
 periné	p e ɾ i n e
 periocular	p e ɾ j o k u l a ɾ
@@ -105716,6 +106737,7 @@ peritas	p e ɾ i t a s
 peritazgo	p e ɾ i t a s ɡ o
 perite	p e ɾ i t e
 peritecio	p e ɾ i t e s j o
+peritexto	p e ɾ i t e ɡ s t o
 perito	p e ɾ i t o
 peritoneal	p e ɾ i t o n e a l
 peritoneales	p e ɾ i t o n e a l e s
@@ -106051,6 +107073,8 @@ personalizando	p e ɾ s o n a l i s a n d o
 personalizar	p e ɾ s o n a l i s a ɾ
 personalmente	p e ɾ s o n a l m e n t e
 personarse	p e ɾ s o n a ɾ s e
+personera	p e ɾ s o n e ɾ a
+personero	p e ɾ s o n e ɾ o
 personería	p e ɾ s o n e ɾ i a
 personificación	p e ɾ s o n i f i k a s j o n
 personificada	p e ɾ s o n i f i k a d a
@@ -106858,7 +107882,10 @@ pigmentadas	p i ɡ m e n t a d a s
 pigmentado	p i ɡ m e n t a d o
 pigmentados	p i ɡ m e n t a d o s
 pigmentar	p i ɡ m e n t a ɾ
+pigmentaria	p i ɡ m e n t a ɾ j a
+pigmentarias	p i ɡ m e n t a ɾ j a s
 pigmentario	p i ɡ m e n t a ɾ j o
+pigmentarios	p i ɡ m e n t a ɾ j o s
 pigmento	p i ɡ m e n t o
 pigmentoso	p i ɡ m e n t o s o
 pigmeo	p i ɡ m e o
@@ -108107,6 +109134,7 @@ plebiscitar	p l e b i s i t a ɾ
 plebiscitario	p l e b i s i t a ɾ j o
 plebiscito	p l e b i s i t o
 pleca	p l e k a
+plecativo	p l e k a t i b o
 plegable	p l e ɡ a b l e
 plegada	p l e ɡ a d a
 plegadas	p l e ɡ a d a s
@@ -108634,6 +109662,7 @@ policivas	p o l i s i b a s
 policivo	p o l i s i b o
 policivos	p o l i s i b o s
 policlonal	p o l i k l o n a l
+policlorado	p o l i k l o ɾ a d o
 policlínica	p o l i k l i n i k a
 policlínicas	p o l i k l i n i k a s
 policlínico	p o l i k l i n i k o
@@ -108721,6 +109750,7 @@ polimerizado	p o l i m e ɾ i s a d o
 polimerizados	p o l i m e ɾ i s a d o s
 polimerizar	p o l i m e ɾ i s a ɾ
 polimerizáramos	p o l i m e ɾ i s a ɾ a m o s
+polimetilmetacrilato	p o l i m e t i l m e t a k ɾ i l a t o
 polimetría	p o l i m e t ɾ i a
 polimodal	p o l i m o d a l
 polimorfa	p o l i m o ɾ f a
@@ -111751,6 +112781,7 @@ pronunciemos	p ɾ o n u n s j e m o s
 pronuncies	p ɾ o n u n s j e s
 pronuncio	p ɾ o n u n s j o
 pronunciáramos	p ɾ o n u n s j a ɾ a m o s
+pronunció	p ɾ o n u n s j o
 pronóstica	p ɾ o n o s t i k a
 pronósticas	p ɾ o n o s t i k a s
 pronóstico	p ɾ o n o s t i k o
@@ -113840,6 +114871,7 @@ quilo	k i l o
 quilocaloría	k i l o k a l o ɾ i a
 quilocalorías	k i l o k a l o ɾ i a s
 quilocele	k i l o s e l e
+quilojulio	k i l o x u l j o
 quilombo	k i l o m b o
 quilombola	k i l o m b o l a
 quilquiña	k i l k i ɲ a
@@ -114470,6 +115502,7 @@ raideéis	r a i d e e i s
 raideés	r a i d e e s
 raideó	r a i d e o
 raigal	r a i ɡ a l
+raigambre	r a i ɡ a m b ɾ e
 raigrás	r a i ɡ ɾ a s
 raigón	r a i ɡ o n
 rail	r a i l
@@ -117056,6 +118089,7 @@ refrigerativo	r e f ɾ i x e ɾ a t i b o
 refrigerio	r e f ɾ i x e ɾ j o
 refringir	r e f ɾ i n x i ɾ
 refrito	r e f ɾ i t o
+refrotar	r e f ɾ o t a ɾ
 refrán	r e f ɾ a n
 refuerzo	r e f w e ɾ s o
 refugiada	r e f u x j a d a
@@ -117625,6 +118659,8 @@ reinstauradas	r e i n s t a u ɾ a d a s
 reinstaurado	r e i n s t a u ɾ a d o
 reinstaurados	r e i n s t a u ɾ a d o s
 reinstaurar	r e i n s t a u ɾ a ɾ
+reinstitucionalizaciones	r e i n s t i t u s j o n a l i s a s j o n e s
+reinstitucionalización	r e i n s t i t u s j o n a l i s a s j o n
 reinstitucionalizar	r e i n s t i t u s j o n a l i s a ɾ
 reinstituida	r e i n s t i t u i d a
 reinstituida	r e i n s t i t w i d a
@@ -119405,6 +120441,7 @@ resocializadora	r e s o s j a l i s a d o ɾ a
 resocializadoras	r e s o s j a l i s a d o ɾ a s
 resocializadores	r e s o s j a l i s a d o ɾ e s
 resocializar	r e s o s j a l i s a ɾ
+resolgar	r e s o l ɡ a ɾ
 resollada	r e s o ʝ a d a
 resolladas	r e s o ʝ a d a s
 resollado	r e s o ʝ a d o
@@ -120719,15 +121756,64 @@ ricino	r i s i n o
 ricito	r i s i t o
 rickettsia	r i k e t s j a
 rickettsiosis	r i k e t s j o s i s
+rickrollea	r i k ɾ o l e a
+rickrolleaba	r i k ɾ o l e a b a
+rickrolleabais	r i k ɾ o l e a b a i s
+rickrolleaban	r i k ɾ o l e a b a n
+rickrolleabas	r i k ɾ o l e a b a s
+rickrollead	r i k ɾ o l e a d
 rickrolleada	r i k ɾ o l e a d a
 rickrolleadas	r i k ɾ o l e a d a s
 rickrolleado	r i k ɾ o l e a d o
 rickrolleados	r i k ɾ o l e a d o s
+rickrolleamos	r i k ɾ o l e a m o s
+rickrollean	r i k ɾ o l e a n
 rickrolleando	r i k r o l e a n d o
 rickrollear	r i k r o l e a ɾ
+rickrolleara	r i k ɾ o l e a ɾ a
+rickrollearais	r i k ɾ o l e a ɾ a i s
+rickrollearan	r i k ɾ o l e a ɾ a n
+rickrollearas	r i k ɾ o l e a ɾ a s
+rickrolleare	r i k ɾ o l e a ɾ e
+rickrolleareis	r i k ɾ o l e a ɾ e i s
+rickrollearemos	r i k ɾ o l e a ɾ e m o s
+rickrollearen	r i k ɾ o l e a ɾ e n
+rickrolleares	r i k ɾ o l e a ɾ e s
+rickrollearon	r i k ɾ o l e a ɾ o n
+rickrolleará	r i k ɾ o l e a ɾ a
+rickrollearán	r i k ɾ o l e a ɾ a n
+rickrollearás	r i k ɾ o l e a ɾ a s
+rickrollearé	r i k ɾ o l e a ɾ e
+rickrollearéis	r i k ɾ o l e a ɾ e i s
+rickrollearía	r i k ɾ o l e a ɾ i a
+rickrollearíais	r i k ɾ o l e a ɾ i a i s
+rickrollearíamos	r i k ɾ o l e a ɾ i a m o s
+rickrollearían	r i k ɾ o l e a ɾ i a n
+rickrollearías	r i k ɾ o l e a ɾ i a s
 rickrolleas	r i k ɾ o l e a s
+rickrollease	r i k ɾ o l e a s e
+rickrolleaseis	r i k ɾ o l e a s e i s
+rickrolleasen	r i k ɾ o l e a s e n
+rickrolleases	r i k ɾ o l e a s e s
+rickrolleaste	r i k ɾ o l e a s t e
+rickrolleasteis	r i k ɾ o l e a s t e i s
+rickrollee	r i k ɾ o l e e
+rickrolleemos	r i k ɾ o l e e m o s
+rickrolleen	r i k ɾ o l e e n
+rickrollees	r i k ɾ o l e e s
 rickrolleo	r i k ɾ o l e o
 rickrolleos	r i k ɾ o l e o
+rickrolleá	r i k ɾ o l e a
+rickrolleábamos	r i k ɾ o l e a b a m o s
+rickrolleáis	r i k ɾ o l e a i s
+rickrolleáramos	r i k ɾ o l e a ɾ a m o s
+rickrolleáremos	r i k ɾ o l e a ɾ e m o s
+rickrolleás	r i k ɾ o l e a s
+rickrolleásemos	r i k ɾ o l e a s e m o s
+rickrolleé	r i k ɾ o l e e
+rickrolleéis	r i k ɾ o l e e i s
+rickrolleés	r i k ɾ o l e e s
+rickrolleó	r i k ɾ o l e o
 rickshaw	r i ɡ ʃ a u
 rico	r i k o
 ricos	r i k o s
@@ -121536,6 +122622,7 @@ rotonda	r o t o n d a
 rotor	r o t o ɾ
 rotos	r o t o s
 rotoscopia	r o t o s k o p j a
+rottweiler	r o t w a i l e ɾ
 rotula	r o t u l a
 rotulación	r o t u l a s j o n
 rotulada	r o t u l a d a
@@ -122396,8 +123483,10 @@ sacudidos	s a k u d i d o s
 sacudir	s a k u d i ɾ
 sacudón	s a k u d o n
 sacádico	s a k a d i k o
+sacárico	s a k a ɾ i k o
 sacárido	s a k a ɾ i d o
 sacáridos	s a k a ɾ i d o s
+sacó	s a k o
 sado	s a d o
 sadomasoquismo	s a d o m a s o k i s m o
 sadomasoquista	s a d o m a s o k i s t a
@@ -122755,10 +123844,12 @@ saludados	s a l u d a d o s
 saludar	s a l u d a ɾ
 saludazo	s a l u d a s o
 saludazos	s a l u d a s o s
+saludes	s a l u d e s
 saludito	s a l u d i t o
 saludo	s a l u d o
 saludos	s a l u d o s
 salutación	s a l u t a s j o n
+salutífero	s a l u t i f e ɾ o
 salva	s a l b a
 salvable	s a l b a b l e
 salvación	s a l b a s j o n
@@ -122974,6 +124065,7 @@ sanedrín	s a n e d ɾ i n
 saneándolos	s a n e a n d o l o s
 sanferminero	s a n f e ɾ m i n e ɾ o
 sanfermines	s a n f e ɾ m i n e s
+sanfernandino	s a n f e ɾ n a n d i n o
 sanfranciscano	s a n f ɾ a n s i s k a n o
 sangra	s a n ɡ ɾ a
 sangrada	s a n ɡ ɾ a d a
@@ -124069,6 +125161,8 @@ semipreciosa	s e m i p ɾ e s j o s a
 semipreciosas	s e m i p ɾ e s j o s a s
 semiprecioso	s e m i p ɾ e s j o s o
 semipreciosos	s e m i p ɾ e s j o s o s
+semipresidencialismo	s e m i p ɾ e s i d e n s j a l i s m o
+semiprofesionalmente	s e m i p ɾ o f e s j o n a l m e n t e
 semiretiro	s e m i ɾ e t i ɾ o
 semirraya	s e m i r a ʝ a
 semirrecogidos	s e m i r e k o x i d o s
@@ -124365,6 +125459,7 @@ serbia	s e ɾ b j a
 serbias	s e ɾ b j a s
 serbio	s e ɾ b j o
 serbios	s e ɾ b j o s
+serbocroata	s e ɾ b o k ɾ o a t a
 sereguete	s e ɾ e ɡ e t e
 seremi	s e ɾ e m i
 seremos	s e ɾ e m o s
@@ -124463,6 +125558,7 @@ sermón	s e ɾ m o n
 sernos	s e ɾ n o s
 seroconcordante	s e ɾ o k o n k o ɾ d a n t e
 seroconversión	s e ɾ o k o m b e ɾ s j o n
+seroja	s e ɾ o x a
 serología	s e ɾ o l o x i a
 serológica	s e ɾ o l o x i k a
 serológicamente	s e ɾ o l o x i k a m e n t e
@@ -124711,6 +125807,7 @@ seudorrevolucionarias	s e u d o r e b o l u s j o n a ɾ j a s
 seudorrevolucionario	s e u d o r e b o l u s j o n a ɾ j o
 seudorrevolucionarios	s e u d o r e b o l u s j o n a ɾ j o s
 seudorrevolución	s e u d o r e b o l u s j o n
+seudoseudohipoparatiroidismo	s e u d o s e u d o i p o p a ɾ a t i ɾ o i d i s m o
 seudototalitarismo	s e u d o t o t a l i t a ɾ i s m o
 seudónimo	s e u d o n i m o
 seudópodo	s e u d o p o d o
@@ -124925,6 +126022,7 @@ shanghaiano	ʃ a n ɡ a j a n o
 shansho	ʃ a n ʃ o
 sharau	ʃ a ɾ a u
 sharau	ʃ a ɾ o u
+sharaus	ʃ a ɾ a u s
 share	ʃ e ɾ
 sharia	ʃ a ɾ j a
 sharou	ʃ a ɾ o u
@@ -126308,6 +127406,7 @@ sobreinfectadas	s o b ɾ e i n f e ɡ t a d a s
 sobreinfectado	s o b ɾ e i n f e ɡ t a d o
 sobreinfectados	s o b ɾ e i n f e ɡ t a d o s
 sobreinfectar	s o b ɾ e i n f e ɡ t a ɾ
+sobreintelectualizar	s o b ɾ e i n t e l e ɡ t w a l i s a ɾ
 sobreintensidad	s o b ɾ e i n t e n s i d a d
 sobreinterpretación	s o b ɾ e i n t e ɾ p ɾ e t a s j o n
 sobrejalma	s o b ɾ e x a l m a
@@ -126803,6 +127902,10 @@ socializáis	s o s j a l i s a i s
 socializáramos	s o s j a l i s a ɾ a m o s
 socializásemos	s o s j a l i s a s e m o s
 socialmente	s o s j a l m e n t e
+socialrevolucionaria	s o s j a l r e b o l u s j o n a ɾ j a
+socialrevolucionarias	s o s j a l r e b o l u s j o n a ɾ j a s
+socialrevolucionario	s o s j a l r e b o l u s j o n a ɾ j o
+socialrevolucionarios	s o s j a l r e b o l u s j o n a ɾ j o s
 socias	s o s j a s
 sociedad	s o s j e d a d
 sociedades	s o s j e d a d e s
@@ -126906,6 +128009,7 @@ sofito	s o f i t o
 sofión	s o f j o n
 soflama	s o f l a m a
 soflamar	s o f l a m a ɾ
+sofocación	s o f o k a s j o n
 sofocada	s o f o k a d a
 sofocadas	s o f o k a d a s
 sofocado	s o f o k a d o
@@ -128461,6 +129565,7 @@ substantivando	s u b s t a n t i b a n d o
 substantivar	s u s t a n t i b a ɾ
 substantivares	s u b s t a n t i b a ɾ e s
 substantivas	s u b s t a n t i b a s
+substantive	s u b s t a n t i b e
 substantives	s u b s t a n t i b e s
 substantivo	s u s t a n t i b o
 substantivos	s u b s t a n t i b o s
@@ -128834,6 +129939,7 @@ sulfatados	s u l f a t a d o s
 sulfatar	s u l f a t a ɾ
 sulfato	s u l f a t o
 sulfatos	s u l f a t o s
+sulfito	s u l f i t o
 sulfonación	s u l f o n a s j o n
 sulfonilo	s u l f o n i l o
 sulfonilurea	s u l f o n i l u ɾ e a
@@ -128974,6 +130080,10 @@ superbuena	s u p e ɾ b w e n a
 superbuenas	s u p e ɾ b w e n a s
 superbueno	s u p e ɾ b w e n o
 superbuenos	s u p e ɾ b w e n o s
+supercalifragilisticoexpialidosa	s u p e ɾ k a l i f ɾ a x i l i s t i k o e ɡ s p j a l i d o s a
+supercalifragilisticoexpialidosas	s u p e ɾ k a l i f ɾ a x i l i s t i k o e ɡ s p j a l i d o s a s
+supercalifragilisticoexpialidoso	s u p e ɾ k a l i f ɾ a x i l i s t i k o e ɡ s p j a l i d o s o
+supercalifragilisticoexpialidosos	s u p e ɾ k a l i f ɾ a x i l i s t i k o e ɡ s p j a l i d o s o s
 supercarga	s u p e ɾ k a ɾ ɡ a
 supercargada	s u p e ɾ k a ɾ ɡ a d a
 supercargadas	s u p e ɾ k a ɾ ɡ a d a s
@@ -129204,6 +130314,7 @@ supraaórtico	s u p ɾ a o ɾ t i k o
 supracaudal	s u p ɾ a k a u d a l
 supracondílea	s u p ɾ a k o n d i l e a
 supracondíleo	s u p ɾ a k o n d i l e o
+supraconstitucionalidad	s u p ɾ a k o n s t i t u s j o n a l i d a d
 supraduodenal	s u p ɾ a d w o d e n a l
 supraestatal	s u p ɾ a e s t a t a l
 supraglótica	s u p ɾ a ɡ l o t i k a
@@ -130049,26 +131160,120 @@ taiwanesas	t a i w a n e s a s
 taiwaneses	t a i w a n e s e s
 taiwanés	t a i w a n e s
 taja	t a x a
+tajaba	t a x a b a
+tajabais	t a x a b a i s
+tajaban	t a x a b a n
+tajabas	t a x a b a s
+tajad	t a x a d
 tajada	t a x a d a
 tajadas	t a x a d a s
 tajadla	t a x a d l a
 tajadlas	t a x a d l a s
+tajadle	t a x a d l e
+tajadles	t a x a d l e s
 tajadlo	t a x a d l o
 tajadlos	t a x a d l o s
+tajadme	t a x a d m e
+tajadnos	t a x a d n o s
 tajado	t a x a d o
 tajador	t a x a d o ɾ
 tajados	t a x a d o s
+tajala	t a x a l a
+tajalas	t a x a l a s
+tajale	t a x a l e
+tajales	t a x a l e s
+tajalo	t a x a l o
+tajalos	t a x a l o s
 tajalápiz	t a x a l a p i s
+tajame	t a x a m e
+tajamos	t a x a m o s
+tajan	t a x a n
+tajando	t a x a n d o
+tajanos	t a x a n o s
 tajante	t a x a n t e
 tajantemente	t a x a n t e m e n t e
+tajaos	t a x a o s
 tajar	t a x a ɾ
+tajara	t a x a ɾ a
+tajarais	t a x a ɾ a i s
+tajaran	t a x a ɾ a n
+tajaras	t a x a ɾ a s
+tajare	t a x a ɾ e
+tajareis	t a x a ɾ e i s
+tajaremos	t a x a ɾ e m o s
+tajaren	t a x a ɾ e n
+tajares	t a x a ɾ e s
+tajarla	t a x a ɾ l a
+tajarlas	t a x a ɾ l a s
+tajarle	t a x a ɾ l e
+tajarles	t a x a ɾ l e s
+tajarlo	t a x a ɾ l o
+tajarlos	t a x a ɾ l o s
+tajarme	t a x a ɾ m e
+tajarnos	t a x a ɾ n o s
+tajaron	t a x a ɾ o n
+tajaros	t a x a ɾ o s
+tajarse	t a x a ɾ s e
+tajarte	t a x a ɾ t e
+tajará	t a x a ɾ a
+tajarán	t a x a ɾ a n
+tajarás	t a x a ɾ a s
+tajaré	t a x a ɾ e
+tajaréis	t a x a ɾ e i s
+tajaría	t a x a ɾ i a
+tajaríais	t a x a ɾ i a i s
+tajaríamos	t a x a ɾ i a m o s
+tajarían	t a x a ɾ i a n
+tajarías	t a x a ɾ i a s
 tajas	t a x a s
+tajase	t a x a s e
+tajaseis	t a x a s e i s
+tajasen	t a x a s e n
+tajases	t a x a s e s
+tajaste	t a x a s t e
+tajasteis	t a x a s t e i s
+tajate	t a x a t e
 tajazo	t a x a s o
+taje	t a x e
+tajemos	t a x e m o s
+tajen	t a x e n
+tajes	t a x e s
 tajibo	t a x i b o
 tajinaste	t a x i n a s t e
 tajita	t a x i t a
 tajo	t a x o
+tajá	t a x a
+tajábamos	t a x a b a m o s
+tajáis	t a x a i s
+tajándola	t a x a n d o l a
+tajándolas	t a x a n d o l a s
+tajándole	t a x a n d o l e
+tajándoles	t a x a n d o l e s
+tajándolo	t a x a n d o l o
+tajándolos	t a x a n d o l o s
+tajándome	t a x a n d o m e
+tajándonos	t a x a n d o n o s
+tajándoos	t a x a n d o o s
+tajándose	t a x a n d o s e
+tajándote	t a x a n d o t e
+tajáramos	t a x a ɾ a m o s
+tajáremos	t a x a ɾ e m o s
+tajás	t a x a s
+tajásemos	t a x a s e m o s
+tajé	t a x e
+tajéis	t a x e i s
+tajémonos	t a x e m o n o s
+tajémoos	t a x e m o o s
+tajémosla	t a x e m o s l a
+tajémoslas	t a x e m o s l a s
+tajémosle	t a x e m o s l e
+tajémosles	t a x e m o s l e s
+tajémoslo	t a x e m o s l o
+tajémoslos	t a x e m o s l o s
+tajémoste	t a x e m o s t e
+tajés	t a x e s
 tajín	t a x i n
+tajó	t a x o
 tal	t a l
 tala	t a l a
 talabartero	t a l a b a ɾ t e ɾ o
@@ -130327,6 +131532,7 @@ tantísima	t a n t i s i m a
 tantísimas	t a n t i s i m a s
 tantísimo	t a n t i s i m o
 tantísimos	t a n t i s i m o s
+tanza	t a n s a
 tanzana	t a n s a n a
 tanzanas	t a n s a n a s
 tanzanita	t a n s a n i t a
@@ -132003,6 +133209,8 @@ tetraetilo	t e t ɾ a e t i l o
 tetrafluoroborato	t e t ɾ a f l w o ɾ o b o ɾ a t o
 tetrafluoroetileno	t e t ɾ a f l w o ɾ o e t i l e n o
 tetragonal	t e t ɾ a ɡ o n a l
+tetrahidrobiopterina	t e t ɾ a i d ɾ o b j o b t e ɾ i n a
+tetrahidrocannabinol	t e t ɾ a i d ɾ o k a n a b i n o l
 tetrahidrofolato	t e t ɾ a i d ɾ o f o l a t o
 tetraloculares	t e t ɾ a l o k u l a ɾ e s
 tetramorfo	t e t ɾ a m o ɾ f o
@@ -132155,6 +133363,7 @@ tiempecito	t j e m p e s i t o
 tiempito	t j e m p i t o
 tiempo	t j e m p o
 tienda	t j e n d a
+tiendas	t j e n d a s
 tiende	t j e n d e
 tiendecilla	t j e n d e s i ʝ a
 tiendecita	t j e n d e s i t a
@@ -132495,6 +133704,7 @@ tiqueta	t i k e t a
 tiquete	t i k e t e
 tiquismiquis	t i k i s m i k i s
 tiquisque	t i k i s k e
+tiquitito	t i k i t i t o
 tira	t i ɾ a
 tirable	t i ɾ a b l e
 tirachinas	t i ɾ a t͡ʃ i n a s
@@ -133216,6 +134426,7 @@ tontón	t o n t o n
 tony	t o n i
 tonys	t o n i s
 top	t o p
+topa	t o p a
 topacio	t o p a s j o
 topada	t o p a d a
 topadas	t o p a d a s
@@ -134193,6 +135404,7 @@ transfectada	t ɾ a n s f e ɡ t a d a
 transfectadas	t ɾ a n s f e ɡ t a d a s
 transfectado	t ɾ a n s f e ɡ t a d o
 transfectados	t ɾ a n s f e ɡ t a d o s
+transfectar	t ɾ a n s f e ɡ t a ɾ
 transfemicidio	t ɾ a n s f e m i s i d j o
 transfeminicidio	t ɾ a n s f e m i n i s i d j o
 transfeminismo	t ɾ a n s f e m i n i s m o
@@ -134232,12 +135444,14 @@ transformados	t ɾ a n s f o ɾ m a d o s
 transformante	t ɾ a n s f o ɾ m a n t e
 transformar	t ɾ a n s f o ɾ m a ɾ
 transformare	t ɾ a n s f o ɾ m a ɾ e
+transformista	t ɾ a n s f o ɾ m i s t a
 transformo	t ɾ a n s f o ɾ m o
 transfugio	t ɾ a n s f u x j o
 transfuguismo	t ɾ a n s f u ɡ i s m o
 transfusión	t ɾ a n s f u s j o n
 transfóbica	t ɾ a n s f o b i k a
 transfóbico	t ɾ a n s f o b i k o
+transfórmer	t ɾ a n s f o ɾ m e ɾ
 transgeneracional	t ɾ a n s x e n e ɾ a s j o n a l
 transglutaminasa	t ɾ a n s ɡ l u t a m i n a s a
 transgredida	t ɾ a n s ɡ ɾ e d i d a
@@ -134368,6 +135582,7 @@ transmutados	t ɾ a n s m u t a d o s
 transmutamos	t ɾ a n s m u t a m o s
 transmutar	t ɾ a n s m u t a ɾ
 transnacional	t ɾ a n s n a s j o n a l
+transnacionalización	t ɾ a n s n a s j o n a l i s a s j o n
 transpadano	t ɾ a n s p a d a n o
 transpaleta	t ɾ a n s p a l e t a
 transpalé	t ɾ a n s p a l e
@@ -135157,6 +136372,7 @@ triciclero	t ɾ i s i k l e ɾ o
 triciclo	t ɾ i s i k l o
 triciclos	t ɾ i s i k l o s
 triclinio	t ɾ i k l i n j o
+triclorofluorometano	t ɾ i k l o ɾ o f l w o ɾ o m e t a n o
 tricloruro	t ɾ i k l o ɾ u ɾ o
 triclosán	t ɾ i k l o s a n
 tricofilia	t ɾ i k o f i l j a
@@ -135294,6 +136510,7 @@ trimotor	t ɾ i m o t o ɾ
 trimérica	t ɾ i m e ɾ i k a
 triméricas	t ɾ i m e ɾ i k a s
 triméricos	t ɾ i m e ɾ i k o s
+trimétrico	t ɾ i m e t ɾ i k o
 trinada	t ɾ i n a d a
 trinadas	t ɾ i n a d a s
 trinado	t ɾ i n a d o
@@ -135561,6 +136778,7 @@ tromboflebitis	t ɾ o m b o f l e b i t i s
 trombolisis	t ɾ o m b o l i s i s
 trombonista	t ɾ o m b o n i s t a
 tromboplastina	t ɾ o m b o p l a s t i n a
+tromboplastinoformación	t ɾ o m b o p l a s t i n o f o ɾ m a s j o n
 trombosis	t ɾ o m b o s i s
 trombón	t ɾ o m b o n
 trombótica	t ɾ o m b o t i k a
@@ -135690,6 +136908,7 @@ trote	t ɾ o t e
 trotecillo	t ɾ o t e s i ʝ o
 trotecito	t ɾ o t e s i t o
 troto	t ɾ o t o
+trotskismo	t ɾ o t s k i s m o
 trotón	t ɾ o t o n
 troupe	t ɾ o u p e
 troupe	t ɾ u p
@@ -136364,6 +137583,7 @@ txupinera	t͡ʃ u p i n e ɾ a
 txupinero	t͡ʃ u p i n e ɾ o
 tzompantli	s o m p a n t l i
 tzompantli	t s o m p a n t l i
+tá	t a
 tábano	t a b a n o
 tácitamente	t a s i t a m e n t e
 tácito	t a s i t o
@@ -136378,14 +137598,27 @@ tájale	t a x a l e
 tájales	t a x a l e s
 tájalo	t a x a l o
 tájalos	t a x a l o s
+tájame	t a x a m e
+tájanos	t a x a n o s
+tájate	t a x a t e
 tájela	t a x e l a
 tájelas	t a x e l a s
+tájele	t a x e l e
+tájeles	t a x e l e s
 tájelo	t a x e l o
 tájelos	t a x e l o s
+tájeme	t a x e m e
 tájenla	t a x e n l a
 tájenlas	t a x e n l a s
+tájenle	t a x e n l e
+tájenles	t a x e n l e s
 tájenlo	t a x e n l o
 tájenlos	t a x e n l o s
+tájenme	t a x e m m e
+tájennos	t a x e n n o s
+tájenos	t a x e n o s
+tájense	t a x e n s e
+tájese	t a x e s e
 tálamo	t a l a m o
 tálero	t a l e ɾ o
 támara	t a m a ɾ a
@@ -137091,6 +138324,7 @@ uní	u n i
 uníamos	u n i a m o s
 unísono	u n i s o n o
 unívoco	u n i b o k o
+upa	u p a
 upanishada	u p a n i ʃ a d a
 upanishadas	u p a n i ʃ a d a s
 upar	u p a ɾ
@@ -138086,6 +139320,7 @@ varilleros	b a ɾ i ʝ e ɾ o s
 vario	b a ɾ j o
 variopinto	b a ɾ j o p i n t o
 varios	b a ɾ j o s
+varis	b a ɾ i s
 varisco	b a ɾ i s k o
 varita	b a ɾ i t a
 variz	b a ɾ i s
@@ -138101,6 +139336,9 @@ varsoviana	b a ɾ s o b j a n a
 varsovianas	b a ɾ s o b j a n a s
 varsoviano	b a ɾ s o b j a n o
 varsovianos	b a ɾ s o b j a n o s
+varí	b a ɾ i
+varíes	b a ɾ i e s
+varís	b a ɾ i s
 varón	b a ɾ o n
 vas	b a s
 vasallaje	b a s a ʝ a x e
@@ -138414,14 +139652,82 @@ veintiún	b e i n t j u n
 veintiúnico	b e i n t j u n i k o
 veis	b e i s
 veja	b e x a
+vejaba	b e x a b a
+vejabais	b e x a b a i s
+vejaban	b e x a b a n
+vejabas	b e x a b a s
 vejaciones	b e x a s j o n e s
 vejación	b e x a s j o n
+vejad	b e x a d
 vejada	b e x a d a
 vejadas	b e x a d a s
+vejadla	b e x a d l a
+vejadlas	b e x a d l a s
+vejadle	b e x a d l e
+vejadles	b e x a d l e s
+vejadlo	b e x a d l o
+vejadlos	b e x a d l o s
+vejadme	b e x a d m e
+vejadnos	b e x a d n o s
 vejado	b e x a d o
 vejados	b e x a d o s
+vejala	b e x a l a
+vejalas	b e x a l a s
+vejale	b e x a l e
+vejales	b e x a l e s
+vejalo	b e x a l o
+vejalos	b e x a l o s
+vejame	b e x a m e
 vejamen	b e x a m e n
+vejamos	b e x a m o s
+vejan	b e x a n
+vejando	b e x a n d o
+vejanos	b e x a n o s
+vejaos	b e x a o s
 vejar	b e x a ɾ
+vejara	b e x a ɾ a
+vejarais	b e x a ɾ a i s
+vejaran	b e x a ɾ a n
+vejaras	b e x a ɾ a s
+vejare	b e x a ɾ e
+vejareis	b e x a ɾ e i s
+vejaremos	b e x a ɾ e m o s
+vejaren	b e x a ɾ e n
+vejares	b e x a ɾ e s
+vejarla	b e x a ɾ l a
+vejarlas	b e x a ɾ l a s
+vejarle	b e x a ɾ l e
+vejarles	b e x a ɾ l e s
+vejarlo	b e x a ɾ l o
+vejarlos	b e x a ɾ l o s
+vejarme	b e x a ɾ m e
+vejarnos	b e x a ɾ n o s
+vejaron	b e x a ɾ o n
+vejaros	b e x a ɾ o s
+vejarse	b e x a ɾ s e
+vejarte	b e x a ɾ t e
+vejará	b e x a ɾ a
+vejarán	b e x a ɾ a n
+vejarás	b e x a ɾ a s
+vejaré	b e x a ɾ e
+vejaréis	b e x a ɾ e i s
+vejaría	b e x a ɾ i a
+vejaríais	b e x a ɾ i a i s
+vejaríamos	b e x a ɾ i a m o s
+vejarían	b e x a ɾ i a n
+vejarías	b e x a ɾ i a s
+vejas	b e x a s
+vejase	b e x a s e
+vejaseis	b e x a s e i s
+vejasen	b e x a s e n
+vejases	b e x a s e s
+vejaste	b e x a s t e
+vejasteis	b e x a s t e i s
+vejate	b e x a t e
+veje	b e x e
+vejemos	b e x e m o s
+vejen	b e x e n
+vejes	b e x e s
 vejestoria	b e x e s t o ɾ j a
 vejestorio	b e x e s t o ɾ j o
 vejete	b e x e t e
@@ -138429,6 +139735,38 @@ vejez	b e x e s
 vejezuela	b e x e s w e l a
 vejiga	b e x i ɡ a
 vejigas	b e x i ɡ a s
+vejo	b e x o
+vejá	b e x a
+vejábamos	b e x a b a m o s
+vejáis	b e x a i s
+vejándola	b e x a n d o l a
+vejándolas	b e x a n d o l a s
+vejándole	b e x a n d o l e
+vejándoles	b e x a n d o l e s
+vejándolo	b e x a n d o l o
+vejándolos	b e x a n d o l o s
+vejándome	b e x a n d o m e
+vejándonos	b e x a n d o n o s
+vejándoos	b e x a n d o o s
+vejándose	b e x a n d o s e
+vejándote	b e x a n d o t e
+vejáramos	b e x a ɾ a m o s
+vejáremos	b e x a ɾ e m o s
+vejás	b e x a s
+vejásemos	b e x a s e m o s
+vejé	b e x e
+vejéis	b e x e i s
+vejémonos	b e x e m o n o s
+vejémoos	b e x e m o o s
+vejémosla	b e x e m o s l a
+vejémoslas	b e x e m o s l a s
+vejémosle	b e x e m o s l e
+vejémosles	b e x e m o s l e s
+vejémoslo	b e x e m o s l o
+vejémoslos	b e x e m o s l o s
+vejémoste	b e x e m o s t e
+vejés	b e x e s
+vejó	b e x o
 vela	b e l a
 velaba	b e l a b a
 velabais	b e l a b a i s
@@ -140634,6 +141972,7 @@ vocecilla	b o s e s i ʝ a
 vocecita	b o s e s i t a
 vocera	b o s e ɾ a
 vocero	b o s e ɾ o
+vocería	b o s e ɾ i a
 vocerío	b o s e ɾ i o
 voces	b o s e s
 vocho	b o t͡ʃ o
@@ -140892,6 +142231,8 @@ voraginosa	b o ɾ a x i n o s a
 voraginosas	b o ɾ a x i n o s a s
 voraginoso	b o ɾ a x i n o s o
 voraginosos	b o ɾ a x i n o s o s
+vorahúnda	b o ɾ a u n d a
+vorahúndas	b o ɾ a u n d a s
 voraz	b o ɾ a s
 vorazmente	b o ɾ a s m e n t e
 vorágine	b o ɾ a x i n e
@@ -141178,6 +142519,33 @@ védenos	b e d e n o s
 védense	b e d e n s e
 védese	b e d e s e
 védico	b e d i k o
+véjala	b e x a l a
+véjalas	b e x a l a s
+véjale	b e x a l e
+véjales	b e x a l e s
+véjalo	b e x a l o
+véjalos	b e x a l o s
+véjame	b e x a m e
+véjanos	b e x a n o s
+véjate	b e x a t e
+véjela	b e x e l a
+véjelas	b e x e l a s
+véjele	b e x e l e
+véjeles	b e x e l e s
+véjelo	b e x e l o
+véjelos	b e x e l o s
+véjeme	b e x e m e
+véjenla	b e x e n l a
+véjenlas	b e x e n l a s
+véjenle	b e x e n l e
+véjenles	b e x e n l e s
+véjenlo	b e x e n l o
+véjenlos	b e x e n l o s
+véjenme	b e x e m m e
+véjennos	b e x e n n o s
+véjenos	b e x e n o s
+véjense	b e x e n s e
+véjese	b e x e s e
 vélala	b e l a l a
 vélalas	b e l a l a s
 vélale	b e l a l e
@@ -141727,6 +143095,7 @@ yaquis	ʝ a k i s
 yaracuyano	ʝ a ɾ a k u ʝ a n o
 yarará	ʝ a ɾ a ɾ a
 yarau	ʃ a ɾ a u
+yaraus	ʝ a ɾ a u s
 yarda	ʝ a ɾ d a
 yardaje	ʝ a ɾ d a x e
 yaresaní	ʝ a ɾ e s a n i
@@ -142113,6 +143482,7 @@ zahorar	s a o ɾ a ɾ
 zahoriar	s a o ɾ j a ɾ
 zahorí	s a o ɾ i
 zahína	s a i n a
+zahón	s a o n
 zaida	s a i d a
 zaino	s a i n o
 zaireña	s a i ɾ e ɲ a
@@ -142624,6 +143994,7 @@ zumbón	s u m b o n
 zumo	s u m o
 zumos	s u m o s
 zumoso	s u m o s o
+zums	s u m s
 zuncho	s u n t͡ʃ o
 zunga	s u n ɡ a
 zunzuncito	s u n s u n s i t o
@@ -143127,7 +144498,6 @@ zúngaro	s u n ɡ a ɾ o
 ñanga	ɲ a n ɡ a
 ñangapirí	ɲ a n ɡ a p i ɾ i
 ñango	ɲ a n ɡ o
-ñangotar	ɲ a n ɡ o t a ɾ
 ñangotarse	ɲ a n ɡ o t a ɾ s e
 ñangotate	ɲ a n ɡ o t a t e
 ñangotá	ɲ a n ɡ o t a

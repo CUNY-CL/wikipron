@@ -524,12 +524,12 @@ snd_arab_narrow.tsv	snd	Sindhi	Sindhi	Arabic		False	Narrow	445
 snd_deva_broad.tsv	snd	Sindhi	Sindhi	Devanagari		False	Broad	120
 som_latn_broad.tsv	som	Somali	Somali	Latin		False	Broad	223
 som_latn_narrow.tsv	som	Somali	Somali	Latin		False	Narrow	139
-spa_latn_ca_broad.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	False	Broad	148131
-spa_latn_ca_broad_filtered.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	True	Broad	143397
-spa_latn_ca_narrow.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	False	Narrow	148140
-spa_latn_la_broad.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Broad	143406
-spa_latn_la_broad_filtered.tsv	spa	Spanish	Spanish	Latin	Latin America	True	Broad	143350
-spa_latn_la_narrow.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Narrow	143415
+spa_latn_ca_broad.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	False	Broad	149477
+spa_latn_ca_broad_filtered.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	True	Broad	144740
+spa_latn_ca_narrow.tsv	spa	Spanish	Spanish	Latin	Castilian, Spain	False	Narrow	149488
+spa_latn_la_broad.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Broad	144776
+spa_latn_la_broad_filtered.tsv	spa	Spanish	Spanish	Latin	Latin America	True	Broad	144720
+spa_latn_la_narrow.tsv	spa	Spanish	Spanish	Latin	Latin America	False	Narrow	144787
 sqi_latn_broad.tsv	sqi	Albanian	Albanian	Latin		False	Broad	6208
 sqi_latn_narrow.tsv	sqi	Albanian	Albanian	Latin		False	Narrow	1645
 srd_latn_broad.tsv	srd	Sardinian	Sardinian	Latin		False	Broad	724
