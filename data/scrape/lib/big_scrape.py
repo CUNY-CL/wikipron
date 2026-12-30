@@ -18,6 +18,7 @@ commit it ran on. Move or delete this directory to start a new run.
 """
 
 import argparse
+import collections
 import csv
 import datetime
 import json
@@ -27,7 +28,7 @@ import re
 import subprocess
 import sys
 
-from typing import Any
+from typing import Any, TextIO
 
 from wikipron.scrape import _language_name_for_scraping
 
@@ -48,14 +49,31 @@ _CODE_PATHS = ("src", "data/scrape/lib", "data/phones/phones")
 # (e.g., the network, or a bad pull), so going on would be pointless.
 _MAX_FAILURES_IN_A_ROW = 3
 
+# The columns of summary.tsv, as written by generate_summary.py.
+_SummaryRow = collections.namedtuple(
+    "_SummaryRow",
+    (
+        "filename",
+        "iso639_code",
+        "iso639_name",
+        "wiktionary_name",
+        "script",
+        "dialect",
+        "filtered",
+        "transcription_level",
+        "num_entries",
+    ),
+)
+
 
 def _read_sizes(summary_path: str) -> dict[str, int]:
     """Returns the number of entries in each language's largest TSV."""
     sizes: dict[str, int] = {}
     with open(summary_path, "r", encoding="utf-8") as source:
-        for row in csv.reader(source, delimiter="\t"):
-            code, size = row[1], int(row[-1])
-            sizes[code] = max(size, sizes.get(code, 0))
+        for fields in csv.reader(source, delimiter="\t"):
+            row = _SummaryRow(*fields)
+            size = int(row.num_entries)
+            sizes[row.iso639_code] = max(size, sizes.get(row.iso639_code, 0))
     return sizes
 
 
@@ -68,16 +86,18 @@ def _plan_steps(
 
     Languages with no data yet count as empty, so they go first.
     """
-    groups: dict[str, list[str]] = {}
+    groups: dict[str, list[str]] = collections.defaultdict(list)
     for code in sorted(languages.keys() - exclude):
         category = _language_name_for_scraping(
             languages[code]["wiktionary_name"]
         )
-        groups.setdefault(category, []).append(code)
+        groups[category].append(code)
     return [
         ",".join(codes)
         for codes in sorted(
             groups.values(),
+            # Sorts by the size of each group's largest language,
+            # and then by code.
             key=lambda codes: (max(sizes.get(c, 0) for c in codes), codes),
         )
     ]
@@ -93,14 +113,11 @@ def _start_or_resume(run_directory: str, steps: list[str]) -> dict[str, Any]:
     os.mkdir(run_directory)
     with open(plan_path, "w", encoding="utf-8") as sink:
         json.dump(plan, sink, indent=4)
-        sink.write("\n")
     return plan
 
 
 def _read_statuses(log_path: str) -> dict[str, str]:
     """Returns the latest status ("done" or "failed") of each logged step."""
-    if not os.path.exists(log_path):
-        return {}
     with open(log_path, "r", encoding="utf-8") as source:
         return {
             row["step"]: row["status"]
@@ -108,15 +125,21 @@ def _read_statuses(log_path: str) -> dict[str, str]:
         }
 
 
+def _log_writer(sink: TextIO) -> csv.DictWriter:
+    return csv.DictWriter(
+        sink, _LOG_FIELDS, delimiter="\t", lineterminator="\n"
+    )
+
+
+def _create_log(log_path: str) -> None:
+    """Creates the log, with only a header."""
+    with open(log_path, "w", encoding="utf-8", newline="") as sink:
+        _log_writer(sink).writeheader()
+
+
 def _append_to_log(log_path: str, row: dict[str, str]) -> None:
-    is_new = not os.path.exists(log_path)
     with open(log_path, "a", encoding="utf-8", newline="") as sink:
-        writer = csv.DictWriter(
-            sink, _LOG_FIELDS, delimiter="\t", lineterminator="\n"
-        )
-        if is_new:
-            writer.writeheader()
-        writer.writerow(row)
+        _log_writer(sink).writerow(row)
 
 
 def _current_commit() -> str:
@@ -158,6 +181,8 @@ def _now() -> str:
 def _run(plan: dict[str, Any], log_path: str) -> bool:
     """Runs the steps not done yet. Returns whether all steps are now done."""
     steps = plan["steps"]
+    if not os.path.exists(log_path):
+        _create_log(log_path)
     statuses = _read_statuses(log_path)
     todo = [step for step in steps if statuses.get(step) != "done"]
     # Retries go last. Otherwise, languages that keep failing could stop
@@ -211,6 +236,7 @@ def main() -> None:
         action="store_true",
         help="print the steps of a new run in order, without starting it",
     )
+    # Reads the options, which are only for a new run.
     args = parser.parse_args()
     is_new_option_used = args.exclude or args.dry_run
     if os.path.exists(RUN_DIRECTORY) and is_new_option_used:
@@ -218,7 +244,7 @@ def main() -> None:
             f"options are only for a new run, but {RUN_DIRECTORY} exists; "
             "run without options to resume it, or move it away"
         )
-
+    # Plans the steps.
     with open(LANGUAGES_PATH, "r", encoding="utf-8") as source:
         languages = json.load(source)
     exclude = frozenset(re.findall(r"[^;,\s]+", args.exclude or ""))
@@ -228,7 +254,7 @@ def main() -> None:
     if args.dry_run:
         print("\n".join(steps))
         return
-
+    # Runs the steps, or resumes the run in progress.
     plan = _start_or_resume(RUN_DIRECTORY, steps)
     if not _run(plan, os.path.join(RUN_DIRECTORY, "log.tsv")):
         sys.exit(1)

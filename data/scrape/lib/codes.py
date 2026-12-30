@@ -297,10 +297,10 @@ def main() -> None:
     dump_kwargs = {"indent": 4, "ensure_ascii": False, "sort_keys": True}
     with open(LANGUAGES_PATH, "w", encoding="utf-8") as sink:
         json.dump(new_languages, sink, **dump_kwargs)  # type: ignore[arg-type]
-        sink.write("\n")
+        print(file=sink)
     with open(UNMATCHED_LANGUAGES_PATH, "w", encoding="utf-8") as sink:
         json.dump(unmatched_languages, sink, **dump_kwargs)  # type: ignore[arg-type]  # noqa: E501
-        sink.write("\n")
+        print(file=sink)
 
 
 if __name__ == "__main__":
