@@ -195,6 +195,8 @@ issue](https://github.com/CUNY-CL/wikipron/issues).
 If you would like to contribute to the `wikipron` codebase, please see
 [CONTRIBUTING.md](https://github.com/CUNY-CL/wikipron/blob/master/CONTRIBUTING.md).
 
+Since 2026, this project has been maintained with AI assistance.
+
 ### License
 
 WikiPron is released under an Apache 2.0 license. Please see
