@@ -581,6 +581,7 @@ Feneswela	v ɛ n ɛ s w eː l a
 Feneswela	v ɛ n ɛ z w eː l a
 Ff	ɛ f
 Ffiji	f iː d͡ʒ i
+Ffiji	f ɪ d͡ʒ i
 Ffindir	f ɪ n d ɪ r
 Ffindir	ə f ɪ n d ɪ r
 Ffion	f i ɔ n
@@ -1266,7 +1267,7 @@ Wiclo	w ɪ k l ɔ
 Wmbriel	ʊ m b r j ɛ l
 Wranws	ʊ r a n ʊ s
 Wranws	ʊ r aː n ʊ s
-Wrecsam	w r ɛ k s a m
+Wrecsam	r ɛ k s a m
 Wrwgwái	ʊ r ʊ ɡ w a i̯
 Wy	ʊ i̯
 Wyddel	ʊ i̯ ð ɛ l
@@ -1441,6 +1442,7 @@ aciwbigo	a k ɪ u̯ b iː ɡ ɔ
 aciwbigo	a k ɪ u̯ b ɪ ɡ ɔ
 acryl	a k r ɪ l
 acrylig	a k r ɪ l ɪ ɡ
+acson	a k s ɔ n
 act	a k t
 actau	a k t a i̯
 actau	a k t ɛ
@@ -2295,7 +2297,6 @@ amaethyddiaeth	a m e i̯ θ ə ð j a i̯ θ
 amaethyddiaeth	a m e i̯ θ ə ð j ɛ θ
 amanita	a m a n ɪ t a
 amarch	a m a r χ
-amau	a m a
 amau	a m ɛ
 ambell	a m b ɛ ɬ
 ambeutu	a m b e i̯ t i
@@ -2304,7 +2305,6 @@ ambiwlans	a m b ɪ u̯ l a n s
 ambiwlansys	a m b ɪ u̯ l a n s ɪ z
 amcan	a m k a n
 amcangyfrif	a m k a ŋ ɡ ə v r i
-amcangyfrif	a m k a ŋ ɡ ə v r ɪ
 amcangyfrif	a m k a ŋ ɡ ə v r ɪ v
 amcangyfrifon	a m k a ŋ ɡ ə v r iː v ɔ n
 amcangyfrifon	a m k a ŋ ɡ ə v r ɪ v ɔ n
@@ -2392,7 +2392,6 @@ amldduw	a m l ð ɪ u̯
 amldduwiad	a m l ð ɪ u̯ j a d
 amldduwiaeth	a m l ð ɪ u̯ j a i̯ θ
 amldduwiol	a m l ð ɪ u̯ j ɔ l
-amldonfedd	a m a l d ɔ n v a ð
 amldonfedd	a m a l d ɔ n v ɛ ð
 amldonfedd	a m l d ɔ n v ɛ ð
 amleiriog	a m l e i̯ r j ɔ ɡ
@@ -3020,6 +3019,7 @@ archseren	a r χ s ɛ r ɛ n
 archwiliad	a r χ w ɪ l j a d
 archwilio	a r χ w ɪ l j ɔ
 archwiliwr	a r χ w ɪ l j ʊ r
+ardaith	a r d a i̯ θ
 ardal	a r d a l
 ardaloedd	a r d a l ɔ i̯ ð
 ardaloedd	a r d a l ɔ ð
@@ -3166,6 +3166,7 @@ arhoson	a r h ɔ s ɔ n
 arhoswch	a r h ɔ s ʊ χ
 arial	a r j a l
 arian	a r j a n
+ariandy	a r j a n d i
 ariannog	a r j a n ɔ ɡ
 ariannwr	a r j a n ʊ r
 arianrhod	a r j a n r̥ ɔ d
@@ -4190,6 +4191,7 @@ bradu	b r aː d i
 braen	b r a i̯ n
 braf	b r aː v
 brag	b r aː ɡ
+bragdy	b r a ɡ d i
 bragod	b r aː ɡ ɔ d
 bragu	b r a ɡ i
 bragu	b r aː ɡ i
@@ -5077,7 +5079,6 @@ caron	k a r ɔ n
 caron	k aː r ɔ n
 carped	k a r p ɛ d
 carpiog	k a r p j ɔ ɡ
-carrai	k a r a
 carrai	k a r a i̯
 carrai	k a r ɛ
 carreg	k a r ɛ ɡ
@@ -5534,6 +5535,7 @@ chithau	χ ɪ θ a i̯
 chithau	χ ɪ θ ɛ
 chladdu	χ l a ð i
 chladdu	χ l aː ð i
+chlais	χ l a i̯ s
 chlefyd	χ l eː v ɪ d
 chlefyd	χ l ɛ v ɪ d
 chloan	χ l oː a n
@@ -7096,7 +7098,6 @@ cyfreithwraig	k ə v r e i θ w r a i̯ ɡ
 cyfreithwyr	k ə v r e i̯ θ w ɪ r
 cyfres	k ə v r ɛ s
 cyfrif	k ə v r i
-cyfrif	k ə v r ɪ
 cyfrif	k ə v r ɪ v
 cyfrifeg	k ə v r iː v ɛ ɡ
 cyfrifeg	k ə v r ɪ v ɛ ɡ
@@ -7210,7 +7211,6 @@ cymal	k ə m a l
 cyman	k ə m a n
 cymanfa	k ə m a n v a
 cymanwlad	k ə m a n l a d
-cymanwlad	k ə m a n w l a d
 cymar	k ə m a r
 cymdeithas	k ə m d e i̯ θ a s
 cymdeithasgar	k ə m d e i̯ θ a s ɡ a r
@@ -7523,7 +7523,6 @@ cytûn	k ə t iː n
 cyw	k ɪ u̯
 cywain	k ə w a i̯ n
 cywair	k ə w a i̯ r
-cywair	k ə w a r
 cywair	k ə w ɛ r
 cywarch	k ə u̯ a r χ
 cywasgu	k ə w a s ɡ i
@@ -8039,6 +8038,7 @@ ddysgu	ð ə s ɡ i
 ddâr	ð aː r
 ddôn	ð oː n
 ddŵad	ð uː a d
+de	d eː
 deall	d eː a ɬ
 deall	d iː a ɬ
 dealladwy	d ɛ a ɬ a d ʊ i̯
@@ -8445,6 +8445,7 @@ difetha	d ɪ v ɛ θ a
 diffeithdir	d ɪ f e i̯ θ d ɪ r
 diffeithio	d ɪ f e i̯ θ j ɔ
 diffeithwch	d ɪ f e i̯ θ ʊ χ
+diffodd	d iː f ɔ ð
 diffodd	d ɪ f ɔ ð
 diffreithiant	d ɪ f r e i̯ θ j a n t
 diffreithio	d ɪ f r e i̯ θ j ɔ
@@ -8546,7 +8547,6 @@ din	d iː n
 dinas	d iː n a s
 dinas	d ɪ n a s
 dinasaidd	d ɪ n a s a i̯ ð
-dinasaidd	d ɪ n a s a ð
 dinasaidd	d ɪ n a s ɛ ð
 dinasol	d ɪ n a s ɔ l
 dinesig	d ɪ n ɛ s ɪ ɡ
@@ -8731,7 +8731,6 @@ dofaf	d ɔ v a
 dofaf	d ɔ v a v
 dofiad	d ɔ v j a d
 dofn	d oː v ɔ n
-dofn	d ɔ v n
 dofn	d ɔ v ɔ n
 dogfen	d ɔ ɡ v ɛ n
 dogn	d oː ɡ ɔ n
@@ -9388,7 +9387,6 @@ eisoes	e i̯ ʃ ʊ s
 eisoes	iː ʃ ʊ s
 eisoes	ɪ ʃ ʊ s
 eistedd	e i̯ s d ɛ ð
-eistedd	ɪ s d a
 eistedd	ɪ s d ɛ
 eistedd	ɪ ʃ d ɛ
 eisteddfod	e i̯ s d ɛ ð v ɔ d
@@ -9509,6 +9507,7 @@ emrallt	ɛ m r a ɬ d
 emyn	ɛ m ɪ n
 emynau	ɛ m ə n a i̯
 emynau	ɛ m ə n ɛ
+en	ɛ n
 enaid	ɛ n a i̯ d
 enbyd	ɛ n b ɪ d
 encil	ɛ ŋ k ɪ l
@@ -10800,9 +10799,7 @@ glasaf	ɡ l a s a v
 glased	ɡ l a s ɛ d
 glasglwyf	ɡ l a s ɡ l u i̯ v
 glasgoch	ɡ l a s ɡ ɔ χ
-glasiaid	ɡ l a s j a d
 glasiaid	ɡ l a s j a i̯ d
-glasiaid	ɡ l a ʃ a d
 glasiaid	ɡ l a ʃ ɛ d
 glaslanc	ɡ l a s l a ŋ k
 glasog	ɡ l a s ɔ ɡ
@@ -12190,7 +12187,6 @@ gêl	ɡ eː l
 gêm	ɡ eː m
 gên	ɡ eː n
 gêr	ɡ eː r
-gïau	ɡ iː a
 gïau	ɡ iː ɛ
 gôl	ɡ oː l
 gôr	ɡ oː r
@@ -13710,7 +13706,6 @@ llyfrgellyddiaeth	ɬ ə v r ɡ ɛ ɬ ɪ ð j a i̯ θ
 llyfryn	ɬ ə v r ɪ n
 llyfu	ɬ ə v i
 llyg	ɬ iː ɡ
-llygad	ɬ ə ɡ a d
 llygad	ɬ ɪ ɡ a d
 llygadol	ɬ ə ɡ a d ɔ l
 llygadol	ɬ ə ɡ aː d ɔ l
@@ -13981,7 +13976,6 @@ maint	m a i̯ n t
 maip	m a i̯ p
 maith	m a i̯ θ
 malais	m a l a i̯ s
-malais	m a l a s
 malais	m a l ɛ s
 malais	m aː l ɛ s
 maldodi	m a l d oː d i
@@ -14332,7 +14326,6 @@ methu	m eː θ i
 methu	m ɛ θ i
 metr	m ɛ t r
 metrig	m ɛ t r ɪ ɡ
-mewn	m ɛ u̯ n
 mewn	m ɪ u̯ n
 mewnanadlu	m ɛ u̯ n a n a d l i
 mewnblyg	m ɛ u̯ n b l ɪ ɡ
@@ -14519,6 +14512,8 @@ milddail	m i l ð a i̯ l
 miled	m ɪ l ɛ d
 milfeddyg	m ɪ l v eː ð ɪ ɡ
 milfeddyg	m ɪ l v ɛ ð ɪ ɡ
+milgi	m ɪ l ɡ i
+milgwn	m ɪ l ɡ ʊ n
 miliwn	m ɪ l j ʊ n
 milod	m iː l ɔ d
 milod	m ɪ l ɔ d
@@ -14756,6 +14751,7 @@ mws	m uː s
 mwsel	m ʊ s a l
 mwsel	m ʊ s ɛ l
 mwsg	m ʊ s ɡ
+mwsogl	m ʊ s ɔ ɡ l
 mwsogla	m ʊ s ɔ ɡ l a
 mwsoglaidd	m ʊ s ɔ ɡ l a i̯ ð
 mwsoglaidd	m ʊ s ɔ ɡ l ɛ ð
@@ -15714,6 +15710,7 @@ nythu	n ə θ i
 nâd	n aː d
 nôl	n oː l
 o	oː
+o	ɔ
 o'ch	ɔ χ
 obennydd	ɔ b ɛ n ɪ ð
 obeutu	ɔ b e i̯ t i
@@ -16039,7 +16036,6 @@ pared	p a r ɛ d
 pared	p aː r ɛ d
 parhad	p a r h aː d
 parhaol	p a r h a u̯ ɔ l
-parhaol	p a r h aː ɔ l
 parhau	p a r h a i̯
 parhaus	p a r h a i̯ s
 parlwr	p a r l ʊ r
@@ -16217,7 +16213,6 @@ penfelen	p e n v ɛ l ɛ n
 penfelyn	p ɛ n v eː l ɪ n
 penfelyn	p ɛ n v ɛ l ɪ n
 penfelynwyrdd	p ɛ n v ɛ l ə n w ɪ r ð
-penffestr	p ɛ n f a s d
 penffestr	p ɛ n f ɛ s d
 penffestr	p ɛ n f ɛ s d r
 penfras	p ɛ n v r a s
@@ -17313,7 +17308,6 @@ rhinart	r̥ ɪ n a r t
 rhiniart	r̥ ɪ n j a r t
 rhiniog	r̥ ɪ n j ɔ ɡ
 rhinoseros	r̥ ɪ n ɔ s ɛ r ɔ s
-rhisgl	r̥ ɪ s ɡ l
 rhisgl	r̥ ɪ s ɡ ɪ l
 rhisgl	r̥ ɪ ʃ ɡ ɪ l
 rhith	r̥ iː θ
@@ -18121,6 +18115,7 @@ strwythuraeth	s d r ʊ i̯ θ ɪ r a i̯ θ
 strwythuro	s d r ʊ i̯ θ iː r ɔ
 strwythuro	s d r ʊ i̯ θ ɪ r ɔ
 stryd	s d r iː d
+stryt	s d r iː t
 stumog	s t ɪ m ɔ ɡ
 stumogol	s t ɪ m oː ɡ ɔ l
 stumogol	s t ɪ m ɔ ɡ ɔ l
@@ -18483,7 +18478,6 @@ talwm	t a l ʊ m
 talwn	t a l ʊ n
 talwn	t aː l ʊ n
 tam	t a m
-tamaid	t a m a d
 tamaid	t a m a i̯ d
 tamaid	t a m ɛ d
 tampio	t a m p j ɔ
@@ -18574,10 +18568,8 @@ tawn	t a u̯ n
 te	t eː
 tebot	t eː b ɔ t
 tebot	t ɛ b ɔ t
-tebotaid	t ɛ b ɔ t a d
 tebotaid	t ɛ b ɔ t a i̯ d
 tebotaid	t ɛ b ɔ t ɛ d
-tebotiaid	t ɛ b ɔ t j a d
 tebotiaid	t ɛ b ɔ t j a i̯ d
 tebotiaid	t ɛ b ɔ t j ɛ d
 tebyg	t eː b ɪ ɡ
@@ -18649,7 +18641,6 @@ teisennau	t ɪ ʃ ɛ n ɛ
 teithi	t e i̯ θ i
 teithiau	t e i̯ θ j a i̯
 teithiau	t e i̯ θ j ɛ
-teithio	t e i̯ θ j ɔ
 teithio	t e i̯ θ ɔ
 teithio	t i θ ɔ
 teithlyfr	t e i̯ θ l ə v ɪ r
@@ -19573,7 +19564,6 @@ tywyllaf	t ə u̯ ə ɬ a v
 tywylled	t ə u̯ ə ɬ ɛ d
 tywyllu	t ə u̯ ə ɬ i
 tywyllu	t ə ʊ i̯ ɬ i
-tywyllwch	t w ə ɬ ʊ χ
 tywyllwch	t ə u̯ ə ɬ ʊ χ
 tywyllwch	t ʊ ɬ ʊ χ
 tywyn	t ə w ɪ n

@@ -508,7 +508,7 @@ Felarws	v ɛ l a r ʊ s
 Felffast	v ɛ l f a s d
 Feneswela	v ɛ n ɛ s w eː l a
 Ff	ɛ f
-Ffiji	f iː d͡ʒ ɪ
+Ffiji	f ɪ d͡ʒ ɪ
 Ffindir	f ɪ n d ɪ r
 Ffindir	ə f ɪ n d ɪ r
 Ffion	f ɪ ɔ n
@@ -941,6 +941,7 @@ Rhiannon	r̥ i a n ɔ n
 Rhianwen	r̥ i a n w ɛ n
 Rhodri	r̥ ɔ d r i
 Rhondda	r̥ ɔ n ð a
+Rhuddlan	r̥ ɨ ð l a n
 Rhufain	r̥ ɨ̞ v a i̯ n
 Rhufain	r̥ ɨ̞ v ɛ n
 Rhufeiniad	r̥ ɨ̞ v e i̯ n j a d
@@ -1109,7 +1110,7 @@ Wicipedia	w ɪ k ɪ p ɛ d j a
 Wiclo	w ɪ k l ɔ
 Wmbriel	ʊ m b r j ɛ l
 Wranws	ʊ r a n ʊ s
-Wrecsam	w r ɛ k s a m
+Wrecsam	r ɛ k s a m
 Wrwgwái	ʊ r ʊ ɡ w a i̯
 Wy	uː ɨ̯
 Wyddel	ʊ ɨ̯ ð ɛ l
@@ -1256,6 +1257,7 @@ achyddol	a χ ə ð ɔ l
 aciwbigo	a k ɪ u̯ b ɪ ɡ ɔ
 acryl	a k r ɨ̞ l
 acrylig	a k r ɨ̞ l ɪ ɡ
+acson	a k s ɔ n
 act	a k t
 actau	a k t a
 actau	a k t a ɨ̯
@@ -1926,7 +1928,6 @@ allosod	a ɬ ɔ s ɔ d
 allt	aː ɬ d
 alltraw	a ɬ t r a u̯
 alltrawes	a ɬ t r a u̯ a s
-alltrawes	a ɬ t r a u̯ ɛ s
 alltro	a ɬ d r ɔ
 alltroëdig	a ɬ t r ɔ ɛ d ɪ ɡ
 alltud	a ɬ d ɨ̞ d
@@ -1966,7 +1967,6 @@ ambiti	a m b ɪ t ɪ
 ambiwlans	a m b ɪ u̯ l a n s
 ambiwlansys	a m b ɪ u̯ l a n s ɨ̞ s
 amcan	a m k a n
-amcangyfrif	a m k a ŋ ɡ ə v r i
 amcangyfrif	a m k a ŋ ɡ ə v r ɪ
 amcangyfrif	a m k a ŋ ɡ ə v r ɪ v
 amcangyfrifon	a m k a ŋ ɡ ə v r ɪ v ɔ n
@@ -2036,7 +2036,6 @@ amldduwiad	a m l ð ɨ̞ u̯ j a d
 amldduwiaeth	a m l ð ɨ̞ u̯ j a ɨ̯ θ
 amldduwiol	a m l ð ɨ̞ u̯ j ɔ l
 amldonfedd	a m a l d ɔ n v a ð
-amldonfedd	a m a l d ɔ n v ɛ ð
 amldonfedd	a m l d ɔ n v ɛ ð
 amleiriog	a m l e i̯ r j ɔ ɡ
 amlen	a m l ɛ n
@@ -2485,7 +2484,6 @@ anwir	a n w ɪ r
 anwleidyddol	a n w l e i̯ d ə ð ɔ l
 anwrol	a n ʊ r ɔ l
 anwroldeb	a n ʊ r ɔ l d a b
-anwroldeb	a n ʊ r ɔ l d ɛ b
 anwybod	a n w ɨ̞ b ɔ d
 anwybodus	a n w ɨ̞ b ɔ d ɨ̞ s
 anwybyddu	a n w ɨ̞ b ə ð ɨ̞
@@ -2568,6 +2566,7 @@ archseren	a r χ s ɛ r ɛ n
 archwiliad	a r χ w ɪ l j a d
 archwilio	a r χ w ɪ l j ɔ
 archwiliwr	a r χ w ɪ l j ʊ r
+ardaith	a r d a i̯ θ
 ardal	a r d a l
 ardaloedd	a r d a l ɔ ɨ̯ ð
 ardd	a r ð
@@ -2703,6 +2702,7 @@ arhoson	a r h ɔ s ɔ n
 arhoswch	a r h ɔ s ʊ χ
 arial	a r j a l
 arian	a r j a n
+ariandy	a r j a n d ɨ̞
 ariannog	a r j a n ɔ ɡ
 ariannwr	a r j a n ʊ r
 arianrhod	a r j a n r̥ ɔ d
@@ -2879,11 +2879,9 @@ atborth	a t b ɔ r θ
 atborthion	a t b ɔ r θ j ɔ n
 atddodol	a t ð ɔ d ɔ l
 ateb	a t a b
-ateb	a t ɛ b
 atebaf	a t ɛ b a
 atebaf	a t ɛ b a v
 ateg	a t a ɡ
-ateg	a t ɛ ɡ
 ateli	a t ɛ l i
 atelid	a t ɛ l ɪ d
 atffurfio	a t f ɨ̞ r v j ɔ
@@ -3634,6 +3632,7 @@ braenu	b r e i̯ n i
 braenu	b r e ɨ̯ n ɨ̞
 braf	b r aː v
 brag	b r aː ɡ
+bragdy	b r a ɡ d ɨ̞
 bragod	b r a ɡ ɔ d
 bragu	b r a ɡ ɪ
 bragur	b r a ɡ ɨ̞ r
@@ -3746,14 +3745,12 @@ briodferch	b r ɪ ɔ d v ɛ r χ
 briodi	b r i ɔ d i
 bris	b r iː s
 brisged	b r ɪ s ɡ a d
-brisged	b r ɪ s ɡ ɛ d
 brith	b r iː θ
 brithddu	b r ɪ θ ð ɨ̞
 britheg	b r ɪ θ ɛ ɡ
 brithion	b r ɪ θ j ɔ n
 briw	b r ɪ u̯
 briweg	b r ɪ u̯ a ɡ
-briweg	b r ɪ u̯ ɛ ɡ
 briwell	b r ɪ u̯ ɛ ɬ
 briwgig	b r ɪ u̯ ɡ ɪ ɡ
 briwio	b r ɪ u̯ j ɔ
@@ -3782,6 +3779,7 @@ bromin	b r ɔ m ɪ n
 bron	b r ɔ n
 brongoch	b r ɔ ŋ ɡ ɔ χ
 bronlas	b r ɔ n l a s
+bronleision	b r ɔ n l e i̯ s j ɔ n
 bronleision	b r ɔ n l e i̯ ʃ ɔ n
 bronnau	b r ɔ n a
 bronnau	b r ɔ n a ɨ̯
@@ -3893,7 +3891,6 @@ buwch	b ɨ̞ u̯ χ
 bwa	b uː a
 bwbach	b ʊ b a χ
 bwced	b ʊ k a d
-bwced	b ʊ k ɛ d
 bwch	b uː χ
 bwci	b ʊ k ɪ
 bwffe	b ʊ f ɛ
@@ -4072,6 +4069,7 @@ cadair	k a d a i̯ r
 cadair	k a d a r
 cadair	k a d ɛ r
 cadarn	k a d a r n
+cadarnhaol	k a d a r n h aː ɔ l
 cadarnhau	k a d a r n h a ɨ̯
 cadarnwedd	k a d a r n w ɛ ð
 cadd	k aː ð
@@ -4511,9 +4509,7 @@ cefnau	k ɛ v n a ɨ̯
 cefnau	k ɛ v n ɛ
 cefnddu	k ɛ v n ð ɨ̞
 cefnder	k ɛ v n d ɛ r
-cefnfor	k eː v ɛ n v ɔ r
 cefnfor	k ɛ v n v ɔ r
-cefnfor	k ɛ v ɛ n v ɔ r
 cefngoch	k ɛ v n ɡ ɔ χ
 cefnog	k ɛ v n ɔ ɡ
 cefnogi	k ɛ v n ɔ ɡ i
@@ -4769,9 +4765,7 @@ chefn	χ ɛ v n
 chefnau	χ ɛ v n a
 chefnau	χ ɛ v n a ɨ̯
 chefnau	χ ɛ v n ɛ
-chefnfor	χ eː v ɛ n v ɔ r
 chefnfor	χ ɛ v n v ɔ r
-chefnfor	χ ɛ v ɛ n v ɔ r
 chegin	χ ɛ ɡ ɪ n
 chei	χ e i̯
 cheir	χ e i̯ r
@@ -4802,6 +4796,7 @@ chist	χ iː s d
 chithau	χ ɪ θ a
 chithau	χ ɪ θ a ɨ̯
 chladdu	χ l a ð ɨ̞
+chlais	χ l a i̯ s
 chlefyd	χ l ɛ v ɨ̞ d
 chloan	χ l ɔ a n
 chloch	χ l oː χ
@@ -5024,7 +5019,6 @@ chyfnither	χ ə v n ɪ θ a r
 chyfnither	χ ə v n ɪ θ ɛ r
 chyfoethocach	χ ə v ɔ ɨ̯ θ ɔ k a χ
 chyfoethocaf	χ ə v ɔ i̯ θ ɔ k a
-chyfoethocaf	χ ə v ɔ i̯ θ ɔ k a v
 chyfoethocaf	χ ə v ɔ ɨ̯ θ ɔ k a
 chyfoethocaf	χ ə v ɔ ɨ̯ θ ɔ k a v
 chyfoethog	χ ə v ɔ ɨ̯ θ ɔ ɡ
@@ -6034,7 +6028,6 @@ cyfarwyddwyr	k ə v a r w ɨ̞ ð w ɨ̞ r
 cyfarwyddwyr	k ə v a r ʊ ɨ̯ ð w ɨ̞ r
 cyfarwys	k ə v a r ʊ ɨ̯ s
 cyfateb	k ə v a t a b
-cyfateb	k ə v a t ɛ b
 cyfatebiaeth	k ə v a t ɛ b j a ɨ̯ θ
 cyfatebiaeth	k ə v a t ɛ b j ɛ θ
 cyfatebiaethau	k ə v a t ɛ b j e ɨ̯ θ a
@@ -6143,7 +6136,6 @@ cyfodi	k ə v ɔ d ɪ
 cyfoeth	k ə v ɔ ɨ̯ θ
 cyfoethocach	k ə v ɔ ɨ̯ θ ɔ k a χ
 cyfoethocaf	k ə v ɔ i̯ θ ɔ k a
-cyfoethocaf	k ə v ɔ i̯ θ ɔ k a v
 cyfoethocaf	k ə v ɔ ɨ̯ θ ɔ k a
 cyfoethocaf	k ə v ɔ ɨ̯ θ ɔ k a v
 cyfoethoced	k ə v ɔ ɨ̯ θ ɔ k ɛ d
@@ -6177,7 +6169,6 @@ cyfreithlon	k ə v r e i̯ θ l ɔ n
 cyfreithwraig	k ə v r e i θ w r a i̯ ɡ
 cyfreithwyr	k ə v r e i̯ θ w ɨ̞ r
 cyfres	k ə v r ɛ s
-cyfrif	k ə v r i
 cyfrif	k ə v r ɪ
 cyfrif	k ə v r ɪ v
 cyfrifeg	k ə v r ɪ v ɛ ɡ
@@ -6504,7 +6495,6 @@ cysgu	k ə s ɡ ɨ̞
 cysgwch	k ə s ɡ ʊ χ
 cyson	k ə s ɔ n
 cysondeb	k ə s ɔ n d a b
-cysondeb	k ə s ɔ n d ɛ b
 cysonyn	k ə s ɔ n ɨ̞ n
 cystadlaethau	k ə s d a d l e ɨ̯ θ a
 cystadlaethau	k ə s d a d l e ɨ̯ θ a ɨ̯
@@ -6986,6 +6976,7 @@ ddysgu	ð ə s ɡ ɨ̞
 ddâr	ð aː r
 ddôn	ð oː n
 ddŵad	ð uː a d
+de	d eː
 deall	d eː a ɬ
 dealladwy	d ɛ a ɬ a d ʊ ɨ̯
 deallais	d ɛ a ɬ a i̯ s
@@ -7412,7 +7403,6 @@ din	d iː n
 dinas	d ɪ n a s
 dinasaidd	d ɪ n a s a i̯ ð
 dinasaidd	d ɪ n a s a ð
-dinasaidd	d ɪ n a s ɛ ð
 dinasol	d ɪ n a s ɔ l
 dinesig	d ɪ n ɛ s ɪ ɡ
 dinesydd	d ɪ n ɛ s ɨ̞ ð
@@ -8153,7 +8143,6 @@ eisoes	e i̯ ʃ ɔ ɨ̯ s
 eistedd	e i̯ s d ɛ ð
 eistedd	ɪ s d a
 eistedd	ɪ s d ɛ
-eistedd	ɪ ʃ d ɛ
 eisteddfod	e i̯ s d ɛ ð v ɔ d
 eisteddfod	s d ɛ ð v ɔ d
 eisteddfodau	e i̯ s d ɛ ð v ɔ d a ɨ̯
@@ -8240,6 +8229,7 @@ emrallt	ɛ m r a ɬ d
 emyn	ɛ m ɨ̞ n
 emynau	ɛ m ə n a
 emynau	ɛ m ə n a ɨ̯
+en	ɛ n
 enaid	ɛ n a i̯ d
 enbyd	ɛ n b ɨ̞ d
 encil	ɛ ŋ k ɪ l
@@ -9033,7 +9023,6 @@ gaffer	ɡ a f ɛ r
 gaffi	ɡ a f i
 gafl	ɡ a v a l
 gafl	ɡ a v l
-gafl	ɡ aː v a l
 gafodd	ɡ a v ɔ ð
 gafr	ɡ a v r
 gafrewig	ɡ a v r ɛ w ɪ ɡ
@@ -9215,9 +9204,7 @@ gefn	ɡ ɛ v n
 gefnau	ɡ ɛ v n a
 gefnau	ɡ ɛ v n a ɨ̯
 gefnau	ɡ ɛ v n ɛ
-gefnfor	ɡ eː v ɛ n v ɔ r
 gefnfor	ɡ ɛ v n v ɔ r
-gefnfor	ɡ ɛ v ɛ n v ɔ r
 gefnogi	ɡ ɛ v n ɔ ɡ i
 gegin	ɡ ɛ ɡ ɪ n
 gei	ɡ e i̯
@@ -9351,7 +9338,6 @@ glasgoch	ɡ l a s ɡ ɔ χ
 glasiaid	ɡ l a s j a d
 glasiaid	ɡ l a s j a i̯ d
 glasiaid	ɡ l a ʃ a d
-glasiaid	ɡ l a ʃ ɛ d
 glaslanc	ɡ l a s l a ŋ k
 glasog	ɡ l a s ɔ ɡ
 glasrew	ɡ l a s r ɛ u̯
@@ -9497,16 +9483,13 @@ goginioch	ɡ ɔ ɡ ɪ n j ɔ χ
 goginiodd	ɡ ɔ ɡ ɪ n j ɔ ð
 goginion	ɡ ɔ ɡ ɪ n j ɔ n
 goglais	ɡ ɔ ɡ l a i̯ s
-goglais	ɡ ɔ ɡ l a i̯ ʃ
 goglais	ɡ ɔ ɡ l ɛ s
-goglais	ɡ ɔ ɡ l ɛ ʃ
 gogledd	ɡ ɔ ɡ l a ð
 gogledd	ɡ ɔ ɡ l ɛ ð
 gogleddol	ɡ ɔ ɡ l ɛ ð ɔ l
 gogleisio	ɡ ɔ ɡ l e i̯ s j ɔ
 gogleisio	ɡ ɔ ɡ l e i̯ ʃ j ɔ
 gogor	ɡ ɔ ɡ ɔ r
-gogr	ɡ oː ɡ ɔ r
 gogr	ɡ ɔ ɡ r
 gogr	ɡ ɔ ɡ ɔ r
 gogru	ɡ ɔ ɡ r ɨ̞
@@ -9766,7 +9749,6 @@ gwaddodol	ɡ w a ð ɔ d ɔ l
 gwadiad	ɡ w a d j a d
 gwadn	ɡ w a d a n
 gwadn	ɡ w a d n
-gwadn	ɡ w aː d a n
 gwadu	ɡ w a d ɨ̞
 gwae	ɡ w aː ɨ̯
 gwaed	ɡ w aː ɨ̯ d
@@ -9899,9 +9881,7 @@ gwe	ɡ w eː
 gwead	ɡ w eː a d
 gweadedd	ɡ w ɛ a d ɛ ð
 gwedd	ɡ w eː ð
-gweddaidd	ɡ w eː ð a i̯ ð
 gweddaidd	ɡ w eː ð ɛ ð
-gweddaidd	ɡ w ɛ ð a i̯ ð
 gweddaidd	ɡ w ɛ ð a ð
 gweddaidd	ɡ w ɛ ð a ɨ̯ ð
 gweddaidd	ɡ w ɛ ð ɛ ð
@@ -10086,7 +10066,6 @@ gwisga	ɡ w ɪ s ɡ a
 gwisgo	ɡ w ɪ s ɡ ɔ
 gwiw	ɡ w ɪ u̯
 gwiwer	ɡ w ɪ u̯ a r
-gwiwer	ɡ w ɪ u̯ ɛ r
 gwiwerod	ɡ w ɪ u̯ ɛ r ɔ d
 gwlad	ɡ w l aː d
 gwladaidd	ɡ w l a d a i̯ ð
@@ -10122,7 +10101,6 @@ gwlybaniaeth	ɡ w l ə b a n j a θ
 gwlybaniaeth	ɡ w l ə b a n j ɛ θ
 gwlych	ɡ w l ɨː χ
 gwlychu	ɡ l ə χ i
-gwlychu	ɡ w l ə χ i
 gwlychu	ɡ w l ə χ ɨ
 gwlypach	ɡ w l ə p a χ
 gwlypaf	ɡ w l ə p a
@@ -10192,7 +10170,6 @@ gwrm	ɡ ʊ r m
 gwrogaeth	ɡ w r ɔ ɡ a ɨ̯ θ
 gwrol	ɡ ʊ r ɔ l
 gwroldeb	ɡ u r ɔ l d a b
-gwroldeb	ɡ u r ɔ l d ɛ b
 gwroli	ɡ ʊ r ɔ l ɪ
 gwron	ɡ ʊ r ɔ n
 gwrs	ɡ ʊ r s
@@ -10377,9 +10354,7 @@ gychwyn	ɡ ə χ w ɨ̞ n
 gyd	ɡ iː d
 gyda	ɡ ɨ̞ d a
 gydag	d a ɡ
-gydag	ɡ ə d a ɡ
 gydag	ɡ ɨ̞ d a ɡ
-gydag	ɡ ɪ d a ɡ
 gydbreswylwyr	ɡ ɨː d b r ɛ s ʊ ɨ̯ l w ɨ̞ r
 gyddfau	ɡ ə ð v a
 gyddfau	ɡ ə ð v a ɨ̯
@@ -10405,7 +10380,6 @@ gyfnither	ɡ ə v n ɪ θ a r
 gyfnither	ɡ ə v n ɪ θ ɛ r
 gyfoethocach	ɡ ə v ɔ ɨ̯ θ ɔ k a χ
 gyfoethocaf	ɡ ə v ɔ i̯ θ ɔ k a
-gyfoethocaf	ɡ ə v ɔ i̯ θ ɔ k a v
 gyfoethocaf	ɡ ə v ɔ ɨ̯ θ ɔ k a
 gyfoethocaf	ɡ ə v ɔ ɨ̯ θ ɔ k a v
 gyfoethoced	ɡ ə v ɔ ɨ̯ θ ɔ k ɛ d
@@ -10520,7 +10494,6 @@ gên	ɡ eː n
 gêr	ɡ eː r
 gïau	ɡ iː a
 gïau	ɡ iː a ɨ̯
-gïau	ɡ iː ɛ
 gôl	ɡ oː l
 gôr	ɡ oː r
 gôt	ɡ oː t
@@ -11773,11 +11746,9 @@ llwfryn	ɬ ʊ v r ɨ̞ n
 llwg	ɬ uː ɡ
 llwglyd	ɬ ʊ ɡ l ɨ̞ d
 llwgrwobr	ɬ ʊ ɡ r w ɔ b r
-llwgrwobrwy	ɬ ʊ ɡ r w ɔ b r ʊ i̯
 llwgrwobrwy	ɬ ʊ ɡ r w ɔ b r ʊ ɨ̯
 llwgrwobrwy	ɬ ʊ ɡ w r ɔ b r ʊ i̯
 llwgrwobrwy	ɬ ʊ ɡ w r ɔ b r ʊ ɨ̯
-llwgrwobrwyo	ɬ ʊ ɡ r w ɔ b r ʊ i̯ ɔ
 llwgrwobrwyo	ɬ ʊ ɡ r w ɔ b r ʊ ɨ̯ ɔ
 llwgrwobrwyo	ɬ ʊ ɡ w r ɔ b r ʊ i̯ ɔ
 llwgrwobrwyo	ɬ ʊ ɡ w r ɔ b r ʊ ɨ̯ ɔ
@@ -11851,9 +11822,7 @@ llyfrgellyddiaeth	ɬ ə v r ɡ ɛ ɬ ɨ̞ ð j a ɨ̯ θ
 llyfryn	ɬ ə v r ɨ̞ n
 llyfu	ɬ ə v ɨ̞
 llyg	ɬ ɨː ɡ
-llygad	ɬ ə ɡ a d
 llygad	ɬ ɨ̞ ɡ a d
-llygad	ɬ ɪ ɡ a d
 llygadol	ɬ ə ɡ a d ɔ l
 llygaid	ɬ ə ɡ a i̯ d
 llygaid	ɬ ə ɡ ɛ d
@@ -12097,8 +12066,6 @@ maip	m a i̯ p
 maith	m a i̯ θ
 malais	m a l a i̯ s
 malais	m a l a s
-malais	m a l ɛ s
-malais	m aː l ɛ s
 maldodi	m a l d ɔ d ɪ
 maleiswedd	m a l e i̯ s w ɛ ð
 mall	m a ɬ
@@ -12398,9 +12365,7 @@ metho	m ɛ θ ɔ
 methu	m ɛ θ ɨ̞
 metr	m ɛ t r
 metrig	m ɛ t r ɪ ɡ
-mewn	m ɛ u̯ n
 mewn	m ɨ̞ u̯ n
-mewn	m ɪ u̯ n
 mewnanadlu	m ɛ u̯ n a n a d l ɨ̞
 mewnblyg	m ɛ u̯ n b l ɨ̞ ɡ
 mewnddodi	m ɛ u̯ n ð ɔ d ɪ
@@ -12570,6 +12535,8 @@ milddail	m i l ð a i̯ l
 miled	m ɪ l ɛ d
 milfeddyg	m ɪ l v ɛ ð ɨ̞ ɡ
 milfeddyg	m ɪ l v ɛ ð ɪ ɡ
+milgi	m ɪ l ɡ ɪ
+milgwn	m ɪ l ɡ ʊ n
 miliwn	m ɪ l j ʊ n
 milod	m ɪ l ɔ d
 milodfa	m i l ɔ d v a
@@ -12776,6 +12743,7 @@ mws	m uː s
 mwsel	m ʊ s a l
 mwsel	m ʊ s ɛ l
 mwsg	m uː s ɡ
+mwsogl	m ʊ s ɔ ɡ l
 mwsogla	m ʊ s ɔ ɡ l a
 mwsoglaidd	m ʊ s ɔ ɡ l a i̯ ð
 mwsoglaidd	m ʊ s ɔ ɡ l ɛ ð
@@ -13128,9 +13096,7 @@ nghefn	ŋ̊ ɛ v n
 nghefnau	ŋ̊ ɛ v n a
 nghefnau	ŋ̊ ɛ v n a ɨ̯
 nghefnau	ŋ̊ ɛ v n ɛ
-nghefnfor	ŋ̊ eː v ɛ n v ɔ r
 nghefnfor	ŋ̊ ɛ v n v ɔ r
-nghefnfor	ŋ̊ ɛ v ɛ n v ɔ r
 nghegin	ŋ̊ ɛ ɡ ɪ n
 ngheir	ŋ̊ e i̯ r
 ngheisio	ŋ̊ e i̯ ʃ ɔ
@@ -13598,6 +13564,7 @@ nythu	n ə θ ɨ̞
 nâd	n aː d
 nôl	n oː l
 o	oː
+o	ɔ
 o'ch	ɔ χ
 obennydd	ɔ b ɛ n ɨ̞ ð
 obeutu	ɔ b e ɨ̯ t ɨ̞
@@ -14667,7 +14634,6 @@ prydferth	p r ə d v ɛ r θ
 prydferthwch	p r ə d v ɛ r θ ʊ χ
 prydlon	p r ə d l ɔ n
 prydlondeb	p r ə d l ɔ n d a b
-prydlondeb	p r ə d l ɔ n d ɛ b
 prydweddol	p r ə d w ɛ ð ɔ l
 prydydd	p r ə d ɨ̞ ð
 pryf	p r ɨː
@@ -14685,7 +14651,6 @@ prynhawn	p n a u̯ n
 prynhawn	p r ə n a u̯ n
 prynhawn	p r ə n h a u̯ n
 prynhawn	p r ɨ̞ n h a u̯ n
-prynhawn	p r ɪ n h a u̯ n
 prynhawniau	p n a u̯ n j a
 prynhawniau	p n a u̯ n j ɛ
 prynhawniau	p r ə n h a u̯ n j a
@@ -15096,7 +15061,6 @@ rhwyd	r̥ uː ɨ̯ d
 rhwydd	r̥ uː ɨ̯ ð
 rhwyddlwyn	r̥ ʊ ɨ̯ ð l ʊ ɨ̯ n
 rhwydo	r̥ ʊ ɨ̯ d ɔ
-rhwydwaith	r̥ ʊ i̯ d w a i̯ θ
 rhwydwaith	r̥ ʊ i̯ d w ɛ θ
 rhwydwaith	r̥ ʊ ɨ̯ d w a i̯ θ
 rhwydwaith	r̥ ʊ ɨ̯ d w ɛ θ
@@ -15677,7 +15641,6 @@ sirconiwm	s ɪ r k ɔ n j ʊ m
 sirioldeb	s ɪ r j ɔ l d a b
 sirioldeb	s ɪ r j ɔ l d ɛ b
 sirioli	s ɪ r j ɔ l ɪ
-sirol	s iː r ɔ l
 sirol	s ɪ r ɔ l
 sisgyn	s ɪ s ɡ ɨ̞ n
 sisial	s ɪ s j a l
@@ -16014,7 +15977,6 @@ tafarnwyr	t a v a r n w ɨ̞ r
 tafell	t a v ɛ ɬ
 tafl	t a v a l
 tafl	t a v l
-tafl	t aː v a l
 taflegryn	t a v l ɛ ɡ r ɨ̞ n
 taflen	t a v l ɛ n
 tafler	t a v l ɛ r
@@ -16177,10 +16139,8 @@ te	t eː
 tebot	t ɛ b ɔ t
 tebotaid	t ɛ b ɔ t a d
 tebotaid	t ɛ b ɔ t a i̯ d
-tebotaid	t ɛ b ɔ t ɛ d
 tebotiaid	t ɛ b ɔ t j a d
 tebotiaid	t ɛ b ɔ t j a i̯ d
-tebotiaid	t ɛ b ɔ t j ɛ d
 tebyg	t ɛ b ɨ̞ ɡ
 tebyg	t ɛ b ɪ ɡ
 tebygol	t ɛ b ə ɡ ɔ l
@@ -17071,9 +17031,7 @@ uchafu	ɨ̞ χ a v ɨ̞
 uchanianaeth	ɨ̞ χ a n j a n a ɨ̯ θ
 uchanianaeth	ɨ̞ χ a n j a n a θ
 uchanianaeth	ɨ̞ χ a n j a n ɛ θ
-uchanianaeth	ɪ χ a n j a n a i̯ θ
 uchanianaeth	ɪ χ a n j a n ɛ θ
-uchanianaeth	ɪ χ a n j aː n a i̯ θ
 uchanianaeth	ɪ χ a n j aː n ɛ θ
 uchanianeg	ɨ̞ χ a n j a n ɛ ɡ
 uchawdur	ɨ̞ χ a u̯ d ɨ̞ r
@@ -17252,7 +17210,6 @@ wedd	w eː ð
 weddi	w ɛ ð i
 weddïo	w ɛ ð ɪ ɔ
 wedi	d i
-wedi	w eː d i
 wedi	w ɛ d i
 wedyn	w ɛ d ɨ̞ n
 wefan	w ɛ v a n
@@ -17653,7 +17610,6 @@ ysgafnhad	ə s ɡ a v n h aː d
 ysgafnhau	ə s ɡ a v n h a ɨ̯
 ysgall	ə s ɡ a ɬ
 ysgallen	s ɡ a ɬ a n
-ysgallen	s ɡ a ɬ ɛ n
 ysgallen	ə s ɡ a ɬ ɛ n
 ysgar	ə s ɡ a r
 ysgariad	ə s ɡ a r j a d

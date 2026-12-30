@@ -1286,6 +1286,7 @@ bič	b íː t͡ʃ
 blag	b l áː k
 blagajna	b l a ɡ áː j n a
 blago	b l a ɡ óː
+blagor	b l áː ɡ ɔ r
 blagosloviti	b l a ɡ ɔ s l ɔ ʋ ìː t i
 blagosloviti	b l a ɡ ɔ s l ɔ ʋ íː t i
 blato	b l àː t ɔ
@@ -1321,6 +1322,7 @@ bogatejši	b ɔ ɡ a t ɛ́ː j ʃ i
 boginja	b ɔ ɡ ìː n j a
 bogomolka	b ɔ ɡ ɔ m óː l k a
 bogoslužje	b ɔ ɡ ɔ s l úː ʒ j ɛ
+boj	b ɔ́ j
 boja	b óː j a
 bojazen	b ɔ j áː z ə n
 bojo	b óː j ɔ
@@ -1591,6 +1593,7 @@ desetletje	d ɛ s ɛ t l éː t j ɛ
 desetnica	d ɛ s éː t n i t͡s a
 deska	d ə s k á
 deska	d ə̀ s k a
+desnica	d ɛ s n ìː t͡s a
 detel	d èː t ə l
 deti	d èː t i
 deva	d éː ʋ a
@@ -1783,6 +1786,8 @@ elektromagnetski	ɛ l éː k t r ɔ m a ɡ n éː t s k i
 elektron	ɛ l éː k t r ɔ n
 elektron	ɛ l ɛ k t r òː n
 emigracija	ɛ m i ɡ r àː t͡s i j a
+en	ɛ n
+en	ɛ́ n
 ena	ɛ̀ː n a
 enaindvajset	ɛ̀ː n a i n d ʋ áː j s ɛ t
 enaindvajset	ɛ́ː n a i n d ʋ áː j s ɛ t
@@ -2173,6 +2178,7 @@ instrumental	i n s t r u m ɛ n t áː l
 instrumental	íː n s t r u m ɛ n t a l
 instrumentalen	i n s t r u m ɛ n t áː l ə n
 internacionalizem	i n t ɛ r n a t͡s i ɔ n a l ìː z ə m
+intonacija	i n t ɔ n àː t͡s i j a
 invazija	i n ʋ a z íː j a
 inčun	i n t͡ʃ úː n
 inštitut	i n ʃ t i t úː t
@@ -2321,6 +2327,7 @@ jug	j úː k
 juha	j ùː x a
 julij	j ùː l i j
 junak	j u n àː k
+junaški	j u n àː ʃ k i
 junij	j ùː n i j
 jur	j ùː r
 jutri	j úː t r i
@@ -2514,6 +2521,7 @@ komunizem	k ɔ m u n ìː z ə m
 kondom	k ɔ n d óː m
 konec	k ɔ̀ː n ə t͡s
 konj	k ɔ́ n
+konja	k ɔ̀ː n j a
 konjar	k ɔ n j àː r
 konjenica	k ɔ n j ɛ n ìː t͡s a
 konjuh	k ɔ n j ùː x
@@ -3239,6 +3247,8 @@ napačen	n áː p a t͡ʃ ə n
 napisati	n a p i s àː t i
 napisati	n a p ìː s a t i
 naprava	n a p r áː ʋ a
+naprej	n a p r ɛ̀ː j
+naprej	n a p r ɛ́ː j
 naprstnik	n a p ə́ r s t n i k
 narava	n a r áː ʋ a
 naraven	n a r àː ʋ ə n
@@ -3527,6 +3537,7 @@ orlič	ɔ r l í t͡ʃ
 orodje	ɔ r óː d j ɛ
 orodnik	ɔ r óː d n i k
 oronim	ɔ r ɔ n ìː m
+orožje	ɔ r óː ʒ j ɛ
 os	óː s
 osa	ɔ̀ː s a
 osciloskop	ɔ s t͡s i l ɔ s k óː p
@@ -3576,6 +3587,7 @@ oznaka	ɔ z n áː k a
 ozvezdje	ɔ z ʋ éː z d j ɛ
 očala	ɔ t͡ʃ áː l a
 oče	ɔ̀ː t͡ʃ ɛ
+očetnjava	ɔ t͡ʃ ɛ t n j áː ʋ a
 očim	òː t͡ʃ i m
 očim	óː t͡ʃ i m
 očiten	ɔ t͡ʃ ìː t ə n
@@ -4583,6 +4595,7 @@ sodobnejši	s ɔ d ɔ̀ː b n ɛ j ʃ i
 sodra	s òː d r a
 sodra	s óː d r a
 soglasnik	s ɔ ɡ l áː s n i k
+soj	s ɔ́ j
 sok	s óː k
 sokol	s ɔ̀ː k ɔ l
 sol	s óː ʋ
@@ -4606,6 +4619,7 @@ sorojenec	s ɔ́ r ɔ j ɛ̀ː n ə t͡s
 sosed	s òː s ɛ t
 sosed	s ɔ̀ː s ɛ t
 sova	s ɔ̀ː ʋ a
+sovodenj	s ɔ ʋ óː d ɛ n
 sovraštvo	s ɔ ʋ r áː ʃ t ʋ ɔ
 sovražiti	s ɔ ʋ r a ʒ ìː t i
 sovražiti	s ɔ ʋ r a ʒ íː t i
@@ -4849,6 +4863,7 @@ tepsti	t ɛ̀ː p s t i
 teptalnik	t ɛ p t áː l n i k
 terarij	t ɛ r àː r i j
 terbij	t ɛ̀ː r b i j
+terjati	t éː r j a t i
 termit	t ɛ r m íː t
 terorist	t ɛ r ɔ r íː s t
 tesen	t ɛ̀ː s ə n
@@ -5253,6 +5268,7 @@ vprašanje	ʋ p r a ʃ áː n j ɛ
 vprašati	ʋ p r a ʃ àː t i
 vprašati	ʋ p r àː ʃ a t i
 vrabec	ʋ r àː b ə t͡s
+vrag	ʋ r áː k
 vran	ʋ r áː n
 vrana	ʋ r àː n a
 vranica	ʋ r àː n i t͡s a
@@ -5380,6 +5396,7 @@ zbežati	z b ɛ ʒ àː t i
 zbirati	z b ìː r a t i
 zbirati	z b íː r a t i
 zbirka	z b íː r k a
+zbogom	z b óː ɡ ɔ m
 zbrati	z b r àː t i
 zdaj	z d á j
 zdolgočasen	z d ɔ ʋ ɡ ɔ t͡ʃ áː s ɛ n
