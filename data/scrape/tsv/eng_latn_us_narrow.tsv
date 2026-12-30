@@ -52,8 +52,10 @@ Andorra	æ n d o̞ ɹ ə
 Andrew	eᵊ n d̠ ɹ̠ʷ ˔ ʊ̈ u
 Andrew	æ n d̠ ɹ̠ʷ ˔ ʊ̈ u
 Ang	e ɪ̯ ŋ
+Ang	æ ŋ
 Ang	ɛ̃ ŋ
 Anglia	e ɪ̯ ŋ ɡ l̥ ɪ i̯ ə
+Anglia	æ ŋ ɡ l̥ ɪ i̯ ə
 Anglia	ɛ̃ ŋ ɡ l̥ ɪ i̯ ə
 Ann	e ə n
 Anne	e ə n
@@ -174,6 +176,7 @@ Francisco	f ɹʷ æ n s ɪ s k o ʊ̯
 Francisco	f ɹʷ ɛ ə̯ n s ɪ s k o ʊ̯
 Francophone	f ɹ ɛ ə̯ ŋ kʰ ə f o ʊ̯ n
 Frank	f ɹʷ e ɪ̯ ŋ k
+Frank	f ɹʷ æ ŋ k
 Frank	f ɹʷ ɛ̃ ŋ k
 FrankenSAM	f ɹ a ŋ k n̩ s a m
 Frankfurt	f ɹ e ɪ̯ ŋ k f ɝ t
@@ -204,6 +207,7 @@ Haig	h e ɪ̯ ɡ
 Hamilton	h e ə m ə l t ə n
 Hamilton	h ɛ ə m ə l t ə n
 Hank	h e ɪ̯ ŋ k
+Hank	h æ ŋ k
 Hank	h ɛ̃ ŋ k
 Hawaii	h ʊ̈ w a ɪ̯ i
 Hawaii	h ʊ̈ w a ɪ̯ j i
@@ -219,7 +223,6 @@ Horton	ɡ ɔ ɹ ɾ n̩
 Horton	ɡ ɔ ɹ ʔ n̩
 Horus	h ɔː ɹ ə s
 Houston	ç uː s t ɨ n
-Huguenot	ɕ u ɡ ə n ɒ t
 Humvee	h ʌ m β iː
 Humvee	h ʌ ɱ v iː
 Hydra	h a ɪ̯ d ɹ ə
@@ -330,6 +333,7 @@ Morton	m ɔ ɹ t n̩
 Morton	m ɔ ɹ ɾ n̩
 Morton	m ɔ ɹ ʔ n̩
 Mustang	m ʌ s t e ɪ̯ ŋ
+Mustang	m ʌ s t æ ŋ
 Mustang	m ʌ s t ɛ̃ ŋ
 NAIAX	n ɐ ʔ iː ɐ k s
 NAIAX	n ɐ ʔ ɪ aː ʔ ɛ k s
@@ -357,7 +361,7 @@ Otter	ɑ ɾ ɚ
 Otter	ʔ ɑ ɾ ɚ
 PAC	pʰ æ k
 PAL	pʰ æ l
-PETA	pʰ iː t ɑ
+PETA	pʰ iː ɾ ɑ
 Paddy	pʰ æ ɾ i
 Pan	pʰ æ n
 Park	pʰ ɑ ɹ k
@@ -365,7 +369,6 @@ Parthenia	p ɑ ɹ θ i n j ə
 Pasdong	p ɐ s d o ŋ
 Patrick	pʰ æ t̠ ɹ̠̊ ˔ʷ ɪ k̚
 Peisistratus	pʰ ɑ j s ɪ s t ʃ w ɹ ə t ə s
-Peter	pʰ i t ɚ
 Peter	pʰ i ɾ ɚ
 Petty	p ɛ ɾ i
 Philadelphia	f ɪ ɫ ə d ɜ ɫ f i ə
@@ -484,7 +487,11 @@ aUI	a uː iː
 aa	ɑ ʔ ɑ
 abapical	æ b æ p ɪ k ɫ̩
 abear	ə b ɛ ɚ
+able	e ɪ̯ b w
+able	e ɪ̯ b ə w
 able	e ɪ̯ b ɫ̩
+able	eː b ɐ l
+able	eː b ɨ ɭ
 abode	ʔ ə b o ʊː d̥̚
 absence	æ b s n̩ t s
 absence	æ b s ə n t s
@@ -512,12 +519,15 @@ accreditation	ə k ɹ ɛ ɾ ɪ t e ɪ ʃ ə n
 ace	e ɪ̯ s
 acerbity	ə s ɝ b ɪ ɾ i
 achievement	ə t͡ʃʰ iː v m ɪ̈ n t̚
+aciculate	ə s ɪ kʰ j ə ɫ ə t
 acknowledge	ə k n ɑ l ə d͡ʒ
 acknowledge	ə ɡ n ɑ l ə d͡ʒ
 acknowledge	ɪ k n ɑ l ɪ d͡ʒ
 acknowledge	ɪ ɡ n ɑ l ə d͡ʒ
 acknowledge	ɪ ɡ n ɑ l ɪ d͡ʒ
 acolyte	æ k ə l ɐ ɪ t
+acquittal	ə k w ɪ tʰ l̩
+acquittal	ə k w ɪ tʰ ə l
 act	æ k t
 activism	æ k t ɪ v ɪ z m̩
 activities	æ k t ɪ v ə ɾ i z
@@ -561,6 +571,8 @@ advertise	æ d v ɹ̩ tʰ a ɪ̯ z
 advice	ə d v ɐ ɪ s
 aeronautics	ɛ ɚ o ʊ n ɔ ɾ ɪ k s
 aerose	i ɹ ə ʊ z
+aestivation	ɪ i̯ s t ɪ v e ɪ̯ ʃ n̩
+aestivation	ɪ i̯ s t ɪ v e ɪ̯ ʃ ə n
 afford	ə f o̞ ɹ d
 after	ä f t ɚ
 ag	e ɪ̯ ɡ
@@ -621,6 +633,7 @@ ambitiously	ɛ əː m b ɪ ʃ ə s l i
 amity	ɛ ə m ɪ ɾ i
 amlodipine	ɛ ə m l o ʊ d ɪ p i n
 amp	e ə̯ m p
+amp	æ m p
 amp	ɛ ə̯ m p
 amplifier	ɛ ə m p l ə f a ɪ ɚ
 amplifier	ɛ ə m p l ə f a ɪ ɹ
@@ -685,6 +698,8 @@ anger	ɛ̃ ŋ ɡ ɚ
 angiotensin	ɛ ə n d͡ʒ ɪ o ʊ t ɛ n s ɪ n
 angle	e ɪ̯ ŋ ɡ l̩
 angle	e ɪ̯ ŋ ɡ ə l
+angle	æ ŋ ɡ l̩
+angle	æ ŋ ɡ ə l
 angle	ɛ̃ ŋ ɡ l̩
 angle	ɛ̃ ŋ ɡ ə l
 anglo	e ɪ̯ ŋ ɡ l o ʊ̯
@@ -699,9 +714,12 @@ angsts	e ɪ ŋ k s t s
 angsts	e ɪ ŋ s t s
 angsty	e ɪ̯ ŋ k s t ɪ i̯
 angsty	e ɪ̯ ŋ s t ɪ i̯
+angsty	æ ŋ k s t ɪ i̯
+angsty	æ ŋ s t ɪ i̯
 angsty	ɛ̃ ŋ k s t ɪ i̯
 angsty	ɛ̃ ŋ s t ɪ i̯
 anguine	e ɪ̯ ŋ ɡ w ɪ n
+anguine	æ ŋ ɡ w ɪ n
 anguine	ɛ̃ ŋ ɡ w ɪ n
 angulus	e ɪ̯ ŋ ɡ j ə l ə s
 angulus	æ ŋ ɡ j ə l ə s
@@ -938,6 +956,7 @@ baetyl	b iː t l̩
 baetyli	b iː t l̩ a ɪ
 baetylus	b iː t l̩ ə s
 bagel	b e ɪ̯ ɡ ɫ̩
+bait	b e ɪ̯ t
 ban	b e ə̯ n
 ban	b ɛ ə̯ n
 banco	b e ɪ̯ ŋ kʰ o ʊ̯
@@ -950,6 +969,7 @@ band	b e ə n d
 band	b ɛ ə n d
 bandwagon	b e ə̯ n d w æ ɡ ə n
 bandwagon	b ɛ ə̯ n d w æ ɡ ə n
+bane	b e ɪ̯ n
 bang	b e ɪ̯ ŋ
 bang	b æ ŋ
 bang	b ɛ̃ ŋ
@@ -965,6 +985,7 @@ banging	b eː ŋ ɪ ŋ
 banging	b æ ŋ ɪ ŋ
 banging	b ɛ ə̯ ŋ ɪ ŋ
 banging	b ɛː ŋ ɪ ŋ
+bangle	b æ ŋ ɡ l̩
 bank	b e ɪ̯ ŋ k
 bank	b æ ŋ k
 bank	b ɛ̃ ŋ k
@@ -1052,6 +1073,7 @@ betther	b ɛ t̪ ɚ
 betting	b ɛ ɾ ɪ ŋ
 between	b ɪ tʰ w i n
 bhang	b e ɪ̯ ŋ
+bhang	b æ ŋ
 bhang	b ɛ̃ ŋ
 bidder	b ɪ ɾ ɚ
 bidding	b ɪ ɾ ɪ ŋ
@@ -1061,6 +1083,7 @@ biker	b a ɪ̯ k ɚ
 biker	b a ɪ̯ k ɹ̩
 bill	b ɪ ɫ
 biota	b a ɪ o ʊ ɾ ə
+bird	b ɚ̞ d
 birdie	b ɚ ɾ i
 biscotti	b ɪ s k ɑ ɾ i
 bitcoin	b̥ ɪ t̚ k ɔ ɪ̯ n
@@ -1145,6 +1168,7 @@ boutye	b ɐ ʏ t͡ʃ ə
 bra	b ɹ ɐ̞
 braai	b ɹʷ a ɪ̯
 braille	b ɹʷ e ɪ̯ l
+brake	b ɹʷ e ɪ̯ k
 brakeforce	b ɹ e ɪ k f ɔː s
 brakeforce	b ɹ e ɪ k f ɔː ɹ s
 brand	b ɹʷ e ə̯ n d
@@ -1152,8 +1176,10 @@ brand	b ɹʷ æ n d
 brand	b ɹʷ ɛ ə̯ n d
 brandy	b ɹ ɛ ə n d i
 brang	b ɹʷ e ɪ̯ ŋ
+brang	b ɹʷ æ ŋ
 brang	b ɹʷ ɛ̃ ŋ
 brank	b ɹʷ e ɪ̯ ŋ k
+brank	b ɹʷ æ ŋ k
 brank	b ɹʷ ɛ̃ ŋ k
 brash	b ɹʷ æ ʃ
 brattily	b ɹ æ ɾ ɪ l i
@@ -1179,6 +1205,8 @@ brighter	b ɹ a ɪ̯ ɾ ɚ
 brink	b ɹ e ɪ̯ ŋ k
 brink	b ɹ æ ŋ k
 brink	b ɹ ɛː ŋ k
+brittle	b ɹʷ ɪ tʰ l̩
+brittle	b ɹʷ ɪ tʰ ə l
 brizz	b ɹ ɪ z
 bro	b ɹʷ o ʊ̯
 bro	b ɹʷ oː
@@ -1188,8 +1216,9 @@ broaden	b ɹ ɔ d n̩
 broader	b ɹ ɑ ɾ ɚ
 broader	b ɹ ɔ ɾ ɚ
 broha	b ɹ o ʊ̯ h ɑ
-brr	ʙ̩ː
 brutal	b ɹ u ɾ ə l
+brutality	b ɹʷ ʊ u̯ tʰ æ l ə tʰ ɪ i̯
+brutality	b ɹʷ ʊ u̯ tʰ æ l ɪ tʰ ɪ i̯
 brutalize	b ɹ u ɾ ə l a ɪ z
 bubble	b ʌ b l̩
 bubble	b ʌ b ə l
@@ -1234,10 +1263,12 @@ called	kʰ ɔ ə d
 called	kʰ ɔ ɫ d
 calling	kʰ ɔ l ɪ ŋ
 cam	kʰ e ə̯ m
+cam	kʰ æ m
 cam	kʰ ɛ ə̯ m
 came	kʰ e ɪ̯ m
 came	kʰ eː m
 camp	kʰ e ə̯ m p
+camp	kʰ æ m p
 camp	kʰ ɛ ə̯ m p
 can	k e ə n
 can	kʰ e ə̯ n
@@ -1258,6 +1289,7 @@ candid	kʰ æ n d ɪ d
 candidacy	k ɛ ə n d ɪ d ə s i
 candidate	k ɛ ə n d ɪ d e ɪ t
 candidate	k ɛ ə n d ɪ d ɪ t
+candle	cʰ æ n d l̩
 candor	k ɛ ə n d ɚ
 canned	k e ə n d
 canned	k ɛ ə n d
@@ -1329,6 +1361,8 @@ catering	k e ɪ ɾ ɚ ɪ ŋ
 catfish	kʰ æ t̚ f ɪ ʃ
 cathedral	k ɪ̈ θ i d ɹ ə l
 catio	k æ ɾ i o ʊ
+cattle	kʰ æ tʰ l̩
+cattle	kʰ æ tʰ ə l
 catty	kʰ æ ɾ i
 caught	kʰ o ə̯ t
 caught	kʰ ɑ t
@@ -1392,9 +1426,12 @@ chance	t͡ʃʰ æ n s
 chance	t͡ʃʰ ɛ ə̯ n s
 change	t͡ʃʰ e ɪ̯ n d͡ʒ
 chank	t͡ʃʰ e ɪ̯ ŋ k
+chank	t͡ʃʰ æ ŋ k
 chank	t͡ʃʰ ɛ̃ ŋ k
 channel	t͡ʃ e ə̯ n l̩
 channel	t͡ʃ e ə̯ n ə l
+channel	t͡ʃ æ n l̩
+channel	t͡ʃ æ n ə l
 channel	t͡ʃ ɛ ə̯ n l̩
 channel	t͡ʃ ɛ ə̯ n ə l
 chaotic	k e ɪ ɑ ɾ ɪ k
@@ -1459,12 +1496,16 @@ cited	s ɐ ɪ̯ ɾ ɪ d
 citing	s a ɪ̯ ɾ ɪ ŋ
 city	s ɪ ɾ i
 civilian	s ɪ v ɪ l j n̩
+civility	s ɪ v ɪ l ɪ tʰ ɪ i̯
+claim	kʰ l̥ e ɪ̯ m
 clam	k l e ə m
 clam	k l ɛ ə m
 clamming	k l a m ɘ n
 clamp	kʰ l e ə̯ m p
+clamp	kʰ l æ m p
 clamp	kʰ l ɛ ə̯ m p
 clang	kʰ l e ɪ̯ ŋ
+clang	kʰ l æ ŋ
 clang	kʰ l ɛ̃ ŋ
 clank	k l e ɪ ŋ k
 clank	k l e ɪ̯ ŋ k
@@ -1502,6 +1543,7 @@ clientelist	k l i n̩ t ɛ l ɪ s t
 clientèle	k l a ɪ n̩ t ɛ l
 cliff	kʰ l̥ ɪ f
 climb	kʰ l̥ a ɪ̯ m
+climb	kʰ l̥ aː m
 climber	kʰ l̥ a ɪ̯ m ɚ
 climber	kʰ l̥ a ɪ̯ m ɹ̩
 clip	kʰ l̥ ɪ p
@@ -1520,7 +1562,6 @@ clout	k l ʌ ʊ t
 clumb	kʰ l̥ ʌ m
 clutch	kʰ l̥ ʌ t͡ʃ
 clutter	k l ʌ ɾ ɚ
-coach	kʰ o ʊ̯ t͡ʃ
 coal	kʰ o ɫ
 coarse	kʰ o̞ ɹ s
 coat	kʰ o ʊ̯ t
@@ -1557,8 +1598,6 @@ comfortability	k ə m f ɚ ɾ ə b ɪ l ə ɾ i
 comfortable	k ɵ̠ m f ə ɹ̠ θ̠ ə b l
 comfortable	k ɵ̠ m f ə ɹ̠ θ̠ ə b ə l
 comforter	kʰ ʌ ɱ f ɚ ɾ ɚ
-comfy	kʰ ʌ m p f i
-comfy	kʰ ʌ ɱ f i
 commando	k ə m ɛ ə n d o ʊ
 committed	k ə m ɪ ɾ ə d
 committed	k ə m ɪ ɾ ɪ d
@@ -1685,7 +1724,9 @@ coupon	kʰ u p a n
 court	kʰ ɔ ɹ t
 cousins	kʰ ɐ z ɹ̩ n s
 couyon	k u j ɑ̃
-cow	kʰ æ ʊː
+cow	kʰ a ʊ̯
+cow	kʰ æ ʊ̯
+coyful	k ɔ ɪ f ʊ ɫ
 crabocado	k ɹ æ b ə k ɑ ɾ o ʊ
 crag	kʰ ɹ̠ʷ e ɪ̯ ɡ
 crag	kʰ ɹ̠ʷ æ ɡ
@@ -1699,6 +1740,8 @@ crank	k ɹ ɛ ə̯ ŋ k
 crank	k ɹ ɛː ŋ k
 crankle	kʰ ɹʷ e ɪ̯ ŋ k l̩
 crankle	kʰ ɹʷ e ɪ̯ ŋ k ə l
+crankle	kʰ ɹʷ æ ŋ k l̩
+crankle	kʰ ɹʷ æ ŋ k ə l
 crankle	kʰ ɹʷ ɛ̃ ŋ k l̩
 crankle	kʰ ɹʷ ɛ̃ ŋ k ə l
 cranky	k ɹ e ɪ ŋ k i
@@ -1724,6 +1767,8 @@ credence	k ɹ i ɾ ə n s
 credit	k ɹ ɛ ɾ ɪ t
 credited	k ɹ ɛ d ɪ ɾ ɪ d
 credited	k ɹ ɛ ɾ ɪ ɾ ɪ d
+crediting	k ɹ ɛ ɾ ɪ ɾ ɪ ŋ
+credits	k ɹ ɛ ɾ ɪ t s
 creek	kʰ ɹʷ ɪ i̯ k
 creek	kʰ ɹʷ ɪ k
 creep	kʰ ɹ iː p
@@ -1745,8 +1790,6 @@ crumble	k ɹ ʌ m b ɪ̈ l
 crutch	kʰ ɹʷ ʌ̈ t͡ʃ
 crutch	kʰ ɹʷ ʌ̹ t͡ʃ
 cryptography	k ɹ̥ ɪ p tʰ ɒ ɡ ɹ ə f iː
-cucumber	kʰ j ʊ u̯ kʰ ʌ̈ m b ɚ
-cucumber	kʰ j ʊ u̯ kʰ ʌ̈ m b ɹ̩
 cuesta	kʰ w ɛ s t ə
 cult	kʰ ʌ l t
 cultivation	kʰ ʌ l t ə v e ɪ ʃ n̩
@@ -1755,6 +1798,7 @@ culture	kʰ ʌ l t͡ʃ ɚ
 culture	kʰ ʌ l t͡ʃ ɹ̩
 curator	k j ʊ ə ɹ e ɪ ɾ ɚ
 curl	kʰ ɝ ɫ
+curse	kʰ ɝ s
 cursed	kʰ ɝ s t
 cursed	kʰ ɝ s ɪ̈ d
 cursor	kʰ ɝ s ɚ
@@ -1781,6 +1825,7 @@ damn	d e ə̯ m
 damn	d æ m
 damn	d ɛ ə̯ m
 damp	d e ə̯ m p
+damp	d æ m p
 damp	d ɛ ə̯ m p
 damsel	d ɛ ə m z ɫ̩
 dancing	d e ə̯ n s ɪ ŋ
@@ -1790,10 +1835,13 @@ dancings	d ɛ ə̯ n s ɪ ŋ z
 dandle	d æ n d ə ɫ
 dandruff	d ɛ ə n d ɹ ə f
 dang	d e ɪ̯ ŋ
+dang	d æ ŋ
 dang	d ɛ̃ ŋ
+dangle	d æ ŋ ɡ l̩
 dangleberry	d e ɪ̯ ŋ ɡ l̩ b ɛ ɹ i
 dangleberry	d æ ŋ ɡ l̩ b e ɹ i
 dank	d e ɪ̯ ŋ k
+dank	d æ ŋ k
 dank	d ɛ̃ ŋ k
 dapple	d æ p ə ɫ
 dappled	d æ p ə ɫ d
@@ -1842,10 +1890,10 @@ degraded	d ɪ ɡ ɹ e ɪ ɾ ɪ d
 deity	d e ɪ̯ ə ɾ i
 deity	d i ə ɾ i
 delta	d ɛ ɫ t ə
+demand	d ə m æ n d
+demand	d ɪ m æ n d
 democratic	d ɛ m ə k ɹ æ ɾ ɪ k
 democratic	d ɪ m ə k ɹ æ ɾ ɪ k
-demonstrative	d ə m ɑ n s t ɹ ə ɾ ɪ v
-demonstrative	d ɪ m ɑ n s t ɹ ə ɾ ɪ v
 density	d ɛ n s ə ɾ i
 dental	d ɛ n ə ɫ
 dental	d ɛ n ɫ̩
@@ -2102,6 +2150,7 @@ ear	i ɚ
 ear	i ɹ̩
 ear	ɪ ɚ
 ear	ɪ ɹ̩
+easy	ɪ i̯ z ɪ i̯
 eaten	iː t n̩
 eaten	iː ʔ n̩
 eating	i ɾ ɪ ŋ
@@ -2136,9 +2185,12 @@ elusive	i l u z ɪ v
 elusive	ɪ l j u z ɪ v
 elusive	ɪ l u z ɪ v
 embank	ɪ m b e ɪ̯ ŋ k
+embank	ɪ m b æ ŋ k
 embank	ɪ m b ɛ̃ ŋ k
 embankment	ɪ m b e ɪ̯ ŋ k m n̩ t
 embankment	ɪ m b e ɪ̯ ŋ k m ə n t
+embankment	ɪ m b æ ŋ k m n̩ t
+embankment	ɪ m b æ ŋ k m ə n t
 embankment	ɪ m b ɛ̃ ŋ k m n̩ t
 embankment	ɪ m b ɛ̃ ŋ k m ə n t
 embattle	ə m b æ ɾ ə l
@@ -2263,12 +2315,18 @@ fan	f ɛ ə n
 fan	f ɛː n
 fanatically	f ə n æ ɾ ɪ k l i
 fanatically	f ə n æ ɾ ɪ k ə l i
+fancy	f æ n s ɪ i̯
 fanfare	f ɛ ə n f ɛ ɹ
 fang	f e ɪ̯ ŋ
+fang	f æ ŋ
 fang	f ɛ̃ ŋ
+fangle	f æ ŋ ɡ l̩
+fangle	f æ ŋ ɡ ə l
 fank	f e ɪ̯ ŋ k
+fank	f æ ŋ k
 fank	f ɛ̃ ŋ k
 fanks	f e ɪ̯ ŋ k s
+fanks	f æ ŋ k s
 fanks	f ɛ̃ ŋ k s
 fanned	f e ə n d
 fanned	f ɛ ə n d
@@ -2312,13 +2370,12 @@ federation	f ɛ d ə ɹ e ɪ̯ ʃ ə n
 feed	f ɪ j d
 feel	f ɪ i̯ ɫ
 feet	f ɪ i̯ t
+feign	f e ɪ̯ n
 felt	f æ̝ l t
 felt	f ɛ l t
 felt	f ɛ ʊ̯ t
 femininity	f ɛ m ɪ n ɪ n ə ɾ i
 femininity	f ɛ m ɪ n ɪ n ɪ ɾ i
-fence	f ɛ n s
-fence	f ɛ n t s
 fencer	f ɛ n s ɚ
 fend	f ɛ n d
 fend	f ɪ̟ n d
@@ -2340,6 +2397,8 @@ fight	f ə ɪ ʔ
 fighter	f a ɪ̯ ɾ ɚ
 fighting	f a ɪ ɾ ɪ ŋ
 fighty	f ʌ ɪ ɾ i
+figment	f ɪ ɡ m n̩ t
+figment	f ɪ ɡ m ə n t
 fil	f iː ɫ
 file	f a ɪ̯ ə ɫ
 file	f a ɪ̯ ɫ
@@ -2465,6 +2524,7 @@ fragmentation	f ɹʷ æ ɡ m n̩ tʰ e ɪ̯ ʃ n̩
 fragmentation	f ɹʷ æ ɡ m ə n tʰ e ɪ̯ ʃ ə n
 fraise	f ɹʷ e ɪ̯ z
 franc	f ɹʷ e ɪ̯ ŋ k
+franc	f ɹʷ æ ŋ k
 franc	f ɹʷ ɛ̃ ŋ k
 franchise	f ɹ ɛ ə n t͡ʃ a ɪ̯ z
 frank	f ɹʷ e ɪ̯ ŋ k
@@ -2526,6 +2586,7 @@ fuel	f j u w ə ɫ
 full	f ʊ ɫ
 function	f ʌ ŋ k ʃ n̩
 function	f ʌ ŋ k ʃ ɪ̈ n
+fund	f ɜ n d
 fundamental	f ʌ n d ə m ɛ n t ɫ̩
 funds	f ə n d z
 funeral	f j ɪ u̯ n ɚ ə l
@@ -2537,8 +2598,6 @@ fusilier	f j ʊ u̯ z ɪ l ɪ ɚ
 fusilier	f j ʊ u̯ z ɪ l ɪ ɹ̩
 futile	f j u ɾ ə l
 futtock	f ə ɾ ə k
-future	f j ʊ u̯ t͡ʃ ɚ
-future	f j ʊ u̯ t͡ʃ ɹ̩
 fya	f aː
 fya	f aː ə
 fya	f äː
@@ -2556,8 +2615,10 @@ gamer	ɡ e ɪ̯ m ɹ̩
 gamer	ɡ eː m ɚ
 gamer	ɡ eː m ɹ̩
 gang	ɡ e ɪ̯ ŋ
+gang	ɡ æ ŋ
 gang	ɡ ɛ̃ ŋ
 gangbang	ɡ e ɪ̯ ŋ b e ɪ̯ ŋ
+gangbang	ɡ æ ŋ b æ ŋ
 gangbang	ɡ ɛ̃ ŋ b ɛ̃ ŋ
 gangbanger	ɡ e ɪ̯ ŋ b e ɪ̯ ŋ ɚ
 gangbanger	ɡ e ɪ̯ ŋ b e ɪ̯ ŋ ɹ̩
@@ -2566,8 +2627,10 @@ gangbanger	ɡ æ ŋ b æ ŋ ɹ̩
 gangbanger	ɡ ɛ̃ ŋ b ɛ̃ ŋ ɚ
 gangbanger	ɡ ɛ̃ ŋ b ɛ̃ ŋ ɹ̩
 gangrene	ɡ e ɪ̯ ŋ ɡ ɹʷ ɪ i̯ n
+gangrene	ɡ æ ŋ ɡ ɹʷ ɪ i̯ n
 gangrene	ɡ ɛ̃ ŋ ɡ ɹʷ ɪ i̯ n
 gangsta	ɡ e ɪ̯ ŋ s t ə
+gangsta	ɡ æ ŋ s t ə
 gangsta	ɡ ɛ̃ ŋ s t ə
 gangster	ɡ e ɪ̯ ŋ s t ɚ
 gangster	ɡ e ɪ̯ ŋ s t ɹ̩
@@ -2576,6 +2639,7 @@ gangster	ɡ æ ŋ s t ɹ̩
 gangster	ɡ ɛ̃ ŋ s t ɚ
 gangster	ɡ ɛ̃ ŋ s t ɹ̩
 gank	ɡ e ɪ̯ ŋ k
+gank	ɡ æ ŋ k
 gank	ɡ ɛ̃ ŋ k
 garment	ɡ ɑ ɹ m n̩ t
 garment	ɡ ɑ ɹ m ə n t
@@ -2692,6 +2756,8 @@ gratitude	ɡ ɹʷ æ ɾ ɪ tʰ u d
 gravel	ɡ ɹ æ v l̩
 gravitation	ɡ ɹʷ æ v ɪ tʰ e ɪ̯ ʃ n̩
 gravitation	ɡ ɹʷ æ v ɪ tʰ e ɪ̯ ʃ ə n
+gravity	ɡ ɹ æ v ə tʰ ɪ i̯
+gravity	ɡ ɹ æ v ɪ tʰ ɪ i̯
 greater	ɡ ɹ e ɪ ɾ ɚ
 grivna	ɡ ɹ ɪ v n ɑ
 grows	ɡ ɹ o ʊ̯ z
@@ -2765,14 +2831,18 @@ hanging	h ɹ æ ŋ ɪ ŋ
 hanging	i ŋ
 hangnail	h e ɪ ŋ n e ɪ̯ ɫ
 hangry	h e ɪ̯ ŋ ɡ ɹʷ ɪ i̯
+hangry	h æ ŋ ɡ ɹʷ ɪ i̯
 hangry	h ɛ̃ ŋ ɡ ɹʷ ɪ i̯
 hank	h e ɪ̯ ŋ k
+hank	h æ ŋ k
 hank	h ɛ̃ ŋ k
 hanky	h e ɪ̯ ŋ kʰ ɪ i̯
+hanky	h æ ŋ kʰ ɪ i̯
 hanky	h ɛ̃ ŋ kʰ ɪ i̯
 happening	h æ p n ɪ n
 happening	h æ p n ɪ ŋ
 harangue	h ə ɹ e ɪ̯ ŋ
+harangue	h ə ɹ æ ŋ
 harangue	h ə ɹ ɛ̃ ŋ
 harder	h ɑ ɹ ɾ ɚ
 hare	h ɛ ɚ
@@ -2811,12 +2881,14 @@ heir	ɛ ɹ̩
 heirloom	ɛ ɹ l u m
 help	h ɛ o̯ p
 help	h ɛ ʊ̯ p
+henni	h ɛ n i
 hermetically	h ɚ m ɛ ɾ ɪ k l i
 hermetically	h ɚ m ɛ ɾ ɪ k ə l i
 hew	ç uː
 hex	h ɛ k s
 hibernate	h ä ɪ b ɚ n e ɪ t
 hibernation	h a ɪ b ɚ n e ɪ ʃ n̩
+hibernation	h a ɪ̯ b ɚ n e ɪ̯ ʃ ə n
 high	h a ɪ̯
 highlighter	h a ɪ l a ɪ ɾ ɚ
 hijra	ɦ iː d͡ʒ ɽ äː
@@ -2858,6 +2930,7 @@ hooker	h ʊ k ɚ
 hooker	h ʊ k ɹ̩
 hooter	h u ɾ ɚ
 horse	h o̞ ɹ s
+horse	h ɔ ɹ s
 hoser	h o ʊ̯ z ɚ
 hoser	h o ʊ̯ z ɹ̩
 hoser	h ɔ ʊ̯ z ɚ
@@ -2869,8 +2942,9 @@ hostility	h ɑ s t ɪ l ɪ ɾ i
 hottie	h ɑ ɾ i
 hottie	h ɔ ɾ i
 house	h a ʊ̯ s
+house	h æ ɔ̯ s
 house	h æ ʊ̯ s
-how	h ə u̯
+how	h a ʊ̯
 hue	ç u̟
 huge	ç u̟ d͡ʒ
 hugeness	ç u̟ː d͡ʒ n ɨ s
@@ -2984,6 +3058,8 @@ infestation	ɪ ɱ f ɛ s tʰ e ɪ̯ ʃ ə n
 infinity	ɪ n f ɪ n ɪ ɾ i
 inflamer	ɪ n f l e ɪ̯ m ɚ
 inflamer	ɪ n f l e ɪ̯ m ɹ̩
+inflammable	ɪ n f l æ m ə b l̩
+inflammable	ɪ ɱ f l æ m ə b l̩
 inflammation	ɪ n f l ə m e ɪ̯ ʃ n̩
 inflammation	ɪ n f l ə m e ɪ̯ ʃ ə n
 inflammation	ɪ ɱ f l ə m e ɪ̯ ʃ n̩
@@ -2997,6 +3073,7 @@ initial	ɪ n ɪ ʃ ə̯ l̩
 ink	i ŋ k
 ink	ɪ ŋ k
 inna	ɪ n̪ n̪ ə
+inner	ɪ̃ ɾ̃ ɚ
 innit	ɪ n ɪ ʔ
 inquisitor	ɪ n k w ɪ z ɪ tʰ ɚ
 inquisitor	ɪ n k w ɪ z ɪ tʰ ɹ̩
@@ -3083,12 +3160,16 @@ jam	d͡ʒ e ə m
 jam	d͡ʒ ɛ ə m
 jangle	d͡ʒ e ɪ̯ ŋ ɡ l̩
 jangle	d͡ʒ e ɪ̯ ŋ ɡ ə l
+jangle	d͡ʒ æ ŋ ɡ l̩
+jangle	d͡ʒ æ ŋ ɡ ə l
 jangle	d͡ʒ ɛ̃ ŋ ɡ l̩
 jangle	d͡ʒ ɛ̃ ŋ ɡ ə l
 janitor	d͡ʒ æ n ɪ ɾ ɚ
 jank	d͡ʒ e ɪ̯ ŋ k
+jank	d͡ʒ æ ŋ k
 jank	d͡ʒ ɛ̃ ŋ k
 janky	d͡ʒ e ɪ̯ ŋ kʰ ɪ i̯
+janky	d͡ʒ æ ŋ kʰ ɪ i̯
 janky	d͡ʒ ɛ̃ ŋ kʰ ɪ i̯
 jar	d͡ʒ ɑ ɹ
 jarring	d͡ʒ ɑː ɹ ɪ ŋ
@@ -3125,6 +3206,7 @@ keyhole	kʰ ɪ i̯ h o ʊ̯ l
 kick	kʰ ɪ k
 kid	kʰ ɪ d
 kiddie	kʰ ɪ ɾ i
+kidding	kʰ ɪ d ɪ ŋ
 kiddy	kʰ ɪ ɾ i
 kidney	k ɪ d n ɪ i̯
 kill	k ɪ ɤ̯
@@ -3161,6 +3243,7 @@ knar	n ɑ ˞
 knight	n a ɪ̯ t
 knocker	n ɑ k ɚ
 knocker	n ɑ k ɹ̩
+knotting	n ɑ ɾ ɪ ŋ
 knowable	n o ʊ ə b ɫ̩
 knowwhaddamean	n o ʊ w ɑ ɾ ə m i n
 kodak	kʰ o ʊ̯ d æ k
@@ -3199,9 +3282,12 @@ language	l e ɪ̯ ŋ ɡ w ɪ d͡ʒ
 language	l æ ŋ ɡ w ɪ d͡ʒ
 language	l æ ə̯ ŋ ɡ w ɪ d͡ʒ
 language	l ɛ ə̯ ŋ ɡ w ɪ d͡ʒ
+languish	l æ ŋ ɡ w ɪ ʃ
 lank	l e ɪ̯ ŋ k
+lank	l æ ŋ k
 lank	l ɛ̃ ŋ k
 lanky	l e ɪ̯ ŋ k ɪ i̯
+lanky	l æ ŋ k ɪ i̯
 lanky	l ɛ̃ ŋ k ɪ i̯
 later	l e ɪ̯ ɾ ɚ
 lateral	l æ ɾ ə ɹ ə ɫ
@@ -3333,22 +3419,28 @@ manageable	m ɛ ə n ə d͡ʒ ə b ɫ̩
 manager	m e ə̯ n ə d͡ʒ ɚ
 managerial	m ɛ ə n ə d͡ʒ ɪ ɹ i ə l
 mandate	m e ə̯ n d e ɪ̯ t
+mandate	m æ n d e ɪ̯ t
 mandate	m ɛ ə̯ n d e ɪ̯ t
 mandible	m e ə̯ n d ɪ b l̩
 mandible	m e ə̯ n d ɪ b ə l
+mandible	m æ n d ɪ b l̩
+mandible	m æ n d ɪ b ə l
 mandible	m ɛ ə̯ n d ɪ b l̩
 mandible	m ɛ ə̯ n d ɪ b ə l
 mang	m e ɪ̯ ŋ
+mang	m æ ŋ
 mang	m ɛ̃ ŋ
 manger	m e ɪ̯ n d͡ʒ ɚ
 manger	m e ɪ̯ n d͡ʒ ɹ̩
 manic	m e ə̯ n ɪ k
+manic	m æ n ɪ k
 manic	m ɛ ə̯ n ɪ k
 manicotti	m e ə n ə kʰ ɑ ɾ i
 manicotti	m æ n ə k ɑ t̚
 manicotti	m æ n ə ɡ ɑ t̚
 manipulative	m ə n ɪ p j ə l e ɪ ɾ ɪ v
 mank	m e ɪ̯ ŋ k
+mank	m æ ŋ k
 mank	m ɛ̃ ŋ k
 manufacturer	m ɛ ə n j ə f æ k t͡ʃ ɚ ɚ
 manufacturing	m ɛ ə n j ə f æ k t͡ʃ ə ɹ ɪ ŋ
@@ -3364,7 +3456,7 @@ marvel	m ɑ ɹ v ə l
 mastery	m æ s t ɹ i
 mat	m æ ʔ
 mat	m æ ʔ t̚
-mate	m e ɪ t
+mate	m e ɪ̯ t
 mathematical	m æ θ m æ ɾ ə k ə l
 mathematical	m æ θ m æ ɾ ɪ k ə l
 mathematical	m æ θ ə m æ ɾ ə k ə l
@@ -3400,6 +3492,7 @@ meow	m i j a ʊ̯
 meow	m j a ʊ̯
 meowl	m j a ʊ̯ l
 meringue	m ə ɹ e ɪ̯ ŋ
+meringue	m ə ɹ æ ŋ
 meringue	m ə ɹ ɛ̃ ŋ
 mersh	m ɝ ʃ
 meta	m iː ɾ ə
@@ -3424,7 +3517,6 @@ methodically	m ɪ θ ɑ ɾ ɪ k ə l i
 methoxphenidine	m ɛː θ ɑ k s f ɛː n ɨ ɾ ĩː n
 metic	m ɛ ɾ ə k
 metre	m iː ɾ ɚ
-mew	m j ʊ u̯
 mhm	m̩ m̥ m̩ ˥
 microbial	m ʌ ɪ k ɹ o ʊ b i ə l
 microgram	m ʌ ɪ̯ k ɹ o ʊ ɡ ɹ ɛ ə̯ m
@@ -3534,6 +3626,7 @@ multinational	m ʌ l t i n æ ʃ ə n ɫ̩
 multiplayer	m ʌ ɫ t i p l̥ e ɪ̯ ɚ
 multiplier	m ʌ ɫ t ɪ p l a ɪ ɚ
 mundane	m ʌ n d e ɪ n
+munt	m ɐ̝ n t
 murr	m ɝ
 muscle	m ʌ s l̩
 muscles	m ʌ s l̩ z
@@ -3574,6 +3667,9 @@ naughty	n ɑ ɾ i
 naughty	n ɔ ɾ i
 nautical	n ɑ ɾ ɪ k l̩
 nautical	n ɔ ɾ ɪ k l̩
+naval	n e ɪ̯ v l̩
+naval	n e ɪ̯ v ə l
+navy	n e ɪ̯ v ɪ i̯
 neat	n ɪ i̯ t
 neato	n i ɾ o ʊ̯
 needle	n ɪ i̯ d l̩
@@ -3627,6 +3723,10 @@ noticed	n o ʊ ɾ ɪ s t
 number	n ʌ̟ m b ɚ
 numerical	n j u m ɛ ɹ ɪ k ɫ̩
 numerical	n u m ɛ ɹ ɪ k ɫ̩
+numismatics	n j ʊ u̯ m ə z m æ tʰ ɪ k s
+numismatics	n j ʊ u̯ m ɪ z m æ tʰ ɪ k s
+numismatics	n ʊ u̯ m ə z m æ tʰ ɪ k s
+numismatics	n ʊ u̯ m ɪ z m æ tʰ ɪ k s
 nuttin	n ʌ ʕ ɪ̃ n
 nutty	n ʌ ɾ i
 nuzzle	n ʌ z ɫ̩
@@ -3661,6 +3761,7 @@ optician	ɑ p tʰ ɪ ʃ ə n
 orange	o ɹ n̩ d͡ʒ
 order	o ɹ ɾ ɚ
 orders	o ɹ ɾ ɚ z
+ordinary	o ɹ d n ɛ ɹ i
 organic	o ɹ ɡ ɛ ə n ɪ k
 organically	o ɹ ɡ ɛ ə n ɪ k l i
 organization	o ɹ ɡ ə n ɪ z e ɪ ʃ n̩
@@ -3697,6 +3798,8 @@ paddock	p æ ɾ ə k
 pail	pʰ e ə ɫ
 pail	pʰ e ɪ̯ ɫ
 pain	pʰ e ɪ̯ n
+pair	pʰ ɛ ɚ
+pair	pʰ ɛ ɹ̩
 palisade	pʰ æ l ə s e ɪ̯ d
 palisade	pʰ æ l ɪ s e ɪ̯ d
 pamper	p ɛ ə m p ɚ
@@ -3707,6 +3810,8 @@ panda	pʰ e ə̯ n d ə
 panda	pʰ ɛ ə̯ n d ə
 pandan	pʰ e ə̯ n d n̩
 pandan	pʰ e ə̯ n d ə n
+pandan	pʰ æ n d n̩
+pandan	pʰ æ n d ə n
 pandan	pʰ ɛ ə̯ n d n̩
 pandan	pʰ ɛ ə̯ n d ə n
 pandemic	p ɛ ə n d ɛ m ɪ k
@@ -3717,10 +3822,13 @@ panel	p æ n ɫ̩
 panel	p ɛ ə n ə l
 panel	p ɛ ə n ɫ̩
 pang	pʰ e ɪ̯ ŋ
+pang	pʰ æ ŋ
 pang	pʰ ɛ̃ ŋ
 panic	pʰ e ə̯ n ɪ k
+panic	pʰ æ n ɪ k
 panic	pʰ ɛ ə̯ n ɪ k
 pank	pʰ e ɪ̯ ŋ k
+pank	pʰ æ ŋ k
 pank	pʰ ɛ̃ ŋ k
 panorama	p ɛ ə n ə ɹ ɑː m ə
 panorama	p ɛ ə n ə ɹ ɛ ə m ə
@@ -3853,6 +3961,8 @@ picture	pʰ ɪ k t͡ʃ ɚ
 picture	pʰ ɪ k t͡ʃ ɹ̩
 picture	pʰ ɪ t͡ʃ ɚ
 picture	pʰ ɪ t͡ʃ ɹ̩
+piety	pʰ a ɪ̯ ə tʰ ɪ i̯
+piety	pʰ a ɪ̯ ɪ tʰ ɪ i̯
 pigpen	pʰ ɪ ɡ pʰ ɛ n
 pigsty	pʰ ɪ ɡ s t a ɪ̯
 piling	pʰ a ɪ̯ ɫ l ɪ ŋ
@@ -3914,6 +4024,7 @@ planks	pʰ l æ ə̯ ŋ k s
 planks	pʰ l ɛ ə̯ ŋ k s
 planks	pʰ l ɛː ŋ k s
 planky	pʰ l̥ e ɪ̯ ŋ kʰ ɪ i̯
+planky	pʰ l̥ æ ŋ kʰ ɪ i̯
 planky	pʰ l̥ ɛ̃ ŋ kʰ ɪ i̯
 plant	pʰ l̥ a n t
 plant	pʰ l̥ e ə n t
@@ -3991,6 +4102,7 @@ prance	pʰ ɹʷ e ə̯ n s
 prance	pʰ ɹʷ æ n s
 prance	pʰ ɹʷ ɛ ə̯ n s
 prang	pʰ ɹʷ e ɪ̯ ŋ
+prang	pʰ ɹʷ æ ŋ
 prang	pʰ ɹʷ ɛ̃ ŋ
 prank	p ɹʷ e ɪ̯ ŋ k
 prank	p ɹʷ æ ŋ k
@@ -4173,6 +4285,7 @@ rail	ɹ e ɪ ɫ
 railgun	ɹ e ɪ j ə ɫ ɡ ʌ n
 railgun	ɹ e ɪ ɫ ɡ ʌ n
 railway	ɹ æ u̯ w ɛ j
+rainbow	ɹ e ɪ m b o ʊ
 rajgira	ɾ ɑː d͡ʒ ɡ i ɹ ɑː
 ram	ɹ e ə̯ m
 ram	ɹ æ m
@@ -4188,9 +4301,12 @@ rand	ɹʷ ɛ ə n d
 randomization	ɹ ɛ ə n d ə m ə z e ɪ t͡ʃ ə n
 rang	ɹʷ e ɪ̯ ŋ
 rang	ɹʷ ɛ̃ ŋ
+rangle	ɹ æ ŋ ɡ l̩
 rank	ɹʷ e ɪ̯ ŋ k
+rank	ɹʷ æ ŋ k
 rank	ɹʷ ɛ̃ ŋ k
 ranking	ɹ e ɪ ŋ k ɪ ŋ
+rankle	ɹ æ ŋ k l̩
 rapacity	ɹ ə p æ s ɪ ɾ i
 rapture	ɹʷ æ p t͡ʃ ɚ
 rating	ɹ e ɪ ɾ ɪ ŋ
@@ -4345,8 +4461,6 @@ ringaling	ɹ ɪ ŋ ə l ɪ ŋ
 ringtone	ɹ ɪ ŋ tʰ o ʊ̯ n
 ringtone	ɹ ɪ ŋ tʰ oː n
 ringtone	ɹ ɪ ŋ tʰ ə ʊ̯ n
-river	ɹʷ ɪ v ɚ
-river	ɹʷ ɪ v ɹ̩
 robbery	ɹ ɑ b ɚ i
 robotic	ɹ o ʊ b ɑ ɾ ɪ k
 robotics	ɹ o ʊ b ɑ ɾ ɪ k s
@@ -4404,6 +4518,8 @@ san	s e ə̯ n
 san	s ɛ ə̯ n
 sanction	s e ɪ̯ ŋ k ʃ n̩
 sanction	s e ɪ̯ ŋ k ʃ ə n
+sanction	s æ ŋ k ʃ n̩
+sanction	s æ ŋ k ʃ ə n
 sanction	s ɛ̃ ŋ k ʃ n̩
 sanction	s ɛ̃ ŋ k ʃ ə n
 sand	s e ə n d
@@ -4415,14 +4531,19 @@ sandwich	s ɛ ə̯ m w ɪ t͡ʃ
 sandwich	s ɛ ə̯ m ɪ t͡ʃ
 sandwich	s ɛ̃ w ɪ t͡ʃ
 sang	s e ɪ̯ ŋ
+sang	s æ ŋ
 sang	s ɛ̃ ŋ
 sangry	s e ɪ̯ ŋ ɡ ɹʷ ɪ i̯
+sangry	s æ ŋ ɡ ɹʷ ɪ i̯
 sangry	s ɛ̃ ŋ ɡ ɹʷ ɪ i̯
 sanitary	s ɛ ə n ɪ t ɛ ɹ i
 sanity	s ɛ ə n ə ɾ i
 sank	s e ɪ̯ ŋ k
+sank	s æ ŋ k
 sank	s ɛ̃ ŋ k
 satan	s e ɪ ʔ n̩
+satellite	s æ tʰ l̩ a ɪ̯ t
+satellite	s æ tʰ ə l a ɪ̯ t
 satin	s æ t n̩
 satin	s æ ʔ n̩
 sauce	s o ə̯ s
@@ -4512,8 +4633,11 @@ shamble	ʃ e ə̯ m b l̩
 shamble	ʃ e ə̯ m b ə l
 shamble	ʃ ɛ ə̯ m b l̩
 shamble	ʃ ɛ ə̯ m b ə l
+shamble	ʃʰ æ m b l̩
+shamble	ʃʰ æ m b ə l
 shame	ʃ e ɪ̯ m
 shank	ʃʰ e ɪ̯ ŋ k
+shank	ʃʰ æ ŋ k
 shank	ʃʰ ɛ̃ ŋ k
 shape	ʃ e ɪ̯ p̚
 shard	ʃ ɑ ɹ d
@@ -4557,6 +4681,7 @@ shrag	ʃ ɹʷ ɛ ə̯ ɡ
 shrank	ʃ ɹʷ e ɪ̯ ŋ k
 shrank	ʃ ɹʷ ɛ̃ ŋ k
 shrink	ʃʰ ɹʷ ɪ ŋ k
+shrub	ʃʰ ɹʷ ʌ b
 shrug	ʃ ɹʷ ʌ ɡ
 shrunk	ʃ ɹʷ ʌ ŋ k
 shrunken	ʃʰ ɹʷ ʌ ŋ kʰ n̩
@@ -4592,6 +4717,7 @@ sinful	s ɪ n f l̩
 sing	s i ŋ
 sing	s ɪ ŋ
 sing	s ɪ̝ ŋ
+singing	s ɪ ŋ ɪ ŋ
 sinner	s ɪ n ɚ
 sinner	s ɪ n ɹ̩
 sir	s ɚ
@@ -4605,6 +4731,7 @@ sixth	s ɪ k s t̪
 sixth	s ɪ k t̪
 sixth	s ɪ k θ
 skank	s k e ɪ̯ ŋ k
+skank	s k æ ŋ k
 skank	s k ɛ̃ ŋ k
 skanker	s k e ɪ̯ ŋ k ɚ
 skanker	s k e ɪ̯ ŋ k ɹ̩
@@ -4613,6 +4740,7 @@ skanker	s k æ ŋ k ɹ̩
 skanker	s k ɛ̃ ŋ k ɚ
 skanker	s k ɛ̃ ŋ k ɹ̩
 skanky	s k e ɪ̯ ŋ k ɪ i̯
+skanky	s k æ ŋ k ɪ i̯
 skanky	s k ɛ̃ ŋ k ɪ i̯
 skeletal	s k ɛ l ə ɾ l̩
 skeletal	s k ɛ l ə ɾ ə l
@@ -4635,8 +4763,10 @@ slam	s l e ə̯ m
 slam	s l æ m
 slamming	s l ɛ ə m ɪ ŋ
 slang	s l e ɪ̯ ŋ
+slang	s l æ ŋ
 slang	s l ɛ̃ ŋ
 slank	s l e ɪ̯ ŋ k
+slank	s l æ ŋ k
 slank	s l ɛ̃ ŋ k
 slaten	s l e ɪ t n̩
 slaughter	s l ɑ ɾ ɚ
@@ -4685,9 +4815,12 @@ soulless	s o ʊ ɫ l ə s
 sound	s a ʊ̯ n d
 sound	s æ ʊ̯ n d
 spam	s p e ə m
+spangle	s p æ ŋ ɡ l̩
 spank	s p e ɪ̯ ŋ k
+spank	s p æ ŋ k
 spank	s p ɛ̃ ŋ k
 spanking	s p e ɪ̯ ŋ kʰ ɪ ŋ
+spanking	s p æ ŋ kʰ ɪ ŋ
 spanking	s p ɛ̃ ŋ kʰ ɪ ŋ
 spanner	s p e ə̯ n ɚ
 spanner	s p ɛ ə̯ n ɚ
@@ -4718,7 +4851,6 @@ splinter	s p l̥ ɪ ɾ̃ ɚ
 splinter	s p l̥ ɪ ɾ̃ ɹ̩
 splitter	s p l ɪ ɾ ɚ
 spoofing	s p u̟ f ɪ̃ ŋ
-spoon	s p ʊ u̯ n
 sport	s p o ɹ ʔ
 sportive	s p o ɹ tʰ ɪ v
 sportive	s p o ɹ ɾ ɪ v
@@ -4744,6 +4876,7 @@ standardise	s t æ n d ə ɹ d a ɪ z
 standardization	s t ɛ ə n d ɚ d ə z e ɪ ʃ n̩
 standardization	s t ɛ ə n d ɚ d ɪ z e ɪ ʃ n̩
 standardize	s t ɛ ə n d ɚ d a ɪ z
+standby	s t æ n d b a ɪ̯
 standstill	s t ɛ ə n d s t ɪ ɫ
 standstill	s t ɛ ə n s t ɪ ɫ
 stang	s t e ɪ̯ ŋ
@@ -4807,6 +4940,8 @@ strand	s t ɹ̝̊ʷ ɛ ə̯ n d
 strand	s t̠ ɹ̠̊ ˔ʷ æ n d
 strange	s t ɹ e ɪ n d͡ʒ
 strangle	s t ɹ̝̊ʷ e ɪ̯ ŋ ɡ ə l
+strangle	s t ɹ̝̊ʷ æ ŋ ɡ l̩
+strangle	s t ɹ̝̊ʷ æ ŋ ɡ ə l
 strangle	s t ɹ̝̊ʷ ɛ̃ ŋ ɡ ə l
 strangle	s t̠ ɹ̠̊ ˔ʷ e ɪ̯ ŋ ɡ l̩
 strangle	s t̠ ɹ̠̊ ˔ʷ ɛ̃ ŋ ɡ l̩
@@ -4890,9 +5025,7 @@ summer	s ʌ m ɚ
 summer	s ʌ m ɹ̩
 super	s ʉ u̯ p ɚ
 supercombinator	s uː p ɚ k ɑ m b ɪ n e ɪ ɾ ɚ
-superficial	s ʊ u̯ p ɚ f ɪ ʃ ə l
-superficial	s ʊ u̯ p ɹ̩ f ɪ ʃ l̩
-supply	s ʌ pʰ ɫ a ɪ
+supply	s ə pʰ l a ɪ̯
 support	s ə pʰ o̞ ɹ t
 suppose	s p o ʊ z
 suppose	s ə pʰ o ʊ z
@@ -4913,8 +5046,10 @@ suture	s ʊ u̯ t͡ʃ ɹ̩
 swag	s w e ɪ̯ ɡ
 swallow	s w ɑ l o ʊ̯
 swang	s w e ɪ̯ ŋ
+swang	s w æ ŋ
 swang	s w ɛ̃ ŋ
 swank	s w e ɪ̯ ŋ k
+swank	s w æ ŋ k
 swank	s w ɛ̃ ŋ k
 sweaty	s w ɛ ɾ i
 sweeten	s w iː t n̩
@@ -4963,6 +5098,9 @@ talmbout	t ɔ ʔ m b o ʊ̯ t
 tampon	tʰ æ m p ɑ n
 tan	t ɛ ə n
 tandem	t ɛ ə n d ə m
+tang	tʰ æ ŋ
+tangle	t æ ŋ ɡ l̩
+tangle	t æ ŋ ɡ ə l
 tangle	tʰ e ɪ̯ ŋ ɡ l̩
 tangle	tʰ e ɪ̯ ŋ ɡ ə l
 tangle	tʰ ɛ̃ ŋ ɡ l̩
@@ -4973,6 +5111,8 @@ tango	tʰ æ̝ ŋ ɡ ɔ ʊ̯
 tango	tʰ ɛ̃ ŋ ɡ o ʊ̯
 tank	tʰ e ɪ̯ ŋ k
 tank	tʰ ɛ̃ ŋ k
+tankie	tʰ æ ŋ k i
+tanky	tʰ æ ŋ k i
 tantamount	t ɛ ə n t ə m a ʊ n t
 tap	tʰ æ p
 tape	tʰ e ɪ̯ p
@@ -5032,20 +5172,29 @@ terrible	t ɛ ɹ ə b l̩
 terrible	t ɛ ɹ ɪ b l̩
 test	tʰ ɛ s t
 testable	tʰ ɛ s t ə b l̩
+testing	tʰ ɛ s t ɪ ŋ
 tests	tʰ ɛ s s
 tests	tʰ ɛ s t̚ s
 than	ð n̩
+thang	θ æ ŋ
+thank	ð æ ŋ k
 thankful	ð e ɪ̯ ŋ k f l̩
 thankful	ð e ɪ̯ ŋ k f ə l
+thankful	ð æ ŋ k f l̩
+thankful	ð æ ŋ k f ə l
 thankful	ð ɛ̃ ŋ k f l̩
 thankful	ð ɛ̃ ŋ k f ə l
 thankful	θ e ɪ̯ ŋ k f l̩
 thankful	θ e ɪ̯ ŋ k f ə l
+thankful	θ æ ŋ k f l̩
+thankful	θ æ ŋ k f ə l
 thankful	θ ɛ̃ ŋ k f l̩
 thankful	θ ɛ̃ ŋ k f ə l
 thanks	ð e ɪ̯ ŋ k s
+thanks	ð æ ŋ k s
 thanks	ð ɛ̃ ŋ k s
 thanks	θ e ɪ̯ ŋ k s
+thanks	θ æ ŋ k s
 thanks	θ ɛ̃ ŋ k s
 that	d ä
 that	d ä ʔ
@@ -5112,13 +5261,13 @@ thumb	θ ʌ̈ m
 thy	ð a ɪ̯
 thymotic	θ a ɪ m ɑ ɾ ɪ k
 tidbit	tʰ ɪ d̚ b ɪ t̚
-tide	tʰ aː d
 tied	tʰ aː d
 tiger	t ʌ ɪ ɡ ɚ
 tighten	tʰ a ɪ̯ t n̩
 tighten	tʰ a ɪ̯ ʔ n̩
 timber	t ɪˑ m b ɚː
 time	tʰ a ɪ̯ m
+time	tʰ aː m
 tin	tʰ ɪ n
 tinder	tʰ ɪ̟ n d ɚ
 tinder	tʰ ɪ̟ n d ɹ̩
@@ -5207,16 +5356,22 @@ tramp	t ɹ e ə̯ m p
 tramp	t ɹ ɛ ə̯ m p
 tranny	t ɹ e ə̯ n i
 tranq	t ɹ̝̊ʷ e ɪ̯ ŋ k
+tranq	t ɹ̝̊ʷ æ ŋ k
 tranq	t ɹ̝̊ʷ ɛ̃ ŋ k
 tranq	t̠ ɹ̠̊ ˔ʷ e ɪ̯ ŋ k
+tranq	t̠ ɹ̠̊ ˔ʷ æ ŋ k
 tranq	t̠ ɹ̠̊ ˔ʷ ɛ̃ ŋ k
 tranquil	t ɹ̝̊ʷ e ɪ̯ ŋ kʰ w̥ ɪ l
+tranquil	t ɹ̝̊ʷ æ ŋ kʰ w̥ ɪ l
 tranquil	t ɹ̝̊ʷ ɛ̃ ŋ kʰ w̥ ɪ l
 tranquil	t̠ ɹ̠̊ ˔ʷ e ɪ̯ ŋ kʰ w̥ ɪ l
+tranquil	t̠ ɹ̠̊ ˔ʷ æ ŋ kʰ w̥ ɪ l
 tranquil	t̠ ɹ̠̊ ˔ʷ ɛ̃ ŋ kʰ w̥ ɪ l
 tranquilize	t ɹ̝̊ʷ e ɪ̯ ŋ k w ɪ l a ɪ̯ z
+tranquilize	t ɹ̝̊ʷ æ ŋ k w ɪ l a ɪ̯ z
 tranquilize	t ɹ̝̊ʷ ɛ̃ ŋ k w ɪ l a ɪ̯ z
 tranquilize	t̠ ɹ̠̊ ˔ʷ e ɪ̯ ŋ k w ɪ l a ɪ̯ z
+tranquilize	t̠ ɹ̠̊ ˔ʷ æ ŋ k w ɪ l a ɪ̯ z
 tranquilize	t̠ ɹ̠̊ ˔ʷ ɛ̃ ŋ k w ɪ l a ɪ̯ z
 transcript	t ɹ ɛ ə n s k ɹ ɪ p t
 transcript	t ʃ ɹʷ æ n s k ɹʷ ɪ p̚ t
@@ -5275,6 +5430,8 @@ trite	t ɹ ʌ ɪ t
 tritone	t̠ ɹ̠̊ ˔ʷ a ɪ tʰ o ʊ̯ n
 tritone	t̠͡ʃ ɹ̠̊ ˔ʷ ä ɪ tʰ o ʊ̯ n
 triumph	t̠ʰ ɹʷ a ɪ̯ ə ɱ f
+troopie	t ɾ ʉː p i̝
+troopie	t͡ʃ ɹ ʉː p i̝
 trouble	t̠͡ɹ̠̊ ˔ ɐ b ɫ̩
 trouble	t̠͡ɹ̠̊ ˔ ɜ b ɫ̩
 trouble	t͡ʃ ɹ ɐ b ɫ̩
@@ -5296,6 +5453,7 @@ try	t͡ʃ ɹ a ɪ̯
 tsk	ᵏǀ
 tss	t͡sːː
 tucker	tʰ ʌ k ɚ
+tug	tʰ ɜ ɡ
 tug	tʰ ʌ ɡ
 turmeric	tʰ u m ɚ ɪ k
 turmeric	tʰ ɝ m ɚ ɪ k
@@ -5311,12 +5469,16 @@ tutorial	tʰ ʊ u̯ t o ɹ i ə l
 tutorial	tʰ ʊ u̯ t ɔ ɹ i ə l
 twain	tʰ w̥ e ɪ n
 twang	tʰ w e ɪ̯ ŋ
+twang	tʰ w æ ŋ
 twang	tʰ w ɛ̃ ŋ
 twangle	tʰ w e ɪ̯ ŋ ɡ l̩
 twangle	tʰ w e ɪ̯ ŋ ɡ ə l
+twangle	tʰ w æ ŋ ɡ l̩
+twangle	tʰ w æ ŋ ɡ ə l
 twangle	tʰ w ɛ̃ ŋ ɡ l̩
 twangle	tʰ w ɛ̃ ŋ ɡ ə l
 twank	tʰ w e ɪ̯ ŋ k
+twank	tʰ w æ ŋ k
 twank	tʰ w ɛ̃ ŋ k
 twat	tʰ w̥ ɑ t
 tweet	tʰ w ɪ i̯ t
@@ -5403,6 +5565,7 @@ unnerstands	ɜ ɽ̃ ɻ s t æ n z
 unnerstood	ɜ ɽ̃ ɻ s t ʊ d̚
 unremarkable	ʌ n ɹ ɪ m ɑ ɹ k ə b ɫ̩
 unrequited	ʌ n ɹ ɪ k w a ɪ ɾ ɪ d
+untenable	ʌ n t ɛ n ə b l̩
 untrustworthy	ʌ n t ɹ ʌ s t w ɝ ð i
 unutterable	ʌ n ʌ ɾ ɚ ɪ̈ b l̩
 up	ʊ p
@@ -5433,6 +5596,7 @@ validity	v ə l ɪ ɾ ɪ ~ ə ɾ i
 vampire	v ɛ̃ ə̯̃ m p a ɪ ɚ
 vanguard	v ɛ ə n ɡ ɑ ɹ d
 vanquish	v e ɪ̯ ŋ kʰ w̥ ɪ ʃ
+vanquish	v æ ŋ kʰ w̥ ɪ ʃ
 vanquish	v ɛ̃ ŋ kʰ w̥ ɪ ʃ
 vantage	v ɛ ə n t ɪ d͡ʒ
 variable	v æ ɹ i ə b l̩
@@ -5440,6 +5604,7 @@ variable	v ɛ ɹ i ə b l̩
 varsity	v ɑ ɹ s ɪ ɾ i
 vegetable	v ɛ d͡ʒ t ə b ɫ̩
 vegetables	v ɛ d͡ʒ t ə b ɫ̩ z
+veld	v ɛ ɫ t
 vendetta	v ɛ n d ɛ ɾ ə
 verbal	v ɝ b ɫ̩
 verifiable	v ɛ ɹ f a ɪ ə b ɫ̩
@@ -5452,12 +5617,16 @@ veteran	v ɛ t̬ ə ɹ ə n
 veteran	v ɛ ɾ ə ɹ ə n
 veto	v i tʰ o ʊ
 veto	v i ɾ o ʊ
+via	v a ɪ̯ ə
+via	v ɪ i̯ ə
 vibrator	v a ɪ̯ b ɹ e ɪ̯ ɾ ɚ
 vicissity	v a ɪ s ɪ s ɨ t i
 vicissity	v ɪ s ɪ s ɨ t i
 victory	v ɪ k t ɚ i
 victuals	v ɪ t ɫ̩ z
 vindicate	v ɪ n d ɪ kʰ e ɪ̯ t
+vindicator	v ɪ n d ɪ kʰ e ɪ̯ tʰ ɚ
+vindicator	v ɪ n d ɪ kʰ e ɪ̯ tʰ ɹ̩
 vine	v a ɪ̯ n
 vinegar	v ɪ̟ n ə ɡ ɚ
 vinegar	v ɪ̟ n ə ɡ ɹ̩
@@ -5526,6 +5695,7 @@ water	w ɑ ɾ ɚ
 water	w ɔ ɾ ɚ
 water	w ʊ ɾ ɚ
 wattle	w ɑ ɾ l̩
+way	w eː
 weak	w ɪ i k
 wean	w eː n
 wean	w ɪ i̯ n
@@ -5547,6 +5717,7 @@ westside	w ɛ s s a ɪ d
 westside	w ɛ s t s a ɪ d
 wetter	w ɛ ɾ ɚ
 wetting	w ɛ ɾ ɪ ŋ
+whang	w æ ŋ
 wharf	ʍ ɔ ɹ f
 wharfage	w o ɹ f ɪ d͡ʒ
 wharfage	w ɔ ɹ f ɪ d͡ʒ
@@ -5558,6 +5729,8 @@ what're	w ʌ ɾ ɚ
 whatev	w ʌ ɾ ɛ v
 whatever	w ʌ ɾ ɛ v ɚ
 whatevs	w ə ɾ ɛ v z
+wheat	w ɪ i̯ t
+wheel	w ɪ i̯ l
 wheeze	w iː z
 wheeze	ʍ iː z
 whelk	ʍ ɛ l k
@@ -5584,10 +5757,14 @@ while	w a ɪ l
 while	ʍ a ɪ l
 whimper	w ɪ m pʰ ɚ
 whimper	w̥ ɪ m pʰ ɚ
+whine	w a ɪ̯ n
 whisky	w ɪ s k i
 whisky	ʍ ɪ s k i
+whistle	w ɪ s l̩
+whistling	w ɪ s l ɪ ŋ
 whit	w ɪ t
 whit	ʍ ɪ t
+white	w a ɪ̯ t
 whiten	h w a ɪ̯ t n̩
 whiten	h w a ɪ̯ ʔ n̩
 whiten	w a ɪ̯ t n̩
@@ -5610,6 +5787,7 @@ wholly	h ɔ ɫ i
 wholly	h ɔ ɫ l i
 whomperjawed	w ɑ̃ m p ɚ d͡ʒ ɑ ɒ̯ d
 whuddup	w ʌ ɾ ʌ p
+why	w a ɪ̯
 why	w̥ aː
 why	ʍ aː
 wicker	w ɪ k ɚ
@@ -5674,6 +5852,8 @@ wound	w æ ʊ̯ n d
 wrake	ɹ e ɪ̯ kʰ
 wrangle	ɹʷ e ɪ̯ ŋ ɡ l̩
 wrangle	ɹʷ e ɪ̯ ŋ ɡ ə l
+wrangle	ɹʷ æ ŋ ɡ l̩
+wrangle	ɹʷ æ ŋ ɡ ə l
 wrangle	ɹʷ ɛ̃ ŋ ɡ l̩
 wrangle	ɹʷ ɛ̃ ŋ ɡ ə l
 wrangler	ɹʷ e ɪ̯ ŋ ɡ l ɚ
@@ -5702,8 +5882,10 @@ ya	j ɑː ˨˦
 yam	j e ə m
 yam	j ɛ ə m
 yang	j e ɪ̯ ŋ
+yang	j æ ŋ
 yang	j ɛ̃ ŋ
 yank	j e ɪ̯ ŋ k
+yank	j æ ŋ k
 yank	j ɛ̃ ŋ k
 yard	j ɑ ɹ d
 yatt	j a t
