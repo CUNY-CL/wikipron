@@ -27,7 +27,7 @@ Adedure	ā d é d ū ɾ ē
 Adedẹwẹ	ā d é d ɛ̀ w ɛ́
 Adefunkẹ	ā d é f ṹ k ɛ́
 Adegbamigbe	ā d é ɡ͡b à m ĩ́ ɡ͡b é
-Adegbemibu	ā d é è b ú ɡ͡b é m ĩ̄ b ú
+Adegbemibu	ā d é ɡ͡b é m ĩ̄ b ú
 Adeikẹ	ā d é ì k ɛ́
 Adejugbe	ā d é d͡ʒ ù ɡ͡b é
 Adejuyigbe	ā d é è d͡ʒ ū j ì ɡ͡b é
@@ -273,6 +273,7 @@ Gẹẹsi	ɡ ɛ̀ ɛ́ s ì
 H	h
 H	h í
 Habakuku	h á b á k ú k ù
+Halowiini	h ā l ō w í ì n ì
 I	i
 I	í
 Ibadan	ì b à d ã̀
@@ -354,7 +355,7 @@ Irosun	ì ɾ ō s ũ̀
 Iroyinogunkiitan	ì ɾ ò j ĩ̀ ō ɡ ũ̄ k ì í t ã́
 Irẹtẹ	ì ɾ ɛ̀ t ɛ̀
 Irẹtẹ	ì ɾ ɛ̄ t ɛ̀
-Isaba	ì s ā b à
+Isaba	ì s á b ā
 Isiaka	ī s í á k à
 Isikiẹli	ì s í k í ɛ́ l ì
 Isirẹli	í s í ɾ ɛ́ l ì
@@ -662,6 +663,9 @@ Yisa	j í s á
 Yoruba	j ō ɾ ù b á
 Yukireeni	j ū k í ɾ é è n ì
 Yuroopu	j ú ɾ ó ò k͡p ù
+a	a
+a	á
+a	ā
 aa	à á
 aa	á á
 aadọrin	à á d ɔ́ꜜ ɾ ĩ̄
@@ -737,7 +741,6 @@ abọde	à b ɔ̀ d è
 abọde	à b ɔ̀ d é
 abọgibọpẹ	ā b ɔ̄ ɡ ī b ɔ̀ k͡p ɛ̀
 abọriṣa	ā b ɔ̀ ɾ ì ʃ à
-achọ	ā t͡ʃ ɔ̄
 ada	à d á
 ada	ā d à
 adaba	à d à b à
@@ -747,6 +750,7 @@ adagba	ā d ā ɡ͡b ā
 adagun	ā d á ɡ ṹ
 adahunṣe	ā d á h ũ̄ ʃ ē
 adaja	à d á d͡ʒ à
+adajọ	ā d á d͡ʒ ɔ́
 adan	à d ã́
 adanida	à d á n ĩ̄ d á
 adanida	ā d á n ĩ̄ d á
@@ -773,6 +777,7 @@ adun	ā d ũ̀
 adunmadẹẹkẹẹ	ā d ũ̀ m á d ɛ̀ ɛ́ k ɛ̀ ɛ́
 adura	à d ú ɾ à
 adẹrupọkọ	ā d ɛ́ ɾ ù k͡p ɔ̄ k ɔ̀
+adẹtẹ	ā d ɛ́ t ɛ̀
 adịn	à d ɪ̃̀
 adọdọ	ā d ɔ̀ d ɔ́
 afaa	à f á à
@@ -923,6 +928,7 @@ aikaragba	à í k à ɾ à ɡ͡b á
 aike	à ì k è
 aike	à í k é
 ailee	à í l è é
+aini	à ì n ĩ́
 ainisuuru	à ì n ĩ́ s ù ú ɾ ù
 ainitẹẹlọrun	à ì n ĩ́ꜜ t ɛ́ l ɔ́ ɾ ũ̀
 ainọn	à í n ɔ̃́
@@ -1082,6 +1088,7 @@ alase	ā l á s è
 alatagba	ā l á t ā ɡ͡b à
 alatilẹyin	ā l á t ì l ɛ́ j ĩ̀
 alawada	ā l á w à d à
+alawo	ā l á w ō
 alaye	à l à j é
 alaye	ā l á j é
 alaṣẹrẹ	ā l á ʃ ɛ̀ ɾ ɛ́
@@ -1124,6 +1131,7 @@ alẹ	ā l ɛ́
 alẹde	ā l ɛ̀ d ē
 alọ	à l ɔ́
 amala	à m à l à
+amesiere	à m é s j è ɾ é
 ami	à m ĩ̀
 ami	à m ĩ́
 ami	ā m ĩ́
@@ -1400,8 +1408,14 @@ baali	b á á l ì
 baaluu	b à à l ú ù
 baalẹ	b ā á l ɛ̀
 baara	b á á ɾ à
+baba	b à b à
+baba	b à b á
+baba	b á b à
+baba	b á b á
+baba	b ā b ā
 babaganran	b à b à ɡ ã̄ ɾ ã̄
 babalawo	b ā b ā l á w ō
+babalaṣẹ	b ā b ā l á ʃ ɛ̄
 babalooṣa	b ā b ā l ó ò ʃ à
 babaloriṣa	b ā b ā l ó ɾ ì ʃ à
 baibai	b à ì b à ì
@@ -1447,7 +1461,9 @@ bode	b ō d è
 bojuboju	b ō d͡ʒ ú b ō d͡ʒ ú
 bora	b ó ɾ ā
 bora	b ō ɾ ā
+bori	b ō ɾ í
 boya	b ó j á
+bu	b ù
 buaya	b ù á j à
 buba	b ù b á
 buburu	b ú b ū ɾ ú
@@ -1498,8 +1514,10 @@ dabira	d á b í ɾ à
 dada	d à d ā
 dafa	d á f á
 dagba	d à ɡ͡b à
+dahun	d á h ũ̀
 daji	d á d͡ʒ ì
 daju	d á d͡ʒ ú
+dajọ	d á d͡ʒ ɔ́
 dakun	d á k ũ̄
 damira	d ā m ĩ̄ ɾ ā
 dan	d ã́
@@ -1518,6 +1536,8 @@ darandaran	d á ɾ ã̀ d á ɾ ã̀
 darandaran	d ā ɾ ã̄ d ā ɾ ã̄
 dawa	d á w à
 dawati	d à w á t ì
+de	d è
+de	d é
 dede	d è d ē
 dede	d ē d ē
 dedere	d è d è ɾ é
@@ -1564,6 +1584,7 @@ dunbu	d ú ŋ́ b ú
 dundun	d ũ̀ d ṹ
 duniyan	d ú n ĩ́ j ã̀
 duo	d ú ó
+dupẹ	d ú k͡p ɛ́
 duro	d ú ɾ ó
 duuru	d ù ù ɾ ù
 duọọsi	d ú ɔ́ ɔ̀ s ì
@@ -1573,11 +1594,16 @@ dẹdodẹdo	d ɛ̄ d ò d ɛ̄ d ò
 dẹdẹrẹkun	d ɛ̀ d ɛ̀ ɾ ɛ́ k ʊ̃́
 dẹdẹrẹkun	d ɛ̀ d ɛ̀ ɾ ɛ̄ k ʊ̃̀
 dẹn	d ɛ̃́
+dẹtẹ	d ɛ́ t ɛ̀
 dọ	d ɔ̀
 dọ	d ɔ́
 dọbalẹ	d ɔ̀ b á l ɛ̀
 dọla	d ɔ́ l à
 dọti	d ɔ̀ t í
+e	e
+e	é
+e	ē
+ebi	ē b ī
 ebibo	è b í b ó
 ebiripo	è b ì ɾ ì k͡p ò
 ebute	è b ú t é
@@ -1860,6 +1886,7 @@ fẹran	f ɛ́ ɾ ã̀
 fọ	f ɔ̀
 fọ	f ɔ́
 fọfọ	f ɔ́ f ɔ́
+fọju	f ɔ́ d͡ʒ ú
 fọn	f ɔ̃̀
 fọn	f ɔ̃́
 fọn	f ɔ̃̄
@@ -2058,6 +2085,9 @@ hẹrimọ	h ɛ̀ ɾ ì m ɔ̃̀
 họ	h ɔ̀
 họ	h ɔ́
 họ	h ɔ̄
+i	i
+i	í
+i	ī
 iaye	ī á j é
 iba	ì b à
 iba	ì b á
@@ -2097,6 +2127,7 @@ iboji	ī b ō d͡ʒ ì
 ibomii	ī b ò m ĩ́ ĩ̀
 ibomiran	ī b ò m ĩ́ ɾ ã̀
 iboorun	ì b ō ō ɾ ũ̀
+ibori	ì b ō ɾ í
 iborun	ì b ō ɾ ũ̀
 ibu	ì b ù
 ibu	ì b ú
@@ -2105,6 +2136,7 @@ ibu	ī b ú
 ibukun	ì b ù k ṹ
 ibusun	ī b ù s ũ̀
 ibẹpẹ	ì b ɛ́ k͡p ɛ̄
+ibẹru	ì b ɛ̀ ɾ ù
 ibẹrẹ	ì b ɛ̀ ɾ ɛ̀
 ibọn	ì b ɔ̃̄
 ibọn	ī b ɔ̃́
@@ -2121,6 +2153,7 @@ idagbasoke	ì d à ɡ͡b à s ó k è
 idahun	ì d á h ũ̀
 idaji	ì d á d͡ʒ í
 idaji	ì d ā d͡ʒ ì
+idajọ	ì d á d͡ʒ ɔ́
 idalẹ	ì d á l ɛ̀
 idameje	ì d á m éꜜ d͡ʒ ē
 idamẹfa	ì d á m ɛ́ f à
@@ -2249,6 +2282,7 @@ ijinlẹ	ì d͡ʒ ĩ̄ l ɛ̀
 ijiroro	ì d͡ʒ í ɾ ò ɾ ò
 ijo	ī d͡ʒ ó
 ijokoo	ì d͡ʒ ó k ò ó
+ijoye	ì d͡ʒ ò j è
 iju	ì d͡ʒ ū
 iju	ī d͡ʒ ù
 ijẹbu	ì d͡ʒ ɛ̀ b ú
@@ -2457,6 +2491,7 @@ itanna	ì t ã̀ n ã́
 itanna	ì t ã̄ n ã́
 itawe	ì t à w é
 iti	ì t ì
+itiju	ì t ì d͡ʒ ú
 itosi	ì t ò s í
 itẹjade	ì t ɛ̀ d͡ʒ á d ē
 itẹle	ì t ɛ̀ l é
@@ -2494,6 +2529,8 @@ iya	ì j à
 iya	ì j á
 iyaalu	ì j á à l ù
 iyadudu	ì j à d ú d ú
+iyalawo	ì j á l á w ō
+iyalaṣẹ	ì j á l á ʃ ɛ̄
 iyalooṣa	ì j á l ó ò ʃ à
 iyaloriṣa	ì j á l ó ɾ ì ʃ à
 iyalẹnu	ì j à l ɛ́ n ũ̄
@@ -2551,6 +2588,7 @@ iṣẹ	ì ʃ ɛ́
 iṣẹ	ī ʃ ɛ́
 iṣẹda	ì ʃ ɛ̀ d à
 iṣẹda	ì ʃ ɛ̀ d á
+iṣẹgun	ì ʃ ɛ́ ɡ ũ̄
 iṣẹju	ì ʃ ɛ́ d͡ʒ ú
 iṣẹkulumọ	ì ʃ ɛ́ k ù l ù m ɔ̃́
 iṣẹlẹ	ì ʃ ɛ̀ l ɛ̀
@@ -2566,7 +2604,9 @@ ja	d͡ʒ á
 jaa	d͡ʒ á à
 jade	d͡ʒ áꜜ d ē
 jaguda	d͡ʒ à ɡ ù d à
+jagun	d͡ʒ ā ɡ ũ̄
 jagunjagun	d͡ʒ ā ɡ ũ̄ d͡ʒ ā ɡ ũ̄
+jale	d͡ʒ ā l è
 jamba	d͡ʒ à ŋ̀ b á
 jan	d͡ʒ ã̀
 jangiroba	d͡ʒ ā ŋ̄ ɡ ī ɾ ó b à
@@ -2595,10 +2635,12 @@ jiyan	d͡ʒ ī j ã̀
 jiyan	d͡ʒ ī j ã́
 jo	d͡ʒ ò
 jo	d͡ʒ ó
+jogun	d͡ʒ ō ɡ ṹ
 joko	d͡ʒ ò k ó
 jokoo	d͡ʒ óꜜ k ó
 jokujoku	d͡ʒ ò k ú d͡ʒ ò k ú
 jomijoke	d͡ʒ ō m ĩ̄ d͡ʒ ò k è
+joye	d͡ʒ ō j è
 ju	d͡ʒ ù
 juba	d͡ʒ ú b à
 jẹ	d͡ʒ ɛ́
@@ -2616,6 +2658,7 @@ jẹwọ	d͡ʒ ɛ́ w ɔ́
 jẹwọ	d͡ʒ ɛ̄ w ɔ̀
 jọ	d͡ʒ ɔ̀
 jọ	d͡ʒ ɔ̄
+jọba	d͡ʒ ɔ̄ b ā
 k	k
 k	k í
 ka	k à
@@ -2649,6 +2692,7 @@ kan	k ã́
 kan	ꜜk ã̄
 kanafuru	k à n ã́ f ù ɾ ù
 kanga	k ã̀ ɡ ā
+kanju	k ã́ d͡ʒ ú
 kanka	k à ŋ̀ k à
 kankere	k ã̄ k é ɾ é
 kannafuru	k ã̀ n ã́ f ù ɾ ù
@@ -2666,6 +2710,7 @@ karịgbị	k à r ɪ̀ ɡ͡b ɪ̀
 karọọti	k á ɾ ɔ́ ɔ̀ t ì
 katakata	k ā t ā k ā t ā
 katidira	k à t í d í ɾ à
+kawe	k à w é
 kayeefi	k à j é é f ì
 ke	k è
 ke	k é
@@ -2743,6 +2788,7 @@ kukunduku	k ú k ú ŋ̀ d ù k ú
 kulikuli	k ú l í k ú l í
 kulusọ	k ú l ú s ɔ̄
 kumọ	k ù m ɔ̃̀
+kun	k ṹ
 kuna	k ù n ã̀
 kunlekunle	k ũ̄ l é k ũ̄ l é
 kunlẹ	k ṹ l ɛ̀
@@ -2767,6 +2813,7 @@ kuurọju	k ú ù ɾ ɔ́ d͡ʒ ú
 kuurọlẹ	k ú ù ɾ ɔ̀ l ɛ́
 kuuyalẹta	k ú ù j á l ɛ̀ t ā
 kuuṣẹ	k ú ū ʃ ɛ́
+kẹ	k ɛ́
 kẹfa	k ɛ̄ f à
 kẹjọ	k ɛ̄ d͡ʒ ɔ̄
 kẹkẹ	k ɛ̀ k ɛ̀
@@ -2831,6 +2878,7 @@ ladugbo	l á d ū ɡ͡b ó
 laefi	l á è f í
 lafikun	l á f ī k ṹ
 lafun	l á f ṹ
+lagbara	l á ɡ͡b á ɾ ā
 lagbedemeji	l á ɡ͡b ē d ē m é d͡ʒ ì
 lagọlagọ	l ā ɡ ɔ̀ l ā ɡ ɔ̀
 laibiri	l á í b ì ɾ ì
@@ -2989,6 +3037,7 @@ mẹjọ	m ɛ́ꜜ d͡ʒ ɔ̄
 mẹkunnu	m ɛ̀ k ṹ n ũ̀
 mẹkunu	m ɛ̀ k ú n ũ̀
 mẹrin	m ɛ́ꜜ ɾ ĩ̄
+mẹrindinlogun	m ɛ́ ɾ ĩ̀ d ĩ́ l ó ɡ ṹ
 mẹrẹẹrin	m ɛ́ ɾ ɛ̀ ɛ̀ ɾ ĩ̄
 mẹta	m ɛ́ꜜ t ā
 mẹtẹẹta	m ɛ́ t ɛ̀ ɛ̀ t ā
@@ -3073,6 +3122,9 @@ nẹẹn	n ɛ̀ ɛ́
 nẹẹn	n ɛ̀ ɛ̃́
 nị	n ɪ̃̀
 nọmba	n ɔ́ ŋ́ b à
+o	ò
+o	ó
+o	ō
 obeje	ò b è d͡ʒ é
 obeje	ò b é d͡ʒ é
 obele	ò b è l è
@@ -3198,10 +3250,12 @@ ojule	ō d͡ʒ ú l é
 ojulowo	ō d͡ʒ ú l ó w ó
 ojulumọ	ō d͡ʒ ú l ù m ɔ̃̀
 ojumọ	ō d͡ʒ ú m ɔ̃́
+ojupo	ō d͡ʒ ú k͡p ò
 ojurọ	ō d͡ʒ ú ɾ ɔ̀
 ojuti	ō d͡ʒ ú t ì
 oke	ò k è
 okeere	ò k è è ɾ è
+okerekere	ò k è ɾ é k è ɾ é
 okete	ò k é t é
 okeṣiṣi	ò k é ʃ í ʃ í
 okiki	ò k ì k í
@@ -3607,6 +3661,9 @@ raisi	ɾ á ì s ì
 rakunmi	ɾ à k ũ̄ m ĩ́
 rakunmi	ɾ à k ṹ m ĩ́
 ramuramu	ɾ ā m ṹ ɾ ā m ũ̀
+ran	ɾ ã̀
+ran	ɾ ã́
+ran	ɾ ã̄
 ranti	ɾ ã́ t í
 ranṣẹ	ɾ ã́ ʃ ɛ́
 rara	ɾ á ɾ à
@@ -3640,9 +3697,11 @@ rogbodiyan	ɾ ò ɡ͡b ò d ì j ã̀
 roguro	ɾ ó ɡ ù ɾ ò
 roju	ɾ ó d͡ʒ ú
 roju	ɾ ō d͡ʒ ú
+ronu	ɾ ō n ṹ
 ronupiwada	ɾ ō n ṹ k͡p ì w à d à
 roro	ɾ ō ɾ ò
 rorẹ	ɾ ō ɾ ɛ́
+rubọ	ɾ ú b ɔ̄
 run	ɾ ũ̀
 run	ɾ ũ̄
 run	ɾ ṹ
@@ -3653,7 +3712,6 @@ rẹfiri	ɾ ɛ̄ f ī ɾ í
 rẹjẹ	ɾ ɛ́ d͡ʒ ɛ̄
 rẹkorẹko	ɾ ɛ́ k ó ɾ ɛ́ k ó
 rẹn	ɾ ɛ̃̀
-rẹn	ɾ ɛ̃́
 rẹn	ɾ ɛ̃̄
 rẹnfẹnrẹnfẹn	ɾ ɛ̃̄ f ɛ̃́ ɾ ɛ̃̄ f ɛ̃́
 rẹwa	ɾ ɛ̄ w à
@@ -3787,6 +3845,7 @@ ti	t ì
 ti	t í
 ti	t ī
 tii	t í ì
+tiju	t ī d͡ʒ ú
 timitimi	t ì m ĩ̀ t ì m ĩ̀
 timutimu	t ì m ũ̀ t ì m ũ̀
 tin	t ĩ̄
@@ -4015,6 +4074,7 @@ ya	j á
 ya	j ā
 yala	j á l à
 yama	j á m à
+yan	j ã̀
 yanana	j à n ã̀ n ã́
 yangan	j ã̄ ɡ ã̄
 yangi	j ã̄ ɡ í
@@ -4189,6 +4249,7 @@ zẹ	z ɛ̄
 ṣẹda	ʃ ɛ̀ d à
 ṣẹda	ʃ ɛ̀ d á
 ṣẹgi	ʃ ɛ̀ ɡ ī
+ṣẹgun	ʃ ɛ́ ɡ ũ̄
 ṣẹju	ʃ ɛ́ d͡ʒ ú
 ṣẹkẹrẹ	ʃ ɛ̀ k ɛ̀ ɾ ɛ̀
 ṣẹkẹtẹ	ʃ ɛ̀ k ɛ̀ t ɛ́
@@ -4294,8 +4355,8 @@ zẹ	z ɛ̄
 ẹgbẹrun	ɛ̄ ɡ͡b ɛ̀ ɾ ṹ
 ẹgbẹẹgbẹ	ɛ̀ ɡ͡b ɛ̀ ɛ̀ ɡ͡b ɛ́
 ẹgbọn	ɛ̀ ɡ͡b ɔ̃́
-ẹghẹn	ɛ ɣ ɛ̃̄
 ẹghẹn	ɛ̀ ɣ ɛ̃̄
+ẹghẹn	ɛ̄ ɣ ɛ̃̄
 ẹghẹnghẹn	ɛ̄ ɣ ɛ̃̀ ɣ ɛ̃́
 ẹgin	ɛ̀ ɡ ĩ̄
 ẹgunjẹ	ɛ̀ ɡ ṹ d͡ʒ ɛ̄
@@ -4525,7 +4586,7 @@ zẹ	z ɛ̄
 Ọkẹ	ɔ̀ k ɛ́
 Ọkẹrẹ	ɔ̀ k ɛ̀ ɾ ɛ̀
 Ọlaifa	ɔ̄ l á ī f á
-Ọlamiọbọ	ɔ l á m ɪ̃́ ɔ̀ b ɔ́
+Ọlamiọbọ	ɔ̄ l á m ĩ́ ɔ̃̀ b ɔ́
 Ọlatunji	ɔ̄ l á t ṹ d͡ʒ í
 Ọlatẹru	ɔ̄ l á t ɛ́ ɾ ù
 Ọlayinminu	ɔ̄ l á j ĩ̀ m ĩ́ n ũ̀
@@ -4831,7 +4892,6 @@ zẹ	z ɛ̄
 ọrẹ	ɔ̄ ɾ ɛ̄
 ọrịjọ	ɔ̀ ɾ ɪ̀ d͡ʒ ɔ́
 ọrịṣa	ɔ̀ ɾ ɪ̀ ʃ à
-ọrọ	ɔ̀ ɽ ɔ̀
 ọrọ	ɔ̀ ɾ ɔ̀
 ọrọ	ɔ̀ ɾ ɔ́
 ọrọ	ɔ̄ ɾ ɔ̀
@@ -4902,8 +4962,8 @@ zẹ	z ɛ̄
 ọṣọ	ɔ̀ ʃ ɔ́
 ọṣụpa	ɔ̀ ʃ ʊ̀ k͡p á
 ọịṣẹ	ɔ̀ ɪ́ ʃ ɛ́
-ọọ	ɔ ɔ́
 ọọ	ɔ̄ ɔ̀
+ọọ	ɔ̄ ɔ́
 ọọdunrun	ɔ̀ ɔ́ d ṹ ɾ ṹ
 ọọdẹ	ɔ̀ ɔ̀ d ɛ̀
 ọọru	ɔ̀ ɔ́ ɾ ú

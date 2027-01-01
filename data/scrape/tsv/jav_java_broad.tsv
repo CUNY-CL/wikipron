@@ -1,6 +1,4 @@
 ꦄ	a
-ꦄꦂꦗꦸꦤ	a r d͡ʒ u n ɔ
-ꦄꦂꦪ	a r j ɔ
 ꦆꦤ꧀ꦢꦿ	i n d r ɔ
 ꦉꦏ꧀ꦱ	r ə k s ɔ
 ꦉꦕ	r ə t͡ʃ ɔ
@@ -9,6 +7,7 @@
 ꦉꦠꦶ	r ə t i
 ꦉꦠ꧀ꦤ	r ə t n ɔ
 ꦉꦢꦶ	r ə d i
+ꦉꦩꦗ	r ə m ɔ d͡ʒ ɔ
 ꦉꦱꦶ	r ə s i
 ꦉꦱꦶꦏ꧀	r ə s ɪ ʔ
 ꦉꦱ꧀ꦩꦶ	r ə s m i
@@ -40,6 +39,7 @@
 ꦏꦕꦏ꧀	k aː t͡ʃ aː ʔ
 ꦏꦕꦥꦸꦫꦶ	k a t͡ʃ a p u r i
 ꦏꦕꦸꦁ	k a t͡ʃ u ŋ
+ꦏꦗꦶ	k a d͡ʒ i
 ꦏꦚ꧀ꦕꦶꦁ	k a n t͡ʃ ɪ ŋ
 ꦏꦛꦶꦭ꧀	k a ʈ ɪ l
 ꦏꦝꦸꦁ	k a ɖ u ŋ
@@ -92,7 +92,6 @@
 ꦏꦶꦢꦸꦁ	k i d ʊ ŋ
 ꦏꦶꦱ꧀ꦩ	k ɪ s m ɔ
 ꦏꦸꦕꦸꦂ	k u t͡ʃ ʊ r
-ꦏꦸꦛ	k u ʈ a
 ꦏꦸꦢꦸ	k u d u
 ꦏꦸꦤ	k u n ɔ
 ꦏꦸꦤ꧀ꦝ	k ʊ n ɖ a
@@ -131,6 +130,7 @@
 ꦏꦼꦠꦼꦩꦸ	k ə t ə m u
 ꦏꦼꦢꦃ	k ə d a h
 ꦏꦼꦤ	k ə n ɔ
+ꦏꦼꦤꦺꦏꦼꦂ	k ə n e k ə r
 ꦏꦼꦤ꧀ꦛꦁ	k ə n ʈ a ŋ
 ꦏꦼꦤ꧀ꦝꦭꦶ	k ə n ɖ a l i
 ꦏꦼꦤ꧀ꦝꦸꦫꦶ	k ə n ɖ u r i
@@ -173,30 +173,35 @@
 ꦒꦗꦶꦃ	ɡ a d͡ʒ ɪ h
 ꦒꦚꦁ	ɡ a ɲ a ŋ
 ꦒꦚ꧀ꦗ	ɡ a n d͡ʒ ɔ
+ꦒꦝꦸꦁ	ɡ a ɖ ʊ ŋ
 ꦒꦝꦸꦃ	ɡ a ɖ u h
+ꦒꦢ	ɡ ɔ d ɔ
 ꦒꦤ	ɡ ɔ n ɔ
 ꦒꦤ꧀ꦝꦺꦏ꧀	ɡ a n ɖ ɛ ʔ
 ꦒꦤ꧀ꦠꦶ	ɡ a n t i
+ꦒꦤ꧀ꦢ	ɡ ɔ n d ɔ
 ꦒꦧꦃ	ɡ a b a h
 ꦒꦩꦼꦭꦤ꧀	ɡ a m ə l a n
 ꦒꦩꦼꦭ꧀	ɡ a m ə l
 ꦒꦩ꧀ꦥꦁ	ɡ a m p a ŋ
 ꦒꦫꦶꦱꦤ꧀	ɡ a r i s a n
 ꦒꦭꦸꦃ	ɡ a l u h
-ꦒꦮ	ɡ ɔ w ɔ
 ꦒꦸꦝꦼꦒ꧀	ɡ u ɖ ə k
 ꦒꦸꦤ	ɡ u n ɔ
 ꦒꦸꦭ	ɡ u l ɔ
 ꦒꦸꦮ	ɡ u w ɔ
 ꦒꦺꦒꦺꦂ	ɡ ɛ ɡ ɛ r
 ꦒꦺꦥꦺꦁ	ɡ ɛ p ɛ ŋ
+ꦒꦺꦴꦠꦺꦴꦁ	ɡ o t̪ ɔ ŋ
 ꦒꦺꦴꦫ	ɡ o r ɔ
 ꦒꦼꦊꦩ꧀	ɡ ə l ə m
 ꦒꦼꦒꦤ	ɡ ə ɡ ɔ n ɔ
 ꦒꦼꦒꦼꦂ	ɡ ə ɡ ə r
 ꦒꦼꦝꦺꦒ꧀	ɡ ə ɖ ɛ ɡ
 ꦒꦼꦣꦺꦴꦁ	ɡ ə ɖ ɔ ŋ
+ꦒꦼꦤ꧀ꦛ	ɡ ə n̪ ʈ ɔ
 ꦒꦼꦤ꧀ꦝꦶꦱ꧀	ɡ ə n ɖ ɪ s
+ꦒꦼꦤ꧀ꦢꦩ꧀	ɡ ə n d a m
 ꦒꦼꦫꦃ	ɡ ə r a h
 ꦒꦼꦫꦶꦁ	ɡ ə r i ŋ
 ꦒꦼꦭ	ɡ ə l ɔ
@@ -260,6 +265,7 @@
 ꦗꦒꦧꦪ	d͡ʒ a ɡ ɔ b ɔ j ɔ
 ꦗꦒꦭ꧀	d͡ʒ a ɡ a l
 ꦗꦒꦺꦴ	d͡ʒ a ɡ o
+ꦗꦗꦂ	d͡ʒ a d͡ʒ a r
 ꦗꦠꦶ	d͡ʒ a t i
 ꦗꦢꦃ	d͡ʒ a d a h
 ꦗꦤ꧀ꦠꦸꦁ	d͡ʒ a n t ʊ ŋ
@@ -311,6 +317,7 @@
 ꦠꦠꦤꦤ꧀	t a t a n a n
 ꦠꦠꦱ꧀	t a t a s
 ꦠꦠꦸ	t a t u
+ꦠꦤꦪ	t a n ɔ j ɔ
 ꦠꦤꦶ	t a n i
 ꦠꦤ꧀	t a n
 ꦠꦤ꧀ꦝꦺꦴꦤ꧀	t a n ɖ ɔ n
@@ -328,12 +335,10 @@
 ꦠꦶꦠꦃ	t i t a h
 ꦠꦶꦠꦶ	t i t i
 ꦠꦶꦠꦶꦃ	t i t i h
-ꦠꦶꦤ꧀ꦢꦏ꧀	t ɪ n d a k
 ꦠꦶꦩꦸꦂ	t i m ʊ r
 ꦠꦶꦩ꧀ꦥꦭ꧀	t ɪ m p a l
 ꦠꦶꦩ꧀ꦧꦁ	t ɪ m b a ŋ
 ꦠꦶꦩ꧀ꦧꦔꦤ꧀	t ɪ m b a ŋ a n
-ꦠꦶꦪꦁ	t i j a ŋ
 ꦠꦶꦮꦱ꧀	t i w a s
 ꦠꦶꦮꦶꦏꦿꦩ	t i w i k r ɔ m ɔ
 ꦠꦸꦁꦏꦱ꧀	t ʊ ŋ k a s
@@ -341,8 +346,10 @@
 ꦠꦸꦒꦸ	t u ɡ u
 ꦠꦸꦒꦸꦂ	t ʊ ɡ ʊ r
 ꦠꦸꦒꦼꦭ꧀	t u ɡ ə l
+ꦠꦸꦗꦸ	t u d͡ʒ u
 ꦠꦸꦠꦸꦂ	t u t ʊ r
 ꦠꦸꦠꦸꦥ꧀	t u t u p
+ꦠꦸꦠ꧀	t̪ ʊ t̪̚
 ꦠꦸꦤꦁ	t u n a ŋ
 ꦠꦸꦤ꧀ꦝ	t u n ɖ ɔ
 ꦠꦸꦤ꧀ꦠꦱ꧀	t ʊ n t a s
@@ -439,9 +446,11 @@
 ꦥꦛꦺꦴꦏ꧀	p a ʈ ɔ ʔ
 ꦥꦝꦱ꧀	p a ɖ a s
 ꦥꦝꦸꦏꦸꦲꦤ꧀	p a d u k u h a n
+ꦥꦠꦃ	p a t̪ a h
 ꦥꦠꦏ	p a t ɔ k ɔ
 ꦥꦠꦶꦁꦒꦶ	p a t i ŋ ɡ i
 ꦥꦠꦶꦏ꧀	p a t ɪ ʔ
+ꦥꦠꦸꦠ꧀	p a t̪ ʊ t̪̚
 ꦥꦠꦼꦩ꧀ꦧꦪꦤ꧀	p a t ə m b a j a n
 ꦥꦠꦿ	p ɔ t r ɔ
 ꦥꦢ	p ɔ d ɔ
@@ -481,6 +490,7 @@
 ꦥꦶꦠꦸ	p i t u
 ꦥꦶꦠꦸꦁ	p i t ʊ ŋ
 ꦥꦶꦠ꧀	p ɪ t
+ꦥꦶꦢꦤ	p i d ɔ n ɔ
 ꦥꦶꦤ꧀ꦠ	p ɪ n t ɔ
 ꦥꦶꦤ꧀ꦠꦼꦂ	p ɪ n t ə r
 ꦥꦸꦁꦒꦮ	p ʊ ŋ ɡ ɔ w ɔ
@@ -546,6 +556,7 @@
 ꦧꦏꦸ	b a k u
 ꦧꦏꦸꦭ꧀	b a k ʊ l
 ꦧꦏ꧀	b a k
+ꦧꦒ	b ɔ ɡ ɔ
 ꦧꦒꦸꦱ꧀	b a ɡ ʊ s
 ꦧꦒꦺꦴꦁ	b a ɡ ɔ ŋ
 ꦧꦒꦺꦴꦔꦤ꧀	b a ɡ ɔ ŋ a n
@@ -600,12 +611,14 @@
 ꦧꦸꦩꦶ	b u m i
 ꦧꦸꦩ꧀ꦧꦸ	b u m b u
 ꦧꦸꦭꦸꦱ꧀	b u l ʊ s
+ꦧꦸꦭꦺ	b u l e
 ꦧꦸꦮꦤ	b u w ɔ n ɔ
 ꦧꦸꦱꦏ꧀	b u s a k
 ꦧꦸꦱꦤ	b u s ɔ n ɔ
 ꦧꦺꦗꦶ	b ɛ d͡ʒ i
 ꦧꦺꦧꦺꦏ꧀	b ɛ b ɛ k
 ꦧꦺꦪ	b e j a
+ꦧꦺꦭ	b e l a
 ꦧꦺꦴꦁ	w ɔ ŋ
 ꦧꦺꦴꦒ	b o ɡ a
 ꦧꦺꦴꦗꦺꦴ	b o d͡ʒ o
@@ -644,7 +657,6 @@
 ꦩꦂꦢꦮ	m a r d ɔ w ɔ
 ꦩꦏꦸꦛ	m a k u ʈ ɔ
 ꦩꦒꦁ	m a ɡ a ŋ
-ꦩꦒꦼꦂꦱꦫꦶ	m a ɡ ə r s a r i
 ꦩꦔꦪꦸꦧꦒꦾ	m a ŋ a j u b a ɡ j ɔ
 ꦩꦔꦸ	m a ŋ u
 ꦩꦔꦸꦠ꧀	m a ŋ ʊ t
@@ -671,6 +683,7 @@
 ꦩꦭꦪ	m a l ɔ j ɔ
 ꦩꦭꦶꦁ	m a l ɪ ŋ
 ꦩꦭꦶꦒꦺ	m a l i ɡ e
+ꦩꦮ	m ɔ w ɔ
 ꦩꦱ꧀	m a s
 ꦩꦶꦤ꧀ꦠ	m ɪ n t ɔ
 ꦩꦸꦁ	m u ŋ
@@ -685,6 +698,9 @@
 ꦩꦺꦤꦏ꧀	m e n a k
 ꦩꦺꦴꦁ	m ɔ ŋ
 ꦩꦺꦴꦂ	m ɔ r
+ꦩꦺꦴꦩꦺꦴꦁ	m o m o ŋ
+ꦩꦼꦂꦕꦸ	m ə r t͡ʃ u
+ꦩꦼꦂꦕꦺꦴꦤ꧀	m ə r t͡ʃ ɔ n
 ꦩꦼꦤꦶꦂ	m ə n ɪ r
 ꦩꦼꦤ꧀ꦢꦼꦩ꧀	m ə n d ə m
 ꦩꦼꦱ꧀ꦛꦶ	m ə s ʈ i
@@ -721,12 +737,15 @@
 ꦫꦤ꧀ꦠꦱ꧀	r a n t a s
 ꦫꦧꦸꦏ꧀	a b ʊ k
 ꦫꦩ	r ɔ m ɔ
+ꦫꦩꦺ	r a m e
 ꦫꦩꦼꦱ꧀	r a m ə s
 ꦫꦩ꧀ꦥꦸꦁ	r a m p ʊ ŋ
 ꦫꦫ	r ɔ r ɔ
+ꦫꦫꦱ꧀	r a r a s
 ꦫꦮꦸ	r a w u
 ꦫꦮꦸꦃ	r a w ʊ h
 ꦫꦮꦺꦴꦤ꧀	r a w ɔ n
+ꦫꦱ	r ɔ s ɔ
 ꦫꦱꦸꦏꦤ꧀	r a s ʊ k a n
 ꦫꦱꦺ	r a s e
 ꦫꦱ꧀ꦩꦶ	r a s m i
@@ -741,6 +760,8 @@
 ꦫꦸꦗꦏ꧀	ɹ ʊ d ʒ a ʔ
 ꦫꦸꦢꦶꦫ	r u d i r a
 ꦫꦸꦥ	r u p ɔ
+ꦫꦸꦩꦗ	r u m ɔ d͡ʒ ɔ
+ꦫꦸꦩ꧀	r u m
 ꦫꦺꦃ	r ɛ h
 ꦫꦺꦒꦺꦴꦭ꧀	r e ɡ ɔ l
 ꦫꦺꦚ꧀ꦕꦁ	r e n t͡ʃ a ŋ
@@ -756,11 +777,13 @@
 ꦭꦏꦸ	l a k u
 ꦭꦏꦺꦴꦤ꧀	l a k ɔ n
 ꦭꦏ꧀ꦱꦤ	l a k s ɔ n ɔ
+ꦭꦒ	l ɔ ɡ ɔ
 ꦭꦔꦶꦠ꧀	l ɑː ŋ ɪ t̚
 ꦭꦠꦂ	l a t a r
 ꦭꦢꦶꦁ	l a d ɪ ŋ
 ꦭꦤꦁ	l a n a ŋ
 ꦭꦤ꧀ꦝꦼꦥ꧀	l a n ɖ ə p
+ꦭꦧ	l ɔ b ɔ
 ꦭꦧꦸꦃ	l a b ʊ h
 ꦭꦪ	l ɔ j ɔ
 ꦭꦪꦁ	l a j a ŋ
@@ -772,15 +795,19 @@
 ꦭꦮꦤ꧀	l a w a n
 ꦭꦮꦸꦁ	l a w ʊ ŋ
 ꦭꦮꦸꦃ	l a w ʊ h
+ꦭꦲ	l ɔ h ɔ
 ꦭꦲꦂ	l a h a r
+ꦭꦲꦤ꧀	l a h a n
 ꦭꦶꦁꦒ	l i ŋ ɡ ɔ
 ꦭꦶꦩ	l i m ɔ
 ꦭꦶꦩꦸꦤ꧀	l i m ʊ n
 ꦭꦶꦩ꧀ꦥꦃ	l ɪ m p a h
+ꦭꦶꦭ	l i l ɔ
 ꦭꦸꦁꦱꦸꦂ	l ʊ ŋ s ʊ r
 ꦭꦸꦃ	l u h
 ꦭꦸꦔ	l u ŋ ɔ
 ꦭꦸꦢꦶꦫ	l u d i r ɔ
+ꦭꦸꦥ	l u p ɔ
 ꦭꦸꦫꦃ	l u r a h
 ꦭꦸꦮꦏ꧀	l u w a k
 ꦭꦸꦮꦶꦃ	l u w ɪ h
@@ -814,7 +841,7 @@
 ꦮꦢ꧀ꦮ	w ɔ d w ɔ
 ꦮꦤ	w ɔ n ɔ
 ꦮꦤꦶ	w a n i
-ꦮꦤ꧀ꦢ	w a n d a
+ꦮꦤ꧀ꦢ	w ɔ n d ɔ
 ꦮꦤ꧀ꦢꦮ	w a n d ɔ w ɔ
 ꦮꦧꦃ	w a b a h
 ꦮꦪꦁ	w a j a ŋ
@@ -824,11 +851,10 @@
 ꦮꦫꦲ	w ɔ r ɔ h ɔ
 ꦮꦫꦶꦃ	w a r i h
 ꦮꦫꦶꦔꦶꦤ꧀	w a r i ŋ ɪ n
-ꦮꦫꦸ	w a r u
 ꦮꦫꦸꦁ	w a r ʊ ŋ
 ꦮꦭ	w ɔ l ɔ
-ꦮꦭꦤ꧀ꦢ	w a l ɔ n d ɔ
 ꦮꦭꦶ	w a l i
+ꦮꦮ	w ɔ w ɔ
 ꦮꦱ	w ɔ s ɔ
 ꦮꦱꦤ	w a s ɔ n ɔ
 ꦮꦱꦶꦠ	w a s i t ɔ
@@ -905,7 +931,6 @@
 ꦱꦫꦃ	s a r a h
 ꦱꦫꦝꦝꦸ	s a r a ɖ a ɖ u
 ꦱꦫꦤ	s a r ɔ n ɔ
-ꦱꦫꦥꦤ꧀	s a r a p a n
 ꦱꦫꦥ꧀	s a r a p
 ꦱꦫꦱꦺꦲꦤ꧀	s a r a s ɛ h a n
 ꦱꦫꦶ	s a r i
@@ -964,6 +989,7 @@
 ꦱꦶꦱꦶꦂ	s i s ɪ r
 ꦱꦸꦂ	s ʊ r
 ꦱꦸꦂꦗꦤ꧀	s ʊ r d͡ʒ a n
+ꦱꦸꦏ	s u k ɔ
 ꦱꦸꦏꦫ	s u k ɔ r ɔ
 ꦱꦸꦏꦸ	s u k u
 ꦱꦸꦏꦸꦂ	s ʊ k ʊ r
@@ -979,6 +1005,7 @@
 ꦱꦸꦢꦒꦂ	s u d a ɡ a r
 ꦱꦸꦢꦶ	s u d i
 ꦱꦸꦢꦿ	s u d r ɔ
+ꦱꦸꦤꦸ	s u n u
 ꦱꦸꦤ꧀ꦢꦫꦶ	s ʊ n d a r i
 ꦱꦸꦤ꧀ꦢꦼꦭ꧀	s ʊ n d ə l
 ꦱꦸꦥꦪ	s u p ɔ j ɔ
@@ -1050,7 +1077,6 @@
 ꦱꦼꦢꦱ	s ə d ɔ s ɔ
 ꦱꦼꦢꦸꦭꦸꦂ	s a d u l ʊ r
 ꦱꦼꦤꦶ	s ə n i
-ꦱꦼꦤꦼꦁ	s ə n ə ŋ
 ꦱꦼꦤ꧀ꦛꦶꦂ	s ə n ʈ ɪ r
 ꦱꦼꦤ꧀ꦛꦶꦪꦼꦂ	s ə n ʈ i j ə r
 ꦱꦼꦤ꧀ꦠꦤ	s ə n t ɔ n ɔ
@@ -1062,7 +1088,7 @@
 ꦱꦼꦥꦸꦭꦸꦃ	s ə p u l ʊ h
 ꦱꦼꦥꦺꦝ	s ə p e ɖ a
 ꦱꦼꦩꦢꦶ	s ə m a d i
-ꦱꦼꦩꦸꦂ	s ə m ʊ r
+ꦱꦼꦩꦸ	s ə m u
 ꦱꦼꦩꦸꦠ꧀	s ə m ʊ t
 ꦱꦼꦩ꧀ꦧꦿꦤ	s ə m b r ɔ n ɔ
 ꦱꦼꦫꦠ꧀	s ə r a t
@@ -1071,6 +1097,7 @@
 ꦱꦼꦭ	s ə l ɔ
 ꦱꦼꦭꦠ꧀	s ə l a t
 ꦱꦼꦭꦮꦺ	s ə l a w e
+ꦱꦼꦭꦶꦂ	s ə l ɪ r
 ꦱꦼꦮꦶꦢꦏ꧀	s ə w i d a k
 ꦱꦼꦮꦼꦭꦱ꧀	s ə w ə l a s
 ꦱꦽꦔꦺꦔꦺ	s r ə ŋ e ŋ e
@@ -1088,7 +1115,6 @@
 ꦱ꧀ꦭꦩꦼꦠꦤ꧀	s l a m ə t a n
 ꦱ꧀ꦭꦩꦼꦠ꧀	s l a m ə t
 ꦱ꧀ꦭꦺꦤ꧀ꦢꦿꦺꦴ	s l e n d r o
-ꦱ꧀ꦮꦂꦒ	s w a r ɡ ɔ
 ꦱ꧀ꦮꦫ	s w ɔ r ɔ
 ꦱ꧀ꦮꦶꦏꦫ	s w i k ɔ r ɔ
 ꦲꦁꦏꦠ꧀	a ŋ k a t
@@ -1102,7 +1128,6 @@
 ꦲꦂꦒꦾ	a r ɡ j ɔ
 ꦲꦂꦗ	a r j ɔ
 ꦲꦂꦠꦶ	a r t i
-ꦲꦂꦪ	a r j ɔ
 ꦲꦂꦱ	a r s ɔ
 ꦲꦉꦥ꧀	a r ə p
 ꦲꦏꦢ꧀	a k a t
@@ -1152,7 +1177,6 @@
 ꦲꦤꦕꦫꦏ	h ɔ n ɔ t͡ʃ ɔ r ɔ k ɔ
 ꦲꦤ꧀ꦝ	a n ɖ ɔ
 ꦲꦤ꧀ꦝꦥ꧀	a n ɖ a p
-ꦲꦤ꧀ꦝꦶꦭ꧀	a n ɖ ɪ l
 ꦲꦤ꧀ꦝꦺꦴꦁ	a n ɖ ɔ ŋ
 ꦲꦤ꧀ꦝꦼꦒ꧀	a n ɖ ə k
 ꦲꦤ꧀ꦝꦼꦭꦂ	h a n ɖ ə l a r
@@ -1195,9 +1219,12 @@
 ꦲꦪꦺꦴꦩ꧀	a j ɔ m
 ꦲꦪꦼꦂ	a j ə r
 ꦲꦪꦼꦩ꧀	a j ə m
+ꦲꦫꦁ	a r a ŋ
 ꦲꦫꦸꦃ	a r ʊ h
+ꦲꦫꦸꦩ꧀	a r ʊ m
 ꦲꦫꦸꦱ꧀	a r u s
 ꦲꦫꦺꦃ	a r ɛ h
+ꦲꦫꦺꦤ꧀	a r ɛ n
 ꦲꦭ	ɔ l ɔ
 ꦲꦭꦁ	a l a ŋ
 ꦲꦭꦁ	h a l a ŋ
@@ -1231,7 +1258,6 @@
 ꦲꦶꦁꦒꦶꦭ꧀	i ŋ ɡ i l
 ꦲꦶꦏꦪꦠ꧀	h i k a j a t
 ꦲꦶꦏꦪꦠ꧀	i k a j a t
-ꦲꦶꦏꦶ	i k i
 ꦲꦶꦒꦂ	i ɡ a r
 ꦲꦶꦚꦺꦴꦁ	i ɲ ɔ ŋ
 ꦲꦶꦠ	h i t ɔ
@@ -1255,12 +1281,16 @@
 ꦲꦸꦩꦼꦠ꧀	u m ə t
 ꦲꦸꦩ꧀ꦧꦃ	u m b a h
 ꦲꦸꦩ꧀ꦧꦸꦭ꧀	u m b u l
+ꦲꦸꦪꦁ	u j a ŋ
 ꦲꦸꦫꦏ꧀	u r a ʔ
 ꦲꦸꦫꦧ꧀	u r a p
 ꦲꦸꦭ	u l ɔ
 ꦲꦸꦭꦸ	u l u
 ꦲꦸꦭꦸꦲꦸꦭꦸ	u l u u l u
+ꦲꦸꦮꦃ	u w a h
 ꦲꦸꦱꦸꦏ꧀	u s u k
 ꦲꦺꦚꦺꦴꦁ	ɛ ɲ ɔ ŋ
 ꦲꦺꦤ꧀ꦠꦼꦤ꧀	ɛ n t ə n
+ꦲꦺꦤ꧀ꦢꦃ	e n̪ d̪ a h
 ꦲꦺꦴꦛꦏ꧀	ɔ ʈ a ʔ
+ꦲꦺꦴꦮꦃ	o w a h

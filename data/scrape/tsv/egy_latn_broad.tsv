@@ -186,10 +186,10 @@ dnjt	tʼ a n j ə
 dns	d ɛ n ɛ s
 dp	d ɛ p
 dpt	d ɛ p ɛ t
-dpt	tʼ Vː p a
 dpt	tʼ Vː p u t
 dpt	tʼ Vː p u ʔ
 dpt	tʼ Vː p ə
+dpt	tʼ a pː a t
 dpt	tʼ iː p V t
 dpt	tʼ iː p V ʔ
 dpt	tʼ iː p a
@@ -747,6 +747,8 @@ jzr	j a s ɾ V w
 jzr	j a z ɾ V w
 jzr	ʔ a s ɾ
 jzr	ʔ a s ɾ ə
+jzt	i z ɛ t
+jztj	i z t i
 jzwt	i z uː t
 jzzj	i z ɛ z i
 jšdt	i ʃ ɛ d ɛ t
@@ -1161,6 +1163,7 @@ mwt	m oː ʔ
 mwt	m uː t
 mww	m uː ʔ uː
 mwy	m uː iː
+mwyt	m uː iː t
 my	m iː
 mz	m ɛ z
 mzwr	m ɛ z uː r
@@ -1276,6 +1279,7 @@ mꜣwt	m aː w a
 mꜣwt	m oː w ə
 mꜣwt	m ɑ uː t
 mꜣy	m ɑ iː
+mꜣḥ	m ɑ h
 mꜣṯ	m ɑ t͡ʃ
 mꜣẖ	m aː ʀ a ç
 mꜣẖ	m aː ʔ ə ç
@@ -1978,6 +1982,7 @@ rw	r uː
 rwd	r uː d
 rwj	r uː i
 rwt	r uː t
+rwtj	r uː t i
 rwḏ	r uː d͡ʒ
 rwḏt	r uː d͡ʒ ɛ t
 rwḏt	ɾ a w cʼ i t
@@ -2020,6 +2025,8 @@ rꜥ	ɾ iː ʕ u w
 s	s ɛ
 sbj	s ɛ b i
 sbjw	s ɛ b i uː
+sbk	s u b kʰ ə ~ s e β kʰ ə
+sbk	s u β kʰ ~ s uː kʰ
 sbk	s ɛ b ɛ k
 sbn	s ɛ b ɛ n
 sbnw	s ɛ b ɛ n uː
@@ -2126,6 +2133,7 @@ smn	s ɛ m ɛ n
 smnmn	s ɛ m ɛ n m ɛ n
 smnḫ	s ɛ m ɛ n ɛ x
 smr	s ɛ m ɛ r
+sms	s ɛ m ɛ s
 smsj	s ɛ m ɛ s i
 smsm	s ɛ m s ɛ m
 smsw	s ɛ m ɛ s uː
@@ -2642,6 +2650,7 @@ wrm	w ə ɾ oː m
 wrm	w ɛ r ɛ m
 wrmt	w ɛ r m ɛ t
 wrmtj	w ɛ r m ɛ t i
+wrnz	w ɛ r n ɛ z
 wrr	w a ɾ a ɾ
 wrr	w a ɾ a ʔ
 wrr	w ə ɾ a ʔ
@@ -2698,6 +2707,7 @@ wzf	w oː s ə f
 wzf	w ɛ z ɛ f
 wzfw	w ɛ z ɛ f uː
 wzš	w ɛ z ɛ ʃ
+wzšt	w ɛ z ʃ ɛ t
 wš	w ɛ ʃ
 wšb	w aː ʃ a b
 wšb	w aː ʃ ə b
@@ -2758,9 +2768,6 @@ wḫꜣ	w iː χ i ʀ
 wḫꜣ	w iː χ ə
 wḫꜣ	w ɛ x ɑ
 wṯz	w ɛ t͡ʃ ɛ z
-wꜣ	w a ʀ V w
-wꜣ	w a ʕ
-wꜣ	w a ʕ ə
 wꜣ	w ɑ
 wꜣb	w ɑ b
 wꜣg	w ɑ ɡ
@@ -2771,11 +2778,14 @@ wꜣrt	w ɑ r ɛ t
 wꜣs	w ɑ s
 wꜣsj	w ɑ s i
 wꜣst	w ɑ s ɛ t
+wꜣstj	w ɑ s t i
+wꜣstjw	w ɑ s t i uː
 wꜣsꜣrkn	w ɑ s ɑ r k ɛ n
 wꜣt	w ɑ t
 wꜣw	w ɑ uː
 wꜣwꜣt	w ɑ uː ɑ t
 wꜣyšꜣtjsꜣpy	w ɑ iː ʃ ɑ t i s ɑ p iː
+wꜣš	w ɑ ʃ
 wꜣḏ	w aː ʀ a cʼ
 wꜣḏ	w aː ʀ a tʼ
 wꜣḏ	w aː ʀ i cʼ
@@ -2876,9 +2886,10 @@ zkr	s oː k ə
 zkr	z aː k a ɾ
 zkr	z ɛ k ɛ r
 zmyt	z ɛ m iː t
-zmꜣ	s a m a ʀ
-zmꜣ	s ə m a ʔ
-zmꜣ	z a m a ʀ
+zmꜣ	s aː m a ʀ
+zmꜣ	s aː m ə
+zmꜣ	s oː m
+zmꜣ	z aː m a ʀ
 zmꜣ	z ɛ m ɑ
 zmꜣyt	z ɛ m ɑ iː t
 zn	z ɛ n
@@ -3969,7 +3980,6 @@ zꜣṯw	z ɑ t͡ʃ uː
 ꜣꜣ	ɑ ʔ ɑ
 ꜣꜣt	ɑ ʔ ɑ t
 ꜣꜣtꜣ	ɑ ʔ ɑ t ɑ
-ꜣꜥ	ɑ ʔ ɑː
 ꜣꜥbt	ɑ ʔ ɑː b ɛ t
 ꜣꜥfj	ɑ ʔ ɑː f i
 ꜣꜥw	ɑ ʔ ɑː uː
@@ -3991,6 +4001,7 @@ zꜣṯw	z ɑ t͡ʃ uː
 ꜥbw	ʕ aː b V w
 ꜥbw	ʕ aː b ə
 ꜥbw	ʕ oː β
+ꜥbwtjw	ɑː b uː t i uː
 ꜥbḫn	ɑː b x ɛ n
 ꜥbꜣ	ɑː b ɑ
 ꜥbꜥb	ɑː b ɑː b
@@ -4039,6 +4050,7 @@ zꜣṯw	z ɑ t͡ʃ uː
 ꜥntj	ɑː n t i
 ꜥntjt	ɑː n t i t
 ꜥntjw	ɑː n t i uː
+ꜥntjw	ʕ i n t uː
 ꜥnḏ	ɑː n ɛ d͡ʒ
 ꜥnḏw	ɑː n d͡ʒ uː
 ꜥnḏw	ʕ V n cʼ a w w u w

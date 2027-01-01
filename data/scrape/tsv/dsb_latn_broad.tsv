@@ -59,6 +59,7 @@ Sakska	s a k s k a
 Serb	s ɛ r p
 Sprjewja	s p rʲ ɛ j a
 Sprjewja	s p rʲ ɛ vʲ a
+Słowjan	s w ɔ vʲ a n
 W	w
 Włoska	w ɔ s k a
 Y	ɨ
@@ -66,6 +67,7 @@ Z	z
 Zgórjelc	z ɡ ɛ rʲ ɛ l t͡s
 Zgórjelc	z ɡ ɨ rʲ ɛ l t͡s
 Zgórjelc	z ɡ ʊ rʲ ɛ l t͡s
+a	a
 abo	a b ɔ
 absolwent	a p s ɔ l v ɛ n t
 absolwentka	a p s ɔ l v ɛ n t k a
@@ -436,6 +438,7 @@ dobrym	d ɔ b r ɨ m
 dobrymi	d ɔ b r ɨ mʲ i
 dokulaž	d ɔ k u l a ʃ
 dole	d ɔ l ɛ
+dolnoserbšćina	d ɔ l n ɔ s ɛ r ɕ t͡ɕ i n a
 dom	d ɔ m
 doma	d ɔ m a
 domacnosć	d ɔ m a t͡s n ɔ s t͡ɕ
@@ -644,6 +647,9 @@ górka	ɡ ʊ r k a
 górki	ɡ ɛ r kʲ i
 górki	ɡ ɨ r kʲ i
 górki	ɡ ʊ r kʲ i
+górnoserbšćina	ɡ ɛ r n ɔ s ɛ r ɕ t͡ɕ i n a
+górnoserbšćina	ɡ ɨ r n ɔ s ɛ r ɕ t͡ɕ i n a
+górnoserbšćina	ɡ ʊ r n ɔ s ɛ r ɕ t͡ɕ i n a
 góru	ɡ ɛ r u
 góru	ɡ ɨ r u
 góru	ɡ ʊ r u
@@ -744,6 +750,7 @@ jare	j a r ɛ
 jarem	j a r ɛ m
 jary	j a r ɨ
 jaseń	j a s ɛ ɲ
+jaskolicka	j a s k ɔ l i t͡s k a
 jasne	j a s n ɛ
 jasno	j a s n ɔ
 jasny	j a s n ɨ
@@ -1376,7 +1383,7 @@ nose	n ɔ s ɛ
 nosom	n ɔ s ɔ m
 nowe	n ɔ w ɛ
 nowo	n ɔ w ɔ
-nowy	n o w ɨ
+nowy	n ɔ w ɨ
 noze	n ɔ z ɛ
 nož	n ɔ ʃ
 nožyce	n ɔ ʒ ɨ t͡s ɛ
@@ -1652,6 +1659,7 @@ pśigótujo	p ɕ i ɡ ɛ t u j ɔ
 pśigótujo	p ɕ i ɡ ɨ t u j ɔ
 pśigótujo	p ɕ i ɡ ʊ t u j ɔ
 pśijaśel	p ɕ i j a ɕ ɛ l
+pśikład	p ɕ i k w a t
 pśiś	p ɕ i ɕ
 pśědu	p ɕ ɪ d u
 pśědł	p ɕ ɪ t
@@ -1723,7 +1731,7 @@ rušćina	r u ɕ t͡ɕ i n a
 ryba	r ɨ b a
 rybarnik	r ɨ b a r nʲ i k
 rybce	r ɨ p t͡s ɛ
-rybnica	r ɨ b nʲ i t͡s a
+rybnica	r ɨ b ɲ i t͡s a
 rys	r ɨ s
 ryt	r ɨ t
 ryzy	r ɨ z ɨ
@@ -1753,6 +1761,8 @@ sejźeł	s ɛ j ʑ ɛ w
 sejźeś	s ɛ j ʑ ɛ ɕ
 sejźi	s ɛ j ʑ i
 sejźim	s ɛ j ʑ i m
+sekera	s ɛ k ɛ r a
+sekerka	s ɛ k ɛ r k a
 semje	s ɛ mʲ ɛ
 sena	s ɛ n a
 seno	s ɛ n ɔ
@@ -1875,6 +1885,7 @@ stwórtk	s t w ʊ r t k
 styri	s t ɨ rʲ i
 styrjo	s t ɨ rʲ ɔ
 stśěła	s t͡ɕ ɪ w a
+su	s u
 suche	s u x ɛ
 sucho	s u x ɔ
 suchy	s u x ɨ
@@ -2363,10 +2374,8 @@ złym	z w ɨ m
 česki	t͡ʃ ɛ s kʲ i
 čet	t͡ʃ ɛ t
 češćina	t͡ʃ ɛ ɕ t͡ɕ i n a
-Ě	j
 Ě	ɛ
 Ě	ɪ
-ě	j
 ě	ɛ
 ě	ɪ
 ět	ɪ t
@@ -2474,6 +2483,7 @@ złym	z w ɨ m
 žołź	ʒ ɔ w ɕ
 žrěbc	ʒ rʲ ɪ p t͡s
 žrěbje	ʒ rʲ ɪ bʲ ɛ
+župa	ʒ u p a
 žurnal	ʒ u r n a l
 žurnalist	ʒ u r n a l i s t
 žurnalistka	ʒ u r n a l i s t k a

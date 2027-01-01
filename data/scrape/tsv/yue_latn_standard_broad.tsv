@@ -48,6 +48,7 @@ H	ɪ k̚ ⁵ t͡sʰ yː ² ¹
 Housing	h ɐ u̯ ⁵ ⁵ s ɪ ŋ ³ ⁵
 I	aː i̯ ⁵ ⁵
 IC	aː i̯ ⁵ ⁵ s iː ⁵ ⁵
+IG	aː i̯ ⁵ ⁵ t͡s iː ⁵ ⁵
 II	aː i̯ ⁵ ⁵ aː i̯ ⁵ ⁵
 IQ	aː i̯ ⁵ ⁵ kʰ iː u̯ ⁵ ⁵
 J	t͡s e i̯ ⁵ ⁵
@@ -105,6 +106,7 @@ Richard	w iː t̚ ⁵ t͡sʰ ɐ t̚ ² ¹
 Robert	l ɔː ⁵ ⁵ p ɐ t̚ ² ¹
 S	ɛː ⁵ ⁵ s iː ² ¹
 SLS	s iː u̯ ³ ³ l ɐ n ³ ⁵ s e i̯ ³ ⁵
+Seven	s ɛː ⁵ ⁵ f ɐ n ³ ⁵
 T	tʰ iː ⁵ ⁵
 TB	tʰ iː ⁵ ⁵ p iː ⁵ ⁵
 U	j iː u̯ ⁵ ⁵
@@ -115,6 +117,8 @@ V	w ʊ k̚ ⁵
 W	t ɐ p̚ ⁵
 W	t ɐ p̚ ⁵ p o u̯ ² ¹ j uː ² ¹
 W	t ɐ p̚ ⁵ p uː ² ¹ l iː u̯ ² ¹
+WLTF	w ɐ t̚ ⁵ l ɐ n ³ ⁵ t aː ² ² f ɐ k̚ ⁵
+WLTF	w ɔː t̚ ⁵ l ɐ n ³ ⁵ t aː ² ² f ɐ k̚ ⁵
 WiFi	w aː i̯ ⁵ ⁵ f aː i̯ ⁵ ⁵
 X	ɪ k̚ ⁵ s iː ² ¹
 Y	w ɐ i̯ ⁵ ⁵
@@ -132,6 +136,8 @@ add	ɛː t̚ ⁵
 agent	e i̯ ⁵ ⁵ t͡s ɵ n ³ ⁵
 agger	ɛː k̚ ⁵ k aː ² ¹
 annual	ɛː n ⁵ ⁵ n iː u̯ ³ ⁵
+apartment	aː ² ² pʰ aː t̚ ⁵ m ɐ n ² ¹
+apartment	aː ² ² pʰ aː t̚ ⁵ m ɐ n ³ ⁵
 app	ɛː p̚ ⁵
 apps	ɛː p̚ ⁵ s iː ³ ⁵
 archi	aː ⁵ ⁵ kʰ iː ³ ⁵
@@ -230,6 +236,7 @@ dee	t iː ² ¹
 dee	t iː ² ¹ ⁻ ³ ⁵
 del	t iː ² ²
 dem	t ɛː m ⁵ ⁵
+detail	t iː ⁵ ⁵ tʰ ɛː u̯ ² ¹
 dinner	t iː n ⁵ ⁵ n aː ² ¹
 dinner	t iː n ⁵ ⁵ n aː ³ ⁵
 do	t uː ⁵ ⁵
@@ -268,6 +275,8 @@ fax	f ɛː k̚ ⁵
 fax	f ɛː k̚ ⁵ s iː ³ ⁵
 feel	f iː u̯ ⁵ ⁵
 filt	f iː u̯ ⁵ ⁵
+filter	f iː u̯ ⁵ ⁵ tʰ aː ² ¹
+filter	f iː u̯ ⁵ ⁵ tʰ aː ³ ⁵
 final	f aː i̯ ⁵ ⁵ n o u̯ ³ ⁵
 fing	f ɐ ŋ ² ²
 fing	f ɪ ŋ ² ²
@@ -285,12 +294,17 @@ for	f ɔː ² ²
 for	f ɔː ⁵ ⁵
 form	f ɔː m ⁵ ⁵
 foul	f ɐ u̯ ⁵ ⁵
+freezer	f iː ⁵ ⁵ s aː ³ ⁵
 friend	f ɛː n ⁵ ⁵
+function	f ɐ ŋ ⁵ ⁵ s ɵ n ² ¹
+function	f ɐ ŋ ⁵ ⁵ s ɵ n ² ¹ ⁻ ³ ⁵
+fussy	f ɐ t̚ ⁵ s iː ³ ⁵
 gag	k ɛː k̚ ⁵
 game	k ɛː m ⁵ ⁵
 gas	k ɛː ⁵ ⁵ s iː ³ ⁵
 gchi	t͡s iː ⁵ ⁵ t͡sʰ iː ² ¹
 gel	t͡s ɛː u̯ ⁵ ⁵
+gen	t͡s ɛː n ⁵ ⁵
 gentleman	t͡s ɛː n ⁵ ⁵ tʰ o u̯ ² ¹ m ɐ n ² ¹
 geog	t͡s ɔː k̚ ⁵ k aː ³ ⁵
 geog	t͡s ɔː ⁵ ⁵ k aː ³ ⁵
@@ -360,6 +374,7 @@ killer	kʰ iː u̯ ⁵ ⁵ l aː ² ¹
 killer	kʰ iː u̯ ⁵ ⁵ l aː ³ ⁵
 kilo	kʰ e i̯ ⁵ ⁵ l o u̯ ³ ⁵
 kilo	kʰ iː ⁵ ⁵ l o u̯ ³ ⁵
+ks	kʰ e i̯ ² ¹ s ɐ t̚ ²
 lag	l ɛː k̚ ⁵
 lag	l ɪ k̚ ⁵
 laser	l e i̯ ⁵ ⁵ s aː ³ ⁵
@@ -430,6 +445,7 @@ perfect	pʰ œː ⁵ ⁵ f ɛː k̚ ² ¹
 perfect	pʰ œː ⁵ ⁵ f ɪ k̚ ² ¹
 perm	pʰ œː m ⁵ ⁵
 pharm	f aː m ⁵ ⁵
+philo	f iː ² ² l ɔː ⁵ ⁵
 phy	f iː ⁵ ⁵
 pizza	pʰ iː ⁵ ⁵ s aː ² ¹
 pizza	pʰ iː ⁵ ⁵ s aː ³ ⁵
@@ -470,6 +486,7 @@ seed	s iː t̚ ⁵
 sell	s ɛː u̯ ⁵ ⁵
 sem	s ɛː m ² ²
 send	s ɛː n ⁵ ⁵
+sense	s ɛː n ⁵ ⁵ s iː ³ ⁵
 sensor	s ɛː n ⁵ ⁵ s aː ³ ⁵
 ser	s œː ⁵ ⁵
 server	s œː ⁵ ⁵ f aː ³ ⁵

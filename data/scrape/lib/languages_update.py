@@ -113,6 +113,7 @@ def main():
         json.dump(
             languages, sink, ensure_ascii=False, indent=4, sort_keys=True
         )
+        print(file=sink)
 
 
 if __name__ == "__main__":

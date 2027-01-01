@@ -1,4 +1,6 @@
 from wikipron.extract.blt import extract_word_pron_blt
+from wikipron.extract.eng import NON_ACCENT_LINKS as ENG_NON_ACCENT_LINKS
+from wikipron.extract.eng import SOUND_CHANGE_LINKS as ENG_SOUND_CHANGE_LINKS
 from wikipron.extract.eng import extract_word_pron_eng
 from wikipron.extract.jpn import extract_word_pron_jpn
 from wikipron.extract.khb import extract_word_pron_lu
@@ -42,4 +44,19 @@ EXTRACTION_FUNCTIONS = {
     "Tai Dam": extract_word_pron_blt,
     "Thai": extract_word_pron_thai,
     "Vietnamese": extract_word_pron_vie,
+}
+
+# Per language (keyed as above), substrings of the link texts of labels that
+# are not accents, though Wiktionary links them like accent labels. The
+# dialect selector's "no accent" fallback in config.py ignores such links.
+NON_ACCENT_LINKS: dict[str, tuple[str, ...]] = {
+    "English": ENG_NON_ACCENT_LINKS,
+}
+
+# Per language (keyed as above), and then per dialect name as used in the
+# dialect setting (e.g., "US"), whole link texts of labels that name a sound
+# change of that dialect. The "no accent" fallback ignores such links as well,
+# but only for that dialect.
+SOUND_CHANGE_LINKS: dict[str, dict[str, tuple[str, ...]]] = {
+    "English": ENG_SOUND_CHANGE_LINKS,
 }

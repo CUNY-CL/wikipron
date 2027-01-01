@@ -8,7 +8,17 @@ from collections.abc import Callable
 import iso639
 import segments  # type: ignore[import-untyped]
 
-from wikipron.extract import EXTRACTION_FUNCTIONS
+from wikipron.extract import (
+    EXTRACTION_FUNCTIONS,
+    NON_ACCENT_LINKS,
+    SOUND_CHANGE_LINKS,
+)
+from wikipron.extract.core import (
+    linked_label,
+    on_enclosing_line,
+    on_own_line,
+    sound_change_links,
+)
 from wikipron.extract.default import extract_word_pron_default
 from wikipron.languagecodes import LANGUAGE_CODES
 from wikipron.typing import ExtractFunc
@@ -31,23 +41,44 @@ _PRON_XPATH_SELECTOR_TEMPLATE = """
 ]
 """
 # A pronunciation <li>/<p> is kept for a dialect if a matching accent label
-# (an <a> link, e.g. "US" -> American English) sits on the line itself or on an
-# enclosing <li> (Wiktionary nests accent-specific prons under an accent
-# header), or -- the "no accent" fallback -- if the line carries no linked
-# accent label of its own (ignoring labels inside nested <li> sub-variants) and
-# none on any ancestor <li>. That fallback keeps general prons whose only
-# labels are non-accent qualifiers ("strong form", "weak form", "colloquial"),
-# which are plain text rather than links. See GH-591 for the descendant-axis
-# (.//) requirement.
+# (an <a> link, e.g., "US" -> American English, or plain text naming the
+# dialect) sits on the line itself or on an enclosing line (Wiktionary nests
+# accent-specific prons under an accent header), or -- the "no accent"
+# fallback -- if neither the line nor any enclosing line carries a linked
+# label. That fallback keeps general prons whose only labels are non-accent
+# qualifiers. Most are plain text ("colloquial"), but some languages link
+# them just like accents: English links "stressed form" and "weak vowel
+# merger" to Wikipedia. A language's NON_ACCENT_LINKS (see
+# extract/__init__.py) lists them, and a label whose only links are among
+# them, with no text of its own, does not count as linked (see
+# extract/core.py's linked_label). The same goes for labels that name a sound
+# change of the dialect, in SOUND_CHANGE_LINKS: English "when" has its standard
+# US and UK pron on a line labeled only "wine–whine merger".
+# See https://github.com/CUNY-CL/wikipron/issues/591
+# for the descendant-axis (.//) requirement.
+#
+# Every check counts only labels on a line's own line, never those in its
+# nested sub-<li>s and <dd>s (see extract/core.py's on_own_line). Those are a
+# variant, audio line or accent group of their own, so their label says nothing
+# about the line they are nested in. For example, "horror" nests "(UK)" and
+# "(US, Canada)" headers, each with regional lines, under one "enPR: hŏr-ər"
+# line: a search of that line's whole subtree would find "US" for the "(Wales)"
+# line under "(UK)". And "stint" has an "Audio (Southern England)" <dd> under
+# its only general line, which would rule the line out for every dialect.
+_IB_CONTENT = 'span[contains(@class, "ib-content")]'
+_LINKED_DIALECT_LABEL = _IB_CONTENT + "//a[{dialects_text}]"
+_TEXT_DIALECT_LABEL = (
+    'span[contains(@class, "ib-content") and ({dialects_text})]'
+)
+_LINKED_LABEL = "{linked_label}"
 _DIALECT_XPATH_SELECTOR_TEMPLATE = (
     "and\n"
-    '  (.//span[contains(@class, "ib-content")]//a[{dialects_text}]\n'
-    '   or .//span[contains(@class, "ib-content") and ({dialects_text})]\n'
-    '   or ancestor::li//span[contains(@class, "ib-content")]//a[{dialects_text}]\n'  # noqa: E501
-    '   or ancestor::li//span[contains(@class, "ib-content") and ({dialects_text})]\n'  # noqa: E501
-    '   or (count(.//span[contains(@class, "ib-content")][.//a])\n'
-    '       - count(.//li//span[contains(@class, "ib-content")][.//a]) = 0\n'
-    '       and count(ancestor::li//span[contains(@class, "ib-content")][.//a]) = 0))'  # noqa: E501
+    f"  ({on_own_line(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {on_own_line(_TEXT_DIALECT_LABEL)}\n"
+    f"   or {on_enclosing_line(_LINKED_DIALECT_LABEL)}\n"
+    f"   or {on_enclosing_line(_TEXT_DIALECT_LABEL)}\n"
+    f"   or (not({on_own_line(_LINKED_LABEL)})\n"
+    f"       and not({on_enclosing_line(_LINKED_LABEL)})))"
 )
 _PHONEMES_REGEX = r"/(.+?)/"
 _PHONES_REGEX = r"\[(.+?)\]"
@@ -91,7 +122,7 @@ class Config:
         self.process_pron: Callable[[str], str] = self._get_process_pron(
             stress, syllable_boundaries, segment, tone
         )
-        self.cut_off_date: str = self._get_cut_off_date(cut_off_date)
+        self.cut_off_date: str | None = self._get_cut_off_date(cut_off_date)
         self.narrow: bool = narrow
         self.ipa_regex: str = _PHONES_REGEX if narrow else _PHONEMES_REGEX
         self.pron_xpath_selector: str = self._get_pron_xpath_selector(
@@ -126,11 +157,11 @@ class Config:
         logging.info("Language: %r", language)
         return language
 
-    def _get_cut_off_date(self, cut_off_date_str: str | None) -> str:
-        today = datetime.date.today()
+    def _get_cut_off_date(self, cut_off_date_str: str | None) -> str | None:
         if not cut_off_date_str:
             logging.info("No cut-off date specified")
-            return today.isoformat()
+            return None
+        today = datetime.date.today()
         try:
             cut_off_date = datetime.date.fromisoformat(cut_off_date_str)
         except ValueError as e:
@@ -197,7 +228,13 @@ class Config:
                 dialects_text=" or ".join(
                     f'contains(text(), "{d.strip()}")'
                     for d in dialect.split("|")
-                )
+                ),
+                linked_label=linked_label(
+                    NON_ACCENT_LINKS.get(language, ()),
+                    sound_change_links(
+                        SOUND_CHANGE_LINKS.get(language, {}), dialect
+                    ),
+                ),
             )
             logging.info("Dialect(s): %r", dialect)
 

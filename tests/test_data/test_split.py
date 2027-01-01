@@ -311,6 +311,78 @@ _SMOKE_TEST_LANGUAGES = [
         ],
     ),
     SmokeTestScript(
+        "Avestan",
+        [
+            ("𐬐𐬀𐬭", True),
+            ("𐬐x𐬭", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Hanunoo",
+        [
+            ("ᜩᜭᜨ", True),
+            ("ᜋᜇᜇᜌ", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Lepcha",
+        [
+            ("ᰈᰬᰲ", True),
+            ("ᰈxᰲ", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Meetei Mayek",
+        [
+            ("ꯀꯔꯤ", True),
+            ("ꯀxꯤ", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Ol Chiki",
+        [
+            ("ᱜᱟᱜ", True),
+            ("ᱜxᱜ", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Osage",
+        [
+            ("𐓟𐓫𐓡", True),
+            ("𐓟x𐓡", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Sora Sompeng",
+        [
+            ("𑃢𑃖𑃙", True),
+            ("𑃢x𑃙", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Sundanese",
+        [
+            ("ᮒᮏᮥᮌ᮪", True),
+            ("ᮒxᮥᮌ᮪", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
+        "Tulu Tigalari",
+        [
+            ("𑎦𑎮𑎳", True),
+            ("𑎦x𑎳", False),
+            ("wikipron", False),
+        ],
+    ),
+    SmokeTestScript(
         "Unknown",
         [
             ("", True),

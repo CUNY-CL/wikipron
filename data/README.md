@@ -3,14 +3,14 @@ Data directories
 
 - The [scrape](./scrape) directory contains our "Big Scrape" scripts, the
   [TSVs](./scrape/tsv) created by those scripts, and two tables (a
-  [README](./scrape/README.md) and a [TSV](./scrape/tsv_summary.tsv)) describing
+  [README](./scrape/README.md) and a [TSV](./scrape/summary.tsv)) describing
   those TSVs.
   - More information on the "Big Scrape" scripts, including instructions on how
     to run your own scrape, can be found [here](./scrape/lib/README.md).
 - The [phones](./phones) directory contains the [`.phones`](./phones/phones)
   files used to filter the TSVs produced by the "Big Scrape", scripts that
   facilitate the creation of `.phones` files, and two tables (a
-  [README](./phones/README.md) and a [TSV](./phones/phones_summary.tsv))
+  [README](./phones/README.md) and a [TSV](./phones/summary.tsv))
   describing those `.phones` files.
   - More information on the files within the [phones](./phones) directory,
     including instructions on how to create your own `.phones` file, can be

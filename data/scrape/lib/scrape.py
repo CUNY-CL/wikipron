@@ -3,7 +3,6 @@
 
 import argparse
 import contextlib
-import datetime
 import json
 import logging
 import os
@@ -209,14 +208,9 @@ def main(args: argparse.Namespace) -> None:
         with open(UNSCRAPED_JSON_FILENAME, encoding="utf-8") as f:
             unscraped_json = json.load(f)
         unscraped_codes = frozenset(unscraped_json["unscraped"])
-        cut_off_date = unscraped_json["cut_off_date"]
         logging.info("`unscraped.json` detected and used")
     else:
         unscraped_codes = frozenset(languages.keys())
-        # Previous cut-off dates for big scrape runs:
-        # - "2020-01-15"
-        # - "2022-01-24"
-        cut_off_date = datetime.date.today().isoformat()
     codes_sorted = sorted((restriction_set - exclude_set) & unscraped_codes)
     remaining = codes_sorted.copy()
     # Group codes by their Wiktionary scraping category so that
@@ -231,26 +225,20 @@ def main(args: argparse.Namespace) -> None:
         all_configs: list[wikipron.Config] = []
         all_specs: list[dict[str, Any]] = []
         for code in codes_in_group:
-            configs, specs = _build_configs_for_code(
-                code, languages[code], cut_off_date
-            )
+            configs, specs = _build_configs_for_code(code, languages[code])
             all_configs.extend(configs)
             all_specs.extend(specs)
         _call_scrape_multi(all_configs, all_specs)
         for code in codes_in_group:
             remaining.remove(code)
         with open(UNSCRAPED_JSON_FILENAME, "w", encoding="utf-8") as f:
-            unscraped = {
-                "cut_off_date": cut_off_date,
-                "unscraped": sorted(remaining),
-            }
+            unscraped = {"unscraped": sorted(remaining)}
             json.dump(unscraped, f, indent=4)
 
 
 def _build_configs_for_code(
     code: str,
     language_settings: dict[str, Any],
-    cut_off_date: str,
 ) -> tuple[list[wikipron.Config], list[dict[str, Any]]]:
     """Build the (configs, specs) tuple for a single ISO code.
 
@@ -269,7 +257,6 @@ def _build_configs_for_code(
         "key": code,
         "stress": False,
         "syllable_boundaries": False,
-        "cut_off_date": cut_off_date,
         **accepted,
     }
     configs: list[wikipron.Config] = []
