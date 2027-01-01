@@ -187,8 +187,8 @@ hrx_latn_broad.tsv	hrx	Hunsrik	Hunsrik	Latin		False	Broad	2108
 hsb_latn_broad.tsv	hsb	Upper Sorbian	Upper Sorbian	Latin		False	Broad	1130
 hsn_hani_changsha_broad.tsv	hsn	Xiang Chinese	Xiang	Han	Changsha	False	Broad	6129
 hts_latn_broad.tsv	hts	Hadza	Hadza	Latin		False	Broad	335
-hun_latn_narrow.tsv	hun	Hungarian	Hungarian	Latin		False	Narrow	64764
-hun_latn_narrow_filtered.tsv	hun	Hungarian	Hungarian	Latin		True	Narrow	64689
+hun_latn_narrow.tsv	hun	Hungarian	Hungarian	Latin		False	Narrow	65461
+hun_latn_narrow_filtered.tsv	hun	Hungarian	Hungarian	Latin		True	Narrow	65382
 huu_latn_narrow.tsv	huu	Murui Huitoto	Murui Huitoto	Latin		False	Narrow	440
 hye_armn_e_broad.tsv	hye	Armenian	Armenian	Armenian	Eastern Armenian	False	Broad	18090
 hye_armn_e_narrow.tsv	hye	Armenian	Armenian	Armenian	Eastern Armenian	False	Narrow	18495
@@ -386,8 +386,8 @@ pga_latn_narrow.tsv	pga	Sudanese Creole Arabic	Juba Arabic	Latin		False	Narrow	1
 phl_latn_broad.tsv	phl	Phalura	Palula	Latin		False	Broad	2240
 pjt_latn_narrow.tsv	pjt	Pitjantjatjara	Pitjantjatjara	Latin		False	Narrow	125
 pms_latn_broad.tsv	pms	Piemontese	Piedmontese	Latin		False	Broad	921
-pol_latn_broad.tsv	pol	Polish	Polish	Latin		False	Broad	157042
-pol_latn_narrow.tsv	pol	Polish	Polish	Latin		False	Narrow	13825
+pol_latn_broad.tsv	pol	Polish	Polish	Latin		False	Broad	1354710
+pol_latn_narrow.tsv	pol	Polish	Polish	Latin		False	Narrow	17885
 por_latn_bz_broad.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Broad	188055
 por_latn_bz_broad_filtered.tsv	por	Portuguese	Portuguese	Latin	Brazil	True	Broad	187755
 por_latn_bz_narrow.tsv	por	Portuguese	Portuguese	Latin	Brazil	False	Narrow	107965
